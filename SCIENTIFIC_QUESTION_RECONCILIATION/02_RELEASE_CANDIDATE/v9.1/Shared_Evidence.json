@@ -1,0 +1,113 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "title": "Shared witnesses and historical questions",
+    "study_id": "senior_v9_1_shared_evidence_v0_1",
+    "created": "2026-12-20",
+    "version": "0.1",
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "authoritative_role": "CANDIDATE_DEPENDENCIES"
+  },
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "candidate_only": true,
+  "automatic_successor_authorized": false,
+  "junior_independent": true,
+  "historical_register": "scientific_question_reconciliation_v1_3",
+  "anchors": {
+    "r1": {
+      "question": "Is the document-aware hybrid primarily language- or notation-dominant, and which observations could discriminate the two?",
+      "comment": "No new discrimination between language and notation. The map is compatible with multiple production systems."
+    },
+    "r27": {
+      "question": "Is immediate exact repetition rarer across line breaks?",
+      "comment": "Line-turn order and nearby recurrence involve different events from exact repetition across a break."
+    },
+    "r34": {
+      "question": "How common are one-slot neighbours among recurrent forms?",
+      "comment": "05 extends the neighbourhood inventory to joint changes. Its sets count different units from one-slot neighbours."
+    },
+    "r37": {
+      "question": "How much long verbatim reuse survives strict tokenization?",
+      "comment": "Scarce long verbatim runs coexist with approximate reuse. Distinguish all lines, Q20 and cross-sheet denominators."
+    },
+    "r283": {
+      "question": "Do the same two-character contexts repeatedly permit multiple continuations?",
+      "comment": "The four alternative forms have two common neighbours. Adjacent groups and within-form character contexts are distinct."
+    },
+    "r347": {
+      "question": "Is lack of repeated five-group runs distinctive among tested generators?",
+      "comment": "The absence of an exact five and the presence of five approximate fives cannot identify the producer."
+    },
+    "r368": {
+      "question": "Do repeated flanks restrict a variable middle reliably?",
+      "comment": "Matching two neighbours on one side does not test recovery of a hidden middle from both sides."
+    }
+  },
+  "reclassifications": 0,
+  "overlaps": [
+    {
+      "line": "f108v.52",
+      "astra": [
+        3,
+        5
+      ],
+      "network_node": [
+        3,
+        6
+      ],
+      "combinations": [
+        4,
+        6
+      ],
+      "shared": [
+        4,
+        5
+      ],
+      "convention": "One-based inclusive"
+    },
+    {
+      "lines": [
+        "f103r.53:5",
+        "f112v.16:5"
+      ],
+      "pair_count": 1,
+      "shared_routes": 7
+    },
+    {
+      "lines": [
+        "f84r.22:6",
+        "f108r.48:9"
+      ],
+      "pair_count": 1,
+      "shared_routes": 6
+    },
+    {
+      "studies": [
+        "T09",
+        "Round 8"
+      ],
+      "shared_links": 7,
+      "distinct_pairs": 6
+    },
+    {
+      "studies": [
+        "grey",
+        "interior"
+      ],
+      "same_swaps": 4901
+    },
+    {
+      "studies": [
+        "sequence-recovery-v0.2",
+        "sequence-recovery-88-pairs-v0.1"
+      ],
+      "fours": 83,
+      "fives": 5,
+      "embedded_fours": 10,
+      "maximal_fours": 73,
+      "differing_fours": 72,
+      "two_changed_groups": 44
+    }
+  ],
+  "shared_material": "The 88 pairs, networks, comparisons and character inventory reuse transcription sites. Study 146 predates the period. The first-readings checkpoint is inside the reassessment evidence."
+}

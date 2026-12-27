@@ -1,0 +1,163 @@
+--- scripts_v3/s2_target3_network.py	2026-12-24 19:25:31.415732551 +0100
++++ scripts_v4/s2_target3_network.py	2026-12-24 22:43:48.525255394 +0100
+@@ -203,6 +203,7 @@
+     return {tok[i:i + 2] for i in range(len(tok) - 1)}
+ 
+ 
++RECOVERED_CLASSES = ('ch', 'sh', 'ch+sh')
+ MARKER_SEARCH = 'digraph_classes_up_to_2'   # Kim-approved amendment 4 (24 December 2026, 19:16 Oslo, message t3546u)
+ # 'single_digraph' = prereg 7.3 as written (kept only as a labelled diagnostic).
+ 
+@@ -236,6 +237,7 @@
+     full = (1 << n) - 1
+     best = None
+     n_clean = 0
++    clean_all = []   # v4: every clean (junction_local, '+'-joined class, smaller piece), for the tied set
+     splits = []
+     for p in sorted(arts):
+         A, B = arts[p]
+@@ -253,6 +255,7 @@
+                 b_all = (bm & mk) == bm; b_none = (bm & mk) == 0
+                 if (a_all and b_none) or (b_all and a_none):
+                     n_clean += 1
++                    clean_all.append((p, '+'.join(c), m))
+                     key = (-m, p, c)
+                     if best is None or key < best[0]:
+                         best = (key, {'junction_local': p, 'junction_start': net.starts[V[p]],
+@@ -260,9 +263,15 @@
+                                       'piece_sizes': sorted([len(A), len(B)]),
+                                       'smaller_piece': m,
+                                       'marked_side_size': len(A) if a_all else len(B)})
++    sel = best[1] if best else None
++    if sel is not None:
++        # v4 (Kim-approved 22:42): classes tied at the selected split = clean classes at the SAME
++        # junction with the SAME smaller piece. Reported only; selection and S are unchanged.
++        sel['tied_marker_classes'] = sorted({c for (pp, c, mm) in clean_all
++                                             if pp == sel['junction_local'] and mm == sel['smaller_piece']})
+     return {'n_candidate_junctions': len(arts), 'n_clean_pairs': n_clean, 'marker_search': mode,
+             'n_candidate_digraphs': len(cand),
+-            'selected': best[1] if best else None}
++            'selected': sel}
+ 
+ 
+ def scaled_up(x, N):
+@@ -433,15 +442,98 @@
+     return (1 + sum(1 for s in null_S if s >= S_obs)) / (1 + len(null_S))
+ 
+ 
+-def score_target3(records, n_null=N_NULL, run_nulls=True, stratum_key='page'):
++# ---- v4 parallel null evaluation (Kim-approved 22:42, runtime amendment) ----
++# Each null reconstruction i of each kind is generated from its own fixed seed
++# (variable: BASE_SEED + 1000000 + i; fixed: hub from BASE_SEED, then BASE_SEED + 2000000 + i),
++# exactly as null_documents() does serially. Workers are forked, receive the fragment list once,
++# and return S for one (kind, i). Results are placed by (kind, i), so the S lists are in the same
++# order as the serial loop whatever the scheduling. workers <= 1 runs the original serial loop.
++import os
++PEAK_RSS_PER_T3_GB = 1.6          # measured PN04 analysis peak RSS (addendum v3)
++MEMORY_BUDGET_GB = 10.0          # keep well under the box's 15 GB
++
++
++def worker_cap():
++    # Safe worker cap: at most nproc - 1, and at most floor(MEMORY_BUDGET_GB / PEAK_RSS_PER_T3_GB).
++    cpu_cap = max(1, (os.cpu_count() or 1) - 1)
++    mem_cap = max(1, int(MEMORY_BUDGET_GB // PEAK_RSS_PER_T3_GB))
++    return min(cpu_cap, mem_cap)
++
++
++def default_workers():
++    env = os.environ.get('STUDY02_WORKERS')
++    if env:
++        return resolve_workers(int(env))
++    return worker_cap()
++
++
++def resolve_workers(w):
++    if w is None:
++        return default_workers()
++    w = int(w)
++    if w < 1:
++        raise ValueError('workers must be >= 1')
++    if w > worker_cap():
++        raise SystemExit(f'REFUSED: workers={w} exceeds the safe cap {worker_cap()} '
++                         f'(nproc-1 and memory budget {MEMORY_BUDGET_GB} GB)')
++    return w
++
++
++_W_FRAGS = None
++_W_KEY = None
++_W_HUB = None
++
++
++def _w_init(frags, key, hub):
++    global _W_FRAGS, _W_KEY, _W_HUB
++    _W_FRAGS, _W_KEY, _W_HUB = frags, key, hub
++
++
++def _w_null_S(task):
++    import random
++    kind, i = task
++    fragments = _W_FRAGS
++    if kind == 'variable':
++        doc, _ = free_draw(fragments, random.Random(BASE_SEED + 1000000 + i), _W_KEY)
++    elif kind == 'fixed':
++        doc = [list(r) for r in _W_HUB]
++        fixed_pass(doc, fragments, True, random.Random(BASE_SEED + 2000000 + i), _W_KEY)
++    else:
++        raise ValueError(kind)
++    d = [dict(f, tokens=doc[j]) for j, f in enumerate(fragments)]
++    return kind, i, analyze(d)['S']
++
++
++def null_S_lists(frags, n_null, stratum_key='page', workers=1, kinds=('variable', 'fixed')):
++    # Return {kind: [S_1, ..., S_n]} identical to the serial
++    # [analyze(d)['S'] for d in null_documents(frags, kind, n_null, stratum_key)].
++    workers = int(workers)
++    if workers <= 1:
++        return {kind: [analyze(d)['S'] for d in null_documents(frags, kind, n_null, stratum_key)]
++                for kind in kinds}
++    import multiprocessing as mp
++    hub = make_hub(frags, stratum_key) if 'fixed' in kinds else None
++    tasks = [(kind, i) for kind in kinds for i in range(1, n_null + 1)]
++    out = {kind: [None] * n_null for kind in kinds}
++    ctx = mp.get_context('fork')
++    with ctx.Pool(workers, initializer=_w_init, initargs=(frags, stratum_key, hub)) as pool:
++        for kind, i, S in pool.imap_unordered(_w_null_S, tasks, chunksize=1):
++            out[kind][i - 1] = S
++    for kind in kinds:
++        assert all(s is not None for s in out[kind]), 'missing null result'
++    return out
++
++
++def score_target3(records, n_null=N_NULL, run_nulls=True, stratum_key='page', workers=1):
+     frags = fragments_from_records(records)
+     obs = analyze(frags)
+     res = {'observed': obs, 'n_null_requested': n_null}
+     under = obs['floor']['underpowered']
+     if run_nulls and not under:
+         nulls = {}
++        Slists = null_S_lists(frags, n_null, stratum_key, workers)
+         for kind in ('variable', 'fixed'):
+-            Ss = [analyze(d)['S'] for d in null_documents(frags, kind, n_null, stratum_key)]
++            Ss = Slists[kind]
+             nulls[kind] = {'p': p_value(obs['S'], Ss), 'S_null_max': max(Ss) if Ss else None,
+                            'S_null_nonzero': sum(1 for s in Ss if s > 0), 'n': len(Ss)}
+         res['nulls'] = nulls
+@@ -454,9 +546,15 @@
+     res['selected_digraph'] = sel['digraph'] if sel else None
+     res['marker_search'] = MARKER_SEARCH
+     cls = set(sel['marker_class']) if sel else set()
+-    res['marker_rule_ch_sh'] = bool(cls) and cls <= {'ch', 'sh'}
+-    res['marker_rule_note'] = ('recovered if the selected marker class is {ch, sh}, {ch} or {sh}; '
+-                               'marker search over classes of up to two digraphs, Kim-approved amendment 4')
++    res['marker_rule_selected_label_ch_sh'] = bool(cls) and cls <= {'ch', 'sh'}   # v3 label-based rule, kept for disclosure
++    tied = list(sel.get('tied_marker_classes', [])) if sel else []
++    res['tied_marker_classes'] = tied
++    res['marker_rule_ch_sh'] = any(t in RECOVERED_CLASSES for t in tied)
++    res['marker_rule_note'] = ('recovered iff ch+sh, ch or sh is among the classes tied at the selected '
++                               'split (same junction and same smaller piece); the lexicographic tie-break '
++                               'still selects the reported label and is disclosed; S does not depend on the '
++                               'label. Kim-approved 24 December 2026, 22:42 Oslo. Marker search over classes '
++                               'of up to two digraphs, Kim-approved amendment 4')
+     return res
+ 
+ 

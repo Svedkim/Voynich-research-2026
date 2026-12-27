@@ -1,0 +1,9 @@
+# Predictions at the start of Continuation 05
+
+All comparisons are exploratory. Prior work exposed the candidate sequences, the broad layouts, three successful overlaps, the f18v miss, the zodiac loop readings, the f23v petal and earlier negative results. These notes precede new measurements, with no claim of blinding.
+
+1. A common longer passage would be supported if matching triples resume in an unusual continuation after a local difference. Inspect two groups on each side, where available. Keep line turns, paragraph ends and interruptions separate. Report misses. Reproduce the earlier middle-group check, including unique wrong answers.
+2. If an ordinary daiin must be shortened at the flower on f23v.8, intact same-page examples should overrun the petal at the actual opening of dam. Compare widths at native scale and retain starts and obstacle uncertainty. An easy fit weakens necessity. Failure to fit alone would not prove equivalence.
+3. A fixed page reference and a particular graphical feature can be distinguished only when they separate. Identify dividers and figures independently of the matched string. Keep every occurrence, with context. A feature moving with the writing where another stays put favors the former locally.
+4. For reading, first distinguish the recoverable order of a list from assigning each entry to a particular object. Compare plain text, positional annotations and photographs. Record genuine ambiguities. A need for layout to associate two objects is insufficient to show that a glyph changes meaning.
+5. Look for repeated sequences interrupted in different places. A moving drawing break with stable ordered groups would show what survives a change of graphical layout. A stable break could arise from the writer selecting a gap. Preserve competing explanations.

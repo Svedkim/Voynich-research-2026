@@ -1,0 +1,44 @@
+{
+  "218": {
+    "repo": "GITenberg/C.-Iuli-Caesaris-De-Bello-Gallico_218",
+    "commit": "884c2c69f83d151d7d62cd9ab23ab8419578489b",
+    "path": "218.txt",
+    "blob": "5c97ce10bcc81960dccd440b7a6fefd97b3d4626"
+  },
+  "7000": {
+    "repo": "GITenberg/Kalevala_7000",
+    "commit": "98eb5d08c261d03a9180588af6a8cbe5fe4a43bf",
+    "path": "7000-8.txt",
+    "blob": "4420c49ba11961f34f1b36d5bc4908b52270d6bc"
+  },
+  "8102": {
+    "repo": "GITenberg/The-Forme-of-Cury--A-Roll-of-Ancient-English-Cookery-Compiled-about-A.D.-1390_8102",
+    "commit": "8838fba9af2a90e0ba12d09e615c57fcd780d416",
+    "path": "8102-8.txt",
+    "blob": "bf6b247e6030c2f83090f638815b4b91aab0c91e"
+  },
+  "18837": {
+    "repo": "GITenberg/Commentarii-de-Bello-GallicoLibri-V-VIII_18837",
+    "commit": "078cd210d704106205aa10064131d86c122346ac",
+    "path": "18837.txt",
+    "blob": "118b7ef6e7522c96beb57b203808df37a4f950c2"
+  },
+  "22790": {
+    "repo": "GITenberg/The-accomplisht-cookor-The-art--amp--mystery-of-cookery_22790",
+    "commit": "b9ba4059d4bba727625ea43cfdb2bbd832a4fb53",
+    "path": "22790.txt",
+    "blob": "78b2b8c4f35af271d48225b0ba6ddf7a3407e8f3"
+  },
+  "26567": {
+    "repo": "GITenberg/Le-viandier-de-Taillevent_26567",
+    "commit": "fc6b70e25e675ff98a3ce4c2ffc245fc63737d4b",
+    "path": "26567-8.txt",
+    "blob": "d10fb7db16db29d48a0b85917e470aa2915857d0"
+  },
+  "nltk": {
+    "repo": "nltk/nltk_data",
+    "commit": "550b6625bcef1f2abff2ff770a5a0d272c9c6b2a",
+    "path": "packages/corpora/gutenberg.zip",
+    "blob": "f99e4d857456daefc5ae075d10bdde5f57083a9c"
+  }
+}

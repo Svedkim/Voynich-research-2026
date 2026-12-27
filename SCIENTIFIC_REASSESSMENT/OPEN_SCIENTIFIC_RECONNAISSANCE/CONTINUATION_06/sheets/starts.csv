@@ -1,0 +1,5 @@
+rule,pages,cross_sheet_pairs,f18v_f21v_first,f18v_f21v_second,shorter,maximum,at_least_six_on_both,shorter_histogram
+exact,174,14796,toldsh,,0,3,0,0=14065 1=684 2=32 3=15
+shift_second,174,14796,toldsh,oeeeso,6,6,1,0=13569 1=1152 2=50 3=24 6=1
+shift_both,174,14796,toldsh,oeeeso,6,6,1,0=13480 1=1240 2=51 3=24 6=1
+keep_dots,174,14796,told,oeees,4,4,0,0=13569 1=1152 2=50 3=24 4=1

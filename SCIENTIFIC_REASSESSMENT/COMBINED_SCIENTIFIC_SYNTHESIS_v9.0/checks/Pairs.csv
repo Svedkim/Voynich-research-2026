@@ -1,0 +1,29 @@
+first,second,smallest_worst_error,model,number_without_failure,models_without_failure
+Vocabulary productivity,Internal token grammar,4.146952562174065,page_unigram,0,
+Vocabulary productivity,Line/paragraph position,1.8932573058500353,dependent_slot,1,dependent_slot
+Vocabulary productivity,A/B regime separation,1.8932573058500353,dependent_slot,1,dependent_slot
+Vocabulary productivity,Cross-token boundary dependence,4.1754407374568006,boundary_bigram,0,
+Vocabulary productivity,Local priming + paragraph reset,3.6136361776432033,dependent_slot,0,
+Vocabulary productivity,Line-break repeat barrier,1.8932573058500353,dependent_slot,1,dependent_slot
+Vocabulary productivity,Long-phrase profile,2.3338345864661654,pitman_yor_slot,0,
+Internal token grammar,Line/paragraph position,0.38989398357081884,boundary_kernel,3,regime_position boundary_kernel boundary_bigram
+Internal token grammar,A/B regime separation,0.033570187849696384,hierarchical_local,6,page_unigram regime_position boundary_kernel boundary_bigram token_bigram hierarchical_local
+Internal token grammar,Cross-token boundary dependence,0.030090728193326144,boundary_kernel,2,boundary_kernel boundary_bigram
+Internal token grammar,Local priming + paragraph reset,0.5823188245973894,hierarchical_local,2,self_citation hierarchical_local
+Internal token grammar,Line-break repeat barrier,1.208548479632817,regime_position,3,regime_position boundary_kernel boundary_bigram
+Internal token grammar,Long-phrase profile,1.9639097744360905,boundary_bigram,1,boundary_bigram
+Line/paragraph position,A/B regime separation,0.38989398357081884,boundary_kernel,4,regime_position dependent_slot boundary_kernel boundary_bigram
+Line/paragraph position,Cross-token boundary dependence,0.38989398357081884,boundary_kernel,2,boundary_kernel boundary_bigram
+Line/paragraph position,Local priming + paragraph reset,3.108793022159359,hierarchical_local,0,
+Line/paragraph position,Line-break repeat barrier,1.0472654408297977,dependent_slot,4,regime_position dependent_slot boundary_kernel boundary_bigram
+Line/paragraph position,Long-phrase profile,1.9639097744360905,boundary_bigram,1,boundary_bigram
+A/B regime separation,Cross-token boundary dependence,0.38684919615312147,boundary_bigram,2,boundary_kernel boundary_bigram
+A/B regime separation,Local priming + paragraph reset,0.5823188245973894,hierarchical_local,1,hierarchical_local
+A/B regime separation,Line-break repeat barrier,1.1943182767897658,dependent_slot,5,regime_position independent_slot dependent_slot boundary_kernel boundary_bigram
+A/B regime separation,Long-phrase profile,1.9639097744360905,boundary_bigram,1,boundary_bigram
+Cross-token boundary dependence,Local priming + paragraph reset,3.4149250313076083,token_bigram,0,
+Cross-token boundary dependence,Line-break repeat barrier,1.319596497508144,boundary_kernel,2,boundary_kernel boundary_bigram
+Cross-token boundary dependence,Long-phrase profile,1.9639097744360905,boundary_bigram,1,boundary_bigram
+Local priming + paragraph reset,Line-break repeat barrier,2.128933013720035,hierarchical_local,0,
+Local priming + paragraph reset,Long-phrase profile,2.2887218045112783,hierarchical_local,0,
+Line-break repeat barrier,Long-phrase profile,1.9639097744360905,boundary_bigram,1,boundary_bigram

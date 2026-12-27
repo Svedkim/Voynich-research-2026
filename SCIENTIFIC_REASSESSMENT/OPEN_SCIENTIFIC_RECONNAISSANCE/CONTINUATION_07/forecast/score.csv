@@ -1,0 +1,4 @@
+group,forecast,actual_rows,total_hits,row_correct,anywhere_correct
+qokchy,4,,0,0,0
+qotchy,4,,0,0,0
+daiin,7,3 4 5 6,5,0,1

@@ -1,0 +1,179 @@
+{
+ "results": {
+  "REF_INCL": {
+   "N": 12190,
+   "B": 42,
+   "delta": 0.004954608244194791,
+   "LB": -0.0016790373293684765,
+   "p_boot": 0.10788921107889211,
+   "events": 12398,
+   "bifolios_total": 42,
+   "training_support_rare_share": 0.27284659557013946,
+   "UB_descriptive": 0.012388984251603424,
+   "interval_width_descriptive": 0.0140680215809719,
+   "events_per_bifolio": 290.23809523809524
+  },
+  "T_IT": {
+   "N": 12724,
+   "B": 42,
+   "delta": 0.001989876872048487,
+   "LB": -0.005093313216668809,
+   "p_boot": 0.31556844315568444,
+   "events": 12882,
+   "bifolios_total": 42,
+   "training_support_rare_share": 0.20166614272241434,
+   "UB_descriptive": 0.009855498082099125,
+   "interval_width_descriptive": 0.014948811298767933,
+   "events_per_bifolio": 302.95238095238096
+  },
+  "T_RF": {
+   "N": 11547,
+   "B": 42,
+   "delta": 0.008292255369147534,
+   "LB": 0.0008993228387951207,
+   "p_boot": 0.0344965503449655,
+   "events": 11739,
+   "bifolios_total": 42,
+   "training_support_rare_share": 0.220576773187841,
+   "UB_descriptive": 0.015998383570828743,
+   "interval_width_descriptive": 0.015099060732033622,
+   "events_per_bifolio": 274.92857142857144
+  },
+  "L_A": {
+   "N": 5774,
+   "B": 27,
+   "delta": -0.017816218317116207,
+   "LB": -0.03130374226389456,
+   "p_boot": 0.9866013398660134,
+   "events": 5907,
+   "bifolios_total": 27,
+   "training_support_rare_share": 0.35590578455143745,
+   "UB_descriptive": -0.004163823141588892,
+   "interval_width_descriptive": 0.02713991912230567,
+   "events_per_bifolio": 213.85185185185185
+  },
+  "L_B": {
+   "N": 6134,
+   "B": 13,
+   "delta": -0.0029371835932839557,
+   "LB": -0.012856336762528177,
+   "p_boot": 0.6554344565543445,
+   "events": 6325,
+   "bifolios_total": 13,
+   "training_support_rare_share": 0.27551353113791976,
+   "UB_descriptive": 0.009552688127424007,
+   "interval_width_descriptive": 0.022409024889952184,
+   "events_per_bifolio": 471.84615384615387
+  },
+  "S_H": {
+   "N": 5949,
+   "B": 32,
+   "delta": -0.0029156486650729727,
+   "LB": -0.012496183704249335,
+   "p_boot": 0.6965303469653035,
+   "events": 6107,
+   "bifolios_total": 32,
+   "training_support_rare_share": 0.33719952933266095,
+   "UB_descriptive": 0.006705896773939464,
+   "interval_width_descriptive": 0.019202080478188797,
+   "events_per_bifolio": 185.90625
+  },
+  "S_NONH": {
+   "N": 6107,
+   "B": 12,
+   "delta": -0.013417116833802801,
+   "LB": -0.022220887599420452,
+   "p_boot": 0.9885011498850115,
+   "events": 6291,
+   "bifolios_total": 12,
+   "training_support_rare_share": 0.3139020795808089,
+   "UB_descriptive": -0.0036575918723089334,
+   "interval_width_descriptive": 0.018563295727111517,
+   "events_per_bifolio": 508.9166666666667
+  }
+ },
+ "sensitivity": {
+  "L_B_strict9": {
+   "N": 2850,
+   "B": 9,
+   "delta": -0.004120231123046698,
+   "LB": -0.017962237198974947,
+   "p_boot": 0.6408359164083591,
+   "events": 3011,
+   "bifolios_total": 9,
+   "training_support_rare_share": 0.3782456140350877,
+   "UB_descriptive": 0.013960790683546333,
+   "interval_width_descriptive": 0.03192302788252128,
+   "events_per_bifolio": 316.6666666666667
+  },
+  "QUIRE_M_only": {
+   "eligible_events": 3314,
+   "bifolios": 4,
+   "note": "B < 8: counts only, no inference"
+  },
+  "UNLABELLED_I1_J1": {
+   "eligible_events": 147,
+   "bifolios": 2,
+   "note": "B < 8: counts only, no inference"
+  }
+ },
+ "decision": {
+  "per_arm": {
+   "T_IT": {
+    "cls": "DIR",
+    "p_boot": 0.31556844315568444,
+    "holm_reject": false,
+    "ratio_to_ref": 0.13746908457031282
+   },
+   "T_RF": {
+    "cls": "DIR",
+    "p_boot": 0.0344965503449655,
+    "holm_reject": false,
+    "ratio_to_ref": 0.5728639649178234
+   },
+   "L_A": {
+    "cls": "NEG",
+    "p_boot": 0.9866013398660134,
+    "holm_reject": false,
+    "ratio_to_ref": -1.2308194828343757
+   },
+   "L_B": {
+    "cls": "NEG",
+    "p_boot": 0.6554344565543445,
+    "holm_reject": false,
+    "ratio_to_ref": -0.2029130271603301
+   },
+   "S_H": {
+    "cls": "NEG",
+    "p_boot": 0.6965303469653035,
+    "holm_reject": false,
+    "ratio_to_ref": -0.20142530351821167
+   },
+   "S_NONH": {
+    "cls": "NEG",
+    "p_boot": 0.9885011498850115,
+    "holm_reject": false,
+    "ratio_to_ref": -0.9269110037029777
+   }
+  },
+  "axes": {
+   "transcription": "NOT_REPRODUCED",
+   "currier": "NOT_REPRODUCED",
+   "section": "NOT_REPRODUCED"
+  },
+  "axis_notes": {
+   "transcription": "",
+   "currier": "",
+   "section": ""
+  },
+  "overall": "NOT REPRODUCED",
+  "classes": {
+   "T_IT": "DIR",
+   "T_RF": "DIR",
+   "L_A": "NEG",
+   "L_B": "NEG",
+   "S_H": "NEG",
+   "S_NONH": "NEG"
+  }
+ }
+}

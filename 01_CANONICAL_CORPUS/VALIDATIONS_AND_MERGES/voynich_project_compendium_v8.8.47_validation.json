@@ -1,0 +1,139 @@
+{
+  "artifact": "VOYNICH_SCOPED_RELEASE_VALIDATION",
+  "release": "v8.8.47",
+  "date": "2026-12-08",
+  "status": "LOCAL_RELEASE_PASS_LIVE_ACTIVATION_NOT_PERFORMED",
+  "sha256": "3c909ce43627ad6b12161b5f9ae5e6ec1e9d3eff6956320e36eba474ff60c1bd",
+  "dropbox_content_hash_expected": "8e8ced1f03a53723de93c049bf18587834e67d3a5a5c8584bfad5eb80efc44de",
+  "bytes": 39866235,
+  "root_count": 642,
+  "parent": {
+    "version": "8.8.46",
+    "sha256": "8fd6eb9eb2ba304f6c30f45d25f7951aa14f0e9b664559e173850333c116f451",
+    "dropbox_content_hash": "d4d9e5b1bbefc96c2c252422481f51524bc4eb10338bb44ada709265ed814d3a",
+    "bytes": 39307484,
+    "root_count": 636,
+    "dropbox_file_id": "id:qfnq8vAZa_IAAAAAAABZGA"
+  },
+  "inherited_nonmetadata_roots_preserved": 635,
+  "added_roots": [
+    "active_research_state_v1_76",
+    "dec08_integration_validation_v8_8_47_v0_1",
+    "integrity_v8_8_47_dec08_integration_v0_1",
+    "root_object_registry_v1_49",
+    "senior_december_08_research_evidence_v0_1",
+    "v8_8_47_dec08_integration_release_manifest_v0_1"
+  ],
+  "checks": [
+    {
+      "id": "pinned_parent_bytes_hash_root_count",
+      "status": "PASS",
+      "details": {
+        "version": "8.8.46",
+        "sha256": "8fd6eb9eb2ba304f6c30f45d25f7951aa14f0e9b664559e173850333c116f451",
+        "dropbox_content_hash": "d4d9e5b1bbefc96c2c252422481f51524bc4eb10338bb44ada709265ed814d3a",
+        "bytes": 39307484,
+        "root_count": 636,
+        "dropbox_file_id": "id:qfnq8vAZa_IAAAAAAABZGA"
+      }
+    },
+    {
+      "id": "exact_additive_root_set",
+      "status": "PASS",
+      "details": [
+        "active_research_state_v1_76",
+        "dec08_integration_validation_v8_8_47_v0_1",
+        "integrity_v8_8_47_dec08_integration_v0_1",
+        "root_object_registry_v1_49",
+        "senior_december_08_research_evidence_v0_1",
+        "v8_8_47_dec08_integration_release_manifest_v0_1"
+      ]
+    },
+    {
+      "id": "all_inherited_nonmetadata_roots_value_identical",
+      "status": "PASS",
+      "details": 635
+    },
+    {
+      "id": "parent_merge_history_retained",
+      "status": "PASS",
+      "details": 102
+    },
+    {
+      "id": "three_completed_packages_and_source_refs",
+      "status": "PASS",
+      "details": 13
+    },
+    {
+      "id": "registry_covers_all_roots_once",
+      "status": "PASS",
+      "details": 642
+    },
+    {
+      "id": "registry_live_routes_resolve",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "id": "registry_successors_preserve_previous_edges",
+      "status": "PASS",
+      "details": 5
+    },
+    {
+      "id": "front_door_agreement",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "id": "pause_no_successor_junior_independent",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "id": "prior_scientific_authorities_unchanged",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "id": "serialized_strict_json_readback",
+      "status": "PASS",
+      "details": 642
+    }
+  ],
+  "checks_passed": 12,
+  "source_package_count": 3,
+  "source_file_count": 13,
+  "full_semantic_linter_run": false,
+  "scientific_audit": false,
+  "new_experiment": false,
+  "scientific_evidential_vote": "NONE_FROM_INTEGRATION",
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "junior_independent": true,
+  "activation_blocker": "Current chat connector does not supply a supported generated-local-file upload binding; no live mutations made. Dropbox installation/readback/receipt pending.",
+  "review_scope": "Author explicitly requested incorporation and live switch using only required release checks on 2026-12-08. No scientific audit, independent scientific rerun or full historical linter. Native source reports govern. Activation not claimed until external readback receipt.",
+  "source_verification": "Native reports read; source file IDs/sizes verified from listing/search. Remote source content hashes unavailable in connector; underlying archives not replayed.",
+  "next_authority_roots": {
+    "overlay": "senior_december_08_research_evidence_v0_1",
+    "nav": "active_research_state_v1_76",
+    "integrity": "integrity_v8_8_47_dec08_integration_v0_1",
+    "manifest": "v8_8_47_dec08_integration_release_manifest_v0_1",
+    "validation": "dec08_integration_validation_v8_8_47_v0_1",
+    "registry": "root_object_registry_v1_49"
+  },
+  "native_source_routes": {
+    "VDI-REPORT": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Integrity_and_Schema_Report_2026-12-08.md",
+    "VDI-COORD": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Coordinate_Provenance_2026-12-08.md",
+    "VDI-CENSUS": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Page_Census_2026-12-08.csv",
+    "VDI-CROSSWALK": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Yale_ZL_Crosswalk_2026-12-08.csv",
+    "VDI-MANIFEST": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/02_PROVENANCE/VDI-1_Archive_and_Extraction_Manifest_2026-12-08.json",
+    "VDI-REPLAY": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Audit_Evidence_and_Replay_2026-12-08.zip",
+    "VDI-PREFLIGHT": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Execution_Preflight_2026-12-08.md",
+    "VDI-PREFLIGHT-MANIFEST": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/02_PROVENANCE/VDI-1_Preflight_Manifest_2026-12-08.json",
+    "VP-REPORT": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Variable_Positions_2026-12-08.pdf",
+    "VP-REPLAY": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Variable_Positions_Evidence_2026-12-08.zip",
+    "VP-PLATE": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_f49v_Three_Passes_2026-12-08.png",
+    "MRT-REPORT": "07_EXECUTION_AND_AUDIT/MRT1_MARGINAL_REPETITION_2026-12-08/MRT-1_Marginal_Repetition_and_Text_Association_2026-12-08.md",
+    "MRT-REPLAY": "07_EXECUTION_AND_AUDIT/MRT1_MARGINAL_REPETITION_2026-12-08/MRT-1_Evidence_2026-12-08.zip"
+  }
+}
+

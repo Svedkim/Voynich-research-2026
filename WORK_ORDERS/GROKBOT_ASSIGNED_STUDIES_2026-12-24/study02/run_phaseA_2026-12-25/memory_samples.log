@@ -1,0 +1,20 @@
+2026-12-24 23:55:10 avail_MB=13875 run: 2 procs 80 MB max_single_proc_MB=76
+2026-12-24 23:55:40 avail_MB=13810 run: 2 procs 135 MB max_single_proc_MB=131
+2026-12-24 23:56:10 avail_MB=13814 run: 2 procs 135 MB max_single_proc_MB=131
+2026-12-24 23:56:40 avail_MB=13813 run: 2 procs 135 MB max_single_proc_MB=131
+2026-12-24 23:57:10 avail_MB=13813 run: 2 procs 135 MB max_single_proc_MB=131
+2026-12-24 23:57:40 avail_MB=13822 run: 2 procs 135 MB max_single_proc_MB=131
+2026-12-24 23:58:10 avail_MB=13815 run: 2 procs 135 MB max_single_proc_MB=132
+2026-12-24 23:58:40 avail_MB=13804 run: 2 procs 149 MB max_single_proc_MB=145
+2026-12-24 23:59:10 avail_MB=13810 run: 2 procs 149 MB max_single_proc_MB=146
+2026-12-24 23:59:40 avail_MB=13819 run: 2 procs 150 MB max_single_proc_MB=146
+2026-12-25 00:00:11 avail_MB=13727 run: 2 procs 247 MB max_single_proc_MB=244
+2026-12-25 00:00:41 avail_MB=13716 run: 2 procs 247 MB max_single_proc_MB=244
+2026-12-25 00:01:11 avail_MB=13708 run: 2 procs 247 MB max_single_proc_MB=244
+2026-12-25 00:01:41 avail_MB=13707 run: 2 procs 247 MB max_single_proc_MB=244
+2026-12-25 00:02:11 avail_MB=13708 run: 2 procs 247 MB max_single_proc_MB=244
+2026-12-25 00:02:41 avail_MB=13688 run: 2 procs 248 MB max_single_proc_MB=244
+2026-12-25 00:03:11 avail_MB=13483 run: 2 procs 394 MB max_single_proc_MB=390
+2026-12-25 00:03:41 avail_MB=13429 run: 2 procs 512 MB max_single_proc_MB=508
+2026-12-25 00:04:11 avail_MB=13917 run: 0 procs 0 MB max_single_proc_MB=0
+2026-12-25 00:04:11 runner not running; sampler exit

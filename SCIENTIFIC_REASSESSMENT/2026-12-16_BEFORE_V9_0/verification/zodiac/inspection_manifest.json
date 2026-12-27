@@ -1,0 +1,72 @@
+[
+  {
+    "original_path": "v9_reassessment/originals/1006201.tif",
+    "original_sha256": "c0d46903f75956ce8b7c169c7e94bac19707f45ca6cb2cdee2a90545d505bfac",
+    "crop_ltrb": [
+      2110,
+      1680,
+      2850,
+      2530
+    ],
+    "rotation_degrees_ccw": 125,
+    "operation": "Native crop then rigid rotation only; no polar reprojection; no contrast enhancement",
+    "inspection": "v9_reassessment/agents/zodiac/inspection/dark_aries_5_6_native.png",
+    "observation": "Held star left of face, inscription in following gap"
+  },
+  {
+    "original_path": "v9_reassessment/originals/1006206.tif",
+    "original_sha256": "46a4e357618044b88b715658ac3cb8572f50f455256f4141394b04e7ac0f1f70",
+    "crop_ltrb": [
+      1720,
+      1260,
+      2285,
+      1850
+    ],
+    "rotation_degrees_ccw": 79,
+    "operation": "Native crop then rigid rotation only; no polar reprojection; no contrast enhancement",
+    "inspection": "v9_reassessment/agents/zodiac/inspection/scorpio_11_native.png",
+    "observation": "Bent body contour hidden by C10 mask; straight proxy misses usable gap"
+  },
+  {
+    "original_path": "v9_reassessment/originals/1006207.tif",
+    "original_sha256": "8331bc4ab4eacf6ece3652555be52ec238294c647198bceb69601e2c51a7ca49",
+    "crop_ltrb": [
+      1980,
+      880,
+      2520,
+      1450
+    ],
+    "rotation_degrees_ccw": 47,
+    "operation": "Native crop then rigid rotation only; no polar reprojection; no contrast enhancement",
+    "inspection": "v9_reassessment/agents/zodiac/inspection/sagittarius_11_native.png",
+    "observation": "Body lean moves gap before eye midpoint"
+  },
+  {
+    "original_path": "v9_reassessment/originals/1006206.tif",
+    "original_sha256": "46a4e357618044b88b715658ac3cb8572f50f455256f4141394b04e7ac0f1f70",
+    "crop_ltrb": [
+      530,
+      2020,
+      1120,
+      2700
+    ],
+    "rotation_degrees_ccw": 217,
+    "operation": "Native crop then rigid rotation only; no polar reprojection; no contrast enhancement",
+    "inspection": "v9_reassessment/agents/zodiac/inspection/scorpio_17_native.png",
+    "observation": "Secure C09 span miss excluded from C10 primary due missing crossings"
+  },
+  {
+    "original_path": "v9_reassessment/originals/1006207.tif",
+    "original_sha256": "8331bc4ab4eacf6ece3652555be52ec238294c647198bceb69601e2c51a7ca49",
+    "crop_ltrb": [
+      1390,
+      640,
+      1940,
+      1190
+    ],
+    "rotation_degrees_ccw": 353,
+    "operation": "Native crop then rigid rotation only; no polar reprojection; no contrast enhancement",
+    "inspection": "v9_reassessment/agents/zodiac/inspection/sagittarius_8_native.png",
+    "observation": "Secure C09 span miss excluded from C10 primary due missing crossings"
+  }
+]

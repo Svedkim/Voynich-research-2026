@@ -1,0 +1,78 @@
+{
+ "T_IT": {
+  "counts": {
+   "lines_same_token_count": 1429,
+   "lines_token_count_differs": 785,
+   "unpaired_event_positions_on_such_lines": 4625,
+   "positions_family_ZL_only": 196,
+   "paired_positions": 7577
+  },
+  "bifolios_with_pairs": 42,
+  "label": "paired, descriptive",
+  "ZL_on_paired": {
+   "N": 7404,
+   "B": 42,
+   "delta": -0.0015077606366156538,
+   "LB": -0.010961918749757247,
+   "p_boot": 0.5862413758624138,
+   "events": 7577,
+   "bifolios_total": 42,
+   "training_support_rare_share": 0.2739059967585089,
+   "UB_descriptive": 0.009067460192180467,
+   "interval_width_descriptive": 0.020029378941937716,
+   "events_per_bifolio": 176.28571428571428
+  },
+  "ALT_on_paired": {
+   "N": 7414,
+   "B": 42,
+   "delta": -0.005076381628935992,
+   "LB": -0.013817045064339065,
+   "p_boot": 0.805019498050195,
+   "events": 7577,
+   "bifolios_total": 42,
+   "training_support_rare_share": 0.26207175613703804,
+   "UB_descriptive": 0.0046657792431190875,
+   "interval_width_descriptive": 0.01848282430745815,
+   "events_per_bifolio": 176.52380952380952
+  },
+  "status": "OK"
+ },
+ "T_RF": {
+  "counts": {
+   "lines_same_token_count": 1619,
+   "lines_token_count_differs": 595,
+   "unpaired_event_positions_on_such_lines": 3627,
+   "positions_family_ZL_only": 870,
+   "paired_positions": 7901
+  },
+  "bifolios_with_pairs": 42,
+  "label": "paired, descriptive",
+  "ZL_on_paired": {
+   "N": 7719,
+   "B": 42,
+   "delta": -0.00241401024216936,
+   "LB": -0.010774896968908893,
+   "p_boot": 0.6578342165783422,
+   "events": 7901,
+   "bifolios_total": 42,
+   "training_support_rare_share": 0.276331130975515,
+   "UB_descriptive": 0.007051593075178442,
+   "interval_width_descriptive": 0.017826490044087335,
+   "events_per_bifolio": 183.78571428571428
+  },
+  "ALT_on_paired": {
+   "N": 7724,
+   "B": 42,
+   "delta": -2.0837898130841376e-05,
+   "LB": -0.008219515899464132,
+   "p_boot": 0.4891510848915108,
+   "events": 7901,
+   "bifolios_total": 42,
+   "training_support_rare_share": 0.2718798549974107,
+   "UB_descriptive": 0.009019645796296048,
+   "interval_width_descriptive": 0.01723916169576018,
+   "events_per_bifolio": 183.9047619047619
+  },
+  "status": "OK"
+ }
+}

@@ -1,0 +1,7 @@
+scope,representation,singleton_groups,eligible,all_parts_elsewhere,pct
+All,EVA characters,5788,5788,5787,99.98272
+All,multi-part,5788,3179,2599,81.75527
+B,EVA characters,3902,3902,3902,100.0
+B,multi-part,3902,2287,1818,79.49279
+Q20,EVA characters,2468,2468,2468,100.0
+Q20,multi-part,2468,1494,1149,76.90763

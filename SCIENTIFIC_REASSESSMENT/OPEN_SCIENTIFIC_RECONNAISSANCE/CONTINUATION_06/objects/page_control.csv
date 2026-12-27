@@ -1,0 +1,16 @@
+file,left,left_records,right,right_records,common_complete_readings
+ZL3b-n.txt,f100r,17,f100v,13,0
+ZL3b-n.txt,f100r,17,f101v,18,0
+ZL3b-n.txt,f100v,13,f101v,18,0
+RF1b-e.txt,f100r,17,f100v,13,0
+RF1b-e.txt,f100r,17,f101v,18,0
+RF1b-e.txt,f100v,13,f101v,18,0
+RF1b-er.txt,f100r,17,f100v,13,0
+RF1b-er.txt,f100r,17,f101v,18,0
+RF1b-er.txt,f100v,13,f101v,18,0
+GC2a-n.txt,f100r,17,f100v,13,0
+GC2a-n.txt,f100r,17,f101v,18,0
+GC2a-n.txt,f100v,13,f101v,18,0
+IT2a-n.txt,f100r,17,f100v,13,0
+IT2a-n.txt,f100r,17,f101v,18,0
+IT2a-n.txt,f100v,13,f101v,18,0

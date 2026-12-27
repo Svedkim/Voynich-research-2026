@@ -1,0 +1,16 @@
+Step4A 457 7 1
+ZL3b-n.txt join 455 7 1
+ZL3b-n.txt split 455 7 1
+RF1b-e.txt join 457 5 1
+RF1b-e.txt split 457 6 1
+RF1b-er.txt join 457 7 1
+RF1b-er.txt split 457 8 1
+IT2a-n.txt join 463 5 1
+IT2a-n.txt split 463 5 1
+retained/raw/raw with >=2 each/all with >=2 each 457 442 58 58
+f90v1.4 f90v1.5 ['olcheey', 'sy']
+['page_id', 'paragraph_index'] 120
+f90v1.4 f90v1.5 ['olcheey', 'sy']
+['page_id'] 171
+sy 32 [('f9r.6', 6), ('f42v.6', 3), ('f90v1.4', 6), ('f90v1.5', 7)]
+olcheey 13 [('f90v1.4', 8), ('f90v1.5', 8)]

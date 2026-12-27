@@ -1,0 +1,16 @@
+{
+  "filename": "voynich_project_compendium_v9.3_CANDIDATE.json",
+  "sha256": "680bac8a6d00cb8eaf0921c19c1862eb4d74d1043f9ef9c5dd5bf62cb8e40e79",
+  "bytes": 53068794,
+  "zip_sha256": "9b83c2852ac0e8452f36925eb85473d494b3049660095732b9983665c428654d",
+  "root_count": 704,
+  "parent_sha256": "ac9a194331fba24a95d0d48c6a21b279e01954d68cf8ff47155f7185e395d52e",
+  "unchanged_inherited_roots": 692,
+  "updated_inherited_root": "project_metadata",
+  "new_roots": 11,
+  "source_commit": "d0c63c6713ed9441f9643a6dbae8650b55a1f6ed",
+  "active": "v9.2",
+  "activation": false,
+  "independent_experiments": 0,
+  "verification": "python3 -B verify.py"
+}

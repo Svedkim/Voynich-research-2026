@@ -1,0 +1,414 @@
+
+ ZL3b-n.txt 3885
+A1 triples, m-first, rows with m-first, types of first group, pages: 227 0 0 0 []
+A2 triples, m-first, rows with m-first, types of first group, pages: 108 0 0 0 []
+A3 triples, m-first, rows with m-first, types of first group, pages: 180 16 14 14 ['f3r', 'f3v', 'f6r', 'f6v']
+   [('f3r.2', 'dam.qotcham.cham'), ('f3r.7', 'chom.shom.damo'), ('f3r.9', 'sheoldam.otchody.ol'), ('f3r.15', 'tsheoarom.shor.or'), ('f3r.16', 'qokeom.qokol.daiin'), ('f3r.17', 'soeom.okeom.yteody'), ('f3r.17', 'okeom.yteody.qokeeodal'), ('f3r.18', 'pcheoldom.shodaiin.qopchor'), ('f3v.3', 'okom.chol.shol'), ('f3v.3', 'chom.cheeykam.okai'), ('f3v.7', 'otcham.chor.cfham'), ('f3v.8', 'kchom.chor.chckhol'), ('f3v.10', 'daiim.chol.okary'), ('f6r.6', 'ckham.okom.cthaiin'), ('f6r.12', 'cthom.chor.cthy'), ('f6v.5', 'dam.okor.oty')]
+A4 triples, m-first, rows with m-first, types of first group, pages: 95 0 0 0 []
+C1 triples, m-first, rows with m-first, types of first group, pages: 199 10 9 9 ['f17r', 'f24r', 'f24v']
+   [('f17r.3', 'qodam.okor.chor'), ('f17r.4', 'som.ypchy.ypaim'), ('f24r.8', 'om.qoear.daiin'), ('f24r.10', 'am.chotaiin.dy'), ('f24r.11', 'okeem.cheor.qokain'), ('f24r.16', 'sham.okeal.dal'), ('f24r.17', 'otam.sham.cthoj'), ('f24r.17', 'sham.cthoj.oky'), ('f24v.1', 'opom.shod.chcphy'), ('f24v.14', 'cheeodam.sho.sho')]
+C2 triples, m-first, rows with m-first, types of first group, pages: 145 2 2 2 ['f23r']
+   [('f23r.1', 'pydchdom.chy.fcholdy'), ('f23r.6', 'dam.ytcho.ldals')]
+C3 triples, m-first, rows with m-first, types of first group, pages: 144 0 0 0 []
+C4 triples, m-first, rows with m-first, types of first group, pages: 166 0 0 0 []
+A3 four 120 ['f3r.15', 'f3r.17', 'f3r.17', 'f3r.18', 'f3v.3', 'f3v.7', 'f3v.8']
+Q1 chor.cthoX [('f2r.12', ('chor', 'cthor')), ('f3r.6', ('chor', 'cthom')), ('f4v.8', ('chor', 'cthol')), ('f6v.9', ('chor', 'cthom'))]
+(?:^|[.,]|<->)daiin\.dam(?=$|[.,]|<->) 7 Counter({'row': 5, 'drawing': 1, 'other': 1})
+[('f11v.2', '<->ykchy.dain.dchy'), ('f22v.8', ''), ('f23r.2', '.okchol.dain,g'), ('f32r.8', ''), ('f34r.12', ''), ('f89r1.17', ''), ('f105r.24', '')]
+(?:^|[.,]|<->)dam(?=$|[.,]|<->) 74 Counter({'row': 48, 'other': 21, 'drawing': 5})
+Drawing inside [('f42r.14', 'sho,kshey.choty.chdain.chodaiin.daiin<->dam')]
+Q3 daiin.daX [('f20r.12', 'shoiin.cheody.otchey.otchy.tchy.qoteey.daiin.dar'), ('f21v.3', 'qotol.keeees.chotchy.tcho.choty.chor.qotol.daiin.dal'), ('f22v.8', 'qotchy.cthy.qokol.daiin.dam'), ('f23r.2', 'to.ar.chor.daiin.chk,dain.otchy.lolchor.daiin.dam.okchol.dain,g'), ('f23r.9', 'okol,ok,shy.qokol,dy<->dal.[d:j]she.qokeees.y.oly<->daiin.dal')]
+outer delimiters dot/comma/drawing/row qokeees ['f18v.6', 'f23r.9', 'f113r.35']
+outer delimiters dot/comma/drawing/row qoeees ['f18v.2', 'f105v.9', 'f113v.42']
+C2 eligible / unique 211 210 f102r2 unique 92 overlap ['qokol.daiin']
+C2 internal: ['qokol.daiin']
+other page IDs with overlap / all 65 199 {'f102r1': [], 'f102r2': ['qokol.daiin'], 'f102v2': ['ol.daiin', 's.ar'], 'f102v1': ['ol.daiin', 'ol.ydaiin']}
+qokol.daiin ['f3r.16', 'f18v.7', 'f22v.8', 'f23v.7', 'f89v1.10', 'f102r2.18', 'f104v.11']
+7 group windows / any five equal / pairs: 4757 1 [(('f84r.15', ('shedy', 'qokedy', 'qokeedy', 'qokedy', 'chedy', 'okain', 'chey')), ('f84r.22', ('shedy', 'qokedy', 'qokeedy', 'qokeedy', 'chedy', 'raiin', 'chey')))]
+f2r.12 okol.chy.chor.cthor.yor.an.chan<->saiin.chety.chyky.sal
+f3r.6 ychtaiin.chor.cthom.otaldam
+f4v.8 oleeeb.chor.cthol.sho.otor.cthory
+f6v.9 oeeo,dal.chor.cthom.s
+f19v.4 ytch.chcthy.qotol.daiin.daiin
+f21v.3 qotol.keeees.chotchy.tcho.choty.chor.qotol.daiin.dal
+f21v.4 sho.chodaiin.choty.chol.daiin.daiin.chty<->chtol
+f22v.8 qotchy.cthy.qokol.daiin.dam
+f23r.2 to.ar.chor.daiin.chk,dain.otchy.lolchor.daiin.dam.okchol.dain,g
+f23v.7 otor.oiin.sho.shol.qokol.daiin<->sol.daiin.ylg
+f36r.3 qotchy.tchy.daiin.@152;aiin.dolsain<$>
+f42r.14 sho,kshey.choty.chdain.chodaiin.daiin<->dam
+f75r.35 qokain.sheety.qokain.dar.dar.shedy.qoka[in:r].oldy
+f75r.36 sol.keedy.qokeedy.qokey.okar.otar.dardardy
+f75r.38 qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy
+f75r.39 yshedy.qokeedy.qokeedy.olkeedy.otey.koldy
+f76r.42 dain.chey.lsh.daiin.chey.lchedy.qol[a:o]in.qotal.shedy.dy.shecthy.otalam
+f83r.3 olkeedy.qotal.chkeedy.chey.daiin.chey.lchedy.qokaiin.qotal.dar
+f84r.15 qokeey.dar.shedy.qokedy.qokeedy.qokedy.chedy.okain.chey.qokedy.dar.olardy
+f84r.22 <%>qotchsdy.ykeedy.qokal.ol.shedy.qokedy.qokeedy.qokeedy.chedy.raiin.chey.otar,dar
+f84r.23 dar.sheor.shcthy.qokeor.qotedy.rshedy.qolchey.oteey.qol.shedy.ol.dain.ol,or
+f84v.16 soiiin.ol.chedy.qol.tedy.shey.qokedy.qokey.dol,y.ol,shedy.qokedy
+f102r2.18 otol.shey.qockhey.dol.shey.dol.sheey.qokol.daiin.oky.oky
+f113v.42 <%>pol.keeo,dy.qoeees.aiin.or,aiin.oteol.fchedy.otchey.dar.otakeol.ol
+f113v.43 ycheo,l.keey.lkeees.or,aiin.otaiin.chkain.olar.olchedy.qok,aiinos
+
+ RF1b-e.txt 3885
+A2 triples, m-first, rows with m-first, types of first group, pages: 124 0 0 0 []
+A3 triples, m-first, rows with m-first, types of first group, pages: 196 15 12 14 ['f3r', 'f3v', 'f6r', 'f6v']
+outer delimiters dot/comma/drawing/row qokeees ['f18v.6', 'f23r.9', 'f113r.35']
+outer delimiters dot/comma/drawing/row qoeees ['f18v.2', 'f105v.9', 'f113v.42']
+C2 eligible / unique 244 242 f102r2 unique 81 overlap ['qokol.daiin']
+C2 internal: ['ol.daiin', 'qokol.daiin']
+other page IDs with overlap / all 79 199 {'f102r1': [], 'f102r2': ['qokol.daiin'], 'f102v2': ['ol.daiin', 's.ar'], 'f102v1': ['ol.ydaiin', 's.ar']}
+qokol.daiin ['f18v.7', 'f22v.8', 'f23v.7', 'f102r2.18', 'f104v.11']
+7 group windows / any five equal / pairs: 3786 0 []
+f2r.12 okol.chy.chor.cthor.yor.an.chan<->saiin.chety.chyky.sal
+f3r.6 ychtaiin.chor.cthom.otaldam
+f4v.8 oleeeb.chor.cthol.sho.otor.cthory
+f6v.9 oeeo.dal.chor.cthom.s
+f19v.4 ytch.chcthy.qotol.@152;aiin.@152;aiin
+f21v.3 qotol.keeees.chotchy.tcho.choty.chor.qotol.daiin.dal
+f21v.4 sho.chodaiin.choty.chol.daiin.daiin.chty<->chtol
+f22v.8 qotchy.cthy.qokol.daiin.dam
+f23r.2 to.ar.chor.daiin.chkdain.otchy.lolchor.daiin.dam.okchol.daing
+f23v.7 otor.oiin.sho.shol.qokol.daiin<->sol.daiin.ylg
+f36r.3 qotchy.tchy.daiin.@152;aiin.dolsain
+f42r.14 sho.kshey.choty.chdain.chodaiin.daiin<->dam
+f75r.35 qokain.sheety.qokain.dar.dar.{ch'}edy.qokain.oldy
+f75r.36 sol.keedy.qokee@152;y.qokey.okar.otar.dar,dar,dy
+f75r.38 qokee@152;y.qokee@152;y.qokedy.qokedy.qokee@152;y.ldy
+f75r.39 yshedy.qokeedy.qokeedy.olkeedy.otey.koldy
+f76r.42 dain.chey.l{ch'}.daiin.chey.lchedy.qolain.qotal.shedy.dy.shecthy.otalam
+f83r.3 olkeedy.qotal.chkeedy.chey.daiin.chey.lchedy.qokaiin.qotal.dar
+f84r.15 qokeey.dar.{ch'}edy.qoke@152;y.qokee@152;y.qoke@152;y.che@152;y.okain.chey.qokedy.dar.olar,@152;y
+f84r.22 qotchs@152;y.ykeedy.qokal.ol.{ch'}edy.qoke@152;y.qokeedy.qokeedy.che@152;y.raiin.chey.otar.@152;ar
+f84r.23 dar.sheor.shcthy.qokeor.qote@152;y.r{ch'}edy.qolchey.oteey.qol.{ch'}e@152;y.ol.dain.ol.or
+f84v.16 soiiin.ol.chedy.qol.kedy.shey.qokedy.qokey.doly.ol.shedy.qokedy
+f102r2.18 okol.shey.qockhey.dol.shey.dol.sheey.qokol.daiin.oky.oky
+f113v.42 pol.keeo.dy.qoeees.aiin.or.aiin.oteol.fche@152;y.oteeey.dar.otakeol.ol
+f113v.43 ycheol.keey.lkeees.or.aiin.otaiin.chkain.olar.olchedy.qot.aiinos
+
+ RF1b-er.txt 3885
+A2 triples, m-first, rows with m-first, types of first group, pages: 136 0 0 0 []
+A3 triples, m-first, rows with m-first, types of first group, pages: 226 18 15 16 ['f3r', 'f3v', 'f6r', 'f6v']
+outer delimiters dot/comma/drawing/row qokeees ['f18v.6', 'f23r.9', 'f113r.35']
+outer delimiters dot/comma/drawing/row qoeees ['f18v.2', 'f105v.9', 'f113v.42']
+C2 eligible / unique 268 266 f102r2 unique 95 overlap ['qokol.daiin']
+C2 internal: ['ol.daiin', 'qokol.daiin']
+other page IDs with overlap / all 93 199 {'f102r1': [], 'f102r2': ['qokol.daiin'], 'f102v2': ['ol.daiin', 's.ar'], 'f102v1': ['ol.daiin', 'ol.ydaiin', 's.ar']}
+qokol.daiin ['f18v.7', 'f22v.8', 'f23v.7', 'f89v1.10', 'f102r2.18', 'f104v.11']
+7 group windows / any five equal / pairs: 8639 1 [(('f84r.15', ('shedy', 'qokedy', 'qokeedy', 'qokedy', 'chedy', 'okain', 'chey')), ('f84r.22', ('shedy', 'qokedy', 'qokeedy', 'qokeedy', 'chedy', 'raiin', 'chey')))]
+f2r.12 okol.chy.chor.cthor.yor.an.chan<->saiin.chety.chyky.sal
+f3r.6 ychtaiin.chor.cthom.otaldam
+f4v.8 oleeeb.chor.cthol.sho.otor.cthory
+f6v.9 oeeo.dal.chor.cthom.s
+f19v.4 ytch.chcthy.qotol.daiin.daiin
+f21v.3 qotol.keeees.chotchy.tcho.choty.chor.qotol.daiin.dal
+f21v.4 sho.chodaiin.choty.chol.daiin.daiin.chty<->chtol
+f22v.8 qotchy.cthy.qokol.daiin.dam
+f23r.2 to.ar.chor.daiin.chkdain.otchy.lolchor.daiin.dam.okchol.daing
+f23v.7 otor.oiin.sho.shol.qokol.daiin<->sol.daiin.ylg
+f36r.3 qotchy.tchy.daiin.daiin.dolsain
+f42r.14 sho.kshey.choty.chdain.chodaiin.daiin<->dam
+f75r.35 qokain.sheety.qokain.dar.dar.shedy.qokain.oldy
+f75r.36 sol.keedy.qokeedy.qokey.okar.otar.dar,dar,dy
+f75r.38 qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy
+f75r.39 yshedy.qokeedy.qokeedy.olkeedy.otey.koldy
+f76r.42 dain.chey.lsh.daiin.chey.lchedy.qolain.qotal.shedy.dy.shecthy.otalam
+f83r.3 olkeedy.qotal.chkeedy.chey.daiin.chey.lchedy.qokaiin.qotal.dar
+f84r.15 qokeey.dar.shedy.qokedy.qokeedy.qokedy.chedy.okain.chey.qokedy.dar.olar,dy
+f84r.22 qotchsdy.ykeedy.qokal.ol.shedy.qokedy.qokeedy.qokeedy.chedy.raiin.chey.otar.dar
+f84r.23 dar.sheor.shcthy.qokeor.qotedy.rshedy.qolchey.oteey.qol.shedy.ol.dain.ol.or
+f84v.16 soiiin.ol.chedy.qol.kedy.shey.qokedy.qokey.doly.ol.shedy.qokedy
+f102r2.18 okol.shey.qockhey.dol.shey.dol.sheey.qokol.daiin.oky.oky
+f113v.42 pol.keeo.dy.qoeees.aiin.or.aiin.oteol.fchedy.oteeey.dar.otakeol.ol
+f113v.43 ycheol.keey.lkeees.or.aiin.otaiin.chkain.olar.olchedy.qot.aiinos
+
+ GC2a-n.txt 3885
+outer delimiters dot/comma/drawing/row 4ohds ['f18v.6', 'f23r.9', 'f113r.35']
+outer delimiters dot/comma/drawing/row 4ods ['f18v.2', 'f105v.9', 'f113v.42']
+C2 eligible / unique 228 227 f102r2 unique 98 overlap ['4ohoe.8am']
+C2 internal: ['4ohoe.8am']
+other page IDs with overlap / all 70 199 {'f102r1': [], 'f102r2': ['4ohoe.8am'], 'f102v2': ['oe.8am', 's.ay'], 'f102v1': ['s.ay']}
+4ohoe.8am ['f18v.7', 'f22v.8', 'f23v.7', 'f102r2.18', 'f104v.11']
+7 group windows / any five equal / pairs: 6429 0 []
+f2r.12 ohoe.19.1oy.Koy.9oy.aN.1aN.s,am.1ck9.19h9.sae
+f3r.6 91kam.1oy.Kop.okae8ap
+f4v.8 oeB.1oy.Koe.2o.okoy.Koy9
+f6v.9 oCo.8ae.1oy.Kop.s
+f19v.4 9k1.1K9.4okoe.7am.7am
+f21v.3 4okoe.hCCs.1ok19.k1o.1ok9.1oy.4okoe.8am.8ae
+f21v.4 2o.1o8am.1ok9.1oe.8am.8am.1k9.1koe
+f22v.8 4ok19.K9.4ohoe.8am.8ap
+f23r.2 ko,ay,1oy.8am.1h8am.ok19.eoe1oy.8am.8ap.oh1oe.8an*
+f23v.7 okoy.om.2o.2oe.4ohoe.8am.soe.8am.9e*
+f36r.3 4ok19.@242;19.8am.7am.8oesan<$>
+f42r.14 +o.h2c9.1ok9.18an.1o8am.8am.8ap
+f75r.35 4ohan.2Ck9.4ohan.8ay.8ay.5c89.4ohan.oe89
+f75r.36 soe.hcc89.4ohC79.4oho9.ohay.okay.8ay.8ay.89
+f75r.38 4ohcc79.4ohC79.4ohc89.4ohc89.4ohcc79.e89
+f75r.39 92c89.4ohC89.4ohcc89.oehC89.okc9.hoe89
+f76r.42 8an.1c9.e5.8am.1c9.e1c89.4oean.4okae.3c89.89.2cK9.okae,ap
+f83r.3 oehcc89.4okae.1hC89.1c9.8am.1c9.e1c89.4oham.4okae.8ay
+f84r.15 <%>4ohC9.8ay.5c89.4ohc79.4ohC79.4oh,c79.1c79.ohan.1c9.4ohc89.8ay.oeay.79
+f84r.22 <%>4ok1s79.9hC89.4ohae.oe.5c89.4ohc79.4ohcc89.4ohcc89.1c79.y,am.1c9.okay.7ay
+f84r.23 8ay.2coy.2K9.4oh@189;y.4okc79.y5c89.4oe,1c9.okC9.4oe.5c79.oe.8an.oe.oy
+f84v.16 soM.oe.1c89.4oe.hc89.2c9.4ohc89.4ohc9.8oe,9.oe.2c89.4ohc89
+f102r2.18 ohoe.2c9.4oHc9.8oe.2c9.8oe.2C9.4ohoe.8am.oh9.oh9
+f113v.42 <%>goe.hCo.89.4ods.am.oy.am.okcoe.f1c79.okd9.8ay.okahcoe.oe
+f113v.43 91co,e.hC9.e,hds.oy.am.okam.1han.oe,ay.oe,1c89.4ok.am,os
+
+ IT2a-n.txt 3884
+A2 triples, m-first, rows with m-first, types of first group, pages: 144 0 0 0 []
+A3 triples, m-first, rows with m-first, types of first group, pages: 240 20 17 17 ['f3r', 'f3v', 'f6r', 'f6v']
+outer delimiters dot/comma/drawing/row qokeees ['f18v.6', 'f23r.9', 'f113r.35']
+outer delimiters dot/comma/drawing/row qoeees ['f18v.2', 'f105v.9', 'f113v.42']
+C2 eligible / unique 283 282 f102r2 unique 114 overlap ['qokol.daiin']
+C2 internal: ['qokol.daiin']
+other page IDs with overlap / all 93 199 {'f102r1': [], 'f102r2': ['qokol.daiin'], 'f102v2': ['ol.daiin', 's.ar'], 'f102v1': ['ol.daiin', 'ol.ydaiin']}
+qokol.daiin ['f3r.16', 'f18v.7', 'f22v.8', 'f23v.7', 'f53v.4', 'f89v1.10', 'f102r2.18', 'f104v.11']
+7 group windows / any five equal / pairs: 9734 1 [(('f84r.15', ('shedy', 'qokedy', 'qokeedy', 'qokedy', 'chedy', 'okain', 'chey')), ('f84r.22', ('shedy', 'qokedy', 'qokeedy', 'qokeedy', 'chedy', 'raiin', 'chey')))]
+f2r.12 okol.chy.chor.cthor.yor.an.chan<->saiin.chety.chyky.sal
+f3r.6 ychtaiin.chor.cthom.otal.dam
+f4v.8 olaen.chor.cthol.sho.otor.cthory
+f6v.9 oeeo.dal.chor.cthom.s
+f19v.4 ytch.chcthy.qotol.daiin.daiin
+f21v.3 qotol.keeees.chotchy.tcho.choty.chor.qotol.daiin.dal
+f21v.4 sho.chodaiin.choty.chol.daiin.daiin.chty.chtol
+f22v.8 qotchy.cthy.qokol.daiin.dam
+f23r.2 to.ar.chor.daiin.chkdain.otchy.lolchor.daiin.dam.okchol.daing
+f23v.7 otor.oiin.sho.shol.qokol.daiin<->sol.daiin.ylg
+f36r.3 qotchy.tchy.daiin.gaiin.dolsain<$>
+f42r.14 sho.kshey.choty.chdain.chodaiin.daiin<->dam<$>
+f75r.35 qokain.sheety.qokain.dar.dar.shedy.qokar.ol.dy
+f75r.36 sol.keedy.qokeedy.qokey.okar.otar.dar.dar.dy
+f75r.38 qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy
+f75r.39 yshedy.qokeedy.qokchdy.olkeedy.otey.koldy
+f76r.42 dain.chey.lsh.daiin.chey.lchedy.qolain.qotal.shedy.dy.shecthy.otalam
+f83r.3 olkeedy.qotal.chkeedy.chey.daiin.chey.lchedy.qokaiin.qotal.dar
+f84r.15 qokeey.dar.shedy.qokedy.qokeedy.qokedy.chedy.okain.chey.qokedy.dar.olar.dy
+f84r.22 qotchsdy.ykeedy.qokal.ol.shedy.qokedy.qokeedy.qokeedy.chedy.raiin.chey.otar.dar
+f84r.23 dar.sheor.shcthy.qokeor.qotedy.rshedy.qolchey.oteey.qol.shedy.ol.daiin.olor
+f84v.16 soiiin.ol.chedy.qol.kedy.shey.qokedy.qokey.dol.y.ol.shedy.qokedy
+f102r2.18 okol.shey.qockhey.dol.shey.dol.sheey.qokol.daiin.oky.oky
+f113v.42 <%>pol.keeo.dy.qoeees.aiin.oraiin.oteol.fchedy.oteeey.dar.otakeol.ol
+f113v.43 ycheol.keey.lkeees.or.aiin.otaiin.chkain.olar.olchedy.qok.aiin.os
+ZL3b-n.txt dar.dar strict ['f18r.6', 'f75r.35']
+unspaced [('f18r.6', 'ychy.kchor.dair.ytol.chcthy.dar.dar.dal'), ('f75r.35', 'qokain.sheety.qokain.dar.dar.shedy.qoka[in:r].oldy'), ('f75r.36', 'sol.keedy.qokeedy.qokey.okar.otar.dardardy'), ('f85r1.31', '<%>podaiin.shdar.ypchdar.dar.ypchdy.qopol.dar.keshar.dchdal.chol,air,y')]
+RF1b-e.txt dar.dar strict ['f18r.6', 'f75r.35']
+unspaced [('f18r.6', 'ychy.kchor.dair.ytol.chcthy.dar.dar.dal'), ('f75r.35', "qokain.sheety.qokain.dar.dar.{ch'}edy.qokain.oldy"), ('f75r.36', 'sol.keedy.qokee@152;y.qokey.okar.otar.dar,dar,dy'), ('f85r1.31', 'podaiin.shdar.ypchdar.dar.ypch@152;y.qopol.dar.kesh@221;r.dchdal.cholairy')]
+RF1b-er.txt dar.dar strict ['f18r.6', 'f75r.35']
+unspaced [('f18r.6', 'ychy.kchor.dair.ytol.chcthy.dar.dar.dal'), ('f75r.35', 'qokain.sheety.qokain.dar.dar.shedy.qokain.oldy'), ('f75r.36', 'sol.keedy.qokeedy.qokey.okar.otar.dar,dar,dy'), ('f85r1.31', 'podaiin.shdar.ypchdar.dar.ypchdy.qopol.dar.keshar.dchdal.cholairy')]
+GC2a-n.txt 8ay.8ay strict ['f18r.6', 'f75r.35', 'f75r.36']
+unspaced [('f18r.6', '919,h1oy.8az.9koe.1K9.8ay.8ay.8ae'), ('f75r.35', '4ohan.2Ck9.4ohan.8ay.8ay.5c89.4ohan.oe89'), ('f75r.36', 'soe.hcc89.4ohC79.4oho9.ohay.okay.8ay.8ay.89'), ('f85r1.31', '<%>go8am.28ay.9j18ay.8ay.9j179.4ojoe.8ay.hc2Ay.818ae.1oe,az,9')]
+IT2a-n.txt dar.dar strict ['f18r.6', 'f75r.35', 'f75r.36']
+unspaced [('f18r.6', 'ychy.kchor.dair.ytol.chcthy.dar.dar.dal'), ('f75r.35', 'qokain.sheety.qokain.dar.dar.shedy.qokar.ol.dy'), ('f75r.36', 'sol.keedy.qokeedy.qokey.okar.otar.dar.dar.dy'), ('f85r1.31', '<%>podaiin.shdar.ypchdar.dar.ypchdy.qopol.dar.keshor.dchdal.cholairy')]
+ZL3b-n.txt [('f1r.24', 'daiin', 'ctholdar'), ('f2r.12', 'chor', 'cthor'), ('f3r.6', 'chor', 'cthom'), ('f4r.7', 'daiin', 'cthom'), ('f4v.8', 'chor', 'cthol'), ('f6v.7', 'daiin', 'cthol'), ('f6v.9', 'chor', 'cthom'), ('f7v.2', 'daiin', 'cthol'), ('f10v.1', 'daiin', 'cthor'), ('f14v.5', 'daiin', 'cthor'), ('f15v.10', 'chor', 'cthoiin'), ('f15v.12', 'daiin', 'cthor'), ('f16v.9', 'chor', 'cthor'), ('f19r.10', 'daiin', 'cthor'), ('f19v.11', 'daiin', 'cthor'), ('f22r.3', 'daiin', 'cthol'), ('f22r.8', 'daiin', 'ctholy'), ('f22r.10', 'daiin', 'cthoiin'), ('f28v.8', 'daiin', 'cthol'), ('f30v.2', 'daiin', 'ctholdy'), ('f30v.3', 'daiin', 'cthol'), ('f32r.3', 'chor', 'cthol'), ('f36v.4', 'daiin', 'cthor'), ('f37v.21', 'daiin', 'cthols'), ('f38r.5', 'chor', 'ctho'), ('f49r.13', 'daiin', 'cthodd'), ('f56r.11', 'daiin', 'cthol'), ('f89v1.15', 'daiin', 'cthol'), ('f113v.14', 'chor', 'cthol')]
+RF1b-e.txt [('f1r.24', 'daiin', 'ctholdar'), ('f2r.12', 'chor', 'cthor'), ('f3r.6', 'chor', 'cthom'), ('f4r.7', 'daiin', 'cthom'), ('f4v.8', 'chor', 'cthol'), ('f5v.4', 'daiin', 'cthor'), ('f6v.7', 'daiin', 'cthol'), ('f6v.9', 'chor', 'cthom'), ('f7v.2', 'daiin', 'cthol'), ('f10v.1', 'daiin', 'cthor'), ('f14v.5', 'daiin', 'cthor'), ('f15v.10', 'chor', 'cthoiin'), ('f15v.12', 'daiin', 'cthor'), ('f16v.9', 'chor', 'cthor'), ('f18r.4', 'chor', 'cthor'), ('f19r.10', 'daiin', 'cthor'), ('f19v.11', 'daiin', 'cthor'), ('f22r.3', 'daiin', 'cthol'), ('f22r.8', 'daiin', 'ctholy'), ('f22r.10', 'daiin', 'cthoiin'), ('f23r.3', 'daiin', 'ctho'), ('f28v.8', 'daiin', 'cthol'), ('f32r.3', 'chor', 'cthol'), ('f32v.8', 'daiin', 'cthodaiin'), ('f36v.4', 'daiin', 'cthor'), ('f37v.21', 'daiin', 'cthols'), ('f38r.5', 'chor', 'ctho'), ('f49r.13', 'daiin', 'cthodd'), ('f56r.11', 'daiin', 'cthol'), ('f89v1.15', 'daiin', 'cthol'), ('f113v.14', 'chor', 'cthol')]
+RF1b-er.txt [('f1r.24', 'daiin', 'ctholdar'), ('f2r.12', 'chor', 'cthor'), ('f3r.6', 'chor', 'cthom'), ('f4r.7', 'daiin', 'cthom'), ('f4v.8', 'chor', 'cthol'), ('f5v.4', 'daiin', 'cthor'), ('f6v.7', 'daiin', 'cthol'), ('f6v.9', 'chor', 'cthom'), ('f7v.2', 'daiin', 'cthol'), ('f10v.1', 'daiin', 'cthor'), ('f14v.5', 'daiin', 'cthor'), ('f15v.10', 'chor', 'cthoiin'), ('f15v.12', 'daiin', 'cthor'), ('f16v.9', 'chor', 'cthor'), ('f18r.4', 'chor', 'cthor'), ('f19r.10', 'daiin', 'cthor'), ('f19v.11', 'daiin', 'cthor'), ('f22r.3', 'daiin', 'cthol'), ('f22r.8', 'daiin', 'ctholy'), ('f22r.10', 'daiin', 'cthoiin'), ('f23r.3', 'daiin', 'ctho'), ('f28v.8', 'daiin', 'cthol'), ('f30v.2', 'daiin', 'ctholdy'), ('f30v.3', 'daiin', 'cthol'), ('f32r.3', 'chor', 'cthol'), ('f32v.8', 'daiin', 'cthodaiin'), ('f36v.4', 'daiin', 'cthor'), ('f37v.21', 'daiin', 'cthols'), ('f38r.5', 'chor', 'ctho'), ('f49r.13', 'daiin', 'cthodd'), ('f56r.11', 'daiin', 'cthol'), ('f89v1.15', 'daiin', 'cthol'), ('f113v.14', 'chor', 'cthol')]
+IT2a-n.txt [('f1r.24', 'daiin', 'ctholdar'), ('f2r.12', 'chor', 'cthor'), ('f3r.6', 'chor', 'cthom'), ('f4r.7', 'daiin', 'cthom'), ('f4v.8', 'chor', 'cthol'), ('f5v.4', 'daiin', 'cthor'), ('f6v.7', 'daiin', 'cthol'), ('f6v.9', 'chor', 'cthom'), ('f7v.2', 'daiin', 'cthol'), ('f10v.1', 'daiin', 'cthor'), ('f14v.5', 'daiin', 'cthor'), ('f15v.10', 'chor', 'cthoiin'), ('f15v.12', 'daiin', 'cthor'), ('f16v.9', 'chor', 'cthor'), ('f18r.4', 'chor', 'cthor'), ('f19r.10', 'daiin', 'cthor'), ('f19v.11', 'daiin', 'cthor'), ('f22r.3', 'daiin', 'cthol'), ('f22r.8', 'daiin', 'ctholy'), ('f22r.10', 'daiin', 'cthoiin'), ('f23r.3', 'daiin', 'ctho'), ('f28v.8', 'daiin', 'cthol'), ('f30v.2', 'daiin', 'ctholdy'), ('f30v.3', 'daiin', 'cthol'), ('f32r.3', 'chor', 'cthol'), ('f32v.8', 'daiin', 'ctho'), ('f36v.4', 'daiin', 'cthor'), ('f37v.21', 'daiin', 'cthols'), ('f38r.5', 'chor', 'ctho'), ('f49r.13', 'daiin', 'cthodd'), ('f56r.11', 'daiin', 'cthol'), ('f89v1.15', 'daiin', 'cthol'), ('f113v.14', 'chor', 'cthol')]
+ZL3b-n.txt all clean frames
+f15v.12 B2 cthor daiin.cthor.chol.chor<$>
+f19r.10 C3 cthor daiin.cthor.chol.ykchor.chordy
+f20r.7 C4 choteol ocho,lshod.daiin.choteol.chol.dol.shol.otaiin
+f36r.5 E4 qor daiin.qor.chol.ctholy.s<->o<->r<->chy.sy<->chytaroiin
+f37r.4 E4 cfholdar <%>pchotchy.daiin.cfholdar.chol.daiin<->yd
+f52v.9 G4 ckheol daiin.ckheol.chol.qoke[y:o]l.daiin
+f101r.4 S2 shy ycheeo.or.sheeol.daiin.sheeol.okeol.ctheol.{c'y}keeo.qockheol.daiin.shy.chol.okeeor.{cto}dy.chkchol.dateody.okeol.dairin.okeey.okeey.dairin
+f103v.7 T1 shey daiin.shey.chol.chey.oteey.lkeeor.okaiin.shedy.shedy.qokaiin.ol.chedydy
+f115r.11 T2 chedy daiin.chedy.chol.chedy.qok[o:a]iin.qokcheedy.qototeeey.rain.cheo.chkain.cho.lory
+RF1b-e.txt all clean frames
+f5v.5 A4 dal shokeeol.chor.cheotol.otchol.daiin.dal.chol.chotaiin
+f15v.12 B2 cthor daiin.cthor.chol.chor
+f19r.10 C3 cthor daiin.cthor.chol.ykchor.chordy
+f20r.7 C4 choteol ocholshod.daiin.choteol.chol.dol.shol.otaiin
+f36r.5 E4 qor daiin.qor.chol.ctholy.s<->@221;<->r<->chy.sy<->chytaroiin
+f37r.4 E4 cfholdar pchotchy.daiin.cfholdar.chol.daiin<->yd
+f52v.9 G4 ckheol daiin.ckheol.chol.qokeol.daiin
+f86v6.36 N1 qokar dairal.daiin.qokar.chol.tal.cthdy.qokeey.lkaiin.olkaiin.@221;raiin
+f101r.4 S2 shey ycheeo.or.sheeol.daiin.sheeol.okeol.ctheol.{c'y}keeo.qockheol.daiin.shey.chol.okeeor.{cto}dy.chkchol.dateody.okeol.dairin.okeey.okeey.dairin
+f103v.7 T1 shey daiin.shey.chol.chey.oteey.lkeeor.okaiin.shedy.shedy.qokaiin.ol.che@152;ydy
+f115r.11 T2 chedy daiin.chedy.chol.chedy.qokaiin.qokchee@152;y.qototeeey.rain.cheo.chkain.cho.lory
+RF1b-er.txt all clean frames
+f5v.5 A4 dal shokeeol.chor.cheotol.otchol.daiin.dal.chol.chotaiin
+f15v.12 B2 cthor daiin.cthor.chol.chor
+f19r.10 C3 cthor daiin.cthor.chol.ykchor.chordy
+f20r.7 C4 choteol ocholshod.daiin.choteol.chol.dol.shol.otaiin
+f36r.5 E4 qor daiin.qor.chol.ctholy.s<->a<->r<->chy.sy<->chytaroiin
+f37r.4 E4 cfholdar pchotchy.daiin.cfholdar.chol.daiin<->yd
+f52v.9 G4 ckheol daiin.ckheol.chol.qokeol.daiin
+f86v6.36 N1 qokar dairal.daiin.qokar.chol.tal.cthdy.qokeey.lkaiin.olkaiin.araiin
+f101r.4 S2 shey ycheeo.or.sheeol.daiin.sheeol.okeol.ctheol.sykeeo.qockheol.daiin.shey.chol.okeeor.ctody.chkchol.dateody.okeol.dairin.okeey.okeey.dairin
+f101r.8 S2 shok ol,aiin.oteol.chor.oteey.chokchey.kor.daiin.shok.chol.chol.qoky.daiin.ol.s.al.ydar.daiin.or.ory.okeey.daiin.shey.daiin.okol.cheor
+f103v.7 T1 shey daiin.shey.chol.chey.oteey.lkeeor.okaiin.shedy.shedy.qokaiin.ol.chedydy
+f115r.11 T2 chedy daiin.chedy.chol.chedy.qokaiin.qokcheedy.qototeeey.rain.cheo.chkain.cho.lory
+GC2a-n.txt all clean frames
+f15v.12 B2 Koy 8am.Koy.1oe.1oy<$>
+f18r.2 C2 89 ok2oe.4oh1oe.19,h19.oh1ae.8am.89.1oe.8M
+f19r.10 C3 Koy 8am.Koy.1oe.9h1oy.1oy89
+f20r.7 C4 1okcoe o1o,e#o8.8am.1okcoe.1oe.8oe.2oe.okam
+f36r.5 E4 4oy 8am.4oy.1oe.Koe9.s.A.y.19.s9.19kayom
+f37r.4 E4 Uoe8ay <%>g1ok19.8am.Uoe8ay.1oe.8am.98
+f41v.5 F1 Ay 91ccs.oe1c9.8am.Ay.1oe.oeam.okC89.4okcoe.okco8ay.oyan
+f52v.9 G4 Hcoe 8am.Hcoe.1oe.4ohcoe.8am
+f86v6.36 N1 4ohay 8azae.8am.4ohay.1oe.kae.K89.4ohC9.eham.oeham.Ayam
+f101r.4 S2 2c9 91cco.oy.2ccoe.8am.2ccoe.ohcoe.Kcoe.@217;,hcco.4oHcoe.8am.2c9.1oe.ohccoy.@253;89.1h1oe.8akco,89.ohcoe.8azn.ohC9.ohC9.8azn
+f103v.7 T1 2c9 8am.2c9.1oe.1c9.okC9.ehCoy.oham.%c89.2c89.4oham.oe.1c7989
+IT2a-n.txt all clean frames
+f5v.5 A4 dal shokeeol.chor.cheotol.otchol.daiin.dal.chol.chotaiin
+f15v.12 B2 cthor daiin.cthor.chol.chor<$>
+f19r.10 C3 cthor daiin.cthor.chol.ykchor.chordy
+f20r.7 C4 choteol ocholshod.daiin.choteol.chol.dol.shol.otaiin
+f36r.5 E4 qor daiin.qor.chol.ctholy.s<->o<->r<->chy.sy<->chytaroiin
+f41v.5 F1 or ycheos.olchey.daiin.or.chol.ol.aiin<->oteedy.qoteol.oteodar.orain
+f52v.9 G4 ckheol daiin.ckheol.chol.qokeyl.daiin
+f101r.8 S2 shok olaiin.oteol.chor.oteey.chokchey.kor.daiin.shok.chol.chol.qoky.daiin<->ol.s.al.ydar.daiin.or.ory.okeey.daiin.shea.daiin.okol.chear
+f103v.7 T1 shey daiin.shey.chol.chey.oteey.lkeeor.okaiin.shedy.shedy.qokaiin.ol.chedydy
+f115r.11 T2 chedy daiin.chedy.chol.chedy.qokaiin.qokcheedy.qototeeey.rain.cheo.chkain.cho.lory
+ZL3b-n.txt two off-sheet triples on separate comparison sheets (excluding any identical quartet)
+strict True four 12978
+f15v.12 ('daiin', 'cthor', 'chol', 'chor') [('f19r.10', 'f9v.2')]
+f21r.12 ('chor', 'chol', 'daiin', 'chkaiin') [('f32v.10', 'f28v.5')]
+f78v.5 ('dar', 'okal', 'dal', 'olchedy') [('f89v2.16', 'f75v.3')]
+f80v.20 ('ol', 'cheey', 'daiin', 'shey') [('f84v.11', 'f82r.1')]
+f82r.21 ('chey', 'qol', 'chedy', 'qokeey') [('f104v.4', 'f81r.20'), ('f111v.32', 'f81r.20')]
+f103r.50 ('qol', 'cheey', 'chey', 'qokeey') [('f79r.14', 'f108r.15')]
+f103v.6 ('qoky', 'shedy', 'qokaiin', 'chedy') [('f82v.29', 'f107v.35')]
+f107v.35 ('shedy', 'qokaiin', 'chedy', 'qokeedy') [('f103v.6', 'f83r.6')]
+strict False four 13565
+f15v.12 ('daiin', 'cthor', 'chol', 'chor') [('f19r.10', 'f9v.2')]
+f21r.12 ('chor', 'chol', 'daiin', 'chkaiin') [('f32v.10', 'f28v.5')]
+f78v.5 ('dar', 'okal', 'dal', 'olchedy') [('f89v2.16', 'f75v.3')]
+f80v.20 ('ol', 'cheey', 'daiin', 'shey') [('f84v.11', 'f82r.1')]
+f82r.21 ('chey', 'qol', 'chedy', 'qokeey') [('f104v.4', 'f81r.20'), ('f111v.32', 'f81r.20')]
+f103r.50 ('qol', 'cheey', 'chey', 'qokeey') [('f79r.14', 'f108r.15')]
+f103v.6 ('qoky', 'shedy', 'qokaiin', 'chedy') [('f82v.29', 'f107v.35')]
+f107v.35 ('shedy', 'qokaiin', 'chedy', 'qokeedy') [('f103v.6', 'f83r.6')]
+f9v.2 B1 dchor.qoaiin.chkaiin.cthor.chol.chor.cphol.dy<->oty.qokaiin.dy
+RF1b-e.txt two off-sheet triples on separate comparison sheets (excluding any identical quartet)
+strict True four 11586
+f15v.12 ('daiin', 'cthor', 'chol', 'chor') [('f19r.10', 'f9v.2')]
+f21r.12 ('chor', 'chol', 'daiin', 'chkaiin') [('f32v.10', 'f28v.5')]
+f79v.39 ('sheey', 'or', 'or', 'aiin') [('f76r.55', 'f104r.28')]
+f80v.20 ('ol', 'cheey', 'daiin', 'shey') [('f84v.11', 'f82r.1')]
+f82r.16 ('ol', 's', 'aiin', 'chey') [('f55v.10', 'f103r.14'), ('f55v.10', 'f104r.2'), ('f55v.10', 'f105r.20'), ('f78r.37', 'f103r.14'), ('f78r.37', 'f104r.2'), ('f78r.37', 'f105r.20'), ('f85r1.13', 'f103r.14'), ('f85r1.13', 'f104r.2'), ('f85r1.13', 'f105r.20'), ('f94v.9', 'f103r.14'), ('f94v.9', 'f104r.2'), ('f94v.9', 'f105r.20')]
+f82r.21 ('chey', 'qol', 'chedy', 'qokeey') [('f104v.4', 'f81r.20'), ('f111v.32', 'f81r.20')]
+f101r.5 ('oteol', 'or', 'aiin', 'ol') [('f43v.12', 'f79r.13'), ('f43v.12', 'f86v4.7'), ('f43v.12', 'f86v6.7')]
+f103r.50 ('qol', 'cheey', 'chey', 'qokeey') [('f79r.14', 'f108r.15')]
+f113v.2 ('ar', 'al', 'ar', 'aiin') [('f112r.32', 'f76r.15')]
+strict False four 18583
+f15v.12 ('daiin', 'cthor', 'chol', 'chor') [('f19r.10', 'f9v.2')]
+f21r.12 ('chor', 'chol', 'daiin', 'chkaiin') [('f32v.10', 'f28v.5')]
+f79v.39 ('sheey', 'or', 'or', 'aiin') [('f76r.55', 'f104r.28')]
+f80v.20 ('ol', 'cheey', 'daiin', 'shey') [('f84v.11', 'f82r.1')]
+f82r.16 ('ol', 's', 'aiin', 'chey') [('f55v.10', 'f103r.14'), ('f55v.10', 'f104r.2'), ('f55v.10', 'f105r.20'), ('f78r.37', 'f103r.14'), ('f78r.37', 'f104r.2'), ('f78r.37', 'f105r.20'), ('f85r1.13', 'f103r.14'), ('f85r1.13', 'f104r.2'), ('f85r1.13', 'f105r.20'), ('f94v.9', 'f103r.14'), ('f94v.9', 'f104r.2'), ('f94v.9', 'f105r.20')]
+f82r.21 ('chey', 'qol', 'chedy', 'qokeey') [('f104v.4', 'f81r.20'), ('f111v.32', 'f81r.20')]
+f101r.5 ('oteol', 'or', 'aiin', 'ol') [('f43v.12', 'f79r.13'), ('f43v.12', 'f86v4.7'), ('f43v.12', 'f86v6.7')]
+f103r.50 ('qol', 'cheey', 'chey', 'qokeey') [('f79r.14', 'f108r.15')]
+f103r.53 ('chedy', 'qokeey', 'qokeey', 'lche@152;y') [('f112v.16', 'f111r.20')]
+f113v.2 ('ar', 'al', 'ar', 'aiin') [('f112r.32', 'f76r.15')]
+f9v.2 B1 dchor.qoaiin.chkaiin.cthor.chol.chor.cphol.dy<->oty.qokaiin.dy
+RF1b-er.txt two off-sheet triples on separate comparison sheets (excluding any identical quartet)
+strict True four 18568
+f15v.12 ('daiin', 'cthor', 'chol', 'chor') [('f19r.10', 'f9v.2')]
+f21r.12 ('chor', 'chol', 'daiin', 'chkaiin') [('f32v.10', 'f28v.5')]
+f47r.3 ('dor', 'chol', 'chy', 'chaiin') [('f101r.5', 'f4r.3')]
+f79v.39 ('sheey', 'or', 'or', 'aiin') [('f76r.55', 'f104r.28')]
+f80v.20 ('ol', 'cheey', 'daiin', 'shey') [('f84v.11', 'f82r.1')]
+f82r.16 ('ol', 's', 'aiin', 'chey') [('f55v.10', 'f103r.14'), ('f55v.10', 'f104r.2'), ('f55v.10', 'f105r.20'), ('f78r.37', 'f103r.14'), ('f78r.37', 'f104r.2'), ('f78r.37', 'f105r.20'), ('f85r1.13', 'f103r.14'), ('f85r1.13', 'f104r.2'), ('f85r1.13', 'f105r.20'), ('f94v.9', 'f103r.14'), ('f94v.9', 'f104r.2'), ('f94v.9', 'f105r.20')]
+f82r.21 ('chey', 'qol', 'chedy', 'qokeey') [('f104v.4', 'f81r.20'), ('f111v.32', 'f81r.20')]
+f101r.5 ('oteol', 'or', 'aiin', 'ol') [('f43v.12', 'f79r.13'), ('f43v.12', 'f86v4.7'), ('f43v.12', 'f86v6.7')]
+f103r.50 ('qol', 'cheey', 'chey', 'qokeey') [('f79r.14', 'f108r.15')]
+f103r.53 ('chedy', 'qokeey', 'qokeey', 'lchedy') [('f112v.16', 'f111r.20')]
+f103v.6 ('qoky', 'shedy', 'qokaiin', 'chedy') [('f82v.29', 'f107v.35')]
+f107v.35 ('shedy', 'qokaiin', 'chedy', 'qokeedy') [('f103v.6', 'f83r.6')]
+f113v.2 ('ar', 'al', 'ar', 'aiin') [('f112r.32', 'f76r.15')]
+strict False four 18568
+f15v.12 ('daiin', 'cthor', 'chol', 'chor') [('f19r.10', 'f9v.2')]
+f21r.12 ('chor', 'chol', 'daiin', 'chkaiin') [('f32v.10', 'f28v.5')]
+f47r.3 ('dor', 'chol', 'chy', 'chaiin') [('f101r.5', 'f4r.3')]
+f79v.39 ('sheey', 'or', 'or', 'aiin') [('f76r.55', 'f104r.28')]
+f80v.20 ('ol', 'cheey', 'daiin', 'shey') [('f84v.11', 'f82r.1')]
+f82r.16 ('ol', 's', 'aiin', 'chey') [('f55v.10', 'f103r.14'), ('f55v.10', 'f104r.2'), ('f55v.10', 'f105r.20'), ('f78r.37', 'f103r.14'), ('f78r.37', 'f104r.2'), ('f78r.37', 'f105r.20'), ('f85r1.13', 'f103r.14'), ('f85r1.13', 'f104r.2'), ('f85r1.13', 'f105r.20'), ('f94v.9', 'f103r.14'), ('f94v.9', 'f104r.2'), ('f94v.9', 'f105r.20')]
+f82r.21 ('chey', 'qol', 'chedy', 'qokeey') [('f104v.4', 'f81r.20'), ('f111v.32', 'f81r.20')]
+f101r.5 ('oteol', 'or', 'aiin', 'ol') [('f43v.12', 'f79r.13'), ('f43v.12', 'f86v4.7'), ('f43v.12', 'f86v6.7')]
+f103r.50 ('qol', 'cheey', 'chey', 'qokeey') [('f79r.14', 'f108r.15')]
+f103r.53 ('chedy', 'qokeey', 'qokeey', 'lchedy') [('f112v.16', 'f111r.20')]
+f103v.6 ('qoky', 'shedy', 'qokaiin', 'chedy') [('f82v.29', 'f107v.35')]
+f107v.35 ('shedy', 'qokaiin', 'chedy', 'qokeedy') [('f103v.6', 'f83r.6')]
+f113v.2 ('ar', 'al', 'ar', 'aiin') [('f112r.32', 'f76r.15')]
+f9v.2 B1 dchor.qoaiin.chkaiin.cthor.chol.chor.cphol.dy<->oty.qokaiin.dy
+GC2a-n.txt two off-sheet triples on separate comparison sheets (excluding any identical quartet)
+strict True four 15602
+f15v.12 ('8am', 'Koy', '1oe', '1oy') [('f19r.10', 'f9v.2')]
+f21r.12 ('1oy', '1oe', '8am', '1ham') [('f32v.10', 'f28v.5')]
+f77v.36 ('4oe', 'y', 'am', '1c9') [('f76v.41', 'f108v.14')]
+f81r.5 ('oe', 'am', 'oe', 'oy') [('f102r2.3', 'f86v6.7')]
+f81r.5 ('am', 'oe', 'oy', 'an') [('f86v6.7', 'f48v.6')]
+f82r.16 ('oe', 's', 'am', '1c9') [('f55v.10', 'f103r.14'), ('f55v.10', 'f104r.2'), ('f55v.10', 'f105r.20'), ('f85r1.13', 'f103r.14'), ('f85r1.13', 'f104r.2'), ('f85r1.13', 'f105r.20'), ('f94v.9', 'f103r.14'), ('f94v.9', 'f104r.2'), ('f94v.9', 'f105r.20')]
+f82r.21 ('1c9', '4oe', '1c89', '4ohC9') [('f104v.4', 'f81r.20'), ('f111v.32', 'f81r.20')]
+f86v6.7 ('oy', 'am', 'oe', 'oy') [('f79r.13', 'f81r.5'), ('f101r.5', 'f81r.5')]
+f101r.5 ('okcoe', 'oy', 'am', 'oe') [('f43v.12', 'f79r.13'), ('f43v.12', 'f86v4.7'), ('f43v.12', 'f86v6.7')]
+f113v.2 ('ay', 'ae', 'ay', 'am') [('f112r.32', 'f76r.15')]
+strict False four 17496
+f15v.12 ('8am', 'Koy', '1oe', '1oy') [('f19r.10', 'f9v.2')]
+f21r.12 ('1oy', '1oe', '8am', '1ham') [('f32v.10', 'f28v.5')]
+f77v.36 ('4oe', 'y', 'am', '1c9') [('f76v.41', 'f108v.14')]
+f81r.5 ('oe', 'am', 'oe', 'oy') [('f102r2.3', 'f86v6.7')]
+f81r.5 ('am', 'oe', 'oy', 'an') [('f86v6.7', 'f48v.6')]
+f82r.16 ('oe', 's', 'am', '1c9') [('f55v.10', 'f103r.14'), ('f55v.10', 'f104r.2'), ('f55v.10', 'f105r.20'), ('f85r1.13', 'f103r.14'), ('f85r1.13', 'f104r.2'), ('f85r1.13', 'f105r.20'), ('f94v.9', 'f103r.14'), ('f94v.9', 'f104r.2'), ('f94v.9', 'f105r.20')]
+f82r.21 ('1c9', '4oe', '1c89', '4ohC9') [('f104v.4', 'f81r.20'), ('f111v.32', 'f81r.20')]
+f86v6.7 ('oy', 'am', 'oe', 'oy') [('f79r.13', 'f81r.5'), ('f101r.5', 'f81r.5')]
+f101r.5 ('okcoe', 'oy', 'am', 'oe') [('f43v.12', 'f79r.13'), ('f43v.12', 'f86v4.7'), ('f43v.12', 'f86v6.7')]
+f113v.2 ('ay', 'ae', 'ay', 'am') [('f112r.32', 'f76r.15')]
+f9v.2 B1 81oy.4oam.1ham.Koy.1oe.1oy.Goe.89.ok9.4oham.89
+IT2a-n.txt two off-sheet triples on separate comparison sheets (excluding any identical quartet)
+strict True four 20002
+f15v.12 ('daiin', 'cthor', 'chol', 'chor') [('f19r.10', 'f9v.2')]
+f21r.12 ('chor', 'chol', 'daiin', 'chkaiin') [('f32v.10', 'f28v.5')]
+f35v.12 ('daiin', 'daiin', 'dal', 's') [('f66r.68', 'f43r.2')]
+f47r.3 ('dor', 'chol', 'chy', 'chaiin') [('f101r.5', 'f4r.3')]
+f75v.44 ('chedy', 'qol', 'chedy', 'qol') [('f77r.34', 'f78v.11')]
+f78v.5 ('dar', 'okal', 'dal', 'olchedy') [('f89v2.16', 'f75v.3')]
+f80v.20 ('ol', 'cheey', 'daiin', 'shey') [('f84v.11', 'f82r.1')]
+f81r.15 ('ol', 'cheedy', 'qokeedy', 'otedy') [('f83v.24', 'f108r.38')]
+f82r.21 ('chey', 'qol', 'chedy', 'qokeey') [('f104v.4', 'f81r.20'), ('f111v.32', 'f81r.20')]
+f84r.18 ('ol', 'shedy', 'qokedy', 'shedy') [('f81v.18', 'f83v.2')]
+f103r.50 ('qol', 'cheey', 'chey', 'qokeey') [('f79r.14', 'f108r.15')]
+f103v.6 ('qoky', 'shedy', 'qokaiin', 'chedy') [('f82v.29', 'f107v.35')]
+f107v.35 ('shedy', 'qokaiin', 'chedy', 'qokeedy') [('f103v.6', 'f83r.6')]
+strict False four 20002
+f15v.12 ('daiin', 'cthor', 'chol', 'chor') [('f19r.10', 'f9v.2')]
+f21r.12 ('chor', 'chol', 'daiin', 'chkaiin') [('f32v.10', 'f28v.5')]
+f35v.12 ('daiin', 'daiin', 'dal', 's') [('f66r.68', 'f43r.2')]
+f47r.3 ('dor', 'chol', 'chy', 'chaiin') [('f101r.5', 'f4r.3')]
+f75v.44 ('chedy', 'qol', 'chedy', 'qol') [('f77r.34', 'f78v.11')]
+f78v.5 ('dar', 'okal', 'dal', 'olchedy') [('f89v2.16', 'f75v.3')]
+f80v.20 ('ol', 'cheey', 'daiin', 'shey') [('f84v.11', 'f82r.1')]
+f81r.15 ('ol', 'cheedy', 'qokeedy', 'otedy') [('f83v.24', 'f108r.38')]
+f82r.21 ('chey', 'qol', 'chedy', 'qokeey') [('f104v.4', 'f81r.20'), ('f111v.32', 'f81r.20')]
+f84r.18 ('ol', 'shedy', 'qokedy', 'shedy') [('f81v.18', 'f83v.2')]
+f103r.50 ('qol', 'cheey', 'chey', 'qokeey') [('f79r.14', 'f108r.15')]
+f103v.6 ('qoky', 'shedy', 'qokaiin', 'chedy') [('f82v.29', 'f107v.35')]
+f107v.35 ('shedy', 'qokaiin', 'chedy', 'qokeedy') [('f103v.6', 'f83r.6')]
+f9v.2 B1 dchor.qoaiin.chkaiin.cthor.chol.chor.cphol.dy<->oty.qokaiin.dy
+strict line triads present across all five files [('f15v.12', 'f19r.10', 'f9v.2'), ('f21r.12', 'f32v.10', 'f28v.5'), ('f82r.21', 'f104v.4', 'f81r.20'), ('f82r.21', 'f111v.32', 'f81r.20')]
+ZL3b-n.txt central pairs, strict
+cthor.chol 3 ['f9v.2', 'f15v.12', 'f19r.10']
+chol.daiin 27 ['f1v.8', 'f3r.3', 'f10r.8', 'f10v.5', 'f15r.14', 'f15v.11', 'f20v.10', 'f21r.12', 'f21v.4', 'f24r.18', 'f25v.3', 'f28v.5', 'f32v.10', 'f35v.19', 'f36v.2', 'f37r.4', 'f37v.23', 'f47r.4', 'f47r.9', 'f49v.26', 'f54r.9', 'f56v.15', 'f56v.16', 'f89r2.13', 'f96r.8', 'f100r.25', 'f102r1.15']
+qol.chedy 13 ['f75v.44', 'f77v.22', 'f78v.11', 'f78v.13', 'f78v.23', 'f78v.29', 'f81r.13', 'f81r.20', 'f82r.21', 'f82v.12', 'f104v.4', 'f111v.32', 'f116r.17']
+RF1b-e.txt central pairs, strict
+cthor.chol 3 ['f9v.2', 'f15v.12', 'f19r.10']
+chol.daiin 27 ['f1v.8', 'f2v.5', 'f3r.3', 'f10r.8', 'f10v.5', 'f14v.2', 'f15r.14', 'f15v.11', 'f20v.10', 'f21r.12', 'f21v.4', 'f24r.18', 'f25v.3', 'f28v.5', 'f32v.10', 'f35v.19', 'f36v.2', 'f37r.4', 'f37v.23', 'f47r.4', 'f47r.9', 'f49v.26', 'f54r.9', 'f56v.15', 'f56v.16', 'f89r2.13', 'f100r.25']
+qol.chedy 11 ['f75v.44', 'f77v.22', 'f78v.11', 'f78v.13', 'f78v.23', 'f81r.20', 'f82r.21', 'f82v.12', 'f104v.4', 'f111v.32', 'f116r.17']
+RF1b-er.txt central pairs, strict
+cthor.chol 3 ['f9v.2', 'f15v.12', 'f19r.10']
+chol.daiin 29 ['f1v.8', 'f2v.5', 'f3r.3', 'f10r.8', 'f10v.5', 'f14v.2', 'f15r.14', 'f15v.11', 'f20v.10', 'f21r.12', 'f21v.4', 'f24r.18', 'f25v.3', 'f28v.5', 'f32v.10', 'f35v.19', 'f36v.2', 'f37r.4', 'f37v.23', 'f47r.4', 'f47r.9', 'f49v.26', 'f54r.9', 'f56v.15', 'f56v.16', 'f89r2.13', 'f96r.8', 'f100r.25', 'f102r1.15']
+qol.chedy 15 ['f75r.33', 'f75v.44', 'f77v.22', 'f78v.11', 'f78v.13', 'f78v.23', 'f78v.29', 'f81r.13', 'f81r.20', 'f82r.21', 'f82v.12', 'f104v.4', 'f111v.32', 'f115r.3', 'f116r.17']
+GC2a-n.txt central pairs, strict
+Koy.1oe 3 ['f9v.2', 'f15v.12', 'f19r.10']
+1oe.8am 26 ['f1v.8', 'f2v.5', 'f3r.3', 'f10r.8', 'f10v.5', 'f14v.2', 'f15r.14', 'f15v.11', 'f20v.10', 'f21r.12', 'f21v.4', 'f24r.18', 'f25v.3', 'f28v.5', 'f32v.10', 'f35v.19', 'f36v.2', 'f37r.4', 'f37v.23', 'f47r.4', 'f47r.9', 'f49v.26', 'f54r.9', 'f56v.15', 'f56v.16', 'f100r.25']
+4oe.1c89 11 ['f75r.23', 'f75v.44', 'f77v.22', 'f78v.13', 'f78v.23', 'f81r.20', 'f82r.21', 'f82v.12', 'f104v.4', 'f111v.32', 'f116r.17']
+IT2a-n.txt central pairs, strict
+cthor.chol 4 ['f9v.2', 'f15v.12', 'f17v.19', 'f19r.10']
+chol.daiin 33 ['f1v.8', 'f2v.5', 'f3r.3', 'f10r.8', 'f10v.5', 'f14v.2', 'f15r.14', 'f15v.11', 'f19v.3', 'f20v.10', 'f21r.12', 'f21v.4', 'f24r.18', 'f25v.3', 'f28v.5', 'f32v.10', 'f35v.19', 'f36v.2', 'f37r.4', 'f37v.23', 'f47r.4', 'f47r.9', 'f49r.6', 'f49v.26', 'f51v.6', 'f54r.9', 'f56v.15', 'f56v.16', 'f96r.8', 'f100r.22', 'f100r.25', 'f101r.2', 'f102r1.15']
+qol.chedy 19 ['f75r.23', 'f75r.33', 'f75v.44', 'f77r.34', 'f77v.22', 'f78v.11', 'f78v.13', 'f78v.15', 'f78v.23', 'f78v.29', 'f81r.13', 'f81r.20', 'f81v.25', 'f82r.21', 'f82v.12', 'f104v.4', 'f111v.32', 'f115r.3', 'f116r.17']

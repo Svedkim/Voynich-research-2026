@@ -1,0 +1,198 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "patch_id": "URT0_CLOSEOUT_CORPUS_PATCH_v0_1",
+    "title": "URT-0 Final Scientific Closeout and Corpus Integration Patch",
+    "version": "0.1",
+    "created": "2026-09-01",
+    "status": "AUTHORITATIVE_MERGED_COMPLETE_CLOSED",
+    "authoritative_parent": "voynich_project_compendium_v8.8.40",
+    "parent_sha256": "cbbedf4c7a8541f8a86569abf822bb94741d1ecbab034525a7b94433c91e27dd",
+    "scientific_state_change": "YES_BOUNDED_NEW_URT0_SCIENTIFIC_RESULT",
+    "study_id": "URT-0",
+    "authoritative_role": "final_scientific_closeout_and_corpus_integration_record",
+    "merged_into": "voynich_project_compendium_v8.8.41",
+    "merged_date": "2026-09-02"
+  },
+  "hashtags": [
+    "#URT0",
+    "#UNIT_REPRESENTATION",
+    "#MIXED_UNIT_SENSITIVITY",
+    "#U1_FORMAL_FAIL",
+    "#U2_FORMAL_FAIL",
+    "#U3_PASS",
+    "#GRADED_SEPARATOR_PERMEABILITY",
+    "#BOUNDARY_AWARENESS",
+    "#NO_TRUE_UNIT_CLAIM",
+    "#PAT_NOT_ACTIVATED",
+    "#NO_PSALMODY_VOTE",
+    "#NO_AUTOMATIC_SUCCESSOR"
+  ],
+  "source_bindings": {
+    "preregistration_sha256": "f24e8d8a001b3a5e16c5e4b4b839bc28bb8124fa4565eaaccfe0397a4437a17d",
+    "approved_annex_sha256": "96533e8c3d3f4bef95014cc43d4930a5bfc90d7c628084c1667e2f6e144fa4ee",
+    "composite_execution_freeze_id": "6ceb90584aadc5408b60af78aebe79bd0db0792785c091d131aa402d9caa1524",
+    "execution_freeze_manifest_sha256": "562d25acba9e45657d8d5e2207f0297d2016d6a26801d5a19c6ad0657c2ad9e8",
+    "implementation_archive_sha256": "6724ae89d12c1d4f2da26f9fb5db3b45e2466fd02706f4dccfb26f1eb55f0bd5",
+    "attempt_id": 4,
+    "joint_reveal_schema_id": "urn:urt0:joint-reveal-bundle:v1",
+    "joint_reveal_container_sha256": {
+      "U1": "2cfcc7fdfc6baa0a87d205358e61057807671068025ec43ab2af6a8fbccd5c44",
+      "U2": "d48edf828b08e2c895cef727c99cdb40241cb3a29c9c6373a6ba8478501c43e2",
+      "U3": "c301c47aa0e658e2cd0f1a30a739c746ca2a6d82bbe5e00d98552fed5287bd77"
+    },
+    "joint_reveal_plaintext_sha256": {
+      "U1": "df70ce72bcde588dfec158ce7682afb452e03b0ea5d5e8617396d7396e6c4162",
+      "U2": "6bf1476e8131b65e4c60e17abb36fd53e6d1f0cfb44dd34ffc8c5b08ea2542e9",
+      "U3": "039158be7518c8d853daffdd71859c573cd1ca75994b3f777dd6780c94f78380"
+    },
+    "u1_non_scientific_consistency_audit": {
+      "filename": "URT0_U1_non_scientific_consistency_audit_v0.1.json",
+      "formal_decision": "URT0_U1_NONSCIENTIFIC_CONSISTENCY_AUDIT_PASS_LARGE_BOOTSTRAP_DISPLACEMENT_DOCUMENTED_NO_ARTIFACT_FAILURE_NO_SCIENTIFIC_RESCUE"
+    }
+  },
+  "scientific_question": "Under the project's authoritative transliteration and ordinary-text infrastructure, do donor-independent unit-sensitive signatures reproduce robustly enough that a later historical-architecture transfer study would be scientifically inadequate if restricted to blank-delimited surface tokens?",
+  "formal_result": {
+    "U1": {
+      "name": "EDGE_VS_WHOLE_TOKEN_ORDERING",
+      "disposition": "FAIL",
+      "clauses": {
+        "clause_1": true,
+        "clause_2": false,
+        "clause_3": true
+      },
+      "decision_inputs_exact": {
+        "edge_share_hex": "0x1.37ade6c6dd162p+2",
+        "whole_share_hex": "0x1.5ca5359185e98p-1",
+        "bootstrap_delta_interval_lower_hex": "-0x1.43791c09824c5p+1",
+        "bootstrap_delta_interval_upper_hex": "0x1.2d08dbc506f9dp+0"
+      },
+      "descriptive_decimal_summary": {
+        "edge_share_percent_approx": 4.87,
+        "whole_token_share_percent_approx": 0.681,
+        "pooled_edge_minus_whole_percentage_points_approx": 4.19,
+        "physical_bifolio_bootstrap_95pct_interval_pp_approx": [
+          -2.53,
+          1.18
+        ]
+      },
+      "descriptive_closeout": "POOLED_EDGE_ADVANTAGE_OBSERVED__PHYSICAL_BIFOLIO_ROBUSTNESS_GATE_FAILED__FORMAL_FAIL",
+      "interpretation": "A strong pooled edge-over-whole-token contrast was observed, but URT-0 did not demonstrate that this advantage was robust under the prospectively frozen physical-bifolio clustered bootstrap. The formal disposition remains FAIL.",
+      "noninference": "No universal edge mechanism and no Currier, hand, section, bifolio, or production-block heterogeneity are established by URT-0. The non-scientific consistency audit found no artifact, checkpoint, sign, freeze-binding, or adjudication failure."
+    },
+    "U2": {
+      "name": "RECURRENT_INTERMEDIATE_MULTI_SYMBOL_SCALE",
+      "disposition": "FAIL",
+      "clauses": {
+        "clause_1": true,
+        "clause_2": false,
+        "clause_3": true,
+        "clause_4": true
+      },
+      "full_selected_k": 64,
+      "crossfit_selected_k": 32,
+      "qualifying_loqo_folds": 16,
+      "descriptive_closeout": "FORMAL_FAIL_EFFECT_DEPTH_GATE_NOT_MET__DESCRIPTIVE_32_64_SCALE_LOCATION_STABILITY_OBSERVED",
+      "interpretation": "The preferred analytical location was stably in the 32-64 merge region across full-corpus, leave-one-quire-out, and held-out-quire crossfit views, but the frozen practical-depth condition was not met. URT-0 therefore does not establish a sharply privileged intermediate unit scale.",
+      "noninference": "BPE compounds are not promoted as functional or true Voynich units. The 32-64 region is descriptive localization, not a unit ontology or a PASS."
+    },
+    "U3": {
+      "name": "SPACE_ERASURE_AND_GRADED_SEPARATOR_PERMEABILITY",
+      "disposition": "PASS",
+      "clauses": {
+        "clause_1": true,
+        "clause_2": true,
+        "clause_3": true,
+        "clause_4": true
+      },
+      "observed_counts": {
+        "certain_separator_crossed": 527,
+        "certain_separator_total": 20100,
+        "uncertain_separator_crossed": 388,
+        "uncertain_separator_total": 1812
+      },
+      "descriptive_decimal_summary": {
+        "certain_crossing_rate_percent_approx": 2.62,
+        "uncertain_crossing_rate_percent_approx": 21.41,
+        "uncertain_minus_certain_percentage_points_approx": 18.79,
+        "uncertain_to_certain_ratio_approx": 8.17,
+        "quire_bootstrap_95pct_interval_difference_pp_approx": [
+          9.72,
+          21.89
+        ],
+        "null_1_95th_percentile_pp_approx": -0.62,
+        "null_2_95th_percentile_pp_approx": 0.23
+      },
+      "descriptive_closeout": "ROBUST_GRADED_SEPARATOR_PERMEABILITY_UNDER_SPACE_ERASED_URT0_REPRESENTATION",
+      "interpretation": "Under the frozen conservative ZL population and space-erased BPE-64 procedure, period and comma separator positions are empirically non-exchangeable. Learned units crossed comma-marked positions far more often than period-marked positions even though the separator labels were erased before learning.",
+      "noninferences": [
+        "Comma is not thereby established as word-internal.",
+        "Period is not thereby established as a lexical word boundary.",
+        "BPE units are not thereby established as morphemes, syllables, notes, cipher groups, or true glyph compounds.",
+        "U3 supplies no language, cipher, notation, music, psalmody, chant, gibberish, semantic, plaintext, lineage, or decipherment vote."
+      ]
+    },
+    "overall_disposition": "MIXED_UNIT_SENSITIVITY"
+  },
+  "u1_consistency_audit_closeout": {
+    "audit_verdict": "PASS_WITH_DOCUMENTED_LARGE_BOOTSTRAP_DISPLACEMENT__NO_ARTIFACT_FAILURE_FOUND",
+    "formal_decision": "URT0_U1_NONSCIENTIFIC_CONSISTENCY_AUDIT_PASS_LARGE_BOOTSTRAP_DISPLACEMENT_DOCUMENTED_NO_ARTIFACT_FAILURE_NO_SCIENTIFIC_RESCUE",
+    "banked_interpretation": "The large displacement between the pooled U1 estimate and the frozen physical-bifolio percentile-bootstrap interval is documented as a property of the prospectively registered fully re-estimated bootstrap statistic. No checkpoint corruption, sign reversal, freeze mismatch, adjudication error, or artifact failure was found. The cause of the displacement is not scientifically localized within URT-0."
+  },
+  "scientific_synthesis": {
+    "primary_positive_constraint": "Separator handling is representation-sensitive: URT-0 establishes robust graded separator permeability under the frozen space-erased U3 representation.",
+    "bounded_nonpromotions": [
+      "URT-0 does not establish a general requirement for a fully multiscale edge/BPE/token architecture.",
+      "URT-0 does not establish physical-bifolio robustness of the pooled U1 edge advantage.",
+      "URT-0 does not establish a sharply privileged intermediate BPE scale of the preregistered practical effect depth."
+    ],
+    "representation_consequence": "Future boundary-sensitive work must name the separator class and cannot casually pool ZL period and comma positions. Edge and BPE-32/64 views may be used as prospectively declared sensitivities or descriptive localizations unless separately justified; URT-0 does not make them privileged primary units."
+  },
+  "PAT_governance": {
+    "frozen_MIXED_consequence": "PAT may proceed only with explicit representation sensitivity and must not privilege a single unit scale without a new prospective justification.",
+    "automatic_PAT_activation": false,
+    "scientific_vote_for_PAT": "NONE",
+    "scientific_vote_for_psalmody_or_notation": "NONE",
+    "recommended_future_design_not_frozen_requirement": "When a future PAT measurement is boundary-sensitive, prospectively distinguish at least ZL certain versus uncertain separator classes. Treat edge or BPE-32/64 views as declared sensitivity representations rather than post-hoc search freedom."
+  },
+  "claim_ceiling": {
+    "allowed_final_dispositions": [
+      "UNIT_SENSITIVE_REPRESENTATION_REQUIRED_FOR_PAT",
+      "MIXED_UNIT_SENSITIVITY",
+      "NO_COMPELLING_UNIT_SENSITIVITY_DEMONSTRATED_UNDER_URT0",
+      "UNINTERPRETABLE_TECHNICAL"
+    ],
+    "forbidden_claims": [
+      "Any BPE/edge/token/separator object is the true Voynich functional unit.",
+      "Voynichese is language, cipher, notation, music, psalmody, chant, or gibberish.",
+      "Any semantic, plaintext, historical-lineage, ancestry, or practitioner-ontology claim.",
+      "Any revision, rescue, reopening, rescoring, or promotion of a frozen prior result.",
+      "Any reopening of ASE or change to its 68 NOT_TESTED traces.",
+      "Any positive evidential vote for PAT, psalmody, mensural notation, or Old Hispanic notation.",
+      "Independent replication of Rozanova-Temerev at the manuscript-data level."
+    ]
+  },
+  "closure": {
+    "URT0_status": "COMPLETE_CLOSED",
+    "rescue_authorized": false,
+    "threshold_change_authorized": false,
+    "arm_reopening_authorized": false,
+    "automatic_successor": "NONE",
+    "formal_decision_string": "URT0_COMPLETE_MIXED_UNIT_SENSITIVITY_U1_FAIL_U2_FAIL_U3_PASS_GRADED_SEPARATOR_PERMEABILITY_ESTABLISHED_UNDER_FROZEN_REPRESENTATION_NO_TRUE_UNIT_CLAIM_NO_PAT_OR_PSALMODY_VOTE_NO_AUTOMATIC_SUCCESSOR"
+  },
+  "merge_instruction": {
+    "recommended_target": "next successor of voynich_project_compendium_v8.8.40",
+    "integration_class": "BOUNDED_NEW_SCIENTIFIC_RESULT_WITH_CLAIM_CEILING_AND_NO_AUTOMATIC_SUCCESSOR",
+    "preserve_parent_immutable": true,
+    "required_navigation_update": "Bank URT-0 as a closed scientific result; expose U3 graded separator permeability as a controlled representation/boundary constraint; preserve U1 and U2 as formal failures with bounded descriptive near-signals; do not promote a true unit and do not activate PAT automatically."
+  },
+  "merge_provenance": {
+    "source_patch_filename": "voynich_URT0_closeout_corpus_patch_v0.1.json",
+    "source_patch_bytes": 11040,
+    "source_patch_sha256": "57088789fb61e0c63cd5f1fbc381a486ce47eae918bb1a5703e28192d11b1db8",
+    "source_patch_declared_status": "READY_FOR_MERGE",
+    "source_patch_parent": "voynich_project_compendium_v8.8.40",
+    "source_patch_parent_sha256": "cbbedf4c7a8541f8a86569abf822bb94741d1ecbab034525a7b94433c91e27dd",
+    "integration_rule": "Source scientific content and frozen adjudication preserved; only merge-state metadata and corpus-routing provenance added."
+  }
+}

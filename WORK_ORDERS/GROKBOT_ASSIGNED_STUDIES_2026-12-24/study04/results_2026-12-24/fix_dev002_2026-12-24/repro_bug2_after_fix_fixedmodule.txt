@@ -1,0 +1,9 @@
+ARM_LINE_FILTER keys: ['L_A', 'L_B', 'REF_INCL', 'S_H', 'S_NONH', 'T_IT', 'T_RF']
+ARM_LINE_FILTER.get("included_all") = None
+generic_voynich(included_all): OK, eligible_events=240
+generic_voynich(L_A): OK, eligible_events=120
+generic_voynich(L_B): OK, eligible_events=120
+generic_voynich(B_strict9): OK, eligible_events=0
+generic_voynich(S_H): OK, eligible_events=160
+generic_voynich(S_NONH): OK, eligible_events=80
+generic_voynich(remaining_not_fitting): OK, eligible_events=0

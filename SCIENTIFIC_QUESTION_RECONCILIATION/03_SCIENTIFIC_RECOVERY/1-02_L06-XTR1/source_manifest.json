@@ -1,0 +1,161 @@
+{
+  "study": "L06-XTR1",
+  "recovery": "1-02",
+  "date": "2026-12-13",
+  "status": "EXECUTED_FOR_AUTHOR_REVIEW",
+  "grade": "STRONG",
+  "scope": "Frozen same-manuscript classification robustness. No corpus integration or independent replication.",
+  "authority": {
+    "github": "Svedkim/Voynich-Research",
+    "basis_commit": "473dd76afa8f297faa28d6559404fb6d26f80f75",
+    "corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.48.json",
+    "version": "8.8.48",
+    "git_blob_sha1": "140b31c48b192ab388d94a043ea4af3990fe3149",
+    "sha256_from_active_pointer": "e624db4d9a9624c4db8d133790f0bdf165b2784ff2762cf2a75cf035faf97c5a",
+    "access": "Selective GitHub reads at pinned commit. First three roots agree as JSON with the native v8.8.22 snapshot.",
+    "roots": [
+      "l06_cross_transcription_lock_test_design_v0_1",
+      "l06_treasure_chest_bank_v0_1",
+      "svr0_l06_residual_exact_echo_lineage_v0_1",
+      "scientific_question_reconciliation_v1_0"
+    ],
+    "question": "r242",
+    "reconciliation": "B07",
+    "recovery_list": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/Scientific_Recovery_List.json"
+  },
+  "archive": {
+    "dropbox_path": "/Voynich Manuscript/02_CORE_RESEARCH_LINEAGES/09_STABILITY_AND_MARGINAL_CLOSURE/L06/03_SUPPORTING_BANK/VOYNICH_L06_TREASURE_CHEST_BANK_v0.1.zip",
+    "sha256": "bb77166a0a69de0fef5fca4e81f37c580ecfe26a6172b5beb2b5566a1e6415a2",
+    "bytes": 2834712,
+    "dropbox_content_hash": "c04d99dcd193a4583aa3e8914665462fee59191a98559c4c750450ea082940e0",
+    "checksum_file": {
+      "VOYNICH_L06_TREASURE_CHEST_BANK_v0.1_SHA256SUMS.txt": {
+        "sha256": "d77e6df44755fc472279145895345fd42f3b6815a428329d652cff5006cfca48",
+        "bytes": 1365
+      }
+    },
+    "verified_members": {
+      "voynich_L06_frozen_occurrence_roster_v0.1.json": {
+        "sha256": "2482812ee1c3fdfdd10ec7d4fd80a1dbbe3a884ca85298b3f0782e83873dc693",
+        "bytes": 48821
+      },
+      "voynich_L06_treasure_chest_bank_v0.1.json": {
+        "sha256": "f99b1c587ce24fd90aa45a895ddca9f0e206c04551c67d9409face36a4d2c1b2",
+        "bytes": 10822
+      },
+      "voynich_Elder_post_L06_navigation_integration_snapshot_v0.1.json": {
+        "sha256": "9be40e5b68c234f8b8b37aa2c8ce68c2fbcd8d2925ddb05b2ef8e5d92845d6c6",
+        "bytes": 6158
+      },
+      "voynich_L06_XTR1_cross_transcription_lock_design_v0.1.json": {
+        "sha256": "73277299b7263ac384f22814ca225b583c38a2d2f001f59622c9a1488e2a744f",
+        "bytes": 9065
+      },
+      "voynich_L06_XTR1_executor_gate_v0.1.py": {
+        "sha256": "87ce5ec15cb7166f7680f6092cb6172087095a3324bb47ec9d7ba7ea6c35354b",
+        "bytes": 7555
+      },
+      "voynich_L06_XTR1_engineering_preflight_v0.1.json": {
+        "sha256": "908c3f3112a6895606c2034698ee259c000c23a024b8281b2cc4577da8751880",
+        "bytes": 2240
+      },
+      "voynich_project_compendium_v8.8.22.json": {
+        "sha256": "9cf277aa0d78a1eb328ed1c8a797fb0eb8af54669609a6ea263d14eb347d28e1",
+        "bytes": 13416748
+      },
+      "voynich_max_recall_stats_shopping_sitrep_v0.1.json": {
+        "sha256": "59175bd90b428939114fa4a2198bdc785c913c0769fad7afe42ec07e02a70ee8",
+        "bytes": 7728
+      },
+      "voynich_wide_family_raw_sweep_v0.1.json": {
+        "sha256": "d874776c3aa690127f47fad65ccb329e92bff0131effba7c2c2526c55c4846cb",
+        "bytes": 592820
+      },
+      "voynich_broad_structural_family_sweep_v0.1.json": {
+        "sha256": "c44f8a0a87cc4df7cfb4b6002aeb0fc65d5878fa12bb2a13ddaae9ae33abe2bc",
+        "bytes": 1050783
+      },
+      "voynich_component_value_family_sweep_v0.1.json": {
+        "sha256": "19579acd66887f4a2ea029d7dbcb61ee2b93606f516087e698817eb5d22b637e",
+        "bytes": 1251449
+      },
+      "voynich_max_recall_POS1_like_screen_v0.1.json": {
+        "sha256": "9bfe7081c83c4f73fc50f649b60e659bf776a2f001d5ee290b3db4dab7dfa289",
+        "bytes": 95194
+      }
+    }
+  },
+  "project_files": {
+    "voynich_step4a_line_records_v0.6.jsonl": {
+      "sha256": "1232410bef6548f78408f19b5068621be9eb970683b810be2299f6deb739de9b",
+      "bytes": 3177722,
+      "role": "source_check"
+    },
+    "voynich_step4b_token_types_v0.7 (1).csv": {
+      "sha256": "d36b27bfe4536775a4550c5db71899573ee484148c28cf943c5ba3a1ebddee9a",
+      "bytes": 672021,
+      "role": "source_check"
+    },
+    "voynich_transliteration_corpus_pack_v1.txt": {
+      "sha256": "8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52",
+      "bytes": 1838689,
+      "role": "required"
+    }
+  },
+  "embedded_alternates": {
+    "RF1b-er.txt": {
+      "role": "primary",
+      "sha256": "eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2",
+      "bytes": 343891
+    },
+    "IT2a-n.txt": {
+      "role": "primary",
+      "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "bytes": 342104
+    },
+    "RF1b-e.txt": {
+      "role": "sensitivity_only",
+      "sha256": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+      "bytes": 362373
+    }
+  },
+  "deferred": "GC2a-n.txt (no alphabet crosswalk or scoring)",
+  "runtime": "3.12.16",
+  "executor_command": "python voynich_L06_XTR1_executor_gate_v0.1.py --roster voynich_L06_frozen_occurrence_roster_v0.1.json --pack voynich_transliteration_corpus_pack_v1.txt --execute --output L06-XTR1_native.json",
+  "checks": [
+    "12/12 bank member hashes match original SHA256SUMS. Design, roster, preflight, executor and pack bindings verified.",
+    "29 fixed members checked against Step4B. All 76 frozen lines checked against Step4A, including 27 A and 136 B occurrences.",
+    "Independent computational readout matched all 489 source-by-occurrence forms, offsets, edit ratios and line labels. Same alignment implementation.",
+    "Scientific reviewer checked frozen decision, transitions and scope. Replay reproduced all five numeric output files byte for byte."
+  ],
+  "results_and_code_excluding_this_manifest": {
+    "L06-XTR1_lines.csv": {
+      "sha256": "009100513cff8b890453b9421414048161b54bdad696ece047ed08f0fc87a9ee",
+      "bytes": 39646
+    },
+    "L06-XTR1_native.json": {
+      "sha256": "5ce8d55b20e1533b30c3c2d91b42f544ef30b81c2cf28a2f6fbb437e1131409a",
+      "bytes": 6326
+    },
+    "L06-XTR1_occurrences.csv": {
+      "sha256": "dca8bb19142aeddfb9e5b2b6e555c8d692519c77cb72631ee6856f2f90253e78",
+      "bytes": 48204
+    },
+    "L06-XTR1_summary.csv": {
+      "sha256": "1f5a973a6a98904f406a0614b3da53718a4843b44836d371a10f1aa6598d1093",
+      "bytes": 766
+    },
+    "L06-XTR1_transitions.csv": {
+      "sha256": "29f78b76088a2e597d12efbd3f1f0d323018b3dac37108fa8551fbd0d667fda8",
+      "bytes": 924
+    },
+    "README.md": {
+      "sha256": "ac1ea5e4cafe1ca80df6822fe85d47b74e37f2ae3d11df897946c3a6e4c96592",
+      "bytes": 6053
+    },
+    "run_L06_XTR1.py": {
+      "sha256": "edd656d3c8c7ed8d0140b88a98d3b635e72f2665630c9a3d43b6e43a8e994589",
+      "bytes": 11526
+    }
+  }
+}

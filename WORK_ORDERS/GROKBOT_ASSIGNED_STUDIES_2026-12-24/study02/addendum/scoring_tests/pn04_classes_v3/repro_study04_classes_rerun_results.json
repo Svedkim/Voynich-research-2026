@@ -1,0 +1,76 @@
+{
+ "single_digraph": {
+  "largest_component": 198,
+  "links_in_component": 325,
+  "all_links": 1196,
+  "routes": 341,
+  "selected": {
+   "junction_local": 173,
+   "junction_start": 27025,
+   "digraph": "dc",
+   "marker_class": [
+    "dc"
+   ],
+   "piece_sizes": [
+    1,
+    196
+   ],
+   "smaller_piece": 1,
+   "marked_side_size": 1
+  },
+  "junction_location": "f111r.6:2-5",
+  "S": 1,
+  "floor": {
+   "smaller_piece": 1,
+   "scaled_min_smaller": 59,
+   "underpowered": true,
+   "reasons": [
+    "smaller piece < 10",
+    "smaller piece < ceil(59/198*N) = 59"
+   ]
+  },
+  "n_candidate_digraphs": 234,
+  "n_candidate_junctions": 53,
+  "n_clean_pairs": 1,
+  "single_digraph_diagnostic": null,
+  "analyze_seconds": 73.0
+ },
+ "digraph_classes_up_to_2": {
+  "largest_component": 198,
+  "links_in_component": 325,
+  "all_links": 1196,
+  "routes": 341,
+  "selected": {
+   "junction_local": 99,
+   "junction_start": 16912,
+   "digraph": "ch+sh",
+   "marker_class": [
+    "ch",
+    "sh"
+   ],
+   "piece_sizes": [
+    59,
+    138
+   ],
+   "smaller_piece": 59,
+   "marked_side_size": 59
+  },
+  "junction_location": "f84v.14:5-8",
+  "S": 59,
+  "floor": {
+   "smaller_piece": 59,
+   "scaled_min_smaller": 59,
+   "underpowered": false,
+   "reasons": []
+  },
+  "n_candidate_digraphs": 234,
+  "n_candidate_junctions": 53,
+  "n_clean_pairs": 207,
+  "single_digraph_diagnostic": {
+   "digraph": "dc",
+   "smaller_piece": 1
+  },
+  "analyze_seconds": 75.7
+ },
+ "link_search_seconds": 165.4
+}

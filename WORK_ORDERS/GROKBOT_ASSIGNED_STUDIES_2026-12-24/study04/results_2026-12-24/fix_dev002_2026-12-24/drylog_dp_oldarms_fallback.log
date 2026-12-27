@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/tmp/s4_dev002/dry_runner.py", line 100, in <module>
+    exec(compile(src, runner, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/voynich-study4-prep/addendum/scripts/s4_run_study04.py", line 180, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/voynich-study4-prep/addendum/scripts/s4_run_study04.py", line 120, in main
+    gen[st] = dict(generic_primary=AR.generic_voynich(zl, st, 'primary'),
+                                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/s4_dev002/oldarms/s4_arms.py", line 50, in generic_voynich
+    ev = CORE.events(recs, fam_g, keep=keep)
+  File "/workspace/voynich-study4-prep/addendum/scripts/car_core.py", line 27, in events
+    if d['locus_type'] != 'P0' or d['paragraph_start'] is not False or not keep(d):
+                                                                           ~~~~^^^
+TypeError: 'NoneType' object is not callable

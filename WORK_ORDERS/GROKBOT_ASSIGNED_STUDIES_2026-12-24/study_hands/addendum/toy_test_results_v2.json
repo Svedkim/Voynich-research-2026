@@ -1,0 +1,1567 @@
+{
+ "note": "Addendum v2. Synthetic toy records and mocked integrity values only; no Voynich record read or scored.",
+ "total": 125,
+ "passed": 125,
+ "failed": 0,
+ "by_group": {
+  "a_route_equivalence": {
+   "pass": 3,
+   "fail": 0
+  },
+  "b_decision": {
+   "pass": 29,
+   "fail": 0
+  },
+  "c_permutation_floor": {
+   "pass": 21,
+   "fail": 0
+  },
+  "d_pooled_only_block": {
+   "pass": 5,
+   "fail": 0
+  },
+  "e_exclusions_m2": {
+   "pass": 21,
+   "fail": 0
+  },
+  "f_seed_determinism": {
+   "pass": 11,
+   "fail": 0
+  },
+  "pipeline_toy": {
+   "pass": 1,
+   "fail": 0
+  },
+  "g_refusal": {
+   "pass": 5,
+   "fail": 0
+  },
+  "h_hand2_unique": {
+   "pass": 17,
+   "fail": 0
+  },
+  "i_integrity_ramp_mocked": {
+   "pass": 12,
+   "fail": 0
+  }
+ },
+ "route_equivalence": {
+  "same_hand": {
+   "units": 20,
+   "units_with_swaps": 20,
+   "differences": []
+  },
+  "pooled": {
+   "units": 20,
+   "units_with_swaps": 20,
+   "differences": []
+  },
+  "section_excluded": {
+   "units": 20,
+   "units_with_swaps": 20,
+   "differences": []
+  }
+ },
+ "decision_table_0_3": [
+  {
+   "hand1": "YES",
+   "hand2": "YES",
+   "overall": "YES",
+   "note": "",
+   "mixed": false,
+   "expected": "YES",
+   "pass": true
+  },
+  {
+   "hand1": "YES",
+   "hand2": "NO",
+   "overall": "YES",
+   "note": "MIXED note (change in Hand 1; Hand 2 equivalent within threshold)",
+   "mixed": true,
+   "expected": "YES",
+   "pass": true
+  },
+  {
+   "hand1": "YES",
+   "hand2": "UNANSWERED",
+   "overall": "YES",
+   "note": "MIXED note (change in Hand 1; Hand 2 unanswered)",
+   "mixed": true,
+   "expected": "YES",
+   "pass": true
+  },
+  {
+   "hand1": "NO",
+   "hand2": "YES",
+   "overall": "YES",
+   "note": "MIXED note (change in Hand 2; Hand 1 equivalent within threshold). Possible only in Hand 2's single-most-extreme case (0.2).",
+   "mixed": true,
+   "expected": "YES",
+   "pass": true
+  },
+  {
+   "hand1": "NO",
+   "hand2": "NO",
+   "overall": "NO",
+   "note": "",
+   "mixed": false,
+   "expected": "NO",
+   "pass": true
+  },
+  {
+   "hand1": "NO",
+   "hand2": "UNANSWERED",
+   "overall": "UNANSWERED",
+   "note": "\"closed for now\"; Hand 1 equivalent, Hand 2 not decided",
+   "mixed": true,
+   "expected": "UNANSWERED",
+   "pass": true
+  },
+  {
+   "hand1": "UNANSWERED",
+   "hand2": "YES",
+   "overall": "YES",
+   "note": "MIXED note (change in Hand 2; Hand 1 unanswered). Possible only in Hand 2's single-most-extreme case (0.2).",
+   "mixed": true,
+   "expected": "YES",
+   "pass": true
+  },
+  {
+   "hand1": "UNANSWERED",
+   "hand2": "NO",
+   "overall": "UNANSWERED",
+   "note": "\"closed for now\"; Hand 2 equivalent, Hand 1 not decided",
+   "mixed": true,
+   "expected": "UNANSWERED",
+   "pass": true
+  },
+  {
+   "hand1": "UNANSWERED",
+   "hand2": "UNANSWERED",
+   "overall": "UNANSWERED",
+   "note": "\"closed for now\"",
+   "mixed": false,
+   "expected": "UNANSWERED",
+   "pass": true
+  }
+ ],
+ "permutation_floors": {
+  "H1_M1": {
+   "assignments": 2600,
+   "min_p_over_trials": 0.02653846153846154,
+   "unique_extreme_p": null,
+   "floor_2_over_N": 0.0007692307692307692
+  },
+  "H1_M2": {
+   "assignments": 2600,
+   "min_p_over_trials": 0.010769230769230769,
+   "unique_extreme_p": null,
+   "floor_2_over_N": 0.0007692307692307692
+  },
+  "H2_M1": {
+   "assignments": 126,
+   "min_p_over_trials": 0.007936507936507936,
+   "unique_extreme_p": 0.007936507936507936,
+   "floor_2_over_N": 0.015873015873015872
+  },
+  "H2_M2": {
+   "assignments": 126,
+   "min_p_over_trials": 0.031746031746031744,
+   "unique_extreme_p": null,
+   "floor_2_over_N": 0.015873015873015872
+  }
+ },
+ "seed_checks": {
+  "H1_M1": {
+   "seed_20261225": [
+    -4.572364919600096,
+    4.832528735632185
+   ],
+   "seed_20261226": [
+    -5.022745840760542,
+    5.318576388888893
+   ]
+  },
+  "H1_M2": {
+   "seed_20261225": [
+    -9.917178040148546,
+    25.18547050076151
+   ],
+   "seed_20261226": [
+    -9.981550631976958,
+    25.441382910341847
+   ]
+  },
+  "H1_M3": {
+   "seed_20261225": [
+    -0.12830471446564537,
+    -0.03616878745748897
+   ],
+   "seed_20261226": [
+    -0.13000004952261984,
+    -0.037615102340615575
+   ]
+  },
+  "H1_M4": {
+   "seed_20261225": [
+    -0.16589842585249742,
+    0.08329639556481765
+   ],
+   "seed_20261226": [
+    -0.15887873647777817,
+    0.08413820971854656
+   ]
+  },
+  "H2_M1": {
+   "seed_20261225": [
+    -10.800090081424244,
+    3.1884950421355303
+   ],
+   "seed_20261226": [
+    -10.177196929654563,
+    2.570939271210642
+   ]
+  },
+  "H2_M2": {
+   "seed_20261225": [
+    -36.72628272787841,
+    16.032313784072223
+   ],
+   "seed_20261226": [
+    -37.12869474238339,
+    17.08028697965206
+   ]
+  },
+  "H2_M3": {
+   "seed_20261225": [
+    -0.016528375411358417,
+    0.05095951017772006
+   ],
+   "seed_20261226": [
+    -0.0191207784291029,
+    0.049350633869957305
+   ]
+  },
+  "H2_M4": {
+   "seed_20261225": [
+    0.02282570200826852,
+    0.2607133225038027
+   ],
+   "seed_20261226": [
+    0.02166789023462023,
+    0.26173139282252866
+   ]
+  }
+ },
+ "toy_pipeline": {
+  "per_hand": {
+   "H1": "UNANSWERED",
+   "H2": "UNANSWERED"
+  },
+  "overall": "UNANSWERED"
+ },
+ "hand2_unique_rule": {
+  "checker_repro": {
+   "holm_adjusted": [
+    0.0016,
+    0.0024000000000000002,
+    0.031746031746031744,
+    0.3
+   ],
+   "flags": {
+    "primary_meets_holm_and_threshold": true,
+    "pooled_meets_holm_and_threshold": true,
+    "same_direction": true,
+    "hand2_unique_most_extreme_rule_applies": true,
+    "unique_most_extreme_primary": false,
+    "unique_most_extreme_pooled": false,
+    "hand2_unique_most_extreme_both_schemes": false,
+    "meaningful_section_change": false,
+    "pooled_only_section_signal": true,
+    "primary_change_without_pooled_agreement": true,
+    "equivalent_within_threshold_primary": false,
+    "detectable_but_not_meaningful_primary": false
+   },
+   "hand2_outcome": "UNANSWERED"
+  },
+  "unique_both": {
+   "flags": {
+    "primary_meets_holm_and_threshold": true,
+    "pooled_meets_holm_and_threshold": true,
+    "same_direction": true,
+    "hand2_unique_most_extreme_rule_applies": true,
+    "unique_most_extreme_primary": true,
+    "unique_most_extreme_pooled": true,
+    "hand2_unique_most_extreme_both_schemes": true,
+    "meaningful_section_change": true,
+    "pooled_only_section_signal": false,
+    "primary_change_without_pooled_agreement": false,
+    "equivalent_within_threshold_primary": false,
+    "detectable_but_not_meaningful_primary": false
+   },
+   "hand2_outcome": "YES"
+  },
+  "unique_primary_only": {
+   "flags": {
+    "primary_meets_holm_and_threshold": true,
+    "pooled_meets_holm_and_threshold": true,
+    "same_direction": true,
+    "hand2_unique_most_extreme_rule_applies": true,
+    "unique_most_extreme_primary": true,
+    "unique_most_extreme_pooled": false,
+    "hand2_unique_most_extreme_both_schemes": false,
+    "meaningful_section_change": false,
+    "pooled_only_section_signal": true,
+    "primary_change_without_pooled_agreement": true,
+    "equivalent_within_threshold_primary": false,
+    "detectable_but_not_meaningful_primary": false
+   },
+   "hand2_outcome": "UNANSWERED"
+  },
+  "unique_pooled_only": {
+   "flags": {
+    "primary_meets_holm_and_threshold": true,
+    "pooled_meets_holm_and_threshold": true,
+    "same_direction": true,
+    "hand2_unique_most_extreme_rule_applies": true,
+    "unique_most_extreme_primary": false,
+    "unique_most_extreme_pooled": true,
+    "hand2_unique_most_extreme_both_schemes": false,
+    "meaningful_section_change": false,
+    "pooled_only_section_signal": true,
+    "primary_change_without_pooled_agreement": true,
+    "equivalent_within_threshold_primary": false,
+    "detectable_but_not_meaningful_primary": false
+   },
+   "hand2_outcome": "UNANSWERED"
+  },
+  "decide_repro": {
+   "per_hand": {
+    "H1": "UNANSWERED",
+    "H2": "UNANSWERED"
+   },
+   "overall": "UNANSWERED",
+   "H2_M1": {
+    "delta_primary": 8.0,
+    "holm_primary": 0.031746031746031744,
+    "ci_primary": [
+     3.0,
+     13.0
+    ],
+    "delta_pooled": 7.0,
+    "holm_pooled": 0.031746031746031744,
+    "unique_most_extreme_primary": false,
+    "unique_most_extreme_pooled": false,
+    "floor_limited": false
+   }
+  },
+  "decide_unique_both": {
+   "per_hand": {
+    "H1": "UNANSWERED",
+    "H2": "YES"
+   },
+   "overall": "YES",
+   "H2_M1": {
+    "delta_primary": 8.0,
+    "holm_primary": 0.015873015873015872,
+    "ci_primary": [
+     3.0,
+     13.0
+    ],
+    "delta_pooled": 7.0,
+    "holm_pooled": 0.015873015873015872,
+    "unique_most_extreme_primary": true,
+    "unique_most_extreme_pooled": true,
+    "floor_limited": false
+   }
+  },
+  "decide_unique_primary_only": {
+   "per_hand": {
+    "H1": "UNANSWERED",
+    "H2": "UNANSWERED"
+   },
+   "overall": "UNANSWERED",
+   "H2_M1": {
+    "delta_primary": 8.0,
+    "holm_primary": 0.015873015873015872,
+    "ci_primary": [
+     3.0,
+     13.0
+    ],
+    "delta_pooled": 7.0,
+    "holm_pooled": 0.015873015873015872,
+    "unique_most_extreme_primary": true,
+    "unique_most_extreme_pooled": false,
+    "floor_limited": false
+   }
+  },
+  "decide_unique_pooled_only": {
+   "per_hand": {
+    "H1": "UNANSWERED",
+    "H2": "UNANSWERED"
+   },
+   "overall": "UNANSWERED",
+   "H2_M1": {
+    "delta_primary": 8.0,
+    "holm_primary": 0.015873015873015872,
+    "ci_primary": [
+     3.0,
+     13.0
+    ],
+    "delta_pooled": 7.0,
+    "holm_pooled": 0.015873015873015872,
+    "unique_most_extreme_primary": false,
+    "unique_most_extreme_pooled": true,
+    "floor_limited": false
+   }
+  }
+ },
+ "integrity_ramp_mocked": {
+  "currierB_primary": true,
+  "currierB_strict_holdout": true,
+  "currierA_secondary": true,
+  "locked_baseline": true
+ },
+ "timing": {
+  "route_equivalence_seconds": 1.731048583984375,
+  "toy_pipeline_seconds_3_schemes_300_reps": 15.383188962936401,
+  "total_seconds": 39.41154766082764
+ },
+ "results": [
+  {
+   "group": "a_route_equivalence",
+   "test": "same_hand: route 1 == route 2 on all units and stats",
+   "pass": true,
+   "detail": {
+    "units": 20,
+    "units_with_swaps": 20,
+    "n_differences": 0,
+    "differences": []
+   }
+  },
+  {
+   "group": "a_route_equivalence",
+   "test": "pooled: route 1 == route 2 on all units and stats",
+   "pass": true,
+   "detail": {
+    "units": 20,
+    "units_with_swaps": 20,
+    "n_differences": 0,
+    "differences": []
+   }
+  },
+  {
+   "group": "a_route_equivalence",
+   "test": "section_excluded: route 1 == route 2 on all units and stats",
+   "pass": true,
+   "detail": {
+    "units": 20,
+    "units_with_swaps": 20,
+    "n_differences": 0,
+    "differences": []
+   }
+  },
+  {
+   "group": "b_decision",
+   "test": "classify meaningful",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "classify equivalent",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "classify pooled-only",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "classify primary-only",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "opposite directions: not meaningful, pooled-only",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "CI endpoint equal to threshold is not equivalent",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "CI strictly inside is equivalent",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "per-hand YES constructed",
+   "pass": true,
+   "detail": "YES"
+  },
+  {
+   "group": "b_decision",
+   "test": "per-hand NO constructed",
+   "pass": true,
+   "detail": "NO"
+  },
+  {
+   "group": "b_decision",
+   "test": "per-hand UNANSWERED constructed",
+   "pass": true,
+   "detail": "UNANSWERED"
+  },
+  {
+   "group": "b_decision",
+   "test": "ramp fire turns NO into UNANSWERED",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "ramp fire does not block YES",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "volume floor turns NO into UNANSWERED",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "pooled-only signal blocks Hand NO",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "primary-only change blocks Hand NO",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "mapping 0.3: H1 YES / H2 YES -> YES",
+   "pass": true,
+   "detail": {
+    "overall": "YES",
+    "note": "",
+    "mixed_split_hand": false,
+    "question_answered": "YES"
+   }
+  },
+  {
+   "group": "b_decision",
+   "test": "mapping 0.3: H1 YES / H2 NO -> YES",
+   "pass": true,
+   "detail": {
+    "overall": "YES",
+    "note": "MIXED note (change in Hand 1; Hand 2 equivalent within threshold)",
+    "mixed_split_hand": true,
+    "question_answered": "YES"
+   }
+  },
+  {
+   "group": "b_decision",
+   "test": "mapping 0.3: H1 YES / H2 UNANSWERED -> YES",
+   "pass": true,
+   "detail": {
+    "overall": "YES",
+    "note": "MIXED note (change in Hand 1; Hand 2 unanswered)",
+    "mixed_split_hand": true,
+    "question_answered": "YES"
+   }
+  },
+  {
+   "group": "b_decision",
+   "test": "mapping 0.3: H1 NO / H2 YES -> YES",
+   "pass": true,
+   "detail": {
+    "overall": "YES",
+    "note": "MIXED note (change in Hand 2; Hand 1 equivalent within threshold). Possible only in Hand 2's single-most-extreme case (0.2).",
+    "mixed_split_hand": true,
+    "question_answered": "YES"
+   }
+  },
+  {
+   "group": "b_decision",
+   "test": "mapping 0.3: H1 NO / H2 NO -> NO",
+   "pass": true,
+   "detail": {
+    "overall": "NO",
+    "note": "",
+    "mixed_split_hand": false,
+    "question_answered": "NO"
+   }
+  },
+  {
+   "group": "b_decision",
+   "test": "mapping 0.3: H1 NO / H2 UNANSWERED -> UNANSWERED",
+   "pass": true,
+   "detail": {
+    "overall": "UNANSWERED",
+    "note": "\"closed for now\"; Hand 1 equivalent, Hand 2 not decided",
+    "mixed_split_hand": true,
+    "question_answered": "UNANSWERED"
+   }
+  },
+  {
+   "group": "b_decision",
+   "test": "mapping 0.3: H1 UNANSWERED / H2 YES -> YES",
+   "pass": true,
+   "detail": {
+    "overall": "YES",
+    "note": "MIXED note (change in Hand 2; Hand 1 unanswered). Possible only in Hand 2's single-most-extreme case (0.2).",
+    "mixed_split_hand": true,
+    "question_answered": "YES"
+   }
+  },
+  {
+   "group": "b_decision",
+   "test": "mapping 0.3: H1 UNANSWERED / H2 NO -> UNANSWERED",
+   "pass": true,
+   "detail": {
+    "overall": "UNANSWERED",
+    "note": "\"closed for now\"; Hand 2 equivalent, Hand 1 not decided",
+    "mixed_split_hand": true,
+    "question_answered": "UNANSWERED"
+   }
+  },
+  {
+   "group": "b_decision",
+   "test": "mapping 0.3: H1 UNANSWERED / H2 UNANSWERED -> UNANSWERED",
+   "pass": true,
+   "detail": {
+    "overall": "UNANSWERED",
+    "note": "\"closed for now\"",
+    "mixed_split_hand": false,
+    "question_answered": "UNANSWERED"
+   }
+  },
+  {
+   "group": "b_decision",
+   "test": "stopped study: no per-hand outcome, STOPPED",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "0.1 direct: all equivalent -> NO",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "0.1 direct: pooled-only blocks overall NO",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "0.1 direct: one meaningful -> YES",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "b_decision",
+   "test": "0.1 direct: ramp blocks NO",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H1 M1: assignments = C(26,3) = 2600",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H1 M1: no p below 1/N",
+   "pass": true,
+   "detail": 0.02653846153846154
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H1 M2: assignments = C(26,3) = 2600",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H1 M2: no p below 1/N",
+   "pass": true,
+   "detail": 0.010769230769230769
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H1 M1: constructed unique most extreme -> p = 1/N = 0.000385",
+   "pass": true,
+   "detail": {
+    "p": 0.0003846153846153846,
+    "unique": true
+   }
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H1 M2: constructed unique most extreme -> p = 1/N = 0.000385",
+   "pass": true,
+   "detail": {
+    "p": 0.0003846153846153846,
+    "unique": true
+   }
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H1: all assignments tied -> p = 1 (ties count as extreme)",
+   "pass": true,
+   "detail": 1.0
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H2 M1: assignments = C(9,4) = 126",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H2 M1: no p below 1/N",
+   "pass": true,
+   "detail": 0.007936507936507936
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H2 M1: unique most extreme gives p = 1/N",
+   "pass": true,
+   "detail": 0.007936507936507936
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H2 M2: assignments = C(9,4) = 126",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H2 M2: no p below 1/N",
+   "pass": true,
+   "detail": 0.031746031746031744
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H2 M1: constructed unique most extreme -> p = 1/N = 0.007937",
+   "pass": true,
+   "detail": {
+    "p": 0.007936507936507936,
+    "unique": true
+   }
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H2 M2: constructed unique most extreme -> p = 1/N = 0.007937",
+   "pass": true,
+   "detail": {
+    "p": 0.007936507936507936,
+    "unique": true
+   }
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "H2: all assignments tied -> p = 1 (ties count as extreme)",
+   "pass": true,
+   "detail": 1.0
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "Hand 2 two-sided floor 2/126 = 0.01587 > 0.0125",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "Hand 2 unique extreme 1/126 = 0.00794 <= 0.0125",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "Holm: Hand 2 unique extreme can be significant",
+   "pass": true,
+   "detail": [
+    0.031746031746031744,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "Holm: Hand 2 at 2/126 cannot be significant",
+   "pass": true,
+   "detail": [
+    0.06349206349206349,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "floor-limited flag for Hand 2 at floor",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "c_permutation_floor",
+   "test": "Holm adjusted p reference [0.01,0.04,0.03,0.005] -> [0.03,0.06,0.06,0.02]",
+   "pass": true,
+   "detail": [
+    0.03,
+    0.06,
+    0.06,
+    0.02
+   ]
+  },
+  {
+   "group": "d_pooled_only_block",
+   "test": "hand with both primary CIs equivalent but a pooled-only signal -> UNANSWERED",
+   "pass": true,
+   "detail": "UNANSWERED"
+  },
+  {
+   "group": "d_pooled_only_block",
+   "test": "overall NO blocked when Hand 2 blocked by pooled-only",
+   "pass": true,
+   "detail": {
+    "overall": "UNANSWERED",
+    "note": "\"closed for now\"; Hand 1 equivalent, Hand 2 not decided",
+    "mixed_split_hand": true,
+    "question_answered": "UNANSWERED"
+   }
+  },
+  {
+   "group": "d_pooled_only_block",
+   "test": "overall NO blocked when Hand 1 blocked by pooled-only",
+   "pass": true,
+   "detail": {
+    "overall": "UNANSWERED",
+    "note": "\"closed for now\"; Hand 2 equivalent, Hand 1 not decided",
+    "mixed_split_hand": true,
+    "question_answered": "UNANSWERED"
+   }
+  },
+  {
+   "group": "d_pooled_only_block",
+   "test": "pooled-only never counts toward YES",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "d_pooled_only_block",
+   "test": "agreement of both schemes -> YES",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "T-1, M-1, A-1 removed",
+   "pass": true,
+   "detail": [
+    "A-2",
+    "A-3",
+    "B-1",
+    "B-2",
+    "C-1",
+    "D-1",
+    "D-2",
+    "E-1",
+    "E-2",
+    "F-3",
+    "G-2",
+    "H-1",
+    "H-2",
+    "J-1",
+    "M-2",
+    "M-3",
+    "M-4",
+    "M-5",
+    "N-1",
+    "O-2",
+    "S-1",
+    "S-2"
+   ]
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "frozen-site page f75v removed (inside M-1)",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "frozen-site page f108r removed even on another bifolio",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "M-2 in biological cell: only biological lines",
+   "pass": true,
+   "detail": 23
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "M-2 in text-only cell: only text-only lines",
+   "pass": true,
+   "detail": 10
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "N-1 in text-only cell: only text-only lines (cosmological dropped)",
+   "pass": true,
+   "detail": 12
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "same_hand/H2_bio: scoring M-2 excludes all of M-2 from training",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "same_hand/H2_text: scoring M-2 excludes all of M-2 from training",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "same_hand: scoring M-3 includes all M-2 lines (bio + text-only)",
+   "pass": true,
+   "detail": 33
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "pooled/H2_bio: scoring M-2 excludes all of M-2 from training",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "pooled/H2_text: scoring M-2 excludes all of M-2 from training",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "pooled: scoring M-3 includes all M-2 lines (bio + text-only)",
+   "pass": true,
+   "detail": 33
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "section_excluded/H2_bio: scoring M-2 excludes all of M-2 from training",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "section_excluded/H2_text: scoring M-2 excludes all of M-2 from training",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "section_excluded: scoring M-3 (bio) includes M-2 text-only, not M-2 bio",
+   "pass": true,
+   "detail": 10
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "same-hand Hand 1 training has only hand 1 and excludes A-2",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "section-excluded Hand 1 herbal trains on Hand 1 pharma only",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "section-excluded Hand 2 herbal trains on Hand 2 non-herbal only",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "join across cell boundary (text-only -> biological) is cut",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "joins within the cell are kept",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "e_exclusions_m2",
+   "test": "text-only cell keeps its own joins",
+   "pass": true,
+   "detail": 3
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "H1 M1: same seed -> identical CI",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "H1 M2: same seed -> identical CI",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "H1 M3: same seed -> identical CI",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "H1 M4: same seed -> identical CI",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "H2 M1: same seed -> identical CI",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "H2 M2: same seed -> identical CI",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "H2 M3: same seed -> identical CI",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "H2 M4: same seed -> identical CI",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "driver bootstrap reproduces s2_bootstrap.cluster_bootstrap CI",
+   "pass": true,
+   "detail": {
+    "driver": [
+     32.352941176470594,
+     43.05555555555556
+    ],
+    "s2": [
+     32.352941176470594,
+     43.05555555555556
+    ]
+   }
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "driver generic bootstrap reproduces s2_bootstrap.cluster_bootstrap_generic CI",
+   "pass": true,
+   "detail": {
+    "driver": [
+     2.2880804161376336,
+     2.369203679884725
+    ],
+    "s2": [
+     [
+      2.2880804161376336,
+      2.369203679884725
+     ]
+    ]
+   }
+  },
+  {
+   "group": "f_seed_determinism",
+   "test": "exact permutation deterministic",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "pipeline_toy",
+   "test": "toy end-to-end pipeline runs and verdict consistent (0.1 vs 0.3)",
+   "pass": true,
+   "detail": {
+    "per_hand": {
+     "H1": "UNANSWERED",
+     "H2": "UNANSWERED"
+    },
+    "overall": {
+     "overall": "UNANSWERED",
+     "note": "\"closed for now\"",
+     "mixed_split_hand": false,
+     "question_answered": "UNANSWERED"
+    }
+   }
+  },
+  {
+   "group": "g_refusal",
+   "test": "--dry-run-counts without HANDS_STUDY_AUTHORIZED refused",
+   "pass": true,
+   "detail": "REFUSED: HANDS_STUDY_AUTHORIZED=1 is not set (hands study not authorized)."
+  },
+  {
+   "group": "g_refusal",
+   "test": "--score without HANDS_STUDY_AUTHORIZED refused",
+   "pass": true,
+   "detail": "REFUSED: HANDS_STUDY_AUTHORIZED=1 is not set (hands study not authorized)."
+  },
+  {
+   "group": "g_refusal",
+   "test": "HANDS_STUDY_AUTHORIZED=0 refused",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "g_refusal",
+   "test": "--score with HANDS_STUDY_AUTHORIZED=1 but without HANDS_STUDY_SCORING_APPROVED=1 refused (nothing scored)",
+   "pass": true,
+   "detail": "REFUSED: --score needs HANDS_STUDY_SCORING_APPROVED=1, set only after Kim's separate written go-ahead for the single scoring run."
+  },
+  {
+   "group": "g_refusal",
+   "test": "v4.1 loader gate: STUDY02_AUTHORIZED unset -> real load refused",
+   "pass": true,
+   "detail": "REFUSED_BY_LOADER REFUSED: hands_study_ZL is Study #2 / comparator material and STUDY02_AUTHORIZED=1 is not set (new_test_authorized: false)."
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Checker's repro: Holm-adjusted p for Hand 2 M1 = 0.0317 (<= 0.05)",
+   "pass": true,
+   "detail": [
+    0.0016,
+    0.0024000000000000002,
+    0.031746031746031744,
+    0.3
+   ]
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "without hand argument (Hand 1 semantics) repro would be meaningful",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Checker's repro, Hand 2, not unique under either scheme -> not meaningful",
+   "pass": true,
+   "detail": {
+    "primary_meets_holm_and_threshold": true,
+    "pooled_meets_holm_and_threshold": true,
+    "same_direction": true,
+    "hand2_unique_most_extreme_rule_applies": true,
+    "unique_most_extreme_primary": false,
+    "unique_most_extreme_pooled": false,
+    "hand2_unique_most_extreme_both_schemes": false,
+    "meaningful_section_change": false,
+    "pooled_only_section_signal": true,
+    "primary_change_without_pooled_agreement": true,
+    "equivalent_within_threshold_primary": false,
+    "detectable_but_not_meaningful_primary": false
+   }
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Checker's repro -> Hand 2 outcome not YES",
+   "pass": true,
+   "detail": "UNANSWERED"
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Hand 2 unique most extreme under both schemes, both pass -> meaningful",
+   "pass": true,
+   "detail": {
+    "primary_meets_holm_and_threshold": true,
+    "pooled_meets_holm_and_threshold": true,
+    "same_direction": true,
+    "hand2_unique_most_extreme_rule_applies": true,
+    "unique_most_extreme_primary": true,
+    "unique_most_extreme_pooled": true,
+    "hand2_unique_most_extreme_both_schemes": true,
+    "meaningful_section_change": true,
+    "pooled_only_section_signal": false,
+    "primary_change_without_pooled_agreement": false,
+    "equivalent_within_threshold_primary": false,
+    "detectable_but_not_meaningful_primary": false
+   }
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Hand 2 unique most extreme under both schemes -> Hand YES",
+   "pass": true,
+   "detail": "YES"
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "overall NO/YES -> YES with MIXED note",
+   "pass": true,
+   "detail": {
+    "overall": "YES",
+    "note": "MIXED note (change in Hand 2; Hand 1 equivalent within threshold). Possible only in Hand 2's single-most-extreme case (0.2).",
+    "mixed_split_hand": true,
+    "question_answered": "YES"
+   }
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Hand 2 unique most extreme under primary only scheme -> not meaningful, not YES",
+   "pass": true,
+   "detail": {
+    "flags": {
+     "primary_meets_holm_and_threshold": true,
+     "pooled_meets_holm_and_threshold": true,
+     "same_direction": true,
+     "hand2_unique_most_extreme_rule_applies": true,
+     "unique_most_extreme_primary": true,
+     "unique_most_extreme_pooled": false,
+     "hand2_unique_most_extreme_both_schemes": false,
+     "meaningful_section_change": false,
+     "pooled_only_section_signal": true,
+     "primary_change_without_pooled_agreement": true,
+     "equivalent_within_threshold_primary": false,
+     "detectable_but_not_meaningful_primary": false
+    },
+    "hand2_outcome": "UNANSWERED"
+   }
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Hand 2 unique most extreme under pooled only scheme -> not meaningful, not YES",
+   "pass": true,
+   "detail": {
+    "flags": {
+     "primary_meets_holm_and_threshold": true,
+     "pooled_meets_holm_and_threshold": true,
+     "same_direction": true,
+     "hand2_unique_most_extreme_rule_applies": true,
+     "unique_most_extreme_primary": false,
+     "unique_most_extreme_pooled": true,
+     "hand2_unique_most_extreme_both_schemes": false,
+     "meaningful_section_change": false,
+     "pooled_only_section_signal": true,
+     "primary_change_without_pooled_agreement": true,
+     "equivalent_within_threshold_primary": false,
+     "detectable_but_not_meaningful_primary": false
+    },
+    "hand2_outcome": "UNANSWERED"
+   }
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Hand 2 with missing unique flags -> not meaningful (conservative)",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Hand 1 meaningful without unique flags (rule is Hand 2 only)",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Hand 2 pooled-only signal (Holm+threshold, not unique) still blocks Hand NO -> UNANSWERED",
+   "pass": true,
+   "detail": {
+    "flags": {
+     "primary_meets_holm_and_threshold": false,
+     "pooled_meets_holm_and_threshold": true,
+     "same_direction": true,
+     "hand2_unique_most_extreme_rule_applies": true,
+     "unique_most_extreme_primary": false,
+     "unique_most_extreme_pooled": false,
+     "hand2_unique_most_extreme_both_schemes": false,
+     "meaningful_section_change": false,
+     "pooled_only_section_signal": true,
+     "primary_change_without_pooled_agreement": false,
+     "equivalent_within_threshold_primary": true,
+     "detectable_but_not_meaningful_primary": false
+    },
+    "hand2_outcome": "UNANSWERED"
+   }
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "Hand 2 repro-type change with equivalent primary CI -> not YES, NO blocked",
+   "pass": true,
+   "detail": "UNANSWERED"
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "decide() wiring, repro: Hand 2 YES = False",
+   "pass": true,
+   "detail": {
+    "per_hand": {
+     "H1": "UNANSWERED",
+     "H2": "UNANSWERED"
+    },
+    "overall": "UNANSWERED",
+    "holm": {
+     "delta_primary": 8.0,
+     "holm_primary": 0.031746031746031744,
+     "ci_primary": [
+      3.0,
+      13.0
+     ],
+     "delta_pooled": 7.0,
+     "holm_pooled": 0.031746031746031744,
+     "unique_most_extreme_primary": false,
+     "unique_most_extreme_pooled": false,
+     "floor_limited": false
+    },
+    "flags": {
+     "primary_meets_holm_and_threshold": true,
+     "pooled_meets_holm_and_threshold": true,
+     "same_direction": true,
+     "hand2_unique_most_extreme_rule_applies": true,
+     "unique_most_extreme_primary": false,
+     "unique_most_extreme_pooled": false,
+     "hand2_unique_most_extreme_both_schemes": false,
+     "meaningful_section_change": false,
+     "pooled_only_section_signal": true,
+     "primary_change_without_pooled_agreement": true,
+     "equivalent_within_threshold_primary": false,
+     "detectable_but_not_meaningful_primary": false
+    }
+   }
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "decide() wiring, unique_both: Hand 2 YES = True",
+   "pass": true,
+   "detail": {
+    "per_hand": {
+     "H1": "UNANSWERED",
+     "H2": "YES"
+    },
+    "overall": "YES",
+    "holm": {
+     "delta_primary": 8.0,
+     "holm_primary": 0.015873015873015872,
+     "ci_primary": [
+      3.0,
+      13.0
+     ],
+     "delta_pooled": 7.0,
+     "holm_pooled": 0.015873015873015872,
+     "unique_most_extreme_primary": true,
+     "unique_most_extreme_pooled": true,
+     "floor_limited": false
+    },
+    "flags": {
+     "primary_meets_holm_and_threshold": true,
+     "pooled_meets_holm_and_threshold": true,
+     "same_direction": true,
+     "hand2_unique_most_extreme_rule_applies": true,
+     "unique_most_extreme_primary": true,
+     "unique_most_extreme_pooled": true,
+     "hand2_unique_most_extreme_both_schemes": true,
+     "meaningful_section_change": true,
+     "pooled_only_section_signal": false,
+     "primary_change_without_pooled_agreement": false,
+     "equivalent_within_threshold_primary": false,
+     "detectable_but_not_meaningful_primary": false
+    }
+   }
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "decide() wiring, unique_primary_only: Hand 2 YES = False",
+   "pass": true,
+   "detail": {
+    "per_hand": {
+     "H1": "UNANSWERED",
+     "H2": "UNANSWERED"
+    },
+    "overall": "UNANSWERED",
+    "holm": {
+     "delta_primary": 8.0,
+     "holm_primary": 0.015873015873015872,
+     "ci_primary": [
+      3.0,
+      13.0
+     ],
+     "delta_pooled": 7.0,
+     "holm_pooled": 0.015873015873015872,
+     "unique_most_extreme_primary": true,
+     "unique_most_extreme_pooled": false,
+     "floor_limited": false
+    },
+    "flags": {
+     "primary_meets_holm_and_threshold": true,
+     "pooled_meets_holm_and_threshold": true,
+     "same_direction": true,
+     "hand2_unique_most_extreme_rule_applies": true,
+     "unique_most_extreme_primary": true,
+     "unique_most_extreme_pooled": false,
+     "hand2_unique_most_extreme_both_schemes": false,
+     "meaningful_section_change": false,
+     "pooled_only_section_signal": true,
+     "primary_change_without_pooled_agreement": true,
+     "equivalent_within_threshold_primary": false,
+     "detectable_but_not_meaningful_primary": false
+    }
+   }
+  },
+  {
+   "group": "h_hand2_unique",
+   "test": "decide() wiring, unique_pooled_only: Hand 2 YES = False",
+   "pass": true,
+   "detail": {
+    "per_hand": {
+     "H1": "UNANSWERED",
+     "H2": "UNANSWERED"
+    },
+    "overall": "UNANSWERED",
+    "holm": {
+     "delta_primary": 8.0,
+     "holm_primary": 0.015873015873015872,
+     "ci_primary": [
+      3.0,
+      13.0
+     ],
+     "delta_pooled": 7.0,
+     "holm_pooled": 0.015873015873015872,
+     "unique_most_extreme_primary": false,
+     "unique_most_extreme_pooled": true,
+     "floor_limited": false
+    },
+    "flags": {
+     "primary_meets_holm_and_threshold": true,
+     "pooled_meets_holm_and_threshold": true,
+     "same_direction": true,
+     "hand2_unique_most_extreme_rule_applies": true,
+     "unique_most_extreme_primary": false,
+     "unique_most_extreme_pooled": true,
+     "hand2_unique_most_extreme_both_schemes": false,
+     "meaningful_section_change": false,
+     "pooled_only_section_signal": true,
+     "primary_change_without_pooled_agreement": true,
+     "equivalent_within_threshold_primary": false,
+     "detectable_but_not_meaningful_primary": false
+    }
+   }
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "mocked published values: all four checks reproduced",
+   "pass": true,
+   "detail": {
+    "currierB_primary": true,
+    "currierB_strict_holdout": true,
+    "currierA_secondary": true,
+    "locked_baseline": true
+   }
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "all three Study #2 pool arms scored (mocked)",
+   "pass": true,
+   "detail": [
+    "currierB_primary",
+    "currierB_strict_holdout",
+    "currierA_secondary",
+    "currierB_primary",
+    "currierB_strict_holdout",
+    "currierA_secondary",
+    "currierB_primary",
+    "currierB_strict_holdout",
+    "currierA_secondary",
+    "currierB_primary",
+    "currierB_strict_holdout",
+    "currierA_secondary"
+   ]
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "currierB_primary: rounded value off by 0.02 detected",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "currierB_strict_holdout: rounded value off by 0.02 detected",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "currierA_secondary: rounded value off by 0.02 detected",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "currierB_primary: integer count off by 1 detected",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "currierB_strict_holdout: integer count off by 1 detected",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "currierA_secondary: integer count off by 1 detected",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "h2 compared at 3 dp (2.1266 -> 2.127 != 2.126)",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "locked baseline: Q20 facing win count off by 1 detected",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "locked baseline: manuscript turn 51.08 != 51.07 detected",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "i_integrity_ramp_mocked",
+   "test": "locked baseline: ordinary choice count off by 1 detected",
+   "pass": true,
+   "detail": null
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "primary_checks": {
+    "sustained_detection": false,
+    "boundary_only_exclusion": false,
+    "boundary_only_specificity": true,
+    "role_only_specificity": true
+  },
+  "adequate": false,
+  "decision": "STOP_BEFORE_TARGET_SCORING",
+  "planted_positive_point_rate_ceiling": {
+    "0.005": 0.7274717808177595,
+    "0.001": 0.4941711127026619
+  },
+  "boundary_row_invariance": true,
+  "real_spelling_scores_computed": false
+}

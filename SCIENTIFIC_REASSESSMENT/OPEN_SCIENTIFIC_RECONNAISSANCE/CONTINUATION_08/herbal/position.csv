@@ -1,0 +1,5 @@
+split_position,target_position,eligible_pairs,f18_eligible,matched_pairs,f18_matched
+first,first,473,7,7,4
+first,any,473,7,19,4
+later,first,2410,12,12,0
+later,any,2410,12,66,0

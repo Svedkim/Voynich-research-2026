@@ -1,0 +1,15 @@
+ZL3b-n.txt <f78r.7,+P0>      qokal.otedy.qokedy.qokedy.dal.qokedy.qokedy.s,@176;am
+RF1b-e.txt <f78r.7,+P0>      qokol.ote@152;y.qokedy.qokedy.dal.qoke@152;y.qoke@152;y.s.@176;am
+RF1b-er.txt <f78r.7,+P0>      qokol.otedy.qokedy.qokedy.dal.qokedy.qokedy.s.kam
+GC2a-n.txt <f78r.7,+P0>      4ohoe.okc79.4ohc89.4ohc89.8ae.4ohc79.4ohc79.s.Wap
+IT2a-n.txt <f78r.7,+P0>      qokal.otedy.qokedy.qokedy.dal.qokedy.qokedy.s.kam
+Expanded RF P0 rows with consecutive qokedy forms. Slash separates runs.
+f75r.13 ddX <f75r.13,+P0>     pchedy.keedy.qokedy<->qokedy.qokedy.qoke@152;y.qokain.olshedy
+f75r.38 dd <f75r.38,+P0>     qokee@152;y.qokee@152;y.qokedy.qokedy.qokee@152;y.ldy
+f75v.14 Xd <f75v.14,+P0>     qol.{ch'}eckhy.qoke@152;y.qokedy.qokaly<->sor.chedy.qoky.olshty.qokydy
+f75v.46 dd <f75v.46,+P0>     ychey.qotain.{ch'}eckhy.qokedy.qokedy.l{ch'}eckhy.qokain.dal.tol.olchedy
+f78r.7 dd/XX <f78r.7,+P0>      qokol.ote@152;y.qokedy.qokedy.dal.qoke@152;y.qoke@152;y.s.@176;am
+f79v.19 ddd <f79v.19,+P0>     ykail.shy.qol,ar.shey.qokedy.qokedy.qokedy.dar.olkain.cham
+f81v.18 Xd <f81v.18,+P0>     qokch@152;y.chey.ol.cheky.ol.shedy.qoke@152;y.qokedy.chckhy.qoky
+f108r.26 dd <f108r.26,+P0>    dair.okal.che@152;y.qo@176;eedy.oteor.al.qokedy.qokedy.otaiin.otedar.chalkeedy
+f108r.31 Xd <f108r.31,+P0>    keol.sheody.qokedy.qokeedy.qokoy.qoiiedy.otedy.qoke@152;y.qokedy.qokal

@@ -1,0 +1,31 @@
+source	commas	group	windows	repeated_occurrences	also_in_other_Currier	frequent_types	expected_frequent_types_page_pairs
+ZL3b	split	A	6511	46	19	0	2.3101439
+ZL3b	split	B	16649	230	20	12	11.4722153
+ZL3b	split	all	23160	310	39	13	
+ZL3b	split	B2	7643	127	15	6	
+ZL3b	split	B3	8443	44	5	2	
+ZL3b	join	A	5768	32	8	0	2.2458906
+ZL3b	join	B	15057	139	7	5	7.3101265
+ZL3b	join	all	20825	184	15	6	
+ZL3b	join	B2	6915	80	4	2	
+ZL3b	join	B3	7638	25	3	1	
+ZL3b	break	A	5484	36	13	0	2.2899383
+ZL3b	break	B	14271	167	12	7	8.0024292
+ZL3b	break	all	19755	226	25	8	
+ZL3b	break	B2	6573	101	8	3	
+ZL3b	break	B3	7219	27	4	1	
+IT2a	split	A	7004	40	15	0	2.7492865
+IT2a	split	B	17451	198	16	10	9.8072759
+IT2a	split	all	24455	267	31	11	
+IT2a	split	B2	8048	119	9	7	
+IT2a	split	B3	8790	33	6	1	
+IT2a	join	A	7004	40	15	0	2.7492865
+IT2a	join	B	17451	198	16	10	9.8072759
+IT2a	join	all	24455	267	31	11	
+IT2a	join	B2	8048	119	9	7	
+IT2a	join	B3	8790	33	6	1	
+IT2a	break	A	7004	40	15	0	2.7492865
+IT2a	break	B	17451	198	16	10	9.8072759
+IT2a	break	all	24455	267	31	11	
+IT2a	break	B2	8048	119	9	7	
+IT2a	break	B3	8790	33	6	1	

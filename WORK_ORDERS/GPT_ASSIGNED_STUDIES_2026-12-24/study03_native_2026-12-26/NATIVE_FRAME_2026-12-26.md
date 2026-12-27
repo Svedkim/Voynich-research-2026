@@ -1,0 +1,29 @@
+# Study 3 · Native page-side feasibility
+
+**26 December 2026 · Author’s operational clarification following [PR #25](../study03_amendment3_2026-12-26/RESULTS.md)**
+
+Proceed on the real Yale originals. For a single-column page side use the page line list directly. Withhold side-by-side columns and suffix panels. The missing generic column register is no longer a reason to refuse this operation. Preserve the accepted [height filter](../study03_amendment3_2026-12-26/STUDY03_AMENDMENT_03_2026-12-26.md), the [count rule](../study03_amendment2_2026-12-26/STUDY03_AMENDMENT_02_2026-12-26.md), [MAP-0 §§2–3](../study03_map0/STUDY03_MAP0_PREREGISTRATION_v1.0_2026-12-26.md) and the [v1.4 roster and support rules](../study03/Voynich_Study_03_Preregistration_v1.4_2026-12-26.md). No reopening of the overlap sites, spacing work beyond Study 3 or independent work on Junior.
+
+This pass implements the author’s requested feasibility check ahead of the full study. Its only questions are how many page sides and columns survive and whether the turn floors are possible. No gap measurement, character comparison, paragraph decision, olchedy screen, sampling, model fit or scientific score occurs here. It cannot release measurement by itself.
+
+## Denominators
+
+1. Count distinct physical sides in the fixed [identity ledger](../../../00_AI_NAVIGATION/PUBLIC_ARCHIVE.md#study-3-preflight) and retain all logical panel IDs separately. Preserve the 18 calibration and 17 evaluation bifolios. Use FMS1E to verify the assignment, section, hand, class, TIFF component and completeness. Exclude M-2’s text-only side, all suffixes, unbounded shared scans and partial views. No substitute or mosaics. Never read a prohibited scan. Count every omitted side once. A suffix pair counts twice in the logical ledger and once in the physical denominator.
+2. The single-column list is Step 4A v0.6 ordinary running text by exact page ID and unique line_index_on_page. Verify totals against FMS1E. Use only the ordered keys for the join. No PDF coordinates, ordinal inference from filenames or reading strings. No adjustment of the detected bands to make totals agree.
+3. Verify the original’s full SHA-256, byte count, signature, Yale and archive identities. Historical duplicate ZIP filename suffixes are accepted solely when the exact archive digest, original member and native digest agree. Use the direct original only. Assign opaque IDs by SHA-256 of the sealed 32-byte key and length-prefixed ID. Keep mappings, masks and coordinates restricted. Decode offline in anonymous order, one calibration pass and an exact replay, then evaluation and its replay. Only then compare with the documentary lists.
+4. Apply MAP-0 without cropping margins, blanking drawings, adjusting contrast or straightening lines. Use the native orientation, v1.4 luminance and the nearest-rank 90th percentile P. Clean the masks at P−45 and P−65 of eight-connected components below nine pixels. Interior entirely clear vertical runs must be at least ceil(0.035 times panel width) pixels wide. Require the same cuts under both masks, with every implied column at least a tenth of the width. Withhold multiple columns together. Unresolved counts stay unknown. A full single-side view with no qualifying interior gutter in either mask supplies one candidate column.
+5. Merge occupied scanline runs across at most two empty rows. Retain every resulting band. Require unique reciprocal vertical overlap and at least 85% vertical and 90% horizontal intersection over union for every matched band. Keep MAP-0’s support flags and original ordinals. Only a count-equal, ordered column passing the inclusive 0.6–1.6 median-height check can be kept. The median uses every band, including masked ones. The height test is never reached for a count mismatch. A column’s geometric acceptance does not confer scientific eligibility.
+
+## Turn ceiling and stopping rule
+
+Before the later exclusions, allow every contiguous supported fragment on each retained side to be a single paragraph. Count zero potentially eligible turns for fewer than four rows, two for four, and n−1 for n ≥5. This follows v1.4 §2.4 with four distinct lines per turn comparison. This optimistic ceiling ignores additional losses from prior exposure, interruptions, paragraph boundaries, calibration, linkage, the screen and the block cap. It is an upper bound only. It allows a definite negative feasibility decision without assigning any old site to the sample.
+
+If this ceiling misses 40 turns per evaluation class, four per required B sheet, or at least ten contributing sheets, stop before scientific scoring. Preserve the four B sheets separately. A pass would require all remaining custody, validation, support and measurement gates before any scientific conclusion. No tuning or alternate detector after inspection.
+
+Report kept and withheld physical sides, logical IDs and column counts separately. Columns are counted only where a number of columns was established on native pixels. Unopened sides and unresolved partitions do not manufacture a zero- or one-column observation.
+
+## Reproduction and custody
+
+[Input manifest](INPUT.json) · [Detached digest](INPUT.sha256) · [Roster](roster.py) · [Decoder](native.c) · [Locator](locate.py) · [Height rule](height.py) · [Supervisor](run.py).
+
+All source paths and byte commitments for this pass are separate from prior authorization records. Use the earlier v1.4 preflight page ledger, access manifest and index, FMS1E frozen ZIP, roster Markdown and supplied line JSONL under the names in the manifest. Run the custody program inside the restricted admin directory with its sealed key. The vault contains only digest-named files for admitted TIFFs. Verify the runtime and manifest before invoking the supervisor in a fresh run directory. No restricted data, temporary URLs or key material are distributed.

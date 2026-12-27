@@ -1,0 +1,53 @@
+ZL3b-n.txt | <!10:30>osheo.parar.oteeodaiin.she.ateey.daiin.oteokeey.dal.al.oteey.teey,dy.otchy.keey.sheeo.ochey.?chey.otcheodal.sheealody.cheol.otar.okam.oteodar.chpchy.{cp}ar.al.aiin.oteoshar.okeodaly.oteey.teeey.oteey.keor.or.arol.cheols.okaikaly | <!11:00>oteeo.cthey.chlol.cheol.olcheor.al.oteey.chedal.oteedy.okeodaly.chol.chokeol.cheo?ky.okaiir.okeedy.sheoltey.cheor.aiin.ydal.okochey.sho.okalshey.shol.chalaiin.chekeol.kol.otos.ar.aiin.otam.otam.chotam.sal.okeo.dar.ar.a[d:j]al.dar.okeeas.aiin.oteey.okaiin
+Pisces <!09:00>otal.daly.oteoal.dal,aildy.otaiin.ar.oteey.shal.o.qoteeal.ar.al.otaiin.al.teodaiin.oteeo,cthey.oteeos.oteos.aiin.daim
+aiin [[26], [18, 29, 40]]
+al [[9, 25], [6]]
+cheol [[19], [4]]
+okeodaly [[28], [10]]
+oteey [[10, 29, 31], [7, 41]]
+RF1b-e.txt | osheo.parar.oteeo@152;aiin.she.ateey.daiin.oteokeey.@152;al.al.oteey.teey.dy.otchy.keey.sheeo.ochey.?chey.otcheodal.{ch'}eealo@152;y.cheol.otar.okam.oteodar.chpchy.{cp}ar.al.aiin.oteo{ch'}ar.okeodaly.oteey.teeey.o@176;eey.keor.or.arol.cheols.okaikaly | oteeo.cthe@222;.chlol.cheol.olchear.al.oteey.chedal.otee@152;y.okeo@152;aly.chol.chokeol.cheolky.okaiir.okee@152;y.sheoltey.cheor.aiin.@222;dal.okochey.sho.okal{ch'}ey.{ch'}ol.chalaiin.chekeol.kol.otos.ar.aiin.otam.otam.chotam.sal.okeo.dar.ar.adal.@152;ar.okeeos.aiin.oteey.o,kaiin
+Pisces ot@221;l.daly.oteoal.@152;alaildy.otaiin.ar.oteey.shal.o.qoteeal.ar.al.otaiin.al.teodaiin.oteeocthey.oteeos.oteos.aiin.daim
+RF1b-er.txt | osheo.parar.oteeodaiin.she.ateey.daiin.oteokeey.dal.al.oteey.teey.dy.otchy.keey.sheeo.ochey.?chey.otcheodal.sheealody.cheol.otar.okam.oteodar.chpchy.cpar.al.aiin.oteoshar.okeodaly.oteey.teeey.okeey.keor.or.arol.cheols.okaikaly | oteeo.cthey.chlol.cheol.olchear.al.oteey.chedal.oteedy.okeodaly.chol.chokeol.cheolky.okaiir.okeedy.sheoltey.cheor.aiin.ydal.okochey.sho.okalshey.shol.chalaiin.chekeol.kol.otos.ar.aiin.otam.otam.chotam.sal.okeo.dar.ar.adal.dar.okeeos.aiin.oteey.o,kaiin
+Pisces otal.daly.oteoal.dalaildy.otaiin.ar.oteey.shal.o.qoteeal.ar.al.otaiin.al.teodaiin.oteeocthey.oteeos.oteos.aiin.daim
+GC2a-n.txt | o2co.gay,ay.okcco7,am.@221;c.akcc9.8am.okcohcc9.7ae.ae.okC9.kcc9.89.ok19.hC9.2cco.o1c9.?1c9.ok1co8ae.5Caeo79.1coe.okay.ohap.okco8ay.1g19.Ejay.ae.am.okco,5ay.ohco8ae9.okC9.kd9.oWcc9.hcoy.oy.ayoe.1coes.ohaihae9 | okcco,Kc(.1eoe.1coe.oe1cay.ae.okC9.1c8ae.okcc79.ohco7ae9.1oe.1ohcoe.1coeh9.ohaZ.ohcc79.2coekc9.1co,y.am.(8ae.oho1c9.2o.ohae5c9.5oe.1ae,am.1chcoe.hoe.okos.ay.am.okap.okap.1okap.sae.ohco.8ay.ay,a8ae.7ay.ohccos.am.okcc9.o.ham
+Pisces okAe.8ae9.okco,ae.7ae,aie,89.okam.ay.okC9.2ae.o,4okCae.ay.ae.okam.ae.kco8am.okcco,Kc9.okccos.okcos.am.8?ip
+IT2a-n.txt | osheo.parar.oteeodaiin.she.ateey.daiin.oteokeey.dal.al.oteey.teey.dy.otchy.keey.shseor.ochey.???.???eodal.sheeolody.alody.cheol.otar.otam.oteodar.chpchy.cpar.al.aiin.oteochor.okeodaly.oteey.teeey.okeey.keor.or.arol.cheols.okaikaly | oteeo.ckhey.cholo.cheol.olchear.al.oteey.chedal.oteedy.okeodaly.cheol.chokeol.cheolky.okaiis.okeedy.sheoltey.cheor.aiin.ydal.okochey.sho.okalshey.shol.chalaiin.chekeol.kol.otos.ar.aiin.otar.otam.chotam.sal.okeo.dar.ar.adal.dar.okeeas.aiin.oteey.okoiin
+Pisces otal.dlay.oteoal.dal.aildy.otaiir.ar.oteey.shal.o.qoteeal.ar.al.otaiin.al.teodaiin.oteeo.cthey.otchos.oteos.aiin.d?iy
+Light | dark | dark minus light | change in first-a position after alignment (fitted centers)
+scan up                         0.00    0.00     +0.00     -9.66
+first a, original centers      24.03   14.27     -9.76     +0.10
+first a, fitted centers        23.57   13.92     -9.66     +0.00
+first o, fitted centers        29.26   18.43    -10.83     +1.18
+ground                         27.66   18.24     -9.42     -0.24
+feet                           23.70   18.22     -5.48     -4.18
+green_columns_all              28.08   18.40     -9.68     +0.02
+green_columns_left             34.68   25.21     -9.47     -0.19
+green_columns_right            13.87   10.67     -3.20     -6.46
+toward_outer_center            33.90   23.79    -10.11     +0.45
+other_hindfoot                 20.46   18.16     -2.30     -7.36
+back_outline                    1.52  359.19     -2.33     -7.33
+face 1                          0.76  353.65     -7.11     -2.55
+star 1                         10.39    1.61     -8.78     -0.88
+face 2                         36.20   27.26     -8.94     -0.72
+star 2                         44.94   35.73     -9.21     -0.45
+First a minus ground: [-4.087, -4.323]
+First o minus ground: [1.6, 0.186]
+Using the other round-one dark a pick (3456,519): 14.34600038968831
+First a fitted center offsets -40,0,40 per axis: 20.34141334808002 26.953594296257723
+First a fitted center offsets -40,0,40 per axis: 10.961421134341828 17.06874063593844
+Range of cross-panel disagreement after ground adjustment on this grid: -6.5721731619158845 6.147327287858417
+Check ('f71v.1', 19, 2180, 1936) round-one center 124.35
+Check ('f72r1.1', 4, 3172, 492) round-one center 356.26
+Check ('f71v.1', 28, 929, 2187) round-one center 212.89
+Check ('f72r1.1', 10, 3858, 749) round-one center 44.86
+Check ('f70v2.32', 18, 1646, 2153) round-one center 221.78
+Check ('f72r1.18', 8, 3286, 1649) round-one center 168.24
+Check ('f72r2.6', 1, 4380, 970) round-one center 298.93
+Check ('f71v.1', 20, 2087, 2062) round-one center 134.12
+Check ('f72r1.1', 30, 2517, 1939) round-one center 231.9
+Sector ('f72r2.6', 1, 4380, 970) 298.93
+Sector ('f72v3.1', 5, 1284, 1054) 305.71
+Sector ('f72v2.1', 3, 3661, 1189) 301.64
+Sector ('f72v1.1', 1, 551, 1277) 290.91
+Sector ('f73r.5', 26, 362, 1358) 291.65
+Sector ('f72v1.1', 12, 2198, 641) 27.68

@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-20",
+  "status": "AUTHOR_APPROVED_ACTIVE",
+  "repository": "Svedkim/Voynich-Research",
+  "branch": "main",
+  "authority_record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.1_2026-12-20.json",
+  "bootstrap": "00_AI_NAVIGATION/START_HERE.json",
+  "activation_commit_locator": "First commit adding this receipt on main",
+  "previous_version": "v9.0",
+  "previous_authority": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.0_2026-12-16.json",
+  "release": {
+    "version": "v9.1",
+    "title": "Recurring passages and their structural limits",
+    "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.1.json.zip",
+    "member": "voynich_project_compendium_v9.1_CANDIDATE.json",
+    "repository": "Svedkim/Voynich-Research",
+    "branch": "main",
+    "root_count": 683,
+    "bytes": 46078896,
+    "sha256": "8dfdab25d11d2ad2ac929ab5780416c69ded9788d768f1db8ba970d4833a37b0",
+    "git_blob_sha1": "69215ee901f66df9b0c0d8e6546a1a155b9cc940",
+    "identity_basis": "The member fields describe the uncompressed JSON. The approved ZIP retains its original Git object and member name.",
+    "container": {
+      "format": "ZIP",
+      "bytes": 7266402,
+      "sha256": "91e5739c928e4e1059be4cc701383ccfeccc74dea7d0255ee7ba037c2fdce007",
+      "git_blob_sha1": "c20f1cc2ba288493b35daac85667f73f8a42de09"
+    },
+    "root_line_index": "01_CANONICAL_CORPUS/CURRENT/v9.1-parts/INDEX.json",
+    "validation": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.1_validation.json",
+    "checksum": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.1.json.sha256",
+    "activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.1_ACTIVATION_RECEIPT_2026-12-20.json",
+    "source_provenance": {
+      "pinned_candidate_commit": "16b0b548b50142533e4c9b3b80a494d5f992e734",
+      "candidate_directory_tree": "19b3ab7defcf417cb05c13ed8ef501e2fc93bc87",
+      "archived_corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/voynich_project_compendium_v9.1_CANDIDATE.json.zip",
+      "archive_git_blob_sha1": "c20f1cc2ba288493b35daac85667f73f8a42de09",
+      "uncompressed_member": "voynich_project_compendium_v9.1_CANDIDATE.json",
+      "scientific_source_commit": "179c1c944a743a20b356b8e464c832ea2bea3453"
+    },
+    "activation_rule": "The author approved and activated v9.1 on 20 December 2026. Authority v2.1 governs live status, installation, version and scope. The unchanged archive retains its _CANDIDATE member name and build-time flags. Inherited pause, pending approval, previous version, validation profile and next-operation fields describe past stages. Use the live receipt and validation for installation status."
+  },
+  "approval": {
+    "author_approval": true,
+    "installed": true,
+    "status": "AUTHOR_APPROVED_ACTIVE",
+    "approval_date": "2026-12-20",
+    "scope": "Senior v9.1 is active. It includes the v9.0 baseline through Continuation 10 and the structural supplement through Passage Networks 05, including ASTRA and Valery35. Junior remains independent.",
+    "candidate_archive_unchanged": true,
+    "candidate_internal_flags": "The author approved and activated v9.1 on 20 December 2026. Authority v2.1 governs live status, installation, version and scope. The unchanged archive retains its _CANDIDATE member name and build-time flags. Inherited pause, pending approval, previous version, validation profile and next-operation fields describe past stages. Use the live receipt and validation for installation status."
+  },
+  "project_status": {
+    "senior": "ACTIVE",
+    "programme": "Open Scientific Reconnaissance",
+    "programme_owner": "SENIOR",
+    "author_confirmation_date": "2026-12-20",
+    "scope": "Senior v9.1 is active. It includes the v9.0 baseline through Continuation 10 and the structural supplement through Passage Networks 05, including ASTRA and Valery35. Junior remains independent.",
+    "junior": "INDEPENDENT_UNCHANGED",
+    "graphical_research": "UNIFIED_CUSTODY_LINEAGE_PRESERVED",
+    "new_experiment_started": false,
+    "held": [
+      "37/57/43",
+      "Option A",
+      "Experiment 01",
+      "25,140-pair classification"
+    ],
+    "closed": [
+      "Physical Boundary"
+    ]
+  },
+  "verification": {
+    "candidate_manifest": "16/16 SHA-256 checks passed. All 17 package files matched the reviewed tree.",
+    "corpus": "One JSON member. SHA-256, Git blob ID, byte count, parent reconstruction and 683 registry rows checked.",
+    "indexed_slices": "Seven parts reconstruct the exact approved bytes. Each of the 683 roots fits in one indexed range.",
+    "scope": "Installation and navigation. No new scientific vote, simulation, whole-corpus semantic lint or new manuscript study."
+  },
+  "integration": {
+    "reconnaissance_through": 10,
+    "new_roots": [
+      "senior_v9_1_scientific_supplement_v0_1",
+      "senior_post_v9_0_reconciliation_v0_1",
+      "senior_v9_1_independent_review_v0_1",
+      "senior_v9_1_shared_evidence_v0_1",
+      "integrity_v9_1_v0_1",
+      "v9_1_release_manifest_v0_1",
+      "v9_1_validation_v0_1",
+      "root_object_registry_v1_54"
+    ],
+    "questions": 398,
+    "claims": 56,
+    "followups": 6,
+    "topical_links": 85,
+    "proposals": 5,
+    "proposals_status": "UNCOMMISSIONED",
+    "evidence_rule": "Retain original failures, limited scope, unresolved cases and dependencies. Count shared evidence once.",
+    "source_records": 26,
+    "independent_review_scopes": 4,
+    "unchanged_parent_roots": 674,
+    "changed_parent_root": "project_metadata",
+    "post_v9_0_evidence_through": "Passage Networks 05",
+    "question_reclassifications": 0,
+    "held": [
+      "37/57/43",
+      "Option A",
+      "Experiment 01",
+      "25,140-pair classification"
+    ],
+    "scientific_vote": "NONE"
+  },
+  "review": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.1_Independent_Activation_Review_2026-12-20.md",
+  "access": [
+    "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.1.md",
+    "01_CANONICAL_CORPUS/CURRENT/Scientific_View_v9.1.json",
+    "01_CANONICAL_CORPUS/CURRENT/v9.1-parts/INDEX.json",
+    "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.1.html",
+    "00_AI_NAVIGATION/RESEARCH_REGISTER.json",
+    "00_AI_NAVIGATION/RESEARCH_INDEX.md"
+  ]
+}

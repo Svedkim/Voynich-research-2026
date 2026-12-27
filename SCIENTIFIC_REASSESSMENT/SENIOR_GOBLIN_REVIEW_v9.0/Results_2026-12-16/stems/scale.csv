@@ -1,0 +1,9 @@
+row,form,threshold,first_y,last_y,height
+8,o,145,1005,1024,20
+8,o,160,1005,1026,22
+9,lower d left portion,145,1076,1095,20
+9,lower d left portion,160,1075,1095,21
+8,preceding s,145,978,1022,45
+8,preceding s,160,978,1023,46
+9,preceding s,145,1034,1084,51
+9,preceding s,160,1033,1084,52

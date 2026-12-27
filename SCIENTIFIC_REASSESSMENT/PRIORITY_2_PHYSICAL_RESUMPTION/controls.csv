@@ -1,0 +1,9 @@
+id,page,y,curtain,near,far,end,H,kind,key
+K1,f2r,775,1266,1277,1306,1660,23,plant,filled
+K2,f2r,1008,1268,1278,1308,1478,23,plant,empty
+K3,f6r,887,1500,1512,1548,1720,24,plant,empty
+K4,f3r,2090,1886,1899,1979,2512,24,edge,filled
+K5,f7r,2552,1513,1527,1600,2482,22,edge,empty
+K6,f8v,3109,1171,1184,1229,2640,25,gutter,empty
+K7,f8v,2860,1163,1176,1220,2644,25,gutter,filled
+K8,f8r,2430,1123,1135,1171,2478,23,edge,filled

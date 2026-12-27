@@ -1,0 +1,4 @@
+quire,rank,n_orders,current,reported,gain_percent,all_if_reported_between,fixed_share,between_if_reported_all,tie_current_threshold
+13,1,120,0.461,0.517,12.1475054,0.5647778,0.7601713,0.4095,0.2835
+13,2,120,0.461,0.494,7.1583514,0.5545556,0.8432304,0.35775,0.2835
+20,1,720,0.438,0.526,20.0913242,0.5663636,0.6883853,0.4372,0.2436

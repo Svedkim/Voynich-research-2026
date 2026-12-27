@@ -1,0 +1,109 @@
+reading,mode,leaf,other_leaf_1,other_leaf_2,both_faces,loci
+ZL3b-n.txt,strict,f19,f22,f23,False,f19v.10
+ZL3b-n.txt,strict,f20,f21,f22,False,f20v.7
+ZL3b-n.txt,strict,f21,f19,f20,False,f21v.4
+ZL3b-n.txt,strict,f21,f19,f23,False,f21v.3
+ZL3b-n.txt,strict,f21,f19,f24,False,f21v.4
+ZL3b-n.txt,strict,f22,f18,f23,True,f22r.5 f22v.8
+ZL3b-n.txt,strict,f23,f17,f18,False,f23v.7
+ZL3b-n.txt,strict,f23,f17,f22,False,f23v.7
+ZL3b-n.txt,strict,f24,f17,f19,False,f24v.9
+ZL3b-n.txt,split,f19,f17,f24,False,f19v.12
+ZL3b-n.txt,split,f19,f22,f23,False,f19v.10
+ZL3b-n.txt,split,f20,f21,f22,False,f20v.7
+ZL3b-n.txt,split,f21,f19,f20,False,f21v.4
+ZL3b-n.txt,split,f21,f19,f23,False,f21v.3
+ZL3b-n.txt,split,f21,f19,f24,False,f21v.4
+ZL3b-n.txt,split,f21,f20,f22,False,f21v.5
+ZL3b-n.txt,split,f22,f18,f23,True,f22r.5 f22v.8
+ZL3b-n.txt,split,f23,f17,f18,False,f23v.7
+ZL3b-n.txt,split,f23,f17,f22,False,f23v.7
+ZL3b-n.txt,split,f24,f17,f19,False,f24v.9
+ZL3b-n.txt,join,f19,f22,f23,False,f19v.10
+ZL3b-n.txt,join,f20,f21,f22,False,f20v.7
+ZL3b-n.txt,join,f21,f19,f20,False,f21v.4
+ZL3b-n.txt,join,f21,f19,f23,False,f21v.3
+ZL3b-n.txt,join,f21,f19,f24,False,f21v.4
+ZL3b-n.txt,join,f22,f18,f23,True,f22r.5 f22v.8
+ZL3b-n.txt,join,f23,f17,f18,False,f23v.7
+ZL3b-n.txt,join,f23,f17,f22,False,f23v.7
+ZL3b-n.txt,join,f24,f17,f19,False,f24v.9
+RF1b-e.txt,strict,f19,f22,f23,False,f19v.10
+RF1b-e.txt,strict,f22,f18,f23,True,f22r.5 f22v.8
+RF1b-e.txt,strict,f23,f17,f18,False,f23v.7
+RF1b-e.txt,strict,f23,f17,f22,False,f23v.7
+RF1b-e.txt,split,f19,f22,f23,False,f19v.10
+RF1b-e.txt,split,f22,f18,f23,True,f22r.5 f22v.8
+RF1b-e.txt,split,f23,f17,f18,False,f23v.7
+RF1b-e.txt,split,f23,f17,f22,False,f23v.7
+RF1b-e.txt,split,f24,f17,f19,False,f24v.9
+RF1b-e.txt,join,f19,f22,f23,False,f19v.10
+RF1b-e.txt,join,f22,f18,f23,True,f22r.5 f22v.8
+RF1b-e.txt,join,f23,f17,f18,False,f23v.7
+RF1b-e.txt,join,f23,f17,f22,False,f23v.7
+RF1b-er.txt,strict,f19,f22,f23,False,f19v.10
+RF1b-er.txt,strict,f20,f21,f22,False,f20v.7
+RF1b-er.txt,strict,f21,f19,f20,False,f21v.4
+RF1b-er.txt,strict,f21,f19,f23,False,f21v.3
+RF1b-er.txt,strict,f21,f19,f24,False,f21v.4
+RF1b-er.txt,strict,f22,f18,f23,True,f22r.5 f22v.8
+RF1b-er.txt,strict,f23,f17,f18,False,f23v.7
+RF1b-er.txt,strict,f23,f17,f22,False,f23v.7
+RF1b-er.txt,split,f19,f22,f23,False,f19v.10
+RF1b-er.txt,split,f20,f21,f22,False,f20v.7
+RF1b-er.txt,split,f21,f19,f20,False,f21v.4
+RF1b-er.txt,split,f21,f19,f23,False,f21v.3
+RF1b-er.txt,split,f21,f19,f24,False,f21v.4
+RF1b-er.txt,split,f22,f18,f23,True,f22r.5 f22v.8
+RF1b-er.txt,split,f23,f17,f18,False,f23v.7
+RF1b-er.txt,split,f23,f17,f22,False,f23v.7
+RF1b-er.txt,split,f24,f17,f19,False,f24v.9
+RF1b-er.txt,join,f19,f22,f23,False,f19v.10
+RF1b-er.txt,join,f20,f21,f22,False,f20v.7
+RF1b-er.txt,join,f21,f19,f20,False,f21v.4
+RF1b-er.txt,join,f21,f19,f23,False,f21v.3
+RF1b-er.txt,join,f21,f19,f24,False,f21v.4
+RF1b-er.txt,join,f22,f18,f23,True,f22r.5 f22v.8
+RF1b-er.txt,join,f23,f17,f18,False,f23v.7
+RF1b-er.txt,join,f23,f17,f22,False,f23v.7
+GC2a-n.txt,strict,f22,f18,f23,True,f22r.5 f22v.8
+GC2a-n.txt,split,f19,f17,f24,False,f19v.12
+GC2a-n.txt,split,f19,f22,f23,False,f19v.10
+GC2a-n.txt,split,f22,f18,f23,True,f22r.5 f22v.8
+GC2a-n.txt,join,f22,f18,f23,True,f22r.5 f22v.8
+IT2a-n.txt,strict,f19,f17,f24,False,f19v.12
+IT2a-n.txt,strict,f19,f22,f23,False,f19v.10
+IT2a-n.txt,strict,f20,f21,f22,False,f20v.7
+IT2a-n.txt,strict,f21,f19,f20,False,f21v.4
+IT2a-n.txt,strict,f21,f19,f23,False,f21v.3
+IT2a-n.txt,strict,f21,f19,f24,False,f21v.4
+IT2a-n.txt,strict,f21,f20,f22,False,f21v.5
+IT2a-n.txt,strict,f22,f18,f23,True,f22r.5 f22v.8
+IT2a-n.txt,strict,f23,f17,f18,False,f23v.7
+IT2a-n.txt,strict,f23,f17,f22,False,f23v.7
+IT2a-n.txt,strict,f24,f19,f20,False,f24r.18
+IT2a-n.txt,strict,f24,f20,f21,False,f24r.18
+IT2a-n.txt,split,f19,f17,f24,False,f19v.12
+IT2a-n.txt,split,f19,f22,f23,False,f19v.10
+IT2a-n.txt,split,f20,f21,f22,False,f20v.7
+IT2a-n.txt,split,f21,f19,f20,False,f21v.4
+IT2a-n.txt,split,f21,f19,f23,False,f21v.3
+IT2a-n.txt,split,f21,f19,f24,False,f21v.4
+IT2a-n.txt,split,f21,f20,f22,False,f21v.5
+IT2a-n.txt,split,f22,f18,f23,True,f22r.5 f22v.8
+IT2a-n.txt,split,f23,f17,f18,False,f23v.7
+IT2a-n.txt,split,f23,f17,f22,False,f23v.7
+IT2a-n.txt,split,f24,f19,f20,False,f24r.18
+IT2a-n.txt,split,f24,f20,f21,False,f24r.18
+IT2a-n.txt,join,f19,f17,f24,False,f19v.12
+IT2a-n.txt,join,f19,f22,f23,False,f19v.10
+IT2a-n.txt,join,f20,f21,f22,False,f20v.7
+IT2a-n.txt,join,f21,f19,f20,False,f21v.4
+IT2a-n.txt,join,f21,f19,f23,False,f21v.3
+IT2a-n.txt,join,f21,f19,f24,False,f21v.4
+IT2a-n.txt,join,f21,f20,f22,False,f21v.5
+IT2a-n.txt,join,f22,f18,f23,True,f22r.5 f22v.8
+IT2a-n.txt,join,f23,f17,f18,False,f23v.7
+IT2a-n.txt,join,f23,f17,f22,False,f23v.7
+IT2a-n.txt,join,f24,f19,f20,False,f24r.18
+IT2a-n.txt,join,f24,f20,f21,False,f24r.18

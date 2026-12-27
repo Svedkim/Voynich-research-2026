@@ -1,0 +1,25 @@
+mode	hand	scope	nonzero_sheets	extremes	flips	two_sided_fraction	gain_minus_loss
+ZL	2	all	8	256	256	1.0	D2=-1 E2=+0 F3=+1 M1=-2 M2=+4 M3=-1 M4=-1 M5=-4 N1=+3 T2=+0
+ZL	2	nonopeners	8	256	256	1.0	D2=-1 E2=+0 F3=+1 M1=-1 M2=+5 M3=-1 M4=-1 M5=-4 N1=+2 T2=+0
+ZL	3	all	5	2	32	0.0625	Q2=+1 T1=+9 T2=+5 T3=+0 T4=+0 T5=+4 T6=+1
+ZL	3	nonopeners	6	2	64	0.03125	Q2=+1 T1=+8 T2=+5 T3=+0 T4=+1 T5=+4 T6=+1
+IT	2	all	8	224	256	0.875	D2=-1 E2=-1 F3=+1 M1=-1 M2=+4 M3=-1 M4=-1 M5=+0 N1=+2 T2=+0
+IT	2	nonopeners	8	212	256	0.828125	D2=-1 E2=-1 F3=+1 M1=-1 M2=+5 M3=-1 M4=-1 M5=+0 N1=+2 T2=+0
+IT	3	all	6	2	64	0.03125	Q2=+1 T1=+7 T2=+1 T3=+1 T4=+0 T5=+3 T6=+1
+IT	3	nonopeners	7	2	128	0.015625	Q2=+1 T1=+6 T2=+2 T3=+1 T4=+1 T5=+4 T6=+1
+ZLsplit	2	all	8	256	256	1.0	D2=-1 E2=-1 F3=+1 M1=-2 M2=+3 M3=-1 M4=+0 M5=-1 N1=+2 T2=+0
+ZLsplit	2	nonopeners	8	224	256	0.875	D2=-1 E2=-1 F3=+1 M1=-1 M2=+4 M3=-1 M4=+0 M5=-1 N1=+2 T2=+0
+ZLsplit	3	all	6	2	64	0.03125	Q2=+2 T1=+8 T2=+6 T3=+1 T4=+0 T5=+3 T6=+2
+ZLsplit	3	nonopeners	7	2	128	0.015625	Q2=+2 T1=+7 T2=+5 T3=+1 T4=+1 T5=+3 T6=+2
+ZLhard	2	all	8	256	256	1.0	D2=-1 E2=+0 F3=+1 M1=-2 M2=+4 M3=-1 M4=-1 M5=-4 N1=+3 T2=+0
+ZLhard	2	without crossing gaps	8	256	256	1.0	D2=-1 E2=+0 F3=+1 M1=-2 M2=+5 M3=-1 M4=-1 M5=-4 N1=+3 T2=+0
+ZLhard	2	nonopeners	8	256	256	1.0	D2=-1 E2=+0 F3=+1 M1=-1 M2=+5 M3=-1 M4=-1 M5=-4 N1=+2 T2=+0
+ZLhard	3	all	5	2	32	0.0625	Q2=+1 T1=+9 T2=+5 T3=+0 T4=+0 T5=+4 T6=+1
+ZLhard	3	without crossing gaps	5	2	32	0.0625	Q2=+1 T1=+9 T2=+5 T3=+0 T4=+0 T5=+4 T6=+1
+ZLhard	3	nonopeners	6	2	64	0.03125	Q2=+1 T1=+8 T2=+5 T3=+0 T4=+1 T5=+4 T6=+1
+IThard	2	all	8	224	256	0.875	D2=-1 E2=-1 F3=+1 M1=-1 M2=+4 M3=-1 M4=-1 M5=+0 N1=+2 T2=+0
+IThard	2	without crossing gaps	8	224	256	0.875	D2=-1 E2=-1 F3=+1 M1=-1 M2=+4 M3=-1 M4=-1 M5=+0 N1=+2 T2=+0
+IThard	2	nonopeners	8	212	256	0.828125	D2=-1 E2=-1 F3=+1 M1=-1 M2=+5 M3=-1 M4=-1 M5=+0 N1=+2 T2=+0
+IThard	3	all	6	2	64	0.03125	Q2=+1 T1=+7 T2=+1 T3=+1 T4=+0 T5=+3 T6=+1
+IThard	3	without crossing gaps	6	2	64	0.03125	Q2=+1 T1=+7 T2=+1 T3=+1 T4=+0 T5=+3 T6=+1
+IThard	3	nonopeners	7	2	128	0.015625	Q2=+1 T1=+6 T2=+2 T3=+1 T4=+1 T5=+4 T6=+1

@@ -1,0 +1,646 @@
+{
+ "phase": "B",
+ "families": {
+  "forme_of_cury": {
+   "text_kind": "fixed_natural_text",
+   "strata": {
+    "currierB_primary": {
+     "aggregate": {
+      "K_eff": 1,
+      "T1_whole": {
+       "K_eff": 1,
+       "median": 88.12107367218732,
+       "p2.5": 88.12107367218732,
+       "p97.5": 88.12107367218732,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T1_facing": {
+       "K_eff": 1,
+       "median": 72.27298686464877,
+       "p2.5": 72.27298686464877,
+       "p97.5": 72.27298686464877,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T2_ordinary": {
+       "K_eff": 1,
+       "median": 67.69385177614494,
+       "p2.5": 67.69385177614494,
+       "p97.5": 67.69385177614494,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T2_turn": {
+       "K_eff": 1,
+       "median": 69.60323917416244,
+       "p2.5": 69.60323917416244,
+       "p97.5": 69.60323917416244,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_h2": {
+       "K_eff": 1,
+       "median": 2.664153653998194,
+       "p2.5": 2.664153653998194,
+       "p97.5": 2.664153653998194,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_sd": {
+       "K_eff": 1,
+       "median": 1.782145844110212,
+       "p2.5": 1.782145844110212,
+       "p97.5": 1.782145844110212,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_ttr": {
+       "K_eff": 1,
+       "median": 0.1478686518458087,
+       "p2.5": 0.1478686518458087,
+       "p97.5": 0.1478686518458087,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_V": {
+       "K_eff": 1,
+       "median": 26,
+       "p2.5": 26.0,
+       "p97.5": 26.0,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      }
+     },
+     "bands": {
+      "T1": {
+       "abs_whole_diff_pp": 33.364747524108594,
+       "abs_facing_diff_pp": 2.6853579986693887,
+       "facing_minus_whole_pp": -15.84808680753855,
+       "clause1_whole_within_3pp": false,
+       "clause2_facing_within_4pp": true,
+       "clause3_gap_at_least_10pp": false,
+       "pass": false
+      },
+      "T2": {
+       "abs_ordinary_diff_pp": 5.5646846916602115,
+       "abs_turn_diff_pp": 18.496285134641383,
+       "drop_pp": -1.9093873980175005,
+       "abs_drop_diff_pp": 12.931600442981171,
+       "clause1_ordinary_within_3pp": false,
+       "clause2_turn_within_3pp": false,
+       "clause3_drop_at_least_6pp": false,
+       "clause4_drop_within_3pp_of_voynich": false,
+       "pass": false
+      },
+      "T4": {
+       "abs_h2_diff_bits": 0.7301652568118882,
+       "abs_sd_diff": 0.029858988568336686,
+       "rel_ttr_diff": 0.5742806811509101,
+       "V_C": 26,
+       "V_V": 21,
+       "text_kind": "fixed_natural_text",
+       "v_clause": "NOT APPLICABLE (fixed natural text; Kim-approved amendment 2)",
+       "v_clause_ok": true,
+       "clause1_h2_and_V": false,
+       "clause2_sd_within_0.20": true,
+       "clause3_ttr_within_25pct": false,
+       "pass": false
+      }
+     },
+     "status": {
+      "T1": "FAIL",
+      "T2": "FAIL",
+      "T3": "UNDERPOWERED",
+      "T4": "FAIL"
+     },
+     "verdict": {
+      "verdict": "FAIL",
+      "targets_passed": 0,
+      "powered_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "breaking_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "target3": "UNDERPOWERED"
+     },
+     "per_k": [
+      {
+       "T1": {
+        "whole": 88.12107367218732,
+        "facing": 72.27298686464877
+       },
+       "T2": {
+        "ordinary": 67.69385177614494,
+        "turn": 69.60323917416244
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 26,
+        "alphabet": "abcdefghijklmnopqrstuvwxyz",
+        "h2_within_word": 2.664153653998194,
+        "h2_with_space_line_stream": 2.925057960094076,
+        "h2_with_boundaries_vcc": 2.947674448169807,
+        "word_length_sd": 1.782145844110212,
+        "ttr_N": 4903,
+        "ttr": 0.1478686518458087,
+        "is_fixed_text": true
+       }
+      }
+     ]
+    },
+    "currierB_strict_holdout": {
+     "aggregate": {
+      "K_eff": 2,
+      "T1_whole": {
+       "K_eff": 2,
+       "median": 86.04332269141548,
+       "p2.5": 85.68457624147068,
+       "p97.5": 86.4020691413603,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 2 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T1_facing": {
+       "K_eff": 2,
+       "median": 71.11511086352235,
+       "p2.5": 69.75109082014404,
+       "p97.5": 72.47913090690066,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 2 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T2_ordinary": {
+       "K_eff": 2,
+       "median": 67.45152079474812,
+       "p2.5": 67.01421849947343,
+       "p97.5": 67.88882309002283,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 2 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T2_turn": {
+       "K_eff": 2,
+       "median": 64.0388267392984,
+       "p2.5": 63.93025478845051,
+       "p97.5": 64.1473986901463,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 2 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_h2": {
+       "K_eff": 2,
+       "median": 2.641401404948412,
+       "p2.5": 2.6133053440108305,
+       "p97.5": 2.669497465885993,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 2 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_sd": {
+       "K_eff": 2,
+       "median": 1.7899654489294379,
+       "p2.5": 1.7848839481060836,
+       "p97.5": 1.795046949752792,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 2 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_ttr": {
+       "K_eff": 2,
+       "median": 0.18452603971524917,
+       "p2.5": 0.1822124391157737,
+       "p97.5": 0.1868396403147246,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 2 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_V": {
+       "K_eff": 2,
+       "median": 25.5,
+       "p2.5": 25.025,
+       "p97.5": 25.975,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 2 < 20: percentile range is descriptive only, not uncertainty"
+      }
+     },
+     "bands": {
+      "T1": {
+       "abs_whole_diff_pp": 34.18717419953613,
+       "abs_facing_diff_pp": 6.3432624489825145,
+       "facing_minus_whole_pp": -14.928211827893136,
+       "clause1_whole_within_3pp": false,
+       "clause2_facing_within_4pp": false,
+       "clause3_gap_at_least_10pp": false,
+       "pass": false
+      },
+      "T2": {
+       "abs_ordinary_diff_pp": 6.311684248596492,
+       "abs_turn_diff_pp": 15.254308715393584,
+       "drop_pp": 3.4126940554497196,
+       "abs_drop_diff_pp": 8.942624466797092,
+       "clause1_ordinary_within_3pp": false,
+       "clause2_turn_within_3pp": false,
+       "clause3_drop_at_least_6pp": false,
+       "clause4_drop_within_3pp_of_voynich": false,
+       "pass": false
+      },
+      "T4": {
+       "abs_h2_diff_bits": 0.5967638981977172,
+       "abs_sd_diff": 0.04544548575054819,
+       "rel_ttr_diff": 0.5933113129644921,
+       "V_C": 26,
+       "V_V": 21,
+       "text_kind": "fixed_natural_text",
+       "v_clause": "NOT APPLICABLE (fixed natural text; Kim-approved amendment 2)",
+       "v_clause_ok": true,
+       "clause1_h2_and_V": false,
+       "clause2_sd_within_0.20": true,
+       "clause3_ttr_within_25pct": false,
+       "pass": false
+      }
+     },
+     "status": {
+      "T1": "FAIL",
+      "T2": "FAIL",
+      "T3": "UNDERPOWERED",
+      "T4": "FAIL"
+     },
+     "verdict": {
+      "verdict": "FAIL",
+      "targets_passed": 0,
+      "powered_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "breaking_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "target3": "UNDERPOWERED"
+     },
+     "per_k": [
+      {
+       "T1": {
+        "whole": 86.42095053346266,
+        "facing": 72.55092143549952
+       },
+       "T2": {
+        "ordinary": 67.91183900030045,
+        "turn": 64.15311300334882
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 25,
+        "alphabet": "abcdefghiklmnopqrstuvwxyz",
+        "h2_within_word": 2.611826603961484,
+        "h2_with_space_line_stream": 2.8836520248588418,
+        "h2_with_boundaries_vcc": 2.905552511767226,
+        "word_length_sd": 1.7953143971645475,
+        "ttr_N": 2669,
+        "ttr": 0.18209067066316972,
+        "is_fixed_text": true
+       }
+      },
+      {
+       "T1": {
+        "whole": 85.66569484936832,
+        "facing": 69.67930029154519
+       },
+       "T2": {
+        "ordinary": 66.99120258919581,
+        "turn": 63.924540475247994
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 26,
+        "alphabet": "abcdefghijklmnopqrstuvwxyz",
+        "h2_within_word": 2.6709762059353395,
+        "h2_with_space_line_stream": 2.9378867787916985,
+        "h2_with_boundaries_vcc": 2.9596888714848344,
+        "word_length_sd": 1.7846165006943282,
+        "ttr_N": 2669,
+        "ttr": 0.18696140876732859,
+        "is_fixed_text": true
+       }
+      }
+     ]
+    },
+    "currierA_secondary": {
+     "aggregate": {
+      "K_eff": 1,
+      "T1_whole": {
+       "K_eff": 1,
+       "median": 88.35227272727273,
+       "p2.5": 88.35227272727273,
+       "p97.5": 88.35227272727273,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T1_facing": {
+       "K_eff": 1,
+       "median": 73.29545454545455,
+       "p2.5": 73.29545454545455,
+       "p97.5": 73.29545454545455,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T2_ordinary": {
+       "K_eff": 1,
+       "median": 68.48531845340669,
+       "p2.5": 68.48531845340669,
+       "p97.5": 68.48531845340669,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T2_turn": {
+       "K_eff": 1,
+       "median": 65.41618099633162,
+       "p2.5": 65.41618099633162,
+       "p97.5": 65.41618099633162,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_h2": {
+       "K_eff": 1,
+       "median": 2.6631943633730035,
+       "p2.5": 2.6631943633730035,
+       "p97.5": 2.6631943633730035,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_sd": {
+       "K_eff": 1,
+       "median": 1.7598860202672262,
+       "p2.5": 1.7598860202672262,
+       "p97.5": 1.7598860202672262,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_ttr": {
+       "K_eff": 1,
+       "median": 0.15245799626633477,
+       "p2.5": 0.15245799626633477,
+       "p97.5": 0.15245799626633477,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      },
+      "T4_V": {
+       "K_eff": 1,
+       "median": 25,
+       "p2.5": 25.0,
+       "p97.5": 25.0,
+       "range_is_uncertainty": false,
+       "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+      }
+     },
+     "bands": {
+      "T1": {
+       "abs_whole_diff_pp": 34.530433646812966,
+       "abs_facing_diff_pp": 9.157523510971785,
+       "facing_minus_whole_pp": -15.056818181818187,
+       "clause1_whole_within_3pp": false,
+       "clause2_facing_within_4pp": false,
+       "clause3_gap_at_least_10pp": false,
+       "pass": false
+      },
+      "T2": {
+       "abs_ordinary_diff_pp": 9.8609469024057,
+       "abs_turn_diff_pp": 12.270122873059606,
+       "drop_pp": 3.0691374570750725,
+       "abs_drop_diff_pp": 2.409175970653905,
+       "clause1_ordinary_within_3pp": false,
+       "clause2_turn_within_3pp": false,
+       "clause3_drop_at_least_6pp": false,
+       "clause4_drop_within_3pp_of_voynich": true,
+       "pass": false
+      },
+      "T4": {
+       "abs_h2_diff_bits": 0.5367991758069217,
+       "abs_sd_diff": 0.10533936563709845,
+       "rel_ttr_diff": 0.6287878787878788,
+       "V_C": 25,
+       "V_V": 24,
+       "text_kind": "fixed_natural_text",
+       "v_clause": "NOT APPLICABLE (fixed natural text; Kim-approved amendment 2)",
+       "v_clause_ok": true,
+       "clause1_h2_and_V": false,
+       "clause2_sd_within_0.20": true,
+       "clause3_ttr_within_25pct": false,
+       "pass": false
+      }
+     },
+     "status": {
+      "T1": "FAIL",
+      "T2": "FAIL",
+      "T3": "UNDERPOWERED",
+      "T4": "FAIL"
+     },
+     "verdict": {
+      "verdict": "FAIL",
+      "targets_passed": 0,
+      "powered_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "breaking_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "target3": "UNDERPOWERED"
+     },
+     "per_k": [
+      {
+       "T1": {
+        "whole": 88.35227272727273,
+        "facing": 73.29545454545455
+       },
+       "T2": {
+        "ordinary": 68.48531845340669,
+        "turn": 65.41618099633162
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghiklmnopqrstuvwxyz",
+        "h2_within_word": 2.6631943633730035,
+        "h2_with_space_line_stream": 2.9222497542290027,
+        "h2_with_boundaries_vcc": 2.950910794093768,
+        "word_length_sd": 1.7598860202672262,
+        "ttr_N": 4821,
+        "ttr": 0.15245799626633477,
+        "is_fixed_text": true
+       }
+      }
+     ]
+    }
+   },
+   "cross_arm": {
+    "label": "CONSISTENT",
+    "primary": "FAIL",
+    "currierA": "FAIL"
+   }
+  }
+ },
+ "full_pool_descriptive_5_5": {
+  "note": "DESCRIPTIVE (prereg 5.5): zero-shot families scored on the full 13-bifolio primary Currier B pool; T1/T2 tables trained on the 7 imposed calibration bifolios only; never used for any verdict.",
+  "forme_of_cury": {
+   "aggregate": {
+    "K_eff": 1,
+    "T1_whole": {
+     "K_eff": 1,
+     "median": 93.07145066501701,
+     "p2.5": 93.07145066501701,
+     "p97.5": 93.07145066501701,
+     "range_is_uncertainty": false,
+     "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+    },
+    "T1_facing": {
+     "K_eff": 1,
+     "median": 75.14692236313022,
+     "p2.5": 75.14692236313022,
+     "p97.5": 75.14692236313022,
+     "range_is_uncertainty": false,
+     "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+    },
+    "T2_ordinary": {
+     "K_eff": 1,
+     "median": 70.068033891291,
+     "p2.5": 70.068033891291,
+     "p97.5": 70.068033891291,
+     "range_is_uncertainty": false,
+     "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+    },
+    "T2_turn": {
+     "K_eff": 1,
+     "median": 67.67403816555336,
+     "p2.5": 67.67403816555336,
+     "p97.5": 67.67403816555336,
+     "range_is_uncertainty": false,
+     "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+    },
+    "T4_h2": {
+     "K_eff": 1,
+     "median": 2.6601897938160626,
+     "p2.5": 2.6601897938160626,
+     "p97.5": 2.6601897938160626,
+     "range_is_uncertainty": false,
+     "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+    },
+    "T4_sd": {
+     "K_eff": 1,
+     "median": 1.7724575204901267,
+     "p2.5": 1.7724575204901267,
+     "p97.5": 1.7724575204901267,
+     "range_is_uncertainty": false,
+     "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+    },
+    "T4_ttr": {
+     "K_eff": 1,
+     "median": 0.10940381069452981,
+     "p2.5": 0.10940381069452981,
+     "p97.5": 0.10940381069452981,
+     "range_is_uncertainty": false,
+     "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+    },
+    "T4_V": {
+     "K_eff": 1,
+     "median": 26,
+     "p2.5": 26.0,
+     "p97.5": 26.0,
+     "range_is_uncertainty": false,
+     "note": "K_eff = 1 < 20: percentile range is descriptive only, not uncertainty"
+    },
+    "T3_share_showing_split": 0.0
+   },
+   "bands_descriptive": {
+    "T1": {
+     "abs_whole_diff_pp": 16.737146928966553,
+     "abs_facing_diff_pp": 5.156626390301497,
+     "facing_minus_whole_pp": -17.924528301886795,
+     "clause1_whole_within_3pp": false,
+     "clause2_facing_within_4pp": false,
+     "clause3_gap_at_least_10pp": false,
+     "pass": false
+    },
+    "T2": {
+     "abs_ordinary_diff_pp": 6.657368599551901,
+     "abs_turn_diff_pp": 17.506452109876058,
+     "drop_pp": 2.393995725737639,
+     "abs_drop_diff_pp": 10.849083510324157,
+     "clause1_ordinary_within_3pp": false,
+     "clause2_turn_within_3pp": false,
+     "clause3_drop_at_least_6pp": false,
+     "clause4_drop_within_3pp_of_voynich": false,
+     "pass": false
+    },
+    "T4": {
+     "abs_h2_diff_bits": 0.7127883149549996,
+     "abs_sd_diff": 0.029943492077423528,
+     "rel_ttr_diff": 0.625,
+     "V_C": 26,
+     "V_V": 21,
+     "text_kind": "fixed_natural_text",
+     "v_clause": "NOT APPLICABLE (fixed natural text; Kim-approved amendment 2)",
+     "v_clause_ok": true,
+     "clause1_h2_and_V": false,
+     "clause2_sd_within_0.20": true,
+     "clause3_ttr_within_25pct": false,
+     "pass": false
+    }
+   },
+   "per_k": [
+    {
+     "T1": {
+      "whole": 93.07145066501701,
+      "facing": 75.14692236313022
+     },
+     "T2": {
+      "ordinary": 70.068033891291,
+      "turn": 67.67403816555336
+     },
+     "T3": {
+      "shows_split": false,
+      "status": "UNDERPOWERED (closed for now)",
+      "selected_digraph": null
+     },
+     "T4": {
+      "tokens": 9762,
+      "V": 26,
+      "alphabet": "abcdefghijklmnopqrstuvwxyz",
+      "h2_within_word": 2.6601897938160626,
+      "h2_with_space_line_stream": 2.9236070327061023,
+      "h2_with_boundaries_vcc": 2.946975476075182,
+      "word_length_sd": 1.7724575204901267,
+      "ttr_N": 9762,
+      "ttr": 0.10940381069452981,
+      "is_fixed_text": true
+     }
+    }
+   ]
+  }
+ },
+ "t3_workers": 6
+}

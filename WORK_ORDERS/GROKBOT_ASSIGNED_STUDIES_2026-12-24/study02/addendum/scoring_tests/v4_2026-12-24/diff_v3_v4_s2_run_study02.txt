@@ -1,0 +1,144 @@
+--- scripts_v3/s2_run_study02.py	2026-12-24 22:01:17.183191193 +0100
++++ scripts_v4/s2_run_study02.py	2026-12-24 22:44:15.293196421 +0100
+@@ -12,6 +12,9 @@
+   STUDY02_AUTHORIZED=1 python3 s2_run_study02.py --phase A --out results_phaseA.json
+   STUDY02_AUTHORIZED=1 python3 s2_run_study02.py --phase B --corpora <dir> --phaseA results_phaseA.json --out results_phaseB.json
+ 
++Addendum v4: --workers N sets the Target 3 null worker count (1 = serial; default = safe cap, or
++STUDY02_WORKERS). Values above the safe cap are refused. Results do not depend on the worker count.
++
+ Comparator corpora directory layout for Phase B (addendum v1 corpus format, JSONL):
+   <dir>/<family_label>/<pool>/<k>.jsonl      k = 0..K_eff-1
+   <dir>/<family_label>/kind.txt              optional; if present must equal the locked Target 4
+@@ -41,6 +44,7 @@
+ assert T3.N_NULL == LOCKED_NULLS
+ SENSITIVITY_READINGS = ('IT2a', 'RF1b_expanded', 'RF1b_reduced', 'RF1b_STA1')
+ STRATA = ('currierB_primary', 'currierB_strict_holdout', 'currierA_secondary')
++_WORKERS = 1
+ 
+ 
+ def gate():
+@@ -69,7 +73,8 @@
+     return (s['h2_within_word'], s['word_length_sd'], s['ttr'])
+ 
+ 
+-def score_voynich_arm(pool, scope, comma_split=False, n_null=T3.N_NULL, boot=True, reading='ZL'):
++def score_voynich_arm(pool, scope, comma_split=False, n_null=T3.N_NULL, boot=True, reading='ZL',
++                      run_nulls=True, workers=1):
+     src = f'study02_voynich_{pool}_{scope}'
+     reading_log = None
+     if reading == 'ZL':
+@@ -81,7 +86,7 @@
+     ev = full if scope == 'full' else SC.select_arm(full, 'evaluation')
+     r1 = T1.score_target1(ev, training_lines=[r['tokens'] for r in cal], training='calibration')
+     r2 = T2.score_target2(ev, training_records=cal, training='calibration')
+-    r3 = T3.score_target3(ev, n_null=n_null)
++    r3 = T3.score_target3(ev, n_null=n_null, run_nulls=run_nulls, workers=workers)
+     r4 = T4.score_target4(ev)
+     out = {'pool': pool, 'scope': scope, 'comma_split': comma_split, 'reading': reading,
+            'encoding': SC.READINGS[reading]['encoding'],
+@@ -104,13 +109,14 @@
+     return out
+ 
+ 
+-def phase_a(n_null=T3.N_NULL):
++def phase_a(n_null=T3.N_NULL, workers=1):
+     res = {'phase': 'A', 'strata': {}}
+     for pool in STRATA:
+-        res['strata'][pool] = {'evaluation': score_voynich_arm(pool, 'evaluation', n_null=n_null)}
++        res['strata'][pool] = {'evaluation': score_voynich_arm(pool, 'evaluation', n_null=n_null, workers=workers)}
+         res['strata'][pool]['comma_sensitivity'] = score_voynich_arm(pool, 'evaluation', comma_split=True,
+-                                                                     n_null=n_null, boot=False)
+-    res['strata'][PRIMARY]['full_pool_descriptive'] = score_voynich_arm(PRIMARY, 'full', n_null=n_null, boot=False)
++                                                                     n_null=n_null, boot=False, workers=workers)
++    res['strata'][PRIMARY]['full_pool_descriptive'] = score_voynich_arm(PRIMARY, 'full', n_null=n_null, boot=False,
++                                                                        workers=workers)
+     p = res['strata'][PRIMARY]['evaluation']['T1']['pooled']
+     a = res['strata']['currierA_secondary']['evaluation']['T1']['pooled']
+     t3s = {pool: ('UNDERPOWERED' if res['strata'][pool]['evaluation']['T3']['observed']['floor']['underpowered']
+@@ -121,16 +127,33 @@
+         T1.exit_ramp_t1(a['whole']['pct'], a['facing']['pct']), t3s)
+     res['voynich_evaluation_V'] = {pool: res['strata'][pool]['evaluation']['T4']['V'] for pool in STRATA}
+     res['marker_rule'] = {pool: {'selected_digraph': res['strata'][pool]['evaluation']['T3'].get('selected_digraph'),
+-                                 'recovered_ch_sh': res['strata'][pool]['evaluation']['T3'].get('marker_rule_ch_sh')}
++                                 'tied_marker_classes': res['strata'][pool]['evaluation']['T3'].get('tied_marker_classes'),
++                                 'recovered_ch_sh': res['strata'][pool]['evaluation']['T3'].get('marker_rule_ch_sh'),
++                                 'selected_label_ch_sh_v3_rule': res['strata'][pool]['evaluation']['T3'].get('marker_rule_selected_label_ch_sh')}
+                           for pool in STRATA}
++    res['marker_rule_definition'] = ('addendum v4 (Kim-approved 24 December 2026, 22:42 Oslo): recovered_ch_sh is TRUE '
++                                     'iff ch+sh, ch or sh is among the classes tied at the selected split (same '
++                                     'junction, same smaller piece). The lexicographic tie-break still selects '
++                                     'selected_digraph; it is disclosed. S does not depend on the label.')
+     # Sensitivity transcriptions (prereg sections 3 and 8): reported per stratum, never used for the
+     # Phase A decision, and unable to rescue a ZL failure.
++    # Addendum v4 (Kim-approved 24 December 2026, 22:42 Oslo): the 12 readings (4 readings x 3 strata)
++    # are report-only. They compute the observed T1/T2/T3/T4 descriptives but run NO Target 3 nulls,
++    # and are labelled descriptive-only. phase_a_decision above has already been computed from the
++    # ZL evaluation arms only.
+     res['sensitivity_readings'] = {}
+     for reading in SENSITIVITY_READINGS:
+         res['sensitivity_readings'][reading] = {}
+         for pool in STRATA:
+-            res['sensitivity_readings'][reading][pool] = score_voynich_arm(
+-                pool, 'evaluation', n_null=n_null, boot=False, reading=reading)
++            r = score_voynich_arm(pool, 'evaluation', n_null=n_null, boot=False, reading=reading,
++                                  run_nulls=False)
++            r['descriptive_only'] = True
++            r['nulls_note'] = 'DESCRIPTIVE ONLY (addendum v4): no Target 3 nulls run for sensitivity readings'
++            t3 = r['T3']
++            if t3.get('nulls') is None and 'status' not in t3:
++                t3['status'] = 'descriptive only: nulls not run (sensitivity reading, addendum v4)'
++            t3['shows_split'] = None
++            res['sensitivity_readings'][reading][pool] = r
+     res['sensitivity_note'] = ('ZL is primary. IT2a, RF1b expanded and RF1b reduced (Grey Mass '
+                                'reconstructions of the STA1 RF1b source) and raw STA1 RF1b are '
+                                'sensitivity only; sensitivity cannot rescue a ZL failure.')
+@@ -142,7 +165,7 @@
+     ev = SC.select_arm(recs, 'evaluation')
+     r1 = T1.score_target1(ev, training_lines=[r['tokens'] for r in cal], training='calibration')['pooled']
+     r2 = T2.score_target2(ev, training_records=cal, training='calibration')
+-    r3 = T3.score_target3(ev, n_null=n_null)
++    r3 = T3.score_target3(ev, n_null=n_null, workers=workers)
+     v4 = voynich['T4']
+     r4 = T4.score_target4(ev, N_ttr=v4['tokens'])
+     r4['is_fixed_text'] = text_kind == 'fixed_natural_text'
+@@ -165,7 +188,7 @@
+     full = list(recs)
+     r1 = T1.score_target1(full, training_lines=[r['tokens'] for r in cal], training='calibration')['pooled']
+     r2 = T2.score_target2(full, training_records=cal, training='calibration')
+-    r3 = T3.score_target3(full, n_null=n_null)
++    r3 = T3.score_target3(full, n_null=n_null, workers=_WORKERS)
+     r4 = T4.score_target4(full, N_ttr=voynich_full['T4']['tokens'])
+     r4['is_fixed_text'] = text_kind == 'fixed_natural_text'
+     return {'T1': {'whole': r1['whole']['pct'], 'facing': r1['facing']['pct']},
+@@ -180,6 +203,7 @@
+         raise SystemExit('Phase A exit ramp fired on the primary arm: Phase B is not run.')
+     corpora_dir = Path(corpora_dir)
+     res = {'phase': 'B', 'families': {}}
++    workers = _WORKERS
+     verdicts = defaultdict(dict)
+     for fam_dir in sorted(p for p in corpora_dir.iterdir() if p.is_dir()):
+         fam = fam_dir.name
+@@ -286,16 +310,21 @@
+     ap.add_argument('--corpora')
+     ap.add_argument('--phaseA')
+     ap.add_argument('--nulls', type=int, default=T3.N_NULL)
++    ap.add_argument('--workers', type=int, default=None,
++                    help='Target 3 null workers (1 = serial). Default: safe cap or STUDY02_WORKERS.')
+     a = ap.parse_args()
+     # addendum v3: --nulls is locked at the preregistered 1,999 per null type (prereg 7.3).
+     if a.nulls != LOCKED_NULLS:
+         raise SystemExit(f'REFUSED: --nulls is locked at {LOCKED_NULLS} (prereg 7.3); got {a.nulls}')
++    global _WORKERS
++    _WORKERS = T3.resolve_workers(a.workers)
+     if Path(a.out).exists():
+         raise SystemExit(f'{a.out} exists; results are written as new files only')
+     if a.phase == 'A':
+-        res = phase_a(a.nulls)
++        res = phase_a(a.nulls, _WORKERS)
+     else:
+         res = phase_b(a.corpora, json.loads(Path(a.phaseA).read_text()), a.nulls)
++    res['t3_workers'] = _WORKERS
+     Path(a.out).write_text(json.dumps(res, indent=1, ensure_ascii=False, default=str) + '\n')
+     print('written', a.out)
+ 

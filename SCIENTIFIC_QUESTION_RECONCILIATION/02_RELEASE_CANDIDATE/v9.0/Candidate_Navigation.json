@@ -1,0 +1,34 @@
+{
+  "version": "v9.0",
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "live_at_build": "v8.8.50",
+  "corpus": "voynich_project_compendium_v9.0.json",
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "junior_independent": true,
+  "authorization": "Candidate construction only",
+  "roots": {
+    "view": "senior_postfreeze_current_scientific_view_v0_5",
+    "active_state": "active_research_state_v1_80",
+    "registry": "root_object_registry_v1_53",
+    "claims": "senior_open_scientific_reconnaissance_v1_0",
+    "independent_review": "senior_independent_reassessment_before_v9_0_v1_0",
+    "equivalence": "senior_historical_equivalence_by_task_v0_1",
+    "questions": "scientific_question_reconciliation_v1_3",
+    "recovery": "scientific_question_reconciliation_v1_3.recovery",
+    "dependency_notes": "scientific_question_reconciliation_v1_3.dependency_review",
+    "graph": "evidence_dependency_graph_v0_21",
+    "graphical_navigation": "active_research_state_v1_80.graphical_navigation",
+    "integrity": "integrity_v9_0_reconnaissance_v0_1",
+    "release": "v9_0_reconnaissance_release_manifest_v0_1",
+    "validation": "reconnaissance_validation_v9_0_v0_1"
+  },
+  "read_first": [
+    "senior_postfreeze_current_scientific_view_v0_5",
+    "senior_open_scientific_reconnaissance_v1_0",
+    "scientific_question_reconciliation_v1_3",
+    "senior_independent_reassessment_before_v9_0_v1_0",
+    "senior_historical_equivalence_by_task_v0_1",
+    "senior_scientific_recovery_batch1_evidence_v0_1",
+    "senior_scientific_recovery_batch2_evidence_v0_1"
+  ]
+}

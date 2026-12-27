@@ -1,0 +1,27 @@
+         1514252414 function calls (1514251710 primitive calls) in 520.692 seconds
+
+   Ordered by: cumulative time
+   List reduced from 37 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001  520.693  520.693 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:281(analyze)
+        1   38.928   38.928  520.490  520.490 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:101(links)
+168793187  107.296    0.000  481.561    0.000 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:89(cost)
+ 15383936  234.461    0.000  374.266    0.000 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:55(lev)
+657263897   69.993    0.000   69.993    0.000 {method 'append' of 'list' objects}
+657217351   68.181    0.000   68.181    0.000 {built-in method builtins.min}
+ 15463438    1.643    0.000    1.643    0.000 {built-in method builtins.len}
+        2    0.118    0.059    0.164    0.082 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:218(best_digraph_split)
+    36752    0.020    0.000    0.023    0.000 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:202(digraphs_in)
+        1    0.000    0.000    0.016    0.016 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:174(count_routes)
+     5305    0.004    0.000    0.015    0.000 {built-in method builtins.sum}
+        2    0.009    0.004    0.014    0.007 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:137(articulation_two_pieces)
+        1    0.008    0.008    0.014    0.014 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:77(__init__)
+        1    0.002    0.002    0.014    0.014 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:162(dist_matrix)
+    23765    0.007    0.000    0.009    0.000 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:169(<genexpr>)
+        1    0.006    0.006    0.008    0.008 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:115(largest_component)
+     9704    0.002    0.000    0.002    0.000 {method 'extend' of 'list' objects}
+        2    0.002    0.001    0.002    0.001 /workspace/voynich-study2-prep/addendum/scripts_v4/s2_target3_network.py:211(_classes)
+
+
+

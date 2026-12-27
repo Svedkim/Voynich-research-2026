@@ -1,0 +1,19 @@
+sample,rule,types,examples
+Q20,kt,235,okaiin 97 / otaiin 77 | okeey 95 / oteey 60 | okain 67 / otain 52
+Q20,chsh,215,chedy 179 / shedy 107 | chey 105 / shey 68 | cheey 67 / sheey 44
+Q20,e,273,cheey 67 / chey 105 | qokedy 60 / qokeedy 133 | otedy 57 / oteedy 57
+Q20,i,135,qokaiin 118 / qokain 100 | okaiin 97 / okain 67 | otaiin 77 / otain 52
+Q20,qo,200,okaiin 97 / qokaiin 118 | okeey 95 / qokeey 156 | okain 67 / qokain 100
+Q20,compound,1090,okaiin 97 / qokain 100 | otaiin 77 / qokaiin 118 | otaiin 77 / qokain 100
+other_B,kt,223,okedy 61 / otedy 63 | qokedy 179 / qotedy 60 | qokeedy 147 / qoteedy 40
+other_B,chsh,202,chedy 225 / shedy 236 | chey 89 / shey 89 | cheey 42 / sheey 38
+other_B,e,156,qokedy 179 / qokeedy 147 | okedy 61 / okeedy 46 | qokeey 91 / qokey 45
+other_B,i,72,qokaiin 114 / qokain 150 | okaiin 58 / okain 55 | daiin 142 / dain 45
+other_B,qo,152,ol 180 / qol 75 | okedy 61 / qokedy 179 | otedy 63 / qotedy 60
+other_B,compound,739,otedy 63 / qokedy 179 | otedy 63 / qokeedy 147 | okedy 61 / qokeedy 147
+A,kt,234,qokchy 27 / qotchy 38 | okol 24 / otol 23 | ckhey 22 / cthey 23
+A,chsh,166,chol 161 / shol 65 | chey 54 / shey 35 | chor 98 / shor 34
+A,e,120,cheey 26 / chey 54 | sheey 23 / shey 35 | okeey 29 / okey 17
+A,i,60,daiin 326 / dain 51 | saiin 29 / sain 8 | daiiin 7 / daiin 326
+A,qo,125,okeey 29 / qokeey 35 | okeol 33 / qokeol 27 | okol 24 / qokol 32
+A,compound,541,cheey 26 / shey 35 | oty 26 / qoky 24 | chey 54 / sheey 23

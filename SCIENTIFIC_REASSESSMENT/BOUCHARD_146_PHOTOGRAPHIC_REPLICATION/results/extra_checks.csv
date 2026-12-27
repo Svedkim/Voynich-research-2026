@@ -1,0 +1,6 @@
+measure,omit_endpoint_disagreements_over_40px,n,score,p,positive_sides
+extended,False,881,9.95019695,5e-05,20
+double_only,False,701,8.53524883,5e-05,19
+form,True,928,17.4119255,0.0007,14
+visual,True,754,8.96211149,5e-05,18
+cross,True,701,10.5764023,5e-05,19

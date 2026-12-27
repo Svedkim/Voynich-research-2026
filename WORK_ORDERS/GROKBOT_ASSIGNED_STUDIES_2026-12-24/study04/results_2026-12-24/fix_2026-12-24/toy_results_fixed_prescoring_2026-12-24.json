@@ -1,0 +1,975 @@
+{
+ "tests": 110,
+ "passed": 110,
+ "failed": 0,
+ "results": [
+  {
+   "test": "estimator: car() delta equals independent brute force",
+   "passed": true,
+   "detail": {
+    "car": -0.02025046815442304,
+    "brute": -0.02025046815442304,
+    "N": 120
+   }
+  },
+  {
+   "test": "estimator: diagnostic replay equals car() delta",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "estimator: hand-computed delta = log(7.5/4.5)",
+   "passed": true,
+   "detail": {
+    "delta": 0.5108256237659907,
+    "expected": 0.5108256237659907,
+    "N": 12
+   }
+  },
+  {
+   "test": "estimator: rare/unseen pooling matches brute force",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "events: paragraph-start dropped, non-P0 dropped, positions",
+   "passed": true,
+   "detail": [
+    [
+     "a",
+     0
+    ],
+    [
+     "b",
+     1
+    ],
+    [
+     "c",
+     1
+    ],
+    [
+     "f",
+     2
+    ],
+    [
+     "a",
+     0
+    ],
+    [
+     "c",
+     2
+    ]
+   ]
+  },
+  {
+   "test": "Holm: step-down stops at first failure",
+   "passed": true,
+   "detail": {
+    "a": true,
+    "b": true,
+    "c": false,
+    "d": false,
+    "e": false,
+    "f": false
+   }
+  },
+  {
+   "test": "Holm: strict < (p equal to 0.05/6 is not rejected)",
+   "passed": true,
+   "detail": {
+    "a": false,
+    "b": false,
+    "c": false,
+    "d": false,
+    "e": false,
+    "f": false
+   }
+  },
+  {
+   "test": "Holm: second threshold 0.05/5 applies after first rejection",
+   "passed": true,
+   "detail": {
+    "a": true,
+    "b": true,
+    "c": false,
+    "d": false,
+    "e": false,
+    "f": false
+   }
+  },
+  {
+   "test": "attenuation bar = 0.0072375431838665625",
+   "passed": true,
+   "detail": 0.0072375431838665625
+  },
+  {
+   "test": "class POS",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "class POS at bar",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "class POS_ATTENUATED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "class DIR",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "class NEG",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "class NEG delta 0",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "class NOT_EVALUABLE B=7",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "axis CONFIRMED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "axis WEAKENED (POS+ATT)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "axis WEAKENED (POS+NEG)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "axis NOT_REPRODUCED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "axis v3: one NE + POS -> WEAKENED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "axis v3: one NE + POS_ATTENUATED -> WEAKENED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "axis v3: one NE + DIR -> NOT_EVALUABLE",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "axis v3: one NE + NEG -> NOT_EVALUABLE",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "axis v3: one NE arm never gives CONFIRMED or NOT_REPRODUCED",
+   "passed": true,
+   "detail": [
+    "WEAKENED",
+    "WEAKENED",
+    "NOT_EVALUABLE",
+    "NOT_EVALUABLE",
+    "WEAKENED",
+    "WEAKENED",
+    "NOT_EVALUABLE",
+    "NOT_EVALUABLE"
+   ]
+  },
+  {
+   "test": "axis v3: CONFIRMED only when both arms POS",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "axis both NE",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "overall CONFIRMED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "overall NOT REPRODUCED (transcription)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "overall NOT REPRODUCED (2 axes)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "overall WEAKENED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "overall v3: NOT_EVALUABLE axis -> UNDERPOWERED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "overall v3: NOT_EVALUABLE transcription axis -> UNDERPOWERED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "overall v3: NOT_EVALUABLE + one NOT_REPRODUCED -> UNDERPOWERED (NE not counted as NR)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "overall v3: NOT_EVALUABLE axis never NOT REPRODUCED unless an actual NR verdict applies",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "overall v3: actual NOT REPRODUCED takes precedence over a NOT_EVALUABLE axis",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "Holm m = 6 kept when an arm is NOT_EVALUABLE (same rejections as all-evaluable)",
+   "passed": true,
+   "detail": {
+    "T_IT": "POS",
+    "T_RF": "POS",
+    "L_A": "POS",
+    "L_B": "POS",
+    "S_H": "POS",
+    "S_NONH": "NOT_EVALUABLE"
+   }
+  },
+  {
+   "test": "Holm m = 6 kept: p = 0.009 rejected by neither m=6 first step (0.00833) ",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate PASS",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate FAIL non-specific",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate INVALID",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate INVALID hash",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate SPLIT (axes disagree)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate SPLIT (within axis POS vs NEG)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate MIXED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate UNDERPOWERED (arm NE)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate UNDERPOWERED specificity NE (v2 edge case)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate FAIL beats UNDERPOWERED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate v3: UNDERPOWERED overall (NOT_EVALUABLE axis)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "gate v3: both arms NE -> axis NE -> UNDERPOWERED",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "generic family: hand-built primary cases",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "test": "generic family: max 36 families",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "sensitivity table: EVA u in V",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "primary table: EVA u in X",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "sensitivity table: CREMMA U+E000 in K",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "primary table: CREMMA U+E000 in X",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "generic mapping contains every non-empty token",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "coverage: loci present/missing",
+   "passed": true,
+   "detail": {
+    "loci_total": 4,
+    "loci_present": 3,
+    "loci_missing": 1,
+    "eligible_lines": 2,
+    "tokens_on_eligible_lines": 9,
+    "event_position_tokens": 6,
+    "eligible_events": 5,
+    "no_family": 1,
+    "no_family_contains_x": 0,
+    "no_family_absent_from_step4b": 1,
+    "lines_token_identical_to_ZL": 0,
+    "distinct_families": 2,
+    "bifolios_with_eligible_events": 1,
+    "eligible_events_per_bifolio": {
+     "A-2": 5
+    },
+    "transcription": "ALT"
+   }
+  },
+  {
+   "test": "coverage: eligible events",
+   "passed": true,
+   "detail": 5
+  },
+  {
+   "test": "coverage: no-family split",
+   "passed": true,
+   "detail": {
+    "loci_total": 4,
+    "loci_present": 3,
+    "loci_missing": 1,
+    "eligible_lines": 2,
+    "tokens_on_eligible_lines": 9,
+    "event_position_tokens": 6,
+    "eligible_events": 5,
+    "no_family": 1,
+    "no_family_contains_x": 0,
+    "no_family_absent_from_step4b": 1,
+    "lines_token_identical_to_ZL": 0,
+    "distinct_families": 2,
+    "bifolios_with_eligible_events": 1,
+    "eligible_events_per_bifolio": {
+     "A-2": 5
+    },
+    "transcription": "ALT"
+   }
+  },
+  {
+   "test": "paired: positions and unpaired line counts",
+   "passed": true,
+   "detail": {
+    "lines_same_token_count": 1,
+    "positions_family_ZL_only": 1,
+    "lines_token_count_differs": 1,
+    "unpaired_event_positions_on_such_lines": 2,
+    "lines_missing_in_alt": 1,
+    "paired_positions": 3
+   }
+  },
+  {
+   "test": "paired: same positions on both sides",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "Caesar cleaner: headings, nav, markers, brackets, footer removed; normalized",
+   "passed": true,
+   "detail": [
+    "gallia",
+    "est",
+    "omnis",
+    "divisa",
+    "is",
+    "m",
+    "messala",
+    "m",
+    "pisone",
+    "consulibus",
+    "caesar",
+    "venit",
+    "finis"
+   ]
+  },
+  {
+   "test": "positions: n=6 -> 4 events; n=3 -> 2; n=1 -> 1",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "round half up",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "layout: template repeated cyclically, partial tail discarded",
+   "passed": true,
+   "detail": 9
+  },
+  {
+   "test": "blocks: closed once >= M events",
+   "passed": true,
+   "detail": {
+    "sizes": [
+     12,
+     12
+    ],
+    "rem": 2
+   }
+  },
+  {
+   "test": "fixed corpora: disjoint stretches of B_s blocks",
+   "passed": true,
+   "detail": {
+    "K_eff": 2,
+    "blocks_total": 7,
+    "blocks_in_corpora": 6,
+    "blocks_unused_tail": 1,
+    "fallback_single_corpus_all_blocks": false,
+    "gating_eligible": false,
+    "gate_note": "fewer than 20 complete blocks: NOT_EVALUABLE for gating, descriptive only (fallback)"
+   }
+  },
+  {
+   "test": "fixed corpora: fallback single corpus when < B_s blocks",
+   "passed": true,
+   "detail": {
+    "K_eff": 1,
+    "blocks_total": 5,
+    "blocks_in_corpora": 5,
+    "blocks_unused_tail": 0,
+    "fallback_single_corpus_all_blocks": true,
+    "gating_eligible": false,
+    "gate_note": "fewer than 20 complete blocks: NOT_EVALUABLE for gating, descriptive only (fallback)"
+   }
+  },
+  {
+   "test": "generator corpus: exactly B_s blocks",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "upper median: odd and even",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "corpus events: block ids as resampling units",
+   "passed": true,
+   "detail": 24
+  },
+  {
+   "test": "metadata: frozen M reproduced for included_all",
+   "passed": true,
+   "detail": {
+    "median": 224.5,
+    "bifolios": 42,
+    "frozen_M": 225,
+    "lines": 2604
+   }
+  },
+  {
+   "test": "metadata: frozen M reproduced for L_A",
+   "passed": true,
+   "detail": {
+    "median": 171,
+    "bifolios": 27,
+    "frozen_M": 171,
+    "lines": 1455
+   }
+  },
+  {
+   "test": "metadata: frozen M reproduced for L_B",
+   "passed": true,
+   "detail": {
+    "median": 312,
+    "bifolios": 13,
+    "frozen_M": 312,
+    "lines": 1114
+   }
+  },
+  {
+   "test": "metadata: frozen M reproduced for B_strict9",
+   "passed": true,
+   "detail": {
+    "median": 281,
+    "bifolios": 9,
+    "frozen_M": 281,
+    "lines": 525
+   }
+  },
+  {
+   "test": "metadata: frozen M reproduced for S_H",
+   "passed": true,
+   "detail": {
+    "median": 175.5,
+    "bifolios": 32,
+    "frozen_M": 176,
+    "lines": 1524
+   }
+  },
+  {
+   "test": "metadata: frozen M reproduced for S_NONH",
+   "passed": true,
+   "detail": {
+    "median": 515.0,
+    "bifolios": 12,
+    "frozen_M": 515,
+    "lines": 1080
+   }
+  },
+  {
+   "test": "fitting scope: 21 calibration + 21 remaining = 42 included",
+   "passed": true,
+   "detail": {
+    "fitting": [
+     "A-2",
+     "A-3",
+     "A-4",
+     "B-1",
+     "B-2",
+     "B-4",
+     "D-1",
+     "D-2",
+     "D-4",
+     "E-4",
+     "F-2",
+     "F-3",
+     "G-2",
+     "H-1",
+     "H-2",
+     "M-3",
+     "M-5",
+     "O-1",
+     "O-2",
+     "Q-1",
+     "Q-2"
+    ],
+    "remaining": [
+     "B-3",
+     "C-1",
+     "C-2",
+     "C-3",
+     "C-4",
+     "D-3",
+     "E-1",
+     "E-2",
+     "E-3",
+     "F-1",
+     "F-4",
+     "G-1",
+     "G-3",
+     "G-4",
+     "I-1",
+     "J-1",
+     "M-2",
+     "M-4",
+     "N-1",
+     "S-1",
+     "S-2"
+    ],
+    "included": [
+     "A-2",
+     "A-3",
+     "A-4",
+     "B-1",
+     "B-2",
+     "B-3",
+     "B-4",
+     "C-1",
+     "C-2",
+     "C-3",
+     "C-4",
+     "D-1",
+     "D-2",
+     "D-3",
+     "D-4",
+     "E-1",
+     "E-2",
+     "E-3",
+     "E-4",
+     "F-1",
+     "F-2",
+     "F-3",
+     "F-4",
+     "G-1",
+     "G-2",
+     "G-3",
+     "G-4",
+     "H-1",
+     "H-2",
+     "I-1",
+     "J-1",
+     "M-2",
+     "M-3",
+     "M-4",
+     "M-5",
+     "N-1",
+     "O-1",
+     "O-2",
+     "Q-1",
+     "Q-2",
+     "S-1",
+     "S-2"
+    ]
+   }
+  },
+  {
+   "test": "fitting scope: no excluded bifolio; I-1/J-1 in remaining",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "comparable yes",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "comparable no (LB <= 0)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "comparable no (delta < half)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "short control not gating",
+   "passed": true,
+   "detail": "NOT_EVALUABLE for gating (< 20 complete blocks); descriptive fallback"
+  },
+  {
+   "test": "specificity SPECIFIC",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "specificity NON_SPECIFIC",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "specificity NOT_EVALUABLE when Voynich LB <= 0",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "specificity NOT_EVALUABLE when Voynich delta <= 0",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "specificity UNDERPOWERED when no natural control gating",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "control summary: even K upper median",
+   "passed": true,
+   "detail": {
+    "K_eff": 4,
+    "K_evaluable": 4,
+    "blocks_in_corpora": 168,
+    "median_delta": 0.03,
+    "median_LB": 0.015,
+    "median_rule": "upper of the two middle values when the count is even",
+    "status": "OK",
+    "gating": true
+   }
+  },
+  {
+   "test": "exclusions: T-1 and M-1 removed as whole bifolios",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "generator cardan_rugg: 500 tokens, deterministic in seed",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "generator markov_char2: 500 tokens, deterministic in seed",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "generator markov_char3: 500 tokens, deterministic in seed",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "generator markov_word2: 500 tokens, deterministic in seed",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "generator cardan_rugg: different seed gives different stream",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "pin_report: all pins match, ok True",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "pin_report: final prereg path is prereg v3",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "pin_report: wrong expected hash -> ok False",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "pin_report: missing file -> ok False, no exception",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "pre-scoring: valid toy corpora pass",
+   "passed": true,
+   "detail": []
+  },
+  {
+   "test": "pre-scoring: short generator (incomplete corpus) fails",
+   "passed": true,
+   "detail": [
+    "timm/included_all seed 20261227: generator too short (1 blocks available, 3 needed)",
+    "timm/included_all: K_eff 19 (19 corpora), expected 20",
+    "timm/included_all: info file timm__included_all__info.json differs from the in-memory info",
+    "unexpected files in corpus folder: ['timm__included_all__c19.jsonl']"
+   ]
+  },
+  {
+   "test": "pre-scoring: missing corpus file fails",
+   "passed": true,
+   "detail": [
+    "naibbe/included_all: corpus file missing naibbe__included_all__c05.jsonl"
+   ]
+  },
+  {
+   "test": "pre-scoring: corpus file differing from memory fails",
+   "passed": true,
+   "detail": [
+    "forme_of_cury/included_all: corpus file forme_of_cury__included_all__c00.jsonl differs from the in-memory corpus"
+   ]
+  },
+  {
+   "test": "pre-scoring: Timm raw output not reproducible fails",
+   "passed": true,
+   "detail": [
+    "timm/included_all seed 20261224: Timm raw output not reproducible",
+    "timm/included_all seed 20261225: Timm raw output not reproducible",
+    "timm/included_all seed 20261226: Timm raw output not reproducible",
+    "timm/included_all seed 20261227: Timm raw output not reproducible",
+    "timm/included_all seed 20261228: Timm raw output not reproducible",
+    "timm/included_all seed 20261229: Timm raw output not reproducible",
+    "timm/included_all seed 20261230: Timm raw output not reproducible",
+    "timm/included_all seed 20261231: Timm raw output not reproducible",
+    "timm/included_all seed 20261232: Timm raw output not reproducible",
+    "timm/included_all seed 20261233: Timm raw output not reproducible",
+    "timm/included_all seed 20261234: Timm raw output not reproducible",
+    "timm/included_all seed 20261235: Timm raw output not reproducible",
+    "timm/included_all seed 20261236: Timm raw output not reproducible",
+    "timm/included_all seed 20261237: Timm raw output not reproducible",
+    "timm/included_all seed 20261238: Timm raw output not reproducible",
+    "timm/included_all seed 20261239: Timm raw output not reproducible",
+    "timm/included_all seed 20261240: Timm raw output not reproducible",
+    "timm/included_all seed 20261241: Timm raw output not reproducible",
+    "timm/included_all seed 20261242: Timm raw output not reproducible",
+    "timm/included_all seed 20261243: Timm raw output not reproducible"
+   ]
+  },
+  {
+   "test": "pre-scoring: non-deterministic Naibbe output fails",
+   "passed": true,
+   "detail": [
+    "naibbe/included_all seed 20261224: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261224: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261225: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261225: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261226: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261226: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261227: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261227: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261228: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261228: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261229: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261229: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261230: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261230: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261231: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261231: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261232: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261232: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261233: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261233: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261234: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261234: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261235: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261235: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261236: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261236: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261237: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261237: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261238: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261238: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261239: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261239: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261240: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261240: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261241: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261241: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261242: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261242: Naibbe output not deterministic in seed",
+    "naibbe/included_all seed 20261243: repeat stream length 4999 != 5000",
+    "naibbe/included_all seed 20261243: Naibbe output not deterministic in seed",
+    "timm/included_all seed 20261224: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261225: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261226: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261227: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261228: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261229: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261230: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261231: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261232: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261233: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261234: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261235: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261236: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261237: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261238: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261239: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261240: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261241: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261242: repeat stream length 4999 != 5000",
+    "timm/included_all seed 20261243: repeat stream length 4999 != 5000"
+   ]
+  },
+  {
+   "test": "pre-scoring: unexpected file in corpus folder fails",
+   "passed": true,
+   "detail": [
+    "unexpected files in corpus folder: ['stray.txt']"
+   ]
+  },
+  {
+   "test": "runner refuses without STUDY04_AUTHORIZED=1",
+   "passed": true,
+   "detail": "REFUSED: Study #4 scoring is not authorized (new_test_authorized: false). Set STUDY04_AUTHORIZED=1 only after Voynich Checker review and Kim's written sign-off."
+  },
+  {
+   "test": "reused Study #2 script copies match pinned hashes",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "test": "input pins match",
+   "passed": true,
+   "detail": null
+  }
+ ],
+ "metadata_only": {
+  "included_all": {
+   "median": 224.5,
+   "bifolios": 42,
+   "frozen_M": 225,
+   "lines": 2604
+  },
+  "L_A": {
+   "median": 171,
+   "bifolios": 27,
+   "frozen_M": 171,
+   "lines": 1455
+  },
+  "L_B": {
+   "median": 312,
+   "bifolios": 13,
+   "frozen_M": 312,
+   "lines": 1114
+  },
+  "B_strict9": {
+   "median": 281,
+   "bifolios": 9,
+   "frozen_M": 281,
+   "lines": 525
+  },
+  "S_H": {
+   "median": 175.5,
+   "bifolios": 32,
+   "frozen_M": 176,
+   "lines": 1524
+  },
+  "S_NONH": {
+   "median": 515.0,
+   "bifolios": 12,
+   "frozen_M": 515,
+   "lines": 1080
+  },
+  "remaining_not_fitting": {
+   "median": 220,
+   "bifolios": 21,
+   "M": 220,
+   "lines": 1274
+  }
+ },
+ "numpy": "2.5.5",
+ "python": "3.13.5"
+}

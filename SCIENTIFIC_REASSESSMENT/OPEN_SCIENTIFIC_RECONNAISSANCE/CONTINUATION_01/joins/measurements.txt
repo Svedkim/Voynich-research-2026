@@ -1,0 +1,56 @@
+Yale TIFF IDs, followed by the approximate x and y used as the polar centre
+Leo 1006204 2280 1770
+Libra 1006205 1645 1695
+Scorpio 1006206 1264 1716
+
+Scorpio  |  candidate radial tracks, strongest contrast per manual interval
+degrees   search interval: peak (contrast)     dark-pixel median at G thresholds 145 155 165
+312-317   941-948: 945 (16.2)   1008-1015: 1011 (14.7)   r > 953: 967, 967, 968
+321.6-324   941-948: 945 (17.2)   962-977: 966 (9.1)   1008-1015: 1011 (8.9)
+330-335   962-977: 974 (3.7)   1025-1033: 1029 (6.0)   r > 982: 995, 995, 996
+333-337   962-977: 974 (13.4)   1025-1033: 1029 (11.0)   r > 982: 991, 993, 995
+Scorpio marker points  |  approximate positions
+324.8 deg  r 945  native (719, 944)
+324.8 deg  r 966  native (707, 927)
+322.5 deg  r 945  native (689, 966)
+322.5 deg  r 966  native (676, 950)
+Scorpio upright  x 534 y 804 width 322 height 207
+
+Leo  |  candidate radial tracks, strongest contrast per manual interval
+degrees   search interval: peak (contrast)     dark-pixel median at G thresholds 145 155 165
+249-253   1192-1210: 1204 (11.0)   1267-1280: 1274 (13.3)
+258-261   1188-1206: 1197 (9.3)
+264-268   1188-1206: 1194 (7.4)
+Leo approximate blank interval at r=1220, 258-264 deg 128 pixels
+Leo upright  x 1994 y 360 width 300 height 230
+Leo upright  x 2356 y 373 width 300 height 230
+Leo upright  x 2681 y 473 width 300 height 230
+
+Libra  |  candidate radial tracks, strongest contrast per manual interval
+degrees   search interval: peak (contrast)     dark-pixel median at G thresholds 145 155 165
+285-289   1140-1157: 1152 (14.0)   1223-1244: 1236 (9.7)
+292-296   1140-1157: 1148 (8.2)   1223-1244: 1231 (7.3)
+
+Libra   o1 to a2 span 11.42 degrees, centre perturbation 10.92 to 11.96
+
+Libra  |  manual point, native x y, bearing, radius, chord from first o, projected along chord to first a
+o1  551 1277  290.91  1171.1  0.0  0.0
+o2  587 1196  295.25  1169.8  88.6  88.6
+a1  622 1118  299.42  1174.5  174.1  174.1
+a2  659 1071  302.33  1166.9  232.6  232.1
+
+Scorpio   o1 to a2 span 14.06 degrees, centre perturbation 13.31 to 14.88
+
+Scorpio  |  manual point, native x y, bearing, radius, chord from first o, projected along chord to first a
+o1  362 1358  291.65  970.4  0.0  0.0
+o2  404 1278  296.99  965.1  90.4  90.4
+a1  442 1208  301.72  966.3  170.0  170.0
+a2  482 1154  305.70  963.0  236.7  236.5
+
+Libra again   o1 to a2 span 10.86 degrees, centre perturbation 10.38 to 11.39
+
+Libra  |  manual point, native x y, bearing, radius, chord from first o, projected along chord to first a
+o1  2198 641  27.68  1190.3  0.0  0.0
+o2  2265 676  31.32  1192.8  75.6  75.4
+a1  2345 731  35.98  1191.3  172.4  172.4
+a2  2386 765  38.55  1189.1  225.2  225.1

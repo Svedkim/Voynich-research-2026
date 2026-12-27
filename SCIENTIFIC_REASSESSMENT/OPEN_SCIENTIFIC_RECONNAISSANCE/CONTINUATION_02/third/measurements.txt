@@ -1,0 +1,54 @@
+Pack 8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52
+793 ZL3b-n.txt <f18v.6,+P0>      qotor,chor.otchy.qokeees.chy.s.ar.ykar
+984 ZL3b-n.txt <f23r.9,+P0>      okol,ok,shy.qokol,dy<->dal.[d:j]she.qokeees.y.oly<->daiin.dal
+8020 ZL3b-n.txt <f113r.34,+P0>    <%>palshsar.lshdaiin.otshsaiin.shocfhy.qopchear.shkair.qopchdy.qoteedy.rchedy.ldy
+8021 ZL3b-n.txt <f113r.35,+P0>    y,sh,s,sheeo,lkeeos.aiin.qokeees.okchedy.qotaiin.otar.okar.ockhy.rchdy.qosain
+8022 ZL3b-n.txt <f113r.36,+P0>    dcheey.sheody.shedain<$>
+8998 RF1b-e.txt <f18v.6,+P0>      qotor.chor.otchy.qokeees.chy.s.ar.ykar
+9120 RF1b-e.txt <f23r.9,+P0>      okol.okshy.qokoldy<->d@221;l.@152;,she.qokeees.y.oly<->daiin.dal
+13843 RF1b-e.txt <f113r.34,+P0>    palshsar.lsh@152;aiin.otshsaiin.shocphy.qopchear.sh@176;air.qopchdy.qoteedy.rchedy.ldy
+13844 RF1b-e.txt <f113r.35,+P0>    yshssheeo.lkeeos.aiin.qokeees.okchedy.qotaiin.otar.okar.ockhy.rchedy.qosain
+13845 RF1b-e.txt <f113r.36,+P0>    dcheey.she@221;dy.shedain
+14620 RF1b-er.txt <f18v.6,+P0>      qotor.chor.otchy.qokeees.chy.s.ar.ykar
+14742 RF1b-er.txt <f23r.9,+P0>      okol.okshy.qokoldy<->dal.d,she.qokeees.y.oly<->daiin.dal
+19465 RF1b-er.txt <f113r.34,+P0>    palshsar.lshdaiin.otshsaiin.shocphy.qopchear.shkair.qopchdy.qoteedy.rchedy.ldy
+19466 RF1b-er.txt <f113r.35,+P0>    yshssheeo.lkeeos.aiin.qokeees.okchedy.qotaiin.otar.okar.ockhy.rchedy.qosain
+19467 RF1b-er.txt <f113r.36,+P0>    dcheey.sheady.shedain
+20274 GC2a-n.txt <f18v.6,+P0>      4okoy.1oy.ok19.4ohds.19.s.ay.9hay
+20405 GC2a-n.txt <f23r.9,+P0>      ohoe.oh29.4ohoe,89.8Ae.7.3c.4ohds,9.oe9.8am.8ae
+25292 GC2a-n.txt <f113r.34,+P0>    <%>gae2say.e27am.ok2Tam.2oJ9.4oj1cay.2Waz.4og189.4okcc89.y1c89.e89
+25293 GC2a-n.txt <f113r.35,+P0>    92s,2Co.e,hCos.am.4ohds.oh1c89.4okam.okay.ohay.oH9.y1c89.4osan
+25294 GC2a-n.txt <f113r.36,+P0>    81C9.2cA89.2c8an<$>
+26072 IT2a-n.txt <f18v.6,+P0>      qotor.chor.otchy.qokeees.chy.s.ar.ykar
+26194 IT2a-n.txt <f23r.9,+P0>      okol.ok.shy.qokol.dy<->dal.dshe.qokeees.y.oly<->daiin.dal
+30751 IT2a-n.txt <f113r.34,+P0>    <%>palshsar.lshdaiin.otshsaiin.shocfhy.qopchear.shkair.qopchdy.qoteedy.rchedy.ldy
+30752 IT2a-n.txt <f113r.35,+P0>    yshs.sheeo.lkeeos.aiin.qokeees.okchedy.qotaiin.otar.okar.ockhy.rchedy.qosain
+30753 IT2a-n.txt <f113r.36,+P0>    dcheey.sheody.shedain<$>
+Yale 1006109 (2846, 3781) 85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251
+Yale 1006118 (2650, 3705) 026a7d4c704c23696a9ad9b75900be5e29184bcda4bfeed1d3abe8dc8774c50e
+Yale 1006270 (2582, 3787) bdc44a2e1877ed4ea59c28af947c37d243a91e4a7213638094dd20e4390077d6
+Selected distances in TIFF pixels at L < 115, 125, 135. At 125 also horizontal separation and nearest pixels.
+18v.6 otchy.qokeees (1895, 885, 1936, 934) (1940, 883, 1980, 931)
+  [32.0, 32.0, 32.0] 32 [1927, 912] [1959, 912]
+18v.6 qokeees.chy (2125, 866, 2164, 922) (2175, 886, 2204, 921)
+  [36.7, 36.2, 35.8] 29 [2153, 882] [2185, 899]
+23r.9 she.qokeees (1210, 1003, 1238, 1038) (1250, 998, 1285, 1035)
+  [34.0, 34.0, 33.0] 34 [1225, 1024] [1259, 1024]
+23r.9 qokeees.y (1415, 981, 1448, 1047) (1454, 1010, 1489, 1047)
+  [13.6, 13.3, 13.2] 13 [1445, 1026] [1458, 1029]
+23r.9 qokeees.y omit tip (1415, 981, 1440, 1047) (1454, 1010, 1489, 1047)
+  [22.0, 22.0, 21.0] 19 [1436, 1030] [1458, 1030]
+113r.35 lkeeos.aiin (645, 2195, 681, 2239) (694, 2211, 736, 2243)
+  [44.3, 41.8, 41.8] 37 [673, 2215] [712, 2230]
+113r.35 aiin.qokeees (769, 2206, 812, 2257) (822, 2220, 866, 2269)
+  [39.0, 29.3, 29.3] 29 [805, 2232] [834, 2236]
+113r.35 qokeees.okchedy (981, 2200, 1024, 2254) (1031, 2219, 1067, 2256)
+  [40.7, 40.7, 39.8] 34 [1013, 2218] [1049, 2237]
+113r.35 okchedy.qotaiin (1179, 2225, 1212, 2263) (1220, 2230, 1258, 2267)
+  [29.0, 27.0, 25.0] 27 [1202, 2252] [1229, 2251]
+f113r.35. Can the pale seed reach the edge of the 33 x 29 window by steps up/down/left/right?
+shee[o] 477 2213 closed closed closed
+lkee[o]s 622 2226 open open open
+q[o]keees 889 2240 closed closed closed
+qokee[e]s 974 2237 open open open
+[o]kchedy 1058 2236 open open open

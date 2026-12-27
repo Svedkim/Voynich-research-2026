@@ -1,0 +1,11 @@
+source	regex	locator	column	literal	native
+ZL3b-n.txt	cthy[.,]?(?:[cs]h|\{ch'\})o[.,]?cthy	f20v.7	4	cthy.sho.cthy	shocthy.sho.cthy.daiin.sheoy.tey.s<->soaiin
+ZL3b-n.txt	cthy[.,]?(?:[cs]h|\{ch'\})o[.,]?cthy	f22v.15	5	cthy.chocthy	sho.cthy.chocthy.qokchy.dory
+RF1b-e.txt	cthy[.,]?(?:[cs]h|\{ch'\})o[.,]?cthy	f20v.7	4	cthy.{ch'}o.cthy	shocthy.{ch'}o.cthy.daiin.{ch'}eoy.tey.s<->soaiin
+RF1b-e.txt	cthy[.,]?(?:[cs]h|\{ch'\})o[.,]?cthy	f22v.15	5	cthy.chocthy	sho.cthy.chocthy.qokchy.dory
+RF1b-er.txt	cthy[.,]?(?:[cs]h|\{ch'\})o[.,]?cthy	f20v.7	4	cthy.sho.cthy	shocthy.sho.cthy.daiin.sheoy.tey.s<->soaiin
+RF1b-er.txt	cthy[.,]?(?:[cs]h|\{ch'\})o[.,]?cthy	f22v.15	5	cthy.chocthy	sho.cthy.chocthy.qokchy.dory
+GC2a-n.txt	K9[.,]?[125]o[.,]?K9	f20v.7	3	K9.5o.K9	2oK9.5o.K9.8,am.5co9.kc9.s.soam
+GC2a-n.txt	K9[.,]?[125]o[.,]?K9	f22v.15	4	K9.1oK9	2o.K9.1oK9.4oh19.8oy9
+IT2a-n.txt	cthy[.,]?(?:[cs]h|\{ch'\})o[.,]?cthy	f20v.7	4	cthy.sho.cthy	shocthy.sho.cthy.daiin.sheoy.tey.s<->soaiin
+IT2a-n.txt	cthy[.,]?(?:[cs]h|\{ch'\})o[.,]?cthy	f22v.15	5	cthy.chocthy	sho.cthy.chocthy.qokchy.dory<$>

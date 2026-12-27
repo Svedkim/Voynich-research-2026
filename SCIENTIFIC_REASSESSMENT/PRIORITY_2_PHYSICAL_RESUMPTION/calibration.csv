@@ -1,0 +1,9 @@
+id,panel,view,span,key,A,B,both_correct,frozen_start,frozen_end,far_A,far_B,exposed_px,registration,later_first_run,geometry
+K1,U22,V03,short,filled,filled,filled,1,1306,1375,1310,1310,0,no detected overrun,not applicable,0
+K2,U20,V05,short,empty,empty,empty,1,1308,1377,1304,1304,0,no detected overrun,no,1
+K3,U26,V02,short,empty,empty,empty,1,1548,1620,1547,1547,0,no detected overrun,no,0
+K4,U02,V06,short,filled,filled,filled,1,1979,2051,1984,1983,0,no detected overrun,not applicable,1
+K5,U10,V08,long,empty,empty,empty,1,1600,1666,1500,1500,13,invalid,invalid,0
+K6,U07,V04,long,empty,empty,empty,1,1229,1304,1231,1230,0,no detected overrun,no,0
+K7,U35,V01,long,filled,filled,filled,1,1220,1295,1222,1221,0,no detected overrun,not applicable,0
+K8,U19,V07,long,filled,filled,filled,1,1171,1240,1170,1170,0,no detected overrun,not applicable,0

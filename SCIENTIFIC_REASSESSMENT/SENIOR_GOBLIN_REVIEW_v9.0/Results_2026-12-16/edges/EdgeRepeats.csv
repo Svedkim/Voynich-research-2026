@@ -1,0 +1,11 @@
+kind,left,left_no,right,right_no,form,page_pairs,other_right_matches
+line,"f35v.16,+P0",3,"f35v.17,+P0",1,daiin,20,1
+line,"f47v.11,+P0",9,"f47v.12,+P0",1,chy,12,0
+line,"f78v.22,+P0",9,"f78v.23,+P0",1,qol,30,2
+line,"f82r.3,+P0",6,"f82r.4,+P0",1,qokaiin,29,1
+line,"f84r.39,+P1",6,"f84r.40,+P1",1,qokeedy,28,1
+line,"f87r.13,+P0",6,"f87r.14,+P0",1,daiin,14,1
+drawing,"f26r.9,+P0",6,"f26r.9,+P0",7,dy,19,1
+drawing,"f45v.6,+P0",6,"f45v.6,+P0",7,dy,10,0
+drawing,"f75r.13,+P0",3,"f75r.13,+P0",4,qokedy,33,1
+drawing,"f93v.4,+P0",6,"f93v.4,+P0",7,chol,18,0

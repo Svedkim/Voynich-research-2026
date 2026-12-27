@@ -1,0 +1,68 @@
+{
+ "status": "STOPPED_PRESCORING_CHECK",
+ "gate": "NOT_RUN",
+ "prescoring_failures": [
+  "cardan_rugg/remaining_not_fitting: empty stream",
+  "markov_char2/remaining_not_fitting: empty stream",
+  "markov_char3/remaining_not_fitting: empty stream",
+  "markov_word2/remaining_not_fitting: empty stream",
+  "naibbe/B_strict9: empty stream",
+  "naibbe/L_A: empty stream",
+  "naibbe/L_B: empty stream",
+  "naibbe/S_H: empty stream",
+  "naibbe/S_NONH: empty stream",
+  "naibbe/included_all: empty stream",
+  "timm/B_strict9: empty stream",
+  "timm/L_A: empty stream",
+  "timm/L_B: empty stream",
+  "timm/S_H: empty stream",
+  "timm/S_NONH: empty stream",
+  "timm/included_all: empty stream"
+ ],
+ "manifest": {
+  "input_sha256": {
+   "/workspace/car_verify/h/INPUTS/voynich_step4a_line_records_v0.6.jsonl": "1232410bef6548f78408f19b5068621be9eb970683b810be2299f6deb739de9b",
+   "/workspace/car_verify/h/INPUTS/voynich_step4b_token_types_v0.7(1).csv": "d36b27bfe4536775a4550c5db71899573ee484148c28cf943c5ba3a1ebddee9a",
+   "/workspace/voynich-study4-prep/sources/runbook_src/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "/workspace/voynich-study4-prep/sources/runbook_src/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+   "/workspace/voynich-study4-prep/sources/runbook_src/RF1b-e.txt": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+   "/workspace/voynich-study4-prep/addendum/scripts/car_core.py": "db7a489ab304d6074ef4df9a214af4fde0c29d3fe3542e3a8f230c3f71bdd01d",
+   "/workspace/voynich-study4-prep/addendum/scripts/ivtff_parse.py": "12ca460527b3255b7b5b643198038d674abb64d08fd73b38b6304c892e3a5f4c",
+   "/workspace/voynich-study2-prep/STUDY_02_BIFOLIO_SPLIT_2026-12-24.json": "7efa848a0d177875b2aabe91fb0dab045e7f734f20a725c0741a25a4997953c4",
+   "/workspace/voynich-study4-prep/STUDY_04_PREREGISTRATION_v3_2026-12-24.md": "08438f291f3a83c01a4d3e5c365ceca22de2ce977cdc24d6ce2aefe4eba134b8",
+   "/workspace/voynich-study4-prep/_superseded/STUDY_04_PREREGISTRATION_v2_2026-12-24.md": "c679c5ac9d0b44251bef9050fd57b4f75aba99bb6616074f5a58c944b45ca3c9",
+   "/workspace/voynich-study4-prep/_superseded/STUDY_04_PREREGISTRATION_2026-12-24.md": "80360085e9c2b4038520d451911329ce040ecf10029fdd141e9fd334fa99e7ad"
+  },
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "code_sha256": {
+   "car_core.py": "db7a489ab304d6074ef4df9a214af4fde0c29d3fe3542e3a8f230c3f71bdd01d",
+   "ivtff_parse.py": "12ca460527b3255b7b5b643198038d674abb64d08fd73b38b6304c892e3a5f4c",
+   "s4_arms.py": "28d8bbccd5d871b6cd9431605ececbfe45e1e99fa719c745d82ba63a7e5f3a66",
+   "s4_caesar.py": "6c6925121b36854ca2dbd6ed098d66c5aba4bde62554dd486287178803539327",
+   "s4_common.py": "96c00b89cbd24195de5ef4a5b4e81687b8bcbe587952530c41531798f97a9882",
+   "s4_comparable.py": "6b19b59cf962e117d709757282d3b8012524069118cebd1aee4c286a81debb5b",
+   "s4_control_corpora.py": "66f541fb561b27026b4d0f65a76d6c7c5bd304e2c253e37de3b5d1b198fa4055",
+   "s4_coverage_paired.py": "cfa0b87477ab5a2ddd50d826d319ff38956c58ea3d309bb81c6630b94bb1ee94",
+   "s4_decisions.py": "a7970f7a4f49a1e1956f32ddcaa8c765019aea06521f7098dca974d928b27a79",
+   "s4_estimator.py": "b7c9816c5429395cd350e8149867d6cc6acdebc65400bd0fcd1df401f0dec0b5",
+   "s4_fitting_scope.py": "5dd57ee63b2faffe25e983c79cdc6bfb4a8a4da4a1c91b8a2628d78fb4de9edc",
+   "s4_generic_family.py": "36e10e379ba6e2946f0cdb7cc87bae220e5b6cfb360858a909641306adb55b44",
+   "s4_layout_chunks.py": "18352658d057e160e2e653e09c9a9af8b75f9e037e9ff511bbe087cb927ecfa2",
+   "s4_prescoring.py": "621b5bf1952a79f638d6a64ad479ca3d809d2542014fbcb363b8f35099e8240f",
+   "s4_run_study04.py": "9dfd26da91418c3740d2a5067bc46632c0c5f19cb5ccd4e7b91e914dbc27459c",
+   "s4_sanity.py": "49b1fb8ed5117817847386bd93fdd756c59e8bf113b8df66ad93bbc639607e20",
+   "s4_toy_tests.py": "77d6a670f2cab55acd7d5dd2c36a4bcd7d3b7703f9aca59aae3ffa919d03e214"
+  },
+  "reused_sha256": {
+   "car_robust_runbook_reference.py": "1d4a988b0fdef313777a8f8a763f87152e70edc185856135716e395ea08d962d",
+   "s2_cardan_rugg.py": "377e1bca3f688becedb717baf825775a13f8156f533b31dcf48506726656dec8",
+   "s2_common.py": "944dc4d6db4caf47a1c7aae4043ceab55ce957e778b53c4ddae8d6d5bd821c15",
+   "s2_comparators_f1.py": "dd5ea906f4ae4783da8b9e75ea165e2b52e819696c501f060a72153d84d54a2d",
+   "s2_markov_baselines.py": "8baf1c78484150c54c827e0513e505c74aea8ba6334d008f70d3529b640b96c1",
+   "s2_naibbe_wrapper.py": "d5f68aa320be941594383dd44cafad7c5f8b91122656516ac2a3f82712cbccdf",
+   "s2_timm_wrapper.py": "913f074e85b1b6df2d5470866d0ebf24c4856ff107382b43cc3c4f49b63f7b1b",
+   "s2_voynich_calibration.py": "1fbdbe0ef532396c51849096e63ac11a1b6226182c11e46c316b5dc2de0fd684"
+  }
+ }
+}

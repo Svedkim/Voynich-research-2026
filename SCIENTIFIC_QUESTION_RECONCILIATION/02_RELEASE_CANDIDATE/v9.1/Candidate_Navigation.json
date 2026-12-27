@@ -1,0 +1,27 @@
+{
+  "version": "v9.1",
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "active": "v9.0",
+  "corpus": "voynich_project_compendium_v9.1_CANDIDATE.json",
+  "candidate_only": true,
+  "author_approval": false,
+  "installed": false,
+  "roots": {
+    "view": "senior_v9_1_scientific_supplement_v0_1",
+    "studies": "senior_post_v9_0_reconciliation_v0_1",
+    "review": "senior_v9_1_independent_review_v0_1",
+    "dependencies": "senior_v9_1_shared_evidence_v0_1",
+    "integrity": "integrity_v9_1_v0_1",
+    "manifest": "v9_1_release_manifest_v0_1",
+    "validation": "v9_1_validation_v0_1",
+    "registry": "root_object_registry_v1_54"
+  },
+  "baseline": {
+    "questions": "scientific_question_reconciliation_v1_3",
+    "claims": "senior_open_scientific_reconnaissance_v1_0",
+    "view": "senior_postfreeze_current_scientific_view_v0_5",
+    "state": "active_research_state_v1_80"
+  },
+  "source_commit": "179c1c944a743a20b356b8e464c832ea2bea3453",
+  "authority": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.0_2026-12-16.json"
+}

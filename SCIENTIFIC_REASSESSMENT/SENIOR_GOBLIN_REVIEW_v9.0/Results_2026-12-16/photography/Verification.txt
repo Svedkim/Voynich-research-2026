@@ -1,0 +1,22 @@
+primary 36 245
+f104r.1,@P0 controls for target [] used as control 0
+f104r.2,+P0 controls for target ['f104r.6,+P0', 'f104r.7,+P0', 'f104r.8,+P0', 'f104r.23,+P0', 'f104r.32,+P0', 'f104r.45,+P0'] used as control 0
+f106r.36,+P0 controls for target [] used as control 0
+f106r.37,+P0 controls for target [] used as control 0
+hypothetical f104r.2,+P0 f104r.1,@P0 targets and pairs 35 239 added pairs []
+hypothetical f106r.36,+P0 f106r.37,+P0 targets and pairs 36 245 added pairs []
+hypothetical None f106r.7,+P0 targets and pairs 37 246 added pairs [('f106r.7,+P0', 'f106r.9,+P0')]
+hypothetical both shifts 35 239
+omitting one sheet at a time {'T-1': 0.47704774272662204, 'T-2': 0.6853810760599554, 'T-3': 0.6522709570123363, 'T-4': 0.5127620284409078, 'T-6': 0.5807291666666666}
+written means {'T-1': 1.0, 'T-2': 0.16666666666666666, 'T-3': 0.29910714285714285, 'T-4': 0.8571428571428571, 'T-6': 0.5852743042398215} all 0.5816381941812976 omit T-2 0.6853810760599554
+diagnostic 9 33
+f104r.1,@P0 controls for target ['f104r.31,+P0', 'f104r.33,+P0', 'f104r.37,+P0', 'f104r.40,+P0', 'f104r.41,+P0', 'f104r.44,+P0'] used as control 0
+f104r.2,+P0 controls for target [] used as control 0
+f106r.36,+P0 controls for target [] used as control 0
+f106r.37,+P0 controls for target [] used as control 0
+hypothetical f104r.2,+P0 f104r.1,@P0 targets and pairs 8 27 added pairs []
+hypothetical f106r.36,+P0 f106r.37,+P0 targets and pairs 10 39 added pairs [('f106r.36,+P0', 'f106r.19,+P0'), ('f106r.36,+P0', 'f106r.20,+P0'), ('f106r.36,+P0', 'f106r.23,+P0'), ('f106r.36,+P0', 'f106r.44,+P0'), ('f106r.36,+P0', 'f106r.45,+P0'), ('f106r.36,+P0', 'f106r.46,+P0')]
+hypothetical None f106r.7,+P0 targets and pairs 9 33 added pairs []
+hypothetical both shifts 9 33
+omitting one sheet at a time {'T-2': 0.9305555555555556, 'T-3': 0.9722222222222222, 'T-4': 0.9583333333333334, 'T-5': 0.9305555555555556}
+written means {'T-2': 1.0, 'T-3': 0.875, 'T-4': 0.9166666666666666, 'T-5': 1.0} all 0.9479166666666666 omit T-2 0.9305555555555556

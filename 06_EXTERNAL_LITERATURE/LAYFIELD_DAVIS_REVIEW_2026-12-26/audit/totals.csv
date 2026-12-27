@@ -1,0 +1,10 @@
+source,measure,assumed_count,reconstructed,published,difference
+Aberdeen,same_leaf,78,0.4262821,0.428,-0.0017179
+Aberdeen,current,67,0.4005373,0.398,0.0025373
+Aberdeen,inside_sheet,39,0.2052308,0.207,-0.0017692
+Speculum,same_leaf,36,0.3976667,0.398,-0.0003333
+Speculum,current,33,0.3976667,0.398,-0.0003333
+Speculum,inside_sheet,18,0.2773333,0.277,0.0003333
+Voynich,same_leaf,75,0.3833867,0.383,0.0003867
+Voynich,current,67,0.2980448,0.298,4.48e-05
+Voynich,inside_sheet,38,0.4327632,0.433,-0.0002368

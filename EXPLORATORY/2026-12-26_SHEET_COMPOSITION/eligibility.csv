@@ -1,0 +1,33 @@
+sheet,early,late,pages,illustration_currier_hand,block,decision
+A-1,1,8,f1r f1v f8r f8v,HA1 TA1,,mixed illustration class
+A-2,2,7,f2r f2v f7r f7v,HA1,A_HA1,used
+A-3,3,6,f3r f3v f6r f6v,HA1,A_HA1,used
+A-4,4,5,f4r f4v f5r f5v,HA1,A_HA1,used
+B-1,9,16,f9r f9v f16r f16v,HA1,B_HA1,used
+B-2,10,15,f10r f10v f15r f15v,HA1,B_HA1,used
+B-3,11,14,f11r f11v f14r f14v,HA1,B_HA1,used
+B-4,12,13,f13r f13v,HA1,B_HA1,incomplete
+C-1,17,24,f17r f17v f24r f24v,HA1,C_HA1,used
+C-2,18,23,f18r f18v f23r f23v,HA1,C_HA1,used
+C-3,19,22,f19r f19v f22r f22v,HA1,C_HA1,used
+C-4,20,21,f20r f20v f21r f21v,HA1,C_HA1,used
+D-1,25,32,f25r f25v f32r f32v,HA1,D_HA1,used
+D-2,26,31,f26r f26v f31r f31v,HB2,D_HB2,no matched sheet
+D-3,27,30,f27r f27v f30r f30v,HA1,D_HA1,used
+D-4,28,29,f28r f28v f29r f29v,HA1,D_HA1,used
+E-1,33,40,f33r f33v f40r f40v,HB2,E_HB2,used
+E-2,34,39,f34r f34v f39r f39v,HB2,E_HB2,used
+E-3,35,38,f35r f35v f38r f38v,HA1,E_HA1,used
+E-4,36,37,f36r f36v f37r f37v,HA1,E_HA1,used
+F-1,41,48,f41r f41v f48r f48v,HB5,F_HB5,no matched sheet
+F-2,42,47,f42r f42v f47r f47v,HA1,F_HA1,used
+F-3,43,46,f43r f43v f46r f46v,HB2,F_HB2,no matched sheet
+F-4,44,45,f44r f44v f45r f45v,HA1,F_HA1,used
+G-1,49,56,f49r f49v f56r f56v,HA1,G_HA1,used
+G-2,50,55,f50r f50v f55r f55v,HB2,G_HB2,no matched sheet
+G-3,51,54,f51r f51v f54r f54v,HA1,G_HA1,used
+G-4,52,53,f52r f52v f53r f53v,HA1,G_HA1,used
+M-2,76,83,f76r f76v f83r f83v,BB2 TB2,,mixed illustration class
+M-3,77,82,f77r f77v f82r f82v,BB2,M_BB2,used
+M-4,78,81,f78r f78v f81r f81v,BB2,M_BB2,used
+M-5,79,80,f79r f79v f80r f80v,BB2,M_BB2,used

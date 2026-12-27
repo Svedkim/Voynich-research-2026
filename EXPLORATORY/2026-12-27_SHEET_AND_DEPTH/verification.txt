@@ -1,0 +1,4 @@
+ZL3b-n matched 5 published points and independent decomposition {'different_only_R': 1.0646734700380227, 'same_only_R': 1.2146314686145734, 'other_component': 0.05982169658152804, 'R': 1.0759611929980493}
+IT2a-n matched 5 published points and independent decomposition {'different_only_R': 1.0636884433265081, 'same_only_R': 1.213571252569238, 'other_component': 0.05896659776572359, 'R': 1.0748222680623347}
+
+17 tables reproduced from inputs. Source checks passed.

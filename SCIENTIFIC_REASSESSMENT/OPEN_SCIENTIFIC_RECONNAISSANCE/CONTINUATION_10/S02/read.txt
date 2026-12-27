@@ -1,0 +1,10 @@
+Use only 1.jpg through 4.jpg here. Each numbered strip starts at a cut on the central writing row marked by the red arrow at the left. Follow that row towards the right allowing a little slope. Ignore neighbouring rows and show-through.
+For each strip estimate in pixels from the ruler above
+end = rightmost ink of the central continuous run of writing after the cut, before interruption by a drawing or a clear end. Use 0 if no writing before that stop, 1300 if still going off frame. Count ordinary spaces as continuous.
+edge = nearest visible drawing in that row's path, even beyond the run's end. Leave blank if none visible. Ignore faint bleed from the reverse. Use ? if unclear.
+near = does a drawing obstruct the first 60 pixels in this writing lane? y/n/?
+reach = does writing continue to at least x=120 before any such break? y/n/?
+resume = does writing on that row appear beyond the drawing? y/n/? or blank if no drawing.
+Save a plain CSV with these headers exactly
+id,end,edge,near,reach,resume,note
+Use no commas in notes. Mark ambiguous cases in notes. Name the file blind10/readerA_S.csv (reader B substitutes B). No outside reads or communication. Report when done.

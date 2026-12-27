@@ -1,0 +1,166 @@
+{
+  "artifact": "VOYNICH_LIVE_ACTIVATION_READBACK",
+  "date": "2026-12-08",
+  "release": "v8.8.47",
+  "author_request": "Execute INSTALL_README.md only. Do not rebuild, repeat the scientific review or rerun completed checks. Verify live activation and stop.",
+  "live_checks": "PASS",
+  "scope": "Senior Dropbox installation and readback",
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "senior_pause_effective_date": "2026-09-04",
+  "junior_authority": "INDEPENDENT",
+  "new_experiment": false,
+  "automatic_successor_authorized": false,
+  "vdi_2_activated": false,
+  "scientific_evidential_vote": "NONE",
+  "corpus_sha256": "3c909ce43627ad6b12161b5f9ae5e6ec1e9d3eff6956320e36eba474ff60c1bd",
+  "corpus_roots": 642,
+  "detached_local_validation": {
+    "path": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47_validation.json",
+    "sha256": "c94f66adb6eb3c63540a5bc0d0ecd3d84f22aeb798728387a23dadcae187e290",
+    "dropbox_content_hash": "6030bfa492869d6eaa7a40f807c49537346dcbdcd294821a9a019ac67ed99f8d",
+    "packaged_status": "LOCAL_RELEASE_PASS_LIVE_ACTIVATION_NOT_PERFORMED",
+    "completed_local_mechanical_checks": 12,
+    "full_semantic_linter_run": false,
+    "scientific_audit": false
+  },
+  "verification": {
+    "method": "Dropbox server content hashes obtained by path after the moves, a live CURRENT listing, and content fetches of live START_HERE, authority v1.5 and README.",
+    "files_matched": 9,
+    "files": [
+      {
+        "role": "corpus",
+        "path": "/Voynich Manuscript/01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.47.json",
+        "file_id": "id:qfnq8vAZa_IAAAAAAABZgQ",
+        "bytes": 39866235,
+        "dropbox_content_hash": "8e8ced1f03a53723de93c049bf18587834e67d3a5a5c8584bfad5eb80efc44de",
+        "match": true
+      },
+      {
+        "role": "preserved_corpus",
+        "path": "/Voynich Manuscript/01_CANONICAL_CORPUS/HISTORICAL_RELEASES/voynich_project_compendium_v8.8.46.json",
+        "file_id": "id:qfnq8vAZa_IAAAAAAABZGA",
+        "bytes": 39307484,
+        "dropbox_content_hash": "d4d9e5b1bbefc96c2c252422481f51524bc4eb10338bb44ada709265ed814d3a",
+        "match": true
+      },
+      {
+        "role": "preserved_start",
+        "path": "/Voynich Manuscript/00_AI_NAVIGATION/START_HERE_v1.9_PRE_V8.8.47_ACTIVATION_2026-12-08.json",
+        "file_id": "id:qfnq8vAZa_IAAAAAAABZHA",
+        "bytes": 9722,
+        "dropbox_content_hash": "df99b30bbb157f1cf12b1803ff2c24a800c95e583553cc63f7f7a54cc5b93ebf",
+        "match": true
+      },
+      {
+        "role": "preserved_readme",
+        "path": "/Voynich Manuscript/00_AI_NAVIGATION/README_FIRST_PRE_V8.8.47_ACTIVATION_2026-12-08.md",
+        "file_id": "id:qfnq8vAZa_IAAAAAAABZHQ",
+        "bytes": 3491,
+        "dropbox_content_hash": "1d68e6084ededc490842e3492f8542d6634bd066dc543b682e6decee1247ec62",
+        "match": true
+      },
+      {
+        "role": "start",
+        "path": "/Voynich Manuscript/00_AI_NAVIGATION/START_HERE.json",
+        "file_id": "id:qfnq8vAZa_IAAAAAAABZgw",
+        "bytes": 13799,
+        "dropbox_content_hash": "f93130f5dc6d6dbfd1bf702e95c3e146f83db25b51629d3c3b7f45c833e841c8",
+        "match": true
+      },
+      {
+        "role": "readme",
+        "path": "/Voynich Manuscript/00_AI_NAVIGATION/README_FIRST.md",
+        "file_id": "id:qfnq8vAZa_IAAAAAAABZgg",
+        "bytes": 4720,
+        "dropbox_content_hash": "fac58208501a371896e36b81ad25d483619f8e193d8444f3b7e793c8c9e8e845",
+        "match": true
+      },
+      {
+        "role": "authority",
+        "path": "/Voynich Manuscript/00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.5_2026-12-08.json",
+        "file_id": "id:qfnq8vAZa_IAAAAAAABZhA",
+        "bytes": 15016,
+        "dropbox_content_hash": "48fc5361d0c2cbd783268e1ce5951d2069e38a0191d7276fce0b541157735ccb",
+        "match": true
+      },
+      {
+        "role": "validation",
+        "path": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47_validation.json",
+        "file_id": "id:qfnq8vAZa_IAAAAAAABZgA",
+        "bytes": 5983,
+        "dropbox_content_hash": "6030bfa492869d6eaa7a40f807c49537346dcbdcd294821a9a019ac67ed99f8d",
+        "match": true
+      },
+      {
+        "role": "checksum",
+        "path": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47.json.sha256",
+        "file_id": "id:qfnq8vAZa_IAAAAAAABZfw",
+        "bytes": 106,
+        "dropbox_content_hash": "d8c95e8474170fcb11bf120a81ccbe423ee3561c980f6fea4714cb505d515ad3",
+        "match": true
+      }
+    ],
+    "current_folder": {
+      "path": "/Voynich Manuscript/01_CANONICAL_CORPUS/CURRENT",
+      "has_more": false,
+      "count": 1,
+      "entries": [
+        {
+          "name": "voynich_project_compendium_v8.8.47.json",
+          "file_id": "id:qfnq8vAZa_IAAAAAAABZgQ",
+          "path": "/Voynich Manuscript/01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.47.json",
+          "bytes": 39866235,
+          "object_type": "file",
+          "modified_time": "2026-12-08T11:49:40Z"
+        }
+      ]
+    },
+    "navigation_consistency": {
+      "result": "PASS",
+      "live_start_here_schema": "1.10",
+      "live_authority_version": "1.5",
+      "live_content_matches_staged_text": [
+        "START_HERE.json",
+        "CURRENT_AUTHORITY_v1.5_2026-12-08.json",
+        "README_FIRST.md"
+      ],
+      "release_metadata_agree": true,
+      "source_routes_agree": true,
+      "senior_pause_and_junior_independence_agree": true,
+      "activation_receipt_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v8.8.47_ACTIVATION_READBACK_2026-12-08.json"
+    },
+    "local_navigation_sha256": {
+      "/Voynich Manuscript/00_AI_NAVIGATION/START_HERE.json": "42be0a7bfb2274a0ae0fc70fe66728d53b9eec3d9aea3462741a6ec4cb253d42",
+      "/Voynich Manuscript/00_AI_NAVIGATION/README_FIRST.md": "67c5f0df0e9dc88ab6c32aeb0c20a13083ac4f7a1829256b78c0542df3766a1a",
+      "/Voynich Manuscript/00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.5_2026-12-08.json": "761e94eac9dc340b6175399d2b05cf314c3ee22f59020e7c4d64b85b89b67e5b"
+    }
+  },
+  "predecessor": {
+    "release": "v8.8.46",
+    "former_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.46.json",
+    "historical_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/HISTORICAL_RELEASES/voynich_project_compendium_v8.8.46.json",
+    "ordinary_sha256_from_predecessor_authority": "8fd6eb9eb2ba304f6c30f45d25f7951aa14f0e9b664559e173850333c116f451",
+    "file_id": "id:qfnq8vAZa_IAAAAAAABZGA",
+    "dropbox_content_hash": "d4d9e5b1bbefc96c2c252422481f51524bc4eb10338bb44ada709265ed814d3a",
+    "original_live_start_here": "/Voynich Manuscript/00_AI_NAVIGATION/START_HERE.json",
+    "original_live_readme": "/Voynich Manuscript/00_AI_NAVIGATION/README_FIRST.md",
+    "preserved_authority_record": {
+      "path": "/Voynich Manuscript/00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.4_2026-12-07.json",
+      "file_id": "id:qfnq8vAZa_IAAAAAAABZGw",
+      "dropbox_content_hash": "2bc0e5f8e6f179cb6d24db631e695cd43552a64e1be7989da4e0a9643228ca50"
+    }
+  },
+  "source_verification_ceiling": {
+    "completed_package_scope": "Native reports read; source file IDs/sizes verified from listing/search. Remote source content hashes unavailable in connector; underlying archives not replayed.",
+    "source_packages": 3,
+    "source_records": 13,
+    "sources_authoritative_for_scientific_limits": true,
+    "activation_scope": "Installed release and navigation identities only."
+  },
+  "receipt_persistence_and_readback": {
+    "path": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v8.8.47_ACTIVATION_READBACK_2026-12-08.json",
+    "activation_condition": "This receipt must be uploaded and fetched successfully from the exact path, with content matching the payload. The installer records that post-write result in the execution record and completion response.",
+    "on_failure": "Restore the coherent v8.8.46 authority under the installation handoff."
+  }
+}
+

@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="786" viewBox="0 0 1280 786" role="img">
+<title>Each generator fails on vocabulary, local behavior or both</title>
+<desc>Historical family ratings, ordered to compare vocabulary and locality first. Nine models never repeated a five-token sequence in any of the thirty saved simulations.</desc>
+<rect x="0" y="0" width="1280" height="786" rx="0" fill="#F9FBFD"/>
+<text x="31" y="46" fill="#18354C" font-size="30" font-weight="700" text-anchor="start" font-family="DejaVu Sans, sans-serif">Where each generator fell short</text>
+<text x="32" y="78" fill="#18354C" font-size="18" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">Original Step 4D decisions   ·   11 implementations   ·   30 simulated corpora each</text>
+<rect x="878" y="27" width="32" height="32" rx="4" fill="#D0EFE8"/>
+<text x="894" y="49" fill="#055C51" font-size="17" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<text x="917" y="49" fill="#18354C" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">Match</text>
+<rect x="1001" y="27" width="32" height="32" rx="4" fill="#FFEDC3"/>
+<text x="1017" y="49" fill="#845509" font-size="17" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">P</text>
+<text x="1040" y="49" fill="#18354C" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">Partial</text>
+<rect x="1124" y="27" width="32" height="32" rx="4" fill="#F7DEE0"/>
+<text x="1140" y="49" fill="#922C42" font-size="17" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1163" y="49" fill="#18354C" font-size="16" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">Fail</text>
+<rect x="286" y="105" width="192" height="578" rx="8" fill="#E4EDF5"/>
+<text x="32" y="151" fill="#18354C" font-size="17" font-weight="700" text-anchor="start" font-family="DejaVu Sans, sans-serif">Generator</text>
+<text x="334" y="132" fill="#18354C" font-size="14" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">Vocabulary</text>
+<text x="334" y="153" fill="#18354C" font-size="14" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">profile</text>
+<text x="430" y="132" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">Local +</text>
+<text x="430" y="153" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">para.</text>
+<text x="526" y="132" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">Internal</text>
+<text x="526" y="153" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">grammar</text>
+<text x="622" y="132" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">Line +</text>
+<text x="622" y="153" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">para. pos.</text>
+<text x="718" y="132" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">A/B</text>
+<text x="718" y="153" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">distance</text>
+<text x="814" y="132" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">Edge</text>
+<text x="814" y="153" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">MI</text>
+<text x="910" y="132" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">Join</text>
+<text x="910" y="153" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">repeats</text>
+<text x="1006" y="132" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">Phrase</text>
+<text x="1006" y="153" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">profile</text>
+<text x="1178" y="132" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">Zero five-token</text>
+<text x="1178" y="153" fill="#18354C" font-size="16" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">repeats</text>
+<text x="31" y="193" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">01</text>
+<text x="67" y="193" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">Global token bag</text>
+<rect x="292" y="168" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="334" y="193" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="388" y="168" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="430" y="193" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="484" y="168" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="526" y="193" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="580" y="168" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="622" y="193" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="676" y="168" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="718" y="193" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="772" y="168" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="814" y="193" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="868" y="168" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="910" y="193" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="964" y="168" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="1006" y="193" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1178" y="193" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">30 / 30</text>
+<text x="31" y="239" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">02</text>
+<text x="67" y="239" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">Page token bag</text>
+<rect x="292" y="214" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="334" y="239" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="388" y="214" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="430" y="239" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="484" y="214" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="526" y="239" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="580" y="214" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="622" y="239" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="676" y="214" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="718" y="239" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="772" y="214" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="814" y="239" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="868" y="214" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="910" y="239" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="964" y="214" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="1006" y="239" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1178" y="239" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">30 / 30</text>
+<text x="31" y="285" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">03</text>
+<text x="67" y="285" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">RZ and position</text>
+<rect x="292" y="260" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="334" y="285" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="388" y="260" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="430" y="285" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="484" y="260" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="526" y="285" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="580" y="260" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="622" y="285" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="676" y="260" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="718" y="285" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="772" y="260" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="814" y="285" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="868" y="260" width="84" height="37" rx="4" fill="#FFEDC3"/>
+<text x="910" y="285" fill="#845509" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">P</text>
+<rect x="964" y="260" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="1006" y="285" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1178" y="285" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">30 / 30</text>
+<text x="31" y="331" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">04</text>
+<text x="67" y="331" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">Token bigram</text>
+<rect x="292" y="306" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="334" y="331" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="388" y="306" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="430" y="331" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="484" y="306" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="526" y="331" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="580" y="306" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="622" y="331" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="676" y="306" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="718" y="331" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="772" y="306" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="814" y="331" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="868" y="306" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="910" y="331" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="964" y="306" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="1006" y="331" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1178" y="331" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">24 / 30</text>
+<text x="31" y="377" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">05</text>
+<text x="67" y="377" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">Independent slots</text>
+<rect x="292" y="352" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="334" y="377" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="388" y="352" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="430" y="377" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="484" y="352" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="526" y="377" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="580" y="352" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="622" y="377" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="676" y="352" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="718" y="377" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="772" y="352" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="814" y="377" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="868" y="352" width="84" height="37" rx="4" fill="#FFEDC3"/>
+<text x="910" y="377" fill="#845509" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">P</text>
+<rect x="964" y="352" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="1006" y="377" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1178" y="377" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">30 / 30</text>
+<text x="31" y="423" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">06</text>
+<text x="67" y="423" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">Dependent slots</text>
+<rect x="292" y="398" width="84" height="37" rx="4" fill="#FFEDC3"/>
+<text x="334" y="423" fill="#845509" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">P</text>
+<rect x="388" y="398" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="430" y="423" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="484" y="398" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="526" y="423" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="580" y="398" width="84" height="37" rx="4" fill="#FFEDC3"/>
+<text x="622" y="423" fill="#845509" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">P</text>
+<rect x="676" y="398" width="84" height="37" rx="4" fill="#FFEDC3"/>
+<text x="718" y="423" fill="#845509" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">P</text>
+<rect x="772" y="398" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="814" y="423" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="868" y="398" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="910" y="423" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="964" y="398" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="1006" y="423" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1178" y="423" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">30 / 30</text>
+<text x="31" y="469" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">07</text>
+<text x="67" y="469" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">Plain copy and modify</text>
+<rect x="292" y="444" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="334" y="469" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="388" y="444" width="84" height="37" rx="4" fill="#FFEDC3"/>
+<text x="430" y="469" fill="#845509" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">P</text>
+<rect x="484" y="444" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="526" y="469" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="580" y="444" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="622" y="469" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="676" y="444" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="718" y="469" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="772" y="444" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="814" y="469" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="868" y="444" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="910" y="469" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="964" y="444" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="1006" y="469" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1178" y="469" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">29 / 30</text>
+<text x="31" y="515" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">08</text>
+<text x="67" y="515" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">Hierarchical local</text>
+<rect x="292" y="490" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="334" y="515" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="388" y="490" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="430" y="515" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="484" y="490" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="526" y="515" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="580" y="490" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="622" y="515" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="676" y="490" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="718" y="515" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="772" y="490" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="814" y="515" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="868" y="490" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="910" y="515" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="964" y="490" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="1006" y="515" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1178" y="515" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">30 / 30</text>
+<text x="31" y="561" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">09</text>
+<text x="67" y="561" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">Pitman–Yor slots</text>
+<rect x="292" y="536" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="334" y="561" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="388" y="536" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="430" y="561" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="484" y="536" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="526" y="561" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="580" y="536" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="622" y="561" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="676" y="536" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="718" y="561" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="772" y="536" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="814" y="561" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="868" y="536" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="910" y="561" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="964" y="536" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="1006" y="561" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1178" y="561" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">30 / 30</text>
+<text x="31" y="607" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">10</text>
+<text x="67" y="607" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">Boundary kernel</text>
+<rect x="292" y="582" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="334" y="607" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="388" y="582" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="430" y="607" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="484" y="582" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="526" y="607" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="580" y="582" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="622" y="607" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="676" y="582" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="718" y="607" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="772" y="582" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="814" y="607" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="868" y="582" width="84" height="37" rx="4" fill="#FFEDC3"/>
+<text x="910" y="607" fill="#845509" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">P</text>
+<rect x="964" y="582" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="1006" y="607" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<text x="1178" y="607" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">30 / 30</text>
+<text x="31" y="653" fill="#52687C" font-size="15" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">11</text>
+<text x="67" y="653" fill="#18354C" font-size="17" font-weight="600" text-anchor="start" font-family="DejaVu Sans, sans-serif">Kernel + weak bigram</text>
+<rect x="292" y="628" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="334" y="653" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="388" y="628" width="84" height="37" rx="4" fill="#F7DEE0"/>
+<text x="430" y="653" fill="#922C42" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">F</text>
+<rect x="484" y="628" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="526" y="653" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="580" y="628" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="622" y="653" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="676" y="628" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="718" y="653" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="772" y="628" width="84" height="37" rx="4" fill="#D0EFE8"/>
+<text x="814" y="653" fill="#055C51" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">M</text>
+<rect x="868" y="628" width="84" height="37" rx="4" fill="#FFEDC3"/>
+<text x="910" y="653" fill="#845509" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">P</text>
+<rect x="964" y="628" width="84" height="37" rx="4" fill="#FFEDC3"/>
+<text x="1006" y="653" fill="#845509" font-size="18" font-weight="700" text-anchor="middle" font-family="DejaVu Sans, sans-serif">P</text>
+<text x="1178" y="653" fill="#18354C" font-size="18" font-weight="600" text-anchor="middle" font-family="DejaVu Sans, sans-serif">30 / 30</text>
+<text x="31" y="715" fill="#18354C" font-size="19" font-weight="700" text-anchor="start" font-family="DejaVu Sans, sans-serif">Read the first two columns together. Every row contains at least one failure there.</text>
+<text x="31" y="748" fill="#18354C" font-size="17" font-weight="400" text-anchor="start" font-family="DejaVu Sans, sans-serif">The last column counts draws with zero repeated five-token types. The phrase rating also uses trigrams and four-grams.</text>
+</svg>

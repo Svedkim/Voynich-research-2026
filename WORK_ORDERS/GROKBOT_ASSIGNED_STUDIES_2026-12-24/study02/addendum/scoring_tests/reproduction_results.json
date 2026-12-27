@@ -1,0 +1,104 @@
+{
+ "q20_swap": {
+  "published": {
+   "swaps": 4901,
+   "facing_pct": 71.88,
+   "facing": [
+    3015,
+    1016,
+    870
+   ],
+   "whole_pct": 54.94,
+   "whole": [
+    1142,
+    3101,
+    658
+   ]
+  },
+  "reproduced": {
+   "lines": 1084,
+   "tokens": 10093,
+   "sheets": 6,
+   "swaps": 4901,
+   "facing_pct": 71.88,
+   "facing": [
+    3015,
+    1016,
+    870
+   ],
+   "whole_pct": 54.94,
+   "whole": [
+    1142,
+    3101,
+    658
+   ]
+  },
+  "match": true
+ },
+ "manuscript_twojoin": {
+  "published": {
+   "ordinary": 62.29,
+   "marked": 51.78,
+   "turn": 51.07,
+   "counts": {
+    "space": {
+     "available": 27314,
+     "eligible": 27314,
+     "choices": 714960
+    },
+    "marked": {
+     "available": 752,
+     "eligible": 720,
+     "choices": 2497
+    },
+    "turn": {
+     "available": 3240,
+     "eligible": 2720,
+     "choices": 8669
+    }
+   },
+   "q20_ordinary": {
+    "score": 64.72,
+    "eligible": 9009
+   },
+   "q20_turn": {
+    "score": 50.08,
+    "eligible": 449
+   }
+  },
+  "reproduced": {
+   "lines": 3986,
+   "ordinary": 62.29,
+   "marked": 51.78,
+   "turn": 51.07,
+   "counts": {
+    "space": {
+     "available": 27314,
+     "eligible": 27314,
+     "choices": 714960
+    },
+    "turn": {
+     "available": 3240,
+     "eligible": 2720,
+     "choices": 8669
+    },
+    "marked": {
+     "available": 752,
+     "eligible": 720,
+     "choices": 2497
+    }
+   },
+   "q20_ordinary": {
+    "score": 64.72,
+    "eligible": 9009,
+    "choices": 212457
+   },
+   "q20_turn": {
+    "score": 50.08,
+    "eligible": 449,
+    "choices": 1325
+   }
+  },
+  "match": true
+ }
+}

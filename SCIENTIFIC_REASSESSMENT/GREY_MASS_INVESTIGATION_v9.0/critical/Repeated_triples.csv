@@ -1,0 +1,96 @@
+ABC,loci,within_Q20,Step4A,ZL3b-n_join,ZL3b-n_split,RF1b-e_join,RF1b-e_split,RF1b-er_join,RF1b-er_split,GC2a-n_join,GC2a-n_split,IT2a-n_join,IT2a-n_split,ZL_last,ZL_split,ZL_mask,ZL_stop_drawing,ZL_common
+chol chol kor,"f1r.15,+P0:8 | f29v.3,+P0:1",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+dar shey cthar,"f1r.23,+P0:8 | f8v.7,+P0:3",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+chol daiin cthy,"f3r.3,+P0:3 | f15v.11,+P0:3",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+chol chy chaiin,"f4r.3,+P0:2 | f47r.3,+P0:2",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+cho s chol,"f6r.7,+P0:3 | f93r.6,+P0:3",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+chol chol chol,"f8v.8,+P0:2 | f47r.7,+P0:4",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+cthor chol chor,"f9v.2,+P0:4 | f15v.12,+P0:2",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+daiin qotchy qotor,"f10r.12,+P0:2 | f10v.5,+P0:2",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qotor chol daiin,"f10v.5,+P0:4 | f36v.2,+P0:1",False,1,1,1,0,0,0,0,NA,NA,0,0,1,1,1,1,1
+daiin cthor chol,"f15v.12,+P0:1 | f19r.10,+P0:1",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+chor chol daiin,"f21r.12,+P0:5 | f32v.10,+P0:3",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+chol daiin chkaiin,"f21r.12,+P0:6 | f28v.5,+P0:2",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+chol daiin chol,"f24r.18,+P0:2 | f89r2.13,+P0:10",False,1,1,1,1,1,1,1,NA,NA,0,0,1,1,1,1,1
+chy daiin chey,"f27r.3,+P0:7 | f32v.2,+P0:3",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,0,1
+okedy okedy qokedy,"f31r.10,+P0:2 | f84v.14,+P0:6",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+aiin okal otal,"f33r.5,+P0:6 | f58r.18,+P0:8",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+dar ar al,"f39r.7,+P0:7 | f115r.8,+P0:9",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+shy qokal chdy,"f40r.3,+P0:1 | f70r2.12,+P1:4",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+s aiin shee,"f46r.3,+P0:9 | f78r.37,+P0:3",False,1,0,0,0,0,0,0,NA,NA,0,0,1,1,1,1,1
+dor chol chy,"f47r.3,+P0:1 | f101r.5,+P0:11",False,1,1,1,0,0,1,1,NA,NA,1,1,0,1,1,1,1
+or aiin chody,"f55r.2,+P0:2 | f86v5.32,+P0:6",False,1,1,1,0,0,0,0,NA,NA,1,1,1,1,1,1,1
+ol s aiin,"f55v.10,+P0:2 | f78r.37,+P0:2 | f94v.9,+P0:7",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+chol chol daiin,"f56v.15,+P0:2 | f56v.16,+P0:2",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qoky dar al,"f58r.32,+P0:4 | f116r.15,+P0:8",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qokedy qokedy qokedy,"f75r.13,+P0:3 | f75r.13,+P0:4 | f79v.19,+P0:3",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+shedy qokain dar,"f75r.32,+P0:3 | f76r.29,+P0:5",False,1,1,1,0,0,1,1,NA,NA,0,0,1,1,1,1,1
+dar shedy qokain,"f75r.35,+P0:5 | f75r.40,+P0:1",False,1,1,1,0,0,1,1,NA,NA,0,0,0,1,1,1,1
+okal dal olchedy,"f75v.3,*P0:4 | f78v.5,+P0:9",False,1,1,1,1,0,1,0,NA,NA,1,1,1,1,1,1,1
+sheckhy qokedy qokedy,"f75v.14,+P0:2 | f75v.46,+P0:3",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+shedy qokain shey,"f75v.41,+P0:2 | f80r.35,+P0:6",False,1,1,1,0,0,1,1,NA,NA,0,0,1,1,1,1,1
+qokain ol chedy,"f75v.44,+P0:3 | f84v.34,+P0:1",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+ol chedy qol,"f75v.44,+P0:4 | f84v.16,+P0:2",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qokain olshey qokain,"f75v.47,+P0:1 | f80v.31,+P0:6",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+ol shedy qokedy,"f75v.47,+P0:5 | f81v.18,+P0:5 | f84r.22,+P0:4",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+shedy qokedy qokeedy,"f75v.47,+P0:6 | f84r.15,+P0:3 | f84r.22,+P0:5",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qokedy lkedy chdy,"f76r.5,=P0:7 | f76v.17,+P0:8",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qokar shedy shedy,"f76r.19,=P0:6 | f76r.29,+P0:1",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+sheedy qokedy chedy,"f76r.23,=P0:1 | f84r.39,+P1:2",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qokar shedy qokain,"f76r.29,+P0:4 | f83v.26,+P0:4",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+daiin chey lchedy,"f76r.42,+P0:4 | f83r.3,+P0:5",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qokedy qokeedy qokedy,"f76r.52,+P0:2 | f84r.15,+P0:4",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qol shedy ol,"f76r.53,+P0:2 | f84r.23,+P0:9",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+sheey or ar,"f76r.55,+P0:2 | f112v.3,+P0:3",False,1,1,1,0,0,0,0,NA,NA,0,0,1,1,1,1,1
+ol shedy qokeey,"f76r.56,+P0:2 | f84v.36,+P0:7",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qoteedy qokaiin shedy,"f77r.11,+P0:1 | f77r.14,+P0:4",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+shedy qokeedy qotedy,"f77r.14,+P0:6 | f77r.27,+P0:4",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+shedy qokeedy qokedy,"f77r.21,+P0:2 | f78v.7,+P0:4",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+shedy qokedy qokain,"f77v.16,+P0:4 | f77v.38,+P0:2",False,1,1,1,0,0,1,1,NA,NA,0,0,1,1,1,1,1
+qokal shedy qokedy,"f77v.36,+P0:2 | f83r.23,+P0:3",False,1,1,1,0,0,0,0,NA,NA,1,1,1,1,1,1,1
+qokedy lchedy qokedy,"f77v.36,+P0:4 | f106r.10,+P0:5",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+otedy qokedy qokedy,"f78r.7,+P0:2 | f108r.31,+P0:7",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+ol aiin chedy,"f78r.38,+P0:3 | f104v.25,+P0:8",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+shedy qol shedy,"f78r.40,+P0:1 | f80r.35,+P0:4",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+dar okal dal,"f78v.5,+P0:8 | f89v2.16,+P0:8",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+otedy shedy qokeedy,"f78v.7,+P0:3 | f84r.37,@P1:3",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qol cheey chey,"f79r.14,+P0:5 | f103r.50,+P0:3",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+shedy qotain oteedy,"f79r.41,+P0:2 | f108v.30,+P0:9",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qokeedy qokar ol,"f79v.40,+P0:8 | f80r.16,+P0:2",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qokar qokain chedy,"f80r.13,+P0:8 | f80v.4,+P0:2",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+ol chedy qokain,"f80r.16,+P0:4 | f80v.31,+P0:4",False,1,1,1,0,0,0,0,NA,NA,1,1,1,1,1,1,1
+qokal chcthy qokain,"f80r.19,+P0:7 | f80r.30,+P0:2",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+chedy qokain checthy,"f80r.44,+P0:4 | f83r.16,+P0:5",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+shey qokain chedy,"f80v.12,+P0:2 | f111v.39,+P0:8",False,1,1,1,0,0,1,1,NA,NA,0,0,1,1,1,1,1
+ol cheey daiin,"f80v.20,+P0:2 | f84v.11,+P0:3",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+cheey daiin shey,"f80v.20,+P0:3 | f82r.1,@P0:6",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+cheedy qokeedy otedy,"f81r.15,+P0:3 | f108r.38,+P0:2",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qol chedy qokeey,"f81r.20,+P0:2 | f82r.21,+P0:7",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+dain dy daiin,"f81v.4,+P0:6 | f84v.11,+P0:7",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+l s aiin,"f81v.6,+P0:6 | f104r.45,+P0:3",False,1,1,1,1,1,1,1,NA,NA,0,0,1,1,1,1,1
+r or ol,"f82r.16,+P0:5 | f101r.2,+P0:7",False,1,1,1,0,0,0,0,NA,NA,0,0,1,1,1,1,1
+chey qol chedy,"f82r.21,+P0:6 | f104v.4,+P0:7 | f111v.32,+P0:5",True,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qoky shedy qokaiin,"f82v.29,+P0:3 | f103v.6,+P0:7",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qokaiin chedy qokeedy,"f83r.6,+P0:5 | f107v.35,+P0:7",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+shedy qokedy shedy,"f83v.2,+P0:2 | f84v.28,+P0:2",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+okaiin chedy qokeedy,"f83v.18,+P0:5 | f116r.38,+P0:7",False,1,1,1,0,0,1,1,NA,NA,0,0,1,1,1,1,1
+chedy okain chey,"f84r.15,+P0:7 | f111v.32,+P0:7",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qokedy qokeedy qokeedy,"f84r.22,+P0:6 | f108r.48,+P0:9",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qokeedy qokeedy chedy,"f84r.22,+P0:7 | f108v.52,+P0:3",False,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+sheey qokol cheol,"f86v6.9,+P0:4 | f89v1.6,+P0:2",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+okeol ockhey chol,"f99r.48,+P0:2 | f104v.3,+P0:5",False,1,1,1,0,0,0,0,NA,NA,0,0,1,1,1,1,1
+or aiin cheol,"f101r.5,+P0:5 | f102v2.22,+P0:2 | f112r.20,+P0:2",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qokeey dol ol,"f102r2.11,+P0:5 | f102v2.20,+P0:7",False,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+cheey chey qokeey,"f103r.50,+P0:4 | f108r.15,+P0:2",True,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+chey qokeey okeey,"f103r.50,+P0:5 | f116r.17,+P0:2",True,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+chedy qokeey qokeey,"f103r.53,+P0:6 | f108v.46,+P0:8 | f112v.16,+P0:6",True,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qokeey qokeey lchedy,"f103r.53,+P0:7 | f111r.20,+P0:1",True,1,1,1,0,0,1,1,NA,NA,0,0,0,1,1,1,1
+shedy qokaiin chedy,"f103v.6,+P0:8 | f107v.35,+P0:6",True,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+chedy qokaiin otaiin,"f104r.34,+P0:4 | f104r.45,+P0:8",True,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+chey qokeedy qokedy,"f105r.8,+P0:5 | f108v.38,+P0:4",True,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qotchdy qotar shedy,"f106v.11,+P0:3 | f106v.16,+P0:6",True,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+qokal otal otam,"f106v.12,+P0:8 | f107r.41,+P0:4",True,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1
+qokeey qokeedy qokeey,"f108r.42,+P0:2 | f108v.13,+P0:3",True,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+oteedy okedy chedy,"f111v.4,+P0:8 | f111v.41,+P0:3",True,1,1,1,0,0,1,1,NA,NA,1,1,1,1,1,1,1
+o l r,"f111v.18,+P0:9 | f115v.38,+P0:7",True,1,1,1,1,1,1,1,NA,NA,0,0,1,1,1,1,1
+chedy chol chedy,"f115r.11,+P0:2 | f115v.28,+P0:4",True,1,1,1,1,1,1,1,NA,NA,1,1,1,1,1,1,1

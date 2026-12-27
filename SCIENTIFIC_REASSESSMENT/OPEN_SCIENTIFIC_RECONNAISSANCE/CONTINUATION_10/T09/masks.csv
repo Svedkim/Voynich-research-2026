@@ -1,0 +1,193 @@
+run,ordinal,row,sheet,segment,start,A,C,D,answer,answer_count,answer_rank,overlap,neighbours,adjacent,triples,frequency,overlap_credit,neighbours_credit,adjacent_credit,triples_credit,frequency_credit
+standard,153,f3r.20,A3,1,2,chol,chol,s,odaiin,52,89,daiin,chol,chol,daiin,daiin,0,0,0,0,0
+standard,414,f9v.3,B1,1,2,chor,daiin,cthy,ykaiin,37,125,chol,daiin,chol,chol,daiin,0,0,0,0,0
+standard,582,f15v.12,B2,1,1,daiin,chol,chor,cthor,35,129,cthor,chol,chol,cthor,daiin,1,0,0,1,0
+standard,724,f18v.7,C2,1,2,dor,qokol,daiin,chod,6,580,sheey,chol,chol,sheey,daiin,0,0,0,0,0
+standard,881,f21r.12,C4,1,5,chor,daiin,chkaiin,chol,304,5,chol,chol,chol,chol,daiin,1,1,1,1,0
+standard,2178,f46r.13,F3,1,2,shol,chol,dar,okeey,147,25,chol,chol,chol,chol,daiin,0,0,0,0,0
+standard,2633,f55r.3,G2,1,4,okar,chdy,qokar,chky,11,356,chdy,ol,chdy,chdy,daiin,0,0,0,0,0
+standard,3006,f58v.30,H2,1,4,sheky,qokeey,okain,qokal,157,21,shedy,chedy,chedy,shedy,daiin,0,0,0,0,0
+standard,3304,f68v3.3,I1,1,4,chor,daiin,dar,cheky,53,86,chol,chol,chol,chol,daiin,0,0,0,0,0
+standard,3527,f75v.40,M1,1,4,qol,ol,sheedy,qol,92,46,shedy,chedy,chedy,shedy,daiin,0,0,0,0,0
+standard,3691,f76r.23,M2,1,2,qokedy,chedy,qokain,chedy,372,2,qoky,qokain,qokeedy,qoky,daiin,0,0,0,0,0
+standard,3712,f76r.29,M2,1,1,qokar,shedy,qokar,shedy,297,5,ol,ol,ol,ol,daiin,0,0,0,0,0
+standard,3714,f76r.29,M2,1,3,shedy,shedy,qokain,qokar,134,27,qol,qokain,qokaiin,qol,daiin,0,0,0,0,0
+standard,4047,f76v.41,M2,1,3,chedy,chedy,qol,qokedy,229,14,qol,qokain,qokain,ol,daiin,0,0,0,0,0
+standard,4064,f77r.11,M3,1,5,shedy,qokeedy,oteedy,shcthey,4,771,qokeey,qokeey,qokedy,qokedy,daiin,0,0,0,0,0
+standard,4079,f77r.15,M3,1,2,shedy,shedy,qokaiin,qotol,36,124,qol,ol,qokedy,qol,daiin,0,0,0,0,0
+standard,4085,f77r.16,M3,1,5,shedy,qokeedy,lol,qolcheedy,1,1951,chedy,qokeey,qokedy,chedy,daiin,0,0,0,0,0
+standard,4103,f77r.21,M3,1,1,chedaiin,qokeedy,qokedy,shedy,313,4,chey,qokedy,chey,chey,daiin,0,0,0,0,0
+standard,4118,f77r.23,M3,1,4,lchedy,qokeedy,chedy,olshedy,17,243,qokeedy,chedy,chedy,qokeedy,daiin,0,0,0,0,0
+standard,4343,f78r.5,M4,1,3,dol,qokedy,qokain,chedy,392,2,shedy,shedy,shedy,shedy,daiin,0,0,0,0,0
+standard,4385,f78r.18,M4,1,2,qokain,ar,okain,dar,232,12,char,shedy,ar,char,daiin,0,0,0,0,0
+standard,4442,f78v.5,M4,1,8,dar,dal,olchedy,okal,108,39,okal,chedy,aiin,okal,daiin,1,0,0,1,0
+standard,4444,f78v.7,M4,1,3,otedy,qokeedy,qokedy,shedy,327,3,qokedy,qokedy,qokeedy,qokedy,daiin,0,0,0,0,0
+standard,4465,f78v.13,M4,1,3,qokedy,qol,chedy,qokey,92,47,chedy,chedy,chedy,chedy,daiin,0,0,0,0,0
+standard,4703,f79v.6,M5,1,3,ain,qokain,chedy,chedy,396,2,shey,chedy,shey,shey,daiin,0,1,0,0,0
+standard,4998,f80r.38,M5,1,7,qokain,qokain,ol,sheky,23,185,olshey,chedy,chedy,olshey,daiin,0,0,0,0,0
+standard,5013,f80r.42,M5,1,4,qokain,qokain,ol,checthy,19,217,olshey,chedy,chedy,olshey,daiin,0,0,0,0,0
+standard,5024,f80r.45,M5,1,2,shedy,chedy,qotain,qokan,6,568,qotain,qokeedy,qokedy,qotain,daiin,0,0,0,0,0
+standard,5121,f80v.20,M5,1,2,ol,daiin,shey,cheey,130,27,cheey,chedy,chedy,cheey,daiin,1,0,0,1,0
+standard,5247,f81r.13,M4,1,2,shedy,qol,chedy,qotedy,78,59,chedy,chedy,chedy,chedy,daiin,0,0,0,0,0
+standard,5478,f82r.23,M3,1,3,qokeey,daiin,chey,lcheey,10,386,chey,qokeey,qokeey,chey,daiin,0,0,0,0,0
+standard,5551,f82v.11,M3,1,3,qokeey,qokal,dal,cheeky,17,243,chckhy,daiin,qokeedy,chckhy,daiin,0,0,0,0,0
+standard,5620,f82v.26,M3,1,6,sheedy,shedy,qokaiin,qokal,132,26,qol,qokeedy,qokeedy,qol,daiin,0,0,0,0,0
+standard,5630,f82v.29,M3,1,2,chey,shedy,qokaiin,qoky,119,34,lchedy,ol,ol,lchedy,daiin,0,0,0,0,0
+standard,5636,f82v.30,M3,1,3,chey,shedy,qokaiin,qokain,242,10,lchedy,ol,ol,lchedy,daiin,0,0,0,0,0
+standard,5700,f83r.6,M2,1,3,qokal,qokaiin,chedy,olchedy,28,153,shedy,shedy,shedy,shedy,daiin,0,0,0,0,0
+standard,5820,f83v.11,M2,2,2,qokedy,shedy,qoky,okail,0,0,dain,qokeedy,qokedy,dain,daiin,0,0,0,0,0
+standard,5887,f83v.26,M2,1,3,shey,shedy,qokain,qokar,134,27,qokaiin,qokain,qokain,lkain qokaiin,daiin,0,0,0,0,0
+standard,5945,f84r.22,M1,1,3,qokal,shedy,qokedy,ol,309,5,qokal,shedy,shedy,qokal,daiin,0,0,0,0,0
+standard,6085,f84v.20,M1,1,2,qoky,shedy,qoteedy,qokedy,220,13,qokal,daiin,daiin,qokal,daiin,0,0,0,0,0
+standard,6112,f84v.30,M1,1,2,ol,qokedy,qokey,keed,0,0,chedy,chedy,shedy,chedy,daiin,0,0,0,0,0
+standard,6134,f84v.36,M1,1,5,shey,ol,shedy,shes,2,1269,qokaiin,qokain,qokain,qokaiin,daiin,0,0,0,0,0
+standard,6974,f89r2.13,O2,1,8,chor,chol,daiin,cheky,52,84,otol,chol,chol,otol,daiin,0,0,0,0,0
+standard,8286,f103r.36,T1,1,5,qokeey,otey,qokeey,shdy,33,129,qokeey,qokeey,qokeey,qokeey,daiin,0,0,0,0,0
+standard,8329,f103r.50,T1,1,3,qol,chey,qokeey,cheey,130,27,cheey,chedy,chedy,cheey,daiin,1,0,0,1,0
+standard,8352,f103v.2,T1,1,2,shey,shedy,qokeedy,qokal,155,23,lkain,qokain,qokain,lkain,daiin,0,0,0,0,0
+standard,8379,f103v.6,T1,1,7,qoky,qokaiin,chedy,shedy,316,4,shedy,chedy,chedy,shedy,daiin,1,0,0,1,0
+standard,8772,f104v.6,T2,1,7,chedy,qokain,cheedy,shedy,348,3,qoteedy,shedy,chedy,qoteedy,daiin,0,1,0,0,0
+standard,8981,f105r.8,T3,1,4,qokaiin,qokeedy,qokedy,chey,272,8,shedy,shedy,shedy,chedy,daiin,0,0,0,0,0
+standard,9211,f105v.16,T3,1,6,aiin,aiin,okal,cpheor,2,1230,or,or,or,or,daiin,0,0,0,0,0
+standard,9476,f106r.46,T4,1,5,qokaiin,qokain,cheedy,ykar,28,153,shedy,shedy,chedy,shedy,daiin,0,0,0,0,0
+standard,9657,f106v.43,T4,1,1,chedy,qokeedy,okeey,okeey,139,25,okeedy,qokeey,qokeedy,okeedy,daiin,0,0,0,0,0
+standard,9826,f107r.35,T5,1,7,chedy,al,ol,qotaiin,67,66,sar,ar,ar,sar,daiin,0,0,0,0,0
+standard,10057,f107v.35,T5,1,4,chcthy,shedy,qokaiin,lkar,24,177,qokain,qokain,qokain,qokain,daiin,0,0,0,0,0
+standard,10059,f107v.35,T5,1,6,shedy,chedy,qokeedy,qokaiin,231,14,qokaiin,qokedy,qokedy,okaiin,daiin,1,0,0,0,0
+standard,10130,f108r.6,T6,1,2,cheol,qokeey,qokeey,qo,20,207,chedy,qokeey,chedy shedy,chedy,daiin,0,0,0,0,0
+standard,10257,f108r.31,T6,1,7,otedy,qokedy,qokal,qokedy,232,14,shedy,shedy,shedy,shedy,daiin,0,0,0,0,0
+standard,10309,f108r.42,T6,1,4,qokeey,chedy,qokeey,chedal,19,217,qokeey,ol,daiin,qokeey,daiin,0,0,0,0,0
+standard,10542,f108v.37,T6,1,7,shey,shedy,qokain,lkain,19,217,qokaiin,qokain,qokain,qokar,daiin,0,0,0,0,0
+standard,10672,f111r.7,T6,1,2,qokeey,oteedy,lchedy,checthey,2,1219,qokedy,daiin,qokedy,qokedy,daiin,0,0,0,0,0
+standard,11121,f111v.39,T6,1,3,chedy,qokain,chedy,chcthy,68,66,chedy,chedy,chedy,chedy,daiin,0,0,0,0,0
+standard,11408,f112v.22,T5,1,2,ol,chedy,qokeey,cheol,126,28,aiin,chedy,shedy,aiin,daiin,0,0,0,0,0
+standard,12084,f114r.38,T3,1,1,qoeedy,cheey,raiin,qokchedy,31,139,ol,ol,ol,ol,daiin,0,0,0,0,0
+standard,12829,f116r.23,T1,1,4,shedy,shedy,qoteedy,qokal,155,23,qokedy,qokedy,qokedy,qokedy,daiin,0,0,0,0,0
+purged,153,f3r.20,A3,1,2,chol,chol,s,odaiin,52,85,,chol,chol,daiin,daiin,0,0,0,0,0
+purged,414,f9v.3,B1,1,2,chor,daiin,cthy,ykaiin,37,120,chol,daiin,chol,chol,daiin,0,0,0,0,0
+purged,582,f15v.12,B2,1,1,daiin,chol,chor,cthor,35,127,cthor,chol,chol,cthor,daiin,1,0,0,1,0
+purged,724,f18v.7,C2,1,2,dor,qokol,daiin,chod,6,574,sheey,chol,chol,sheey,daiin,0,0,0,0,0
+purged,881,f21r.12,C4,1,5,chor,daiin,chkaiin,chol,294,5,chol,chol,chol,chol,daiin,1,1,1,1,0
+purged,2178,f46r.13,F3,1,2,shol,chol,dar,okeey,143,25,chol,chol,chol,chol,daiin,0,0,0,0,0
+purged,2633,f55r.3,G2,1,4,okar,chdy,qokar,chky,11,353,chdy,ol,chdy,chdy,daiin,0,0,0,0,0
+purged,3006,f58v.30,H2,1,4,sheky,qokeey,okain,qokal,149,22,shedy,chedy,chedy,shedy,daiin,0,0,0,0,0
+purged,3304,f68v3.3,I1,1,4,chor,daiin,dar,cheky,50,90,chol,chol,chol,chol,daiin,0,0,0,0,0
+purged,3527,f75v.40,M1,1,4,qol,ol,sheedy,qol,87,50,shedy,chedy,chedy,shedy,daiin,0,0,0,0,0
+purged,3691,f76r.23,M2,1,2,qokedy,chedy,qokain,chedy,348,2,qoky,qokedy,qokedy,qoky,daiin,0,0,0,0,0
+purged,3712,f76r.29,M2,1,1,qokar,shedy,qokar,shedy,274,5,ol,ol,ol,ol,daiin,0,0,0,0,0
+purged,3714,f76r.29,M2,1,3,shedy,shedy,qokain,qokar,133,26,qol,qokedy,qokedy,qol,daiin,0,0,0,0,0
+purged,4047,f76v.41,M2,1,3,chedy,chedy,qol,qokedy,218,14,qol,qokain,qokain,ol,daiin,0,0,0,0,0
+purged,4064,f77r.11,M3,1,5,shedy,qokeedy,oteedy,shcthey,4,768,qokeey,qokedy,qokedy,qokeey,daiin,0,0,0,0,0
+purged,4079,f77r.15,M3,1,2,shedy,shedy,qokaiin,qotol,36,122,qol,ol,qokedy,qol,daiin,0,0,0,0,0
+purged,4085,f77r.16,M3,1,5,shedy,qokeedy,lol,qolcheedy,1,1938,,qokeey,qokedy,qokedy,daiin,0,0,0,0,0
+purged,4103,f77r.21,M3,1,1,chedaiin,qokeedy,qokedy,shedy,293,5,chey,qokedy,qokeedy,chey,daiin,0,0,0,0,0
+purged,4118,f77r.23,M3,1,4,lchedy,qokeedy,chedy,olshedy,17,242,,chedy,chedy,qokeedy,daiin,0,0,0,0,0
+purged,4343,f78r.5,M4,1,3,dol,qokedy,qokain,chedy,367,2,shedy,shedy,shedy,shedy,daiin,0,0,0,0,0
+purged,4385,f78r.18,M4,1,2,qokain,ar,okain,dar,227,13,char,shedy,ar,char,daiin,0,0,0,0,0
+purged,4442,f78v.5,M4,1,8,dar,dal,olchedy,okal,107,39,okal,chedy,aiin,okal,daiin,1,0,0,1,0
+purged,4444,f78v.7,M4,1,3,otedy,qokeedy,qokedy,shedy,299,4,qokedy,qokeedy,qokeedy,qokedy,daiin,0,0,0,0,0
+purged,4465,f78v.13,M4,1,3,qokedy,qol,chedy,qokey,88,49,,chedy,chedy,rshey,daiin,0,0,0,0,0
+purged,4703,f79v.6,M5,1,3,ain,qokain,chedy,chedy,370,2,,chedy,shey,shey,daiin,0,1,0,0,0
+purged,4998,f80r.38,M5,1,7,qokain,qokain,ol,sheky,22,192,olshey,chedy,chedy,olshey,daiin,0,0,0,0,0
+purged,5013,f80r.42,M5,1,4,qokain,qokain,ol,checthy,19,214,olshey,chedy,chedy,olshey,daiin,0,0,0,0,0
+purged,5024,f80r.45,M5,1,2,shedy,chedy,qotain,qokan,6,565,qotain,qokedy,qokedy,qotain,daiin,0,0,0,0,0
+purged,5121,f80v.20,M5,1,2,ol,daiin,shey,cheey,124,29,cheey,chol,chedy,cheey,daiin,1,0,0,1,0
+purged,5247,f81r.13,M4,1,2,shedy,qol,chedy,qotedy,77,59,chedy,chedy,chedy,chedy,daiin,0,0,0,0,0
+purged,5478,f82r.23,M3,1,3,qokeey,daiin,chey,lcheey,10,384,chey,qokeey,qokeey,chey,daiin,0,0,0,0,0
+purged,5551,f82v.11,M3,1,3,qokeey,qokal,dal,cheeky,16,256,chckhy,daiin,qokeedy,chckhy,daiin,0,0,0,0,0
+purged,5620,f82v.26,M3,1,6,sheedy,shedy,qokaiin,qokal,125,28,qol,qokeedy,qokeedy,qol,daiin,0,0,0,0,0
+purged,5630,f82v.29,M3,1,2,chey,shedy,qokaiin,qoky,115,34,lchedy,ol,ol,lchedy,daiin,0,0,0,0,0
+purged,5636,f82v.30,M3,1,3,chey,shedy,qokaiin,qokain,223,12,lchedy,ol,ol,lchedy,daiin,0,0,0,0,0
+purged,5700,f83r.6,M2,1,3,qokal,qokaiin,chedy,olchedy,27,157,,chedy,chedy,shey,daiin,0,0,0,0,0
+purged,5820,f83v.11,M2,2,2,qokedy,shedy,qoky,okail,0,0,dain,qokeedy,qokedy,dain,daiin,0,0,0,0,0
+purged,5887,f83v.26,M2,1,3,shey,shedy,qokain,qokar,133,26,qokaiin,qokain,qokain,qokaiin,daiin,0,0,0,0,0
+purged,5945,f84r.22,M1,1,3,qokal,shedy,qokedy,ol,298,4,qokal,shedy,shedy,qokal,daiin,0,0,0,0,0
+purged,6085,f84v.20,M1,1,2,qoky,shedy,qoteedy,qokedy,209,14,,daiin,daiin,polchedy,daiin,0,0,0,0,0
+purged,6112,f84v.30,M1,1,2,ol,qokedy,qokey,keed,0,0,,chedy,shedy,chedy shedy sheey,daiin,0,0,0,0,0
+purged,6134,f84v.36,M1,1,5,shey,ol,shedy,shes,2,1262,,qokain,qokain,qoain qofchey qokedy qokeeyshdy qokl,daiin,0,0,0,0,0
+purged,6974,f89r2.13,O2,1,8,chor,chol,daiin,cheky,49,88,otol,chol,chol,otol,daiin,0,0,0,0,0
+purged,8286,f103r.36,T1,1,5,qokeey,otey,qokeey,shdy,33,128,qokeey,qokeey,qokeey,qokeey,daiin,0,0,0,0,0
+purged,8329,f103r.50,T1,1,3,qol,chey,qokeey,cheey,125,28,cheey,chedy,chedy,cheey,daiin,1,0,0,1,0
+purged,8352,f103v.2,T1,1,2,shey,shedy,qokeedy,qokal,148,24,,qokain,qokain,ol,daiin,0,0,0,0,0
+purged,8379,f103v.6,T1,1,7,qoky,qokaiin,chedy,shedy,290,5,,chedy,chedy,chedy chy qokeey qokol,daiin,0,0,0,0,0
+purged,8772,f104v.6,T2,1,7,chedy,qokain,cheedy,shedy,319,3,qoteedy,shedy,chedy,qoteedy,daiin,0,1,0,0,0
+purged,8981,f105r.8,T3,1,4,qokaiin,qokeedy,qokedy,chey,267,7,,qokedy,qokeedy,shaiin shedy,daiin,0,0,0,0,0
+purged,9211,f105v.16,T3,1,6,aiin,aiin,okal,cpheor,2,1222,or,or,or,or,daiin,0,0,0,0,0
+purged,9476,f106r.46,T4,1,5,qokaiin,qokain,cheedy,ykar,28,149,,shedy,chedy,lcheeor qoteedy,daiin,0,0,0,0,0
+purged,9657,f106v.43,T4,1,1,chedy,qokeedy,okeey,okeey,136,25,,qokeedy,qokeedy,lkeeody okeedy oteey qockhy qoeeey qokeey,daiin,0,0,0,0,0
+purged,9826,f107r.35,T5,1,7,chedy,al,ol,qotaiin,66,66,sar,ar,ar,sar,daiin,0,0,0,0,0
+purged,10057,f107v.35,T5,1,4,chcthy,shedy,qokaiin,lkar,23,184,,qokain,qokain,oty qokain,daiin,0,0,0,0,0
+purged,10059,f107v.35,T5,1,6,shedy,chedy,qokeedy,qokaiin,218,14,,qokedy,qokedy,okaiin,daiin,0,0,0,0,0
+purged,10130,f108r.6,T6,1,2,cheol,qokeey,qokeey,qo,20,205,,qokeey,qokeey,shey,daiin,0,0,0,0,0
+purged,10257,f108r.31,T6,1,7,otedy,qokedy,qokal,qokedy,221,13,shedy,shedy,shedy,shedy,daiin,0,0,0,0,0
+purged,10309,f108r.42,T6,1,4,qokeey,chedy,qokeey,chedal,19,215,qokeey,ol,daiin,qokeey,daiin,0,0,0,0,0
+purged,10542,f108v.37,T6,1,7,shey,shedy,qokain,lkain,18,223,qokaiin,qokain,qokain,qokaiin,daiin,0,0,0,0,0
+purged,10672,f111r.7,T6,1,2,qokeey,oteedy,lchedy,checthey,2,1212,,daiin,qokedy,qokedy qotain,daiin,0,0,0,0,0
+purged,11121,f111v.39,T6,1,3,chedy,qokain,chedy,chcthy,66,67,,chedy,chedy,chokchedy qokeey qoteedy,daiin,0,0,0,0,0
+purged,11408,f112v.22,T5,1,2,ol,chedy,qokeey,cheol,123,27,aiin,chedy,chedy,aiin,daiin,0,0,0,0,0
+purged,12084,f114r.38,T3,1,1,qoeedy,cheey,raiin,qokchedy,31,139,ol,ol,ol,ol,daiin,0,0,0,0,0
+purged,12829,f116r.23,T1,1,4,shedy,shedy,qoteedy,qokal,148,24,,qokedy,qokedy,polchedy,daiin,0,0,0,0,0
+positions,153,f3r.20,A3,1,2,chol,chol,s,odaiin,52,88,daiin,chol,chol,daiin,daiin,0,0,0,0,0
+positions,414,f9v.3,B1,1,2,chor,daiin,cthy,ykaiin,37,123,chol,daiin,chol,chol,daiin,0,0,0,0,0
+positions,582,f15v.12,B2,1,1,daiin,chol,chor,cthor,35,129,cthor,chol,chol,cthor,daiin,1,0,0,1,0
+positions,724,f18v.7,C2,1,2,dor,qokol,daiin,chod,6,580,sheey,chol,chol,sheey,daiin,0,0,0,0,0
+positions,881,f21r.12,C4,1,5,chor,daiin,chkaiin,chol,304,5,chol,chol,chol,chol,daiin,1,1,1,1,0
+positions,2178,f46r.13,F3,1,2,shol,chol,dar,okeey,146,25,chol,chol,chol,chol,daiin,0,0,0,0,0
+positions,2633,f55r.3,G2,1,4,okar,chdy,qokar,chky,11,356,chdy,ol,chdy,chdy,daiin,0,0,0,0,0
+positions,3006,f58v.30,H2,1,4,sheky,qokeey,okain,qokal,154,22,shedy,chedy,chedy,shedy,daiin,0,0,0,0,0
+positions,3304,f68v3.3,I1,1,4,chor,daiin,dar,cheky,52,86,chol,chol,chol,chol,daiin,0,0,0,0,0
+positions,3527,f75v.40,M1,1,4,qol,ol,sheedy,qol,92,46,shedy,chedy,chedy,shedy,daiin,0,0,0,0,0
+positions,3691,f76r.23,M2,1,2,qokedy,chedy,qokain,chedy,370,2,qoky,qokedy,qokeedy,qoky,daiin,0,0,0,0,0
+positions,3712,f76r.29,M2,1,1,qokar,shedy,qokar,shedy,293,5,ol,ol,ol,ol,daiin,0,0,0,0,0
+positions,3714,f76r.29,M2,1,3,shedy,shedy,qokain,qokar,134,27,qol,qokedy,qokaiin,qol,daiin,0,0,0,0,0
+positions,4047,f76v.41,M2,1,3,chedy,chedy,qol,qokedy,227,14,qol,qokain,qokain,ol,daiin,0,0,0,0,0
+positions,4064,f77r.11,M3,1,5,shedy,qokeedy,oteedy,shcthey,4,771,qokeey,qokeedy,qokedy,qokedy,daiin,0,0,0,0,0
+positions,4079,f77r.15,M3,1,2,shedy,shedy,qokaiin,qotol,36,123,qol,ol,qokedy,qol,daiin,0,0,0,0,0
+positions,4085,f77r.16,M3,1,5,shedy,qokeedy,lol,qolcheedy,1,1949,chedy,qokeey,qokedy,chedy,daiin,0,0,0,0,0
+positions,4103,f77r.21,M3,1,1,chedaiin,qokeedy,qokedy,shedy,309,5,chey,qokedy,qokeedy,chey,daiin,0,0,0,0,0
+positions,4118,f77r.23,M3,1,4,lchedy,qokeedy,chedy,olshedy,17,243,qokeedy,chedy,chedy,qokeedy,daiin,0,0,0,0,0
+positions,4343,f78r.5,M4,1,3,dol,qokedy,qokain,chedy,390,2,shedy,shedy,shedy,shedy,daiin,0,0,0,0,0
+positions,4385,f78r.18,M4,1,2,qokain,ar,okain,dar,232,12,char,chedy,ar,char,daiin,0,0,0,0,0
+positions,4442,f78v.5,M4,1,8,dar,dal,olchedy,okal,108,39,okal,chedy,aiin,okal,daiin,1,0,0,1,0
+positions,4444,f78v.7,M4,1,3,otedy,qokeedy,qokedy,shedy,323,3,qokedy,qokeedy,qokeedy,qokedy,daiin,0,0,0,0,0
+positions,4465,f78v.13,M4,1,3,qokedy,qol,chedy,qokey,92,47,,chedy,chedy,rshey,daiin,0,0,0,0,0
+positions,4703,f79v.6,M5,1,3,ain,qokain,chedy,chedy,394,2,shey,shey,shey,shey,daiin,0,0,0,0,0
+positions,4998,f80r.38,M5,1,7,qokain,qokain,ol,sheky,23,185,olshey,chedy,chedy,olshey,daiin,0,0,0,0,0
+positions,5013,f80r.42,M5,1,4,qokain,qokain,ol,checthy,19,217,olshey,chedy,chedy,olshey,daiin,0,0,0,0,0
+positions,5024,f80r.45,M5,1,2,shedy,chedy,qotain,qokan,6,567,qotain,qokeedy,qokedy,qotain,daiin,0,0,0,0,0
+positions,5121,f80v.20,M5,1,2,ol,daiin,shey,cheey,129,27,cheey,chedy,chedy,cheey,daiin,1,0,0,1,0
+positions,5247,f81r.13,M4,1,2,shedy,qol,chedy,qotedy,78,59,chedy,chedy,chedy,chedy,daiin,0,0,0,0,0
+positions,5478,f82r.23,M3,1,3,qokeey,daiin,chey,lcheey,10,386,chey,qokeey,qokeey,chey,daiin,0,0,0,0,0
+positions,5551,f82v.11,M3,1,3,qokeey,qokal,dal,cheeky,17,243,chckhy,daiin,qokeedy,chckhy,daiin,0,0,0,0,0
+positions,5620,f82v.26,M3,1,6,sheedy,shedy,qokaiin,qokal,129,28,qol,qokeedy,qokeedy,qol,daiin,0,0,0,0,0
+positions,5630,f82v.29,M3,1,2,chey,shedy,qokaiin,qoky,119,34,lchedy,ol,ol,lchedy,daiin,0,0,0,0,0
+positions,5636,f82v.30,M3,1,3,chey,shedy,qokaiin,qokain,242,10,lchedy,ol,ol,lchedy,daiin,0,0,0,0,0
+positions,5700,f83r.6,M2,1,3,qokal,qokaiin,chedy,olchedy,28,153,,chedy,shedy,chedy cheety sheoky shey,daiin,0,0,0,0,0
+positions,5820,f83v.11,M2,2,2,qokedy,shedy,qoky,okail,0,0,dain,qokeedy,qokedy qokeedy,dain,daiin,0,0,0,0,0
+positions,5887,f83v.26,M2,1,3,shey,shedy,qokain,qokar,134,27,qokaiin,qokain,qokain,qokaiin,daiin,0,0,0,0,0
+positions,5945,f84r.22,M1,1,3,qokal,shedy,qokedy,ol,309,4,qokal,chedy,shedy,qokal,daiin,0,0,0,0,0
+positions,6085,f84v.20,M1,1,2,qoky,shedy,qoteedy,qokedy,218,13,,daiin,daiin,polchedy,daiin,0,0,0,0,0
+positions,6112,f84v.30,M1,1,2,ol,qokedy,qokey,keed,0,0,,chedy,shedy,chedy shedy sheey,daiin,0,0,0,0,0
+positions,6134,f84v.36,M1,1,5,shey,ol,shedy,shes,2,1267,qokaiin,qokain,qokain,qokaiin,daiin,0,0,0,0,0
+positions,6974,f89r2.13,O2,1,8,chor,chol,daiin,cheky,51,86,otol,chol,chol,otol,daiin,0,0,0,0,0
+positions,8286,f103r.36,T1,1,5,qokeey,otey,qokeey,shdy,33,129,qokeey,qokeey,qokeey,qokeey,daiin,0,0,0,0,0
+positions,8329,f103r.50,T1,1,3,qol,chey,qokeey,cheey,129,27,cheey,chedy,chedy,cheey,daiin,1,0,0,1,0
+positions,8352,f103v.2,T1,1,2,shey,shedy,qokeedy,qokal,153,23,,qokain,qokain,ol,daiin,0,0,0,0,0
+positions,8379,f103v.6,T1,1,7,qoky,qokaiin,chedy,shedy,312,4,,chedy,chedy,chy qokol,daiin,0,0,0,0,0
+positions,8772,f104v.6,T2,1,7,chedy,qokain,cheedy,shedy,344,3,qoteedy,shedy,chedy,qoteedy,daiin,0,1,0,0,0
+positions,8981,f105r.8,T3,1,4,qokaiin,qokeedy,qokedy,chey,272,8,,qokedy,shedy,chedy shaiin shedy,daiin,0,0,0,0,0
+positions,9211,f105v.16,T3,1,6,aiin,aiin,okal,cpheor,2,1228,or,or,or,or,daiin,0,0,0,0,0
+positions,9476,f106r.46,T4,1,5,qokaiin,qokain,cheedy,ykar,28,150,,shedy,chedy,lcheeor qoteedy,daiin,0,0,0,0,0
+positions,9657,f106v.43,T4,1,1,chedy,qokeedy,okeey,okeey,138,25,okeedy,qokeey,qokeedy,okeedy,daiin,0,0,0,0,0
+positions,9826,f107r.35,T5,1,7,chedy,al,ol,qotaiin,67,66,sar,ar,ar,sar,daiin,0,0,0,0,0
+positions,10057,f107v.35,T5,1,4,chcthy,shedy,qokaiin,lkar,24,177,,qokain,qokain,oty qokain,daiin,0,0,0,0,0
+positions,10059,f107v.35,T5,1,6,shedy,chedy,qokeedy,qokaiin,231,14,,qokedy,qokedy,okaiin,daiin,0,0,0,0,0
+positions,10130,f108r.6,T6,1,2,cheol,qokeey,qokeey,qo,20,207,,qokeey,shedy,shey,daiin,0,0,0,0,0
+positions,10257,f108r.31,T6,1,7,otedy,qokedy,qokal,qokedy,230,14,shedy,shedy,shedy,shedy,daiin,0,0,0,0,0
+positions,10309,f108r.42,T6,1,4,qokeey,chedy,qokeey,chedal,19,216,qokeey,ol,daiin,qokeey,daiin,0,0,0,0,0
+positions,10542,f108v.37,T6,1,7,shey,shedy,qokain,lkain,19,216,qokaiin,qokain,qokain,qokaiin,daiin,0,0,0,0,0
+positions,10672,f111r.7,T6,1,2,qokeey,oteedy,lchedy,checthey,2,1217,qokedy,daiin,qokedy,qokedy,daiin,0,0,0,0,0
+positions,11121,f111v.39,T6,1,3,chedy,qokain,chedy,chcthy,68,66,,chedy,chedy,chokchedy qokeey qoteedy,daiin,0,0,0,0,0
+positions,11408,f112v.22,T5,1,2,ol,chedy,qokeey,cheol,126,28,aiin,chedy,shedy,aiin,daiin,0,0,0,0,0
+positions,12084,f114r.38,T3,1,1,qoeedy,cheey,raiin,qokchedy,31,139,ol,ol,ol,ol,daiin,0,0,0,0,0
+positions,12829,f116r.23,T1,1,4,shedy,shedy,qoteedy,qokal,153,23,,qokedy,qokedy,polchedy,daiin,0,0,0,0,0

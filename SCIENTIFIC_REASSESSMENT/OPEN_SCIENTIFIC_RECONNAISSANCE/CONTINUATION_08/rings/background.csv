@@ -1,0 +1,45 @@
+reading,opening,earlier,later,row,continuations,residual_tail_per_window,residual_wider_mask
+ZL3b-n,al,f71v.1,f71v.12,f71v.1,otee aiin,2/169,2/159
+ZL3b-n,al,f71v.1,f71v.12,f71v.12,shek shld,1/111,1/101
+ZL3b-n,okeos,f72r3.1,f72r3.34,f72r3.1,alai,3/231,3/226
+ZL3b-n,okeos,f72r3.1,f72r3.34,f72r3.34,aiin,2/34,1/28
+ZL3b-n,oteos,f72r3.14,f72r3.34,f72r3.14,cheo,2/189,1/184
+ZL3b-n,oteos,f72r3.14,f72r3.34,f72r3.34,aiin,2/34,1/28
+ZL3b-n,oteor,f72v3.20,f72v3.33,f72v3.20,aiin,1/157,1/152
+ZL3b-n,oteor,f72v3.20,f72v3.33,f72v3.33,cheo,1/64,1/64
+RF1b-e,al,f71v.1,f71v.12,f71v.1,otee aiin,2/147,2/139
+RF1b-e,al,f71v.1,f71v.12,f71v.12,shet shld,1/103,1/97
+RF1b-e,okeos,f72r3.1,f72r3.34,f72r3.1,olai,3/214,3/209
+RF1b-e,okeos,f72r3.1,f72r3.34,f72r3.34,aiin,2/34,1/28
+RF1b-e,oteos,f72r3.14,f72r3.34,f72r3.14,cheo,2/173,1/168
+RF1b-e,oteos,f72r3.14,f72r3.34,f72r3.34,aiin,2/34,1/28
+RF1b-e,oteos,f72v3.1,f72v3.20,f72v3.1,oteo,2/210,2/205
+RF1b-e,oteos,f72v3.1,f72v3.20,f72v3.20,aiin,2/149,2/144
+RF1b-er,al,f71v.1,f71v.12,f71v.1,otee aiin,2/169,2/159
+RF1b-er,al,f71v.1,f71v.12,f71v.12,shet shld,1/111,1/101
+RF1b-er,okeos,f72r3.1,f72r3.34,f72r3.1,olai,3/230,3/225
+RF1b-er,okeos,f72r3.1,f72r3.34,f72r3.34,aiin,2/34,1/28
+RF1b-er,oteos,f72r3.14,f72r3.34,f72r3.14,cheo,2/192,1/187
+RF1b-er,oteos,f72r3.14,f72r3.34,f72r3.34,aiin,2/34,1/28
+RF1b-er,oteos,f72v3.1,f72v3.20,f72v3.1,oteo,2/234,2/229
+RF1b-er,oteos,f72v3.1,f72v3.20,f72v3.20,aiin,2/157,2/152
+GC2a-n,ae,f71v.1,f71v.12,f71v.1,ok am,2/154,2/148
+GC2a-n,ae,f71v.1,f71v.12,f71v.12,2e,1/105,1/102
+GC2a-n,ohcos,f72r3.1,f72r3.34,f72r3.1,oe,5/186,4/183
+GC2a-n,ohcos,f72r3.1,f72r3.34,f72r3.34,am,2/34,1/28
+GC2a-n,okcos,f72r3.14,f72r3.34,f72r3.14,1c,2/171,1/168
+GC2a-n,okcos,f72r3.14,f72r3.34,f72r3.34,am,2/34,1/28
+GC2a-n,okcos,f72v3.1,f72v3.20,f72v3.1,ok,2/193,2/190
+GC2a-n,okcos,f72v3.1,f72v3.20,f72v3.20,am,2/137,2/134
+IT2a-n,al,f71v.1,f71v.12,f71v.1,otee aiin,2/167,2/157
+IT2a-n,al,f71v.1,f71v.12,f71v.12,shsk shld,1/111,1/101
+IT2a-n,al,f72r1.1,f72r1.18,f72r1.1,otee,4/200,4/195
+IT2a-n,al,f72r1.1,f72r1.18,f72r1.18,aiin,2/51,2/46
+IT2a-n,al,f72r1.12,f72r1.18,f72r1.12,aloc oqok,5/122,5/117
+IT2a-n,al,f72r1.12,f72r1.18,f72r1.18,aiin,2/51,2/46
+IT2a-n,okeos,f72r3.1,f72r3.34,f72r3.1,olai,3/218,3/213
+IT2a-n,okeos,f72r3.1,f72r3.34,f72r3.34,aiin,2/34,1/28
+IT2a-n,oteos,f72r3.14,f72r3.34,f72r3.14,cheo,2/176,1/171
+IT2a-n,oteos,f72r3.14,f72r3.34,f72r3.34,aiin,2/34,1/28
+IT2a-n,oteos,f72v1.1,f72v1.33,f72v1.1,alar alal,3/188,3/178
+IT2a-n,oteos,f72v1.1,f72v1.33,f72v1.33,aiin,1/40,1/35

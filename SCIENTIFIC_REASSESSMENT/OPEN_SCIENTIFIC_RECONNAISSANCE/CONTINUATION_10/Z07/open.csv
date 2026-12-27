@@ -1,0 +1,33 @@
+strip,figure,id,L,R,note
+A1,1,8,9,92,
+A1,2,9,363,486,
+A1,3,10,660,785,arm inside outer edge
+A1,4,11,1060,1177,
+A2,1,12,-22,93,wrap at left
+A2,2,13,387,538,
+A2,3,14,802,944,
+A2,4,15,1148,1322,
+A3,1,16,,264,green mark at left
+A3,2,17,,615,indistinct rear outline
+A3,3,18,826,970,arm outside
+A3,4,19,1189,1331,
+A4,1,20,176,293,
+A4,2,21,537,644,
+A4,3,6,852,988,
+A4,4,7,1201,1245,
+B1,1,9,-8,173,wrap at left
+B1,2,10,320,451,
+B1,3,11,662,728,
+B1,4,12,908,962,
+B1,5,13,,1347,faint and arm overlap
+B2,1,14,115,236,
+B2,2,15,477,578,
+B2,3,16,910,1033,
+B3,1,17,-51,,wrap at left and possible thigh at right
+B3,2,18,,483,hand near hip
+B3,3,19,,942,unclear at rear
+B3,4,20,,1200,hand over rear
+B4,1,21,17,174,
+B4,2,6,438,560,
+B4,3,7,,927,arm meets hip
+B4,4,8,1223,1298,

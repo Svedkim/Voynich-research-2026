@@ -1,0 +1,30 @@
+study,reading,measure,unit,n,units,confidence,lower,estimate,upper,criterion,outcome
+OPEN03-P1,ZL,primary_exact_token,macro accuracy,178,queries,95,0.532291862540508,0.5790291563275434,0.6281243818305303,Accuracy >=0.58 and lower >0.5 and 4 positive strata,Magnitude failed
+OPEN03-P1,RF,primary_exact_token,macro accuracy,178,queries,95,0.562590337610633,0.6118760339123244,0.6605338922823872,Accuracy >0.5,Passed component
+OPEN03-P1,ZL,secondary_three_layer_profile,macro accuracy,178,queries,95,0.45516047964592576,0.5010199545078577,0.554184740429943,Secondary only,No rescue
+OPEN03-P1,RF,secondary_three_layer_profile,macro accuracy,178,queries,95,0.46420114316654665,0.5166506410256411,0.5794863444202077,Secondary only,No rescue
+LC1,ZL_primary_structural_scorer,interior,score difference,2299,lines,95,0.03760496796725522,0.050254897798382415,0.0628069613513337,Positive lower and >=5% of final,H2 passed
+LC1,ZL_primary_structural_scorer,antepenultimate,score difference,1937,target tokens,95,-0.029792562384259307,-0.016303208401217264,-0.002340498692372175,Secondary ordering,Reported only
+LC1,ZL_primary_structural_scorer,penultimate,score difference,1401,target tokens,95,-0.020294545463250383,0.002525467266811648,0.026075586538347392,Lower >0 and >=10% of final,No H1 pass
+LC1,ZL_primary_structural_scorer,final,score difference,783,target tokens,95,0.2687265977687827,0.30552068987862274,0.34058529233488455,Positive lower,Positive
+LC1,ZL_literal_only_replication,interior,score difference,2299,lines,95,0.03869357058134615,0.05038115552068796,0.06200330608630697,Sensitivity only,Sensitivity
+LC1,ZL_literal_only_replication,antepenultimate,score difference,1937,target tokens,95,-0.027219923158329277,-0.013903991669471576,-0.0004816745492425603,Secondary ordering,Reported only
+LC1,ZL_literal_only_replication,penultimate,score difference,1401,target tokens,95,-0.01063348000723615,0.011348943346522351,0.034452575247041595,Lower >0 and >=10% of final,No H1 pass
+LC1,ZL_literal_only_replication,final,score difference,783,target tokens,95,0.2554126130686971,0.29007731004574655,0.3228400273174875,Positive lower,Positive
+LC1,RF_literal_only_replication,interior,score difference,2333,lines,95,0.03805716881864918,0.04995576616052076,0.061971353183419044,RF lower >0 for replication,Passed component
+LC1,RF_literal_only_replication,antepenultimate,score difference,1987,target tokens,95,-0.019933912784844736,-0.007914694254380853,0.003752833280462604,Secondary ordering,Reported only
+LC1,RF_literal_only_replication,penultimate,score difference,1479,target tokens,95,-0.010623675535810104,0.008102554429883129,0.027779267933469333,Lower >0 and >=10% of final,No H1 pass
+LC1,RF_literal_only_replication,final,score difference,911,target tokens,95,0.256470065975862,0.29020537429524895,0.3232658594669848,Positive lower,Positive
+LC1,ZL,last to opening 1-5,exact repeat rate,438,boundaries,,,0.00228310502283105,,No gate,Sparse post-result count
+LC1,ZL,last to opening 6-8,exact repeat rate,1054,boundaries,,,0.0028462998102466793,,No gate,Sparse post-result count
+LC1,ZL,last to opening 9-11,exact repeat rate,1491,boundaries,,,0.0013413816230717639,,No gate,Sparse post-result count
+LC1,ZL,last to opening 12+,exact repeat rate,296,boundaries,,,0.0,,No gate,Sparse post-result count
+LC1,ZL,whole line H4,residual per token,3229,boundaries,95,0.0011827834993138327,0.004074915958334319,0.006857131182345677,Exploratory prediction <0,Opposite direction
+LC2,ZL,TEXT minus ROLE,matched AUC gain,1625,targets,95,0.16490246519487783,0.1956500670766343,0.2256433892049148,AUC >=0.56 and gain >=0.020 and lower >0,PRESTOP_SURFACE_STATE_SUPPORTED
+LC2B,ZL,FULL minus MASS_ROLE,matched AUC gain,482,targets,95,-0.09088395685305922,-0.057255872297366076,-0.02152946511723109,Positive requires AUC >=0.55 and gain >=0.020 and lower >0. Upper <0.020 supports negative,NO_PRACTICALLY_MEANINGFUL_RESIDUAL_NONLENGTH_STATE
+LC2,RF,TEXT minus ROLE,matched AUC gain,1687,targets,95,0.16938057890263256,0.20050491065230203,0.23278356772713849,AUC >=0.56 and gain >=0.020 and lower >0,PRESTOP_SURFACE_STATE_SUPPORTED
+LC2B,RF,FULL minus MASS_ROLE,matched AUC gain,522,targets,95,-0.08586549177659708,-0.05831736909323117,-0.03065803172379618,Positive requires AUC >=0.55 and gain >=0.020 and lower >0. Upper <0.020 supports negative,NO_PRACTICALLY_MEANINGFUL_RESIDUAL_NONLENGTH_STATE
+MECH1-T2,ZL,beta_final,STOP score per SD,233,closures,95,-0.011598723763943941,0.023195370177130734,0.05965427306712912,S4 needs both lower bounds >0. S5 needs final lower >0,Positive sign only
+MECH1-T2,ZL,beta_obstacle,STOP score per SD,103,closures,95,-0.06621935491760665,0.013151655075735793,0.07791750507343696,S4 needs both lower bounds >0. S5 needs final lower >0,Positive sign only
+MECH1-T2,ZL,obstacle minus final,STOP score per SD,336,closures,90,-0.09121495426093147,-0.010043715101394941,0.05812493012987092,S4 strictly inside +/-0.10,Equivalence component only
+MECH1-T2,ZL,obstacle minus final,STOP score per SD,336,closures,95,-0.10829236391369561,-0.010043715101394941,0.07105895195701806,S5 delta <= -0.10 and upper <0,S5 failed

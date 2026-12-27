@@ -1,0 +1,49 @@
+# How much coordination does the writing require?
+
+**The strongest evidence for a connection is a successful prediction across two kinds of boundary. The hardest challenge is that the prediction can succeed even if the writer handles those boundaries differently.** We can narrow what a model must reproduce without identifying a single mechanism, a historical reading or a purpose.
+
+## One result, two routes to it
+
+A classifier learned the appearance of ordinary line endings on lines without drawings. On each held-out sheet, investigators measured how often a group just before a drawing outranked ordinary controls, giving half credit for ties. The mean across equally weighted sheets was **0.743** (95% sheet bootstrap interval 0.687–0.795). Thirty of 33 sheets exceeded 0.5. This is a real transfer. Its training excluded the illustrated target lines, and the interrupted line had to continue for at least two groups. The score measures resemblance to an ending. It cannot be read as a 74% probability that the writer will stop. [r117, BND1]
+
+The controls matched sheet, group number, number of groups in the row and paragraph-opening status. **The individual group's length, construction and identity were free to differ.** Length itself enters the classifier alongside fragments of spelling and parsed features. There were 316 targets and 1,434 comparisons. Counting the latter as independent trials would inflate the evidence.
+
+Consider two ways to raise the score.
+
+1. **Keep the family, change the member.** At a line end or before a drawing, favor an ending-like variant of the same basic form.
+2. **Change the mix of families.** At a line end, favor an ending-like variant. At a narrowing gap, choose from families that fit. If those families already tend to score highly, the score rises there even when the relative frequencies of variants within each family stay fixed.
+
+The second route makes a specific demand. Fit or another independently defined selection rule must actually favor high-scoring families. That link remains unmeasured. But the distinction already matters. Matched one-slot variants predicted ordinary closing in replication (89 sets on 16 sheets, log-likelihood gain 0.0528, adjusted q = 0.0006). Both adequately powered drawing-side variant searches were negative in discovery. The ordinary opening result reversed in replication. This weakens a uniform substitution rule. The studies used different populations and comparisons. Their contrasting verdicts leave the size of any difference in mechanism unresolved. [r86–88, r117, r185]
+
+## A rival that needs no shared instruction at a drawing
+
+Imagine a writer drawing on a common stock of forms and short sequences. A local exemplar or habit changes their relative frequencies over several rows. Labels and running text draw on different parts of that stock. A line convention favors particular variants at ordinary endings. Around a plant the writer selects material that fits each opening, varies spacing and continues from the local stock. The drawing can affect which forms fit without specifying what the text says. This is an illustrative rival. The reviewed record contains no demonstration that this rival fits the joint data.
+
+- Local weighting permits a shared ending such as `daiin.dal` on sheets with very different rates of final `g` or `m`. The common stock permits `chol.daiin.chkaiin` to recur while its larger exterior gap switches sides. Neither example requires an encoded count of remaining groups. [S01, H01, T04]
+- Even independent choices *given* a changing local preference can look like direct copying. If a form has local probability *p*, two draws in the same setting both produce it with average probability E[p²]. Two independent settings with the same distribution give E[p]². The excess is the variance of *p*. This identity illustrates a confound, with equal roles assumed. Existing simulations separately show that slow drift or a hidden preference renewed at paragraph breaks can fool specific predecessor tests. The manuscript showed little private phrase inheritance under one exact-copy test. [r79–84, r139]
+- Row endings and openings can draw on different inventories. This alone reduces exact matches across rows. In the exploratory page-and-edge comparison, six matches at 3,240 consecutive line turns compare with 8.24 expected. Ordinary spaces show 245 against 192.70. Both sides of the raw contrast need explaining. There is little leverage here for an intentional ban at a line turn. [Review, edges/Edges.md]
+
+**Where this rival is vulnerable.** A fixed page inventory with independent draws is too weak. One selected family shows exact echoes on 9/13 eligible Currier A lines against 11/63 Currier B lines. The contrast exceeds the page and fine-position shuffle average by 0.209 (p = 0.02769). The A result rests on 13 lines, only seven of which could vary in both directions under that control. Alternate readings preserve most classifications but attenuate the contrast. Wider exploratory extensions weaken when the original cases are removed. A drift account owes an explanation of this residual on a specified spatial scale. Allowing a new preference for every observed pair would evade the question. [r238–242, recovery 1-02, CV-13]
+
+## Which shortcuts fail?
+
+| Proposed shortcut | Evidence that limits it | What survives |
+|---|---|---|
+| Everything follows from gross layout or group length | Local repertoire remains informative after the tested position and extent controls (65.6% macro accuracy) and in dense paragraphs (72.2% equal-block accuracy). For rare unseen forms, composition improves balanced accuracy for three-way line-role prediction over length alone by 17.45 percentage points. [r171, r188, r244, r250] | Actual available space, pen movement and local conventions could still contribute. Two ambiguity-excluded repertoire checks lacked support for execution. |
+| Every interruption begins a fresh unit | The paragraph-opening score gives 0.408 superiority. The first ordinary opening score falls from 0.634 in strict ZL to 0.498 after excluding ambiguous loci. The later comparison is imprecise. A secondary model favors continuation over a hard restart, while the primary comparison cannot separate continuation from a softer reset. [r118–120, r172–173, r186] | Ending resemblance before breaks survives much better across readings. Repeated closing and repeated reopening have different evidential support. [r121, r185] |
+| A final-looking form commands an immediate stop | Of seven dotted ZL `daiin.dam` occurrences, five end rows, one meets an interruption and one continues uninterrupted. Three selected internal `m` cases on f6 each leave at least 266 pixels of further writing. Selection required two following groups. [S02, S04] | Anticipation and local habit remain viable. Occupied span does not reveal the available limit. |
+| A single adaptive profile must govern both onset and continuation | Fitting the two separately retains 96.1% of the point gain. The estimated extra benefit of sharing is 0.000548 bits per character, with a paired 95% interval from −0.00079 to +0.00195. The blends were tuned separately. [r352–354] | Adaptation helps in this model. Common control remains possible. Equivalence was never established. |
+
+## The apparent bridge most likely to mislead
+
+At f90v1.4–5 the group read `sy` stays in the fork while moving from position six to seven. On f93v.2–3 `daiin` stays seventh while moving between gaps. These are useful counterexamples to treating an ordinal as a physical address. They do not say which address the maker followed.
+
+The f90v1 pair alone supplied two distinct matching resumptions in order among 58 eligible neighbouring pairs. The rule followed discovery, the rare `olcheey` has just these two post-break occurrences in the screened rows, GC distinguishes the two `sy` forms, and IT changes the first interruption. Those same rows contribute to the only positive sheet in the eight-sheet MECH1-T1 contrast. The forecast that the highest joint score would correspond to the narrowest opening already fails on .3 versus .4 (145 versus 97 pixels). These facts belong to one chain of evidence. [Review, Return.md, Prediction.md, history/Stem.md, critique/Stem_check.md]
+
+## What would make the accounts diverge?
+
+The crucial missing comparison is whether **the same variant preference transfers from ordinary endings to obstacles after fixing the family, local repertoire and available space independently of the written answer**. A shared substitution rule predicts the same directional preference where the alternatives both fit. Pure selection between families predicts no such residual. A residual would still allow a common scribal convention. Identifying a code would additionally require an independently fixed correspondence or recoverable output. [r217–219, r268, r271]
+
+The rival has no automatic claim to success. Eleven earlier generators failed jointly even with the layout supplied. Conversely, nine of them routinely reproduced the absence of repeated five-group runs. A bad joint fit can coexist with a striking individual match. The historical comparison left 68 of 75 predictions untested, so its surviving names cannot be ranked by elimination. [CV-02, r287–288, r350]
+
+*Source key.* In the approved v9.0 compendium, r numbers refer to `scientific_question_reconciliation_v1_3.records` including later recovery fields, CV numbers to `senior_postfreeze_current_scientific_view_v0_5.summary`, and H, S and T numbers to `senior_open_scientific_reconnaissance_v1_0.claims`. The BND1 design and counts come from `bnd1_pre_drawing_stop_regime_transfer_v0_1`, particularly `frozen_preregistration.primary_roster`, `STOP_scorer` and `closeout_summary.primary_result`. Review refers to the 16 December 2026 Senior Goblin Review, a separate exploratory layer. This assessment introduces no new manuscript scores.

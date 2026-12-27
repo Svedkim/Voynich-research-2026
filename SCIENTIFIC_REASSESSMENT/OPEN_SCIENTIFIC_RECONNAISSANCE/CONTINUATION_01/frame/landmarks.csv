@@ -1,0 +1,11 @@
+diagram,scan,feature,ax,ay,bx,by,placement_a_px,placement_b_px,a_to_b_cw_deg,direction,bearing_cw_deg,placement_bound_deg
+Taurus I,1006203.tif,ground,1234.00,1551.00,1400.00,1638.00,7,8,117.66,up_normal,27.66,4.59
+Taurus I,1006203.tif,foot,1281.00,1587.00,1445.00,1659.00,7,5,113.70,up_normal,23.70,3.84
+Taurus II,1006203.tif,ground,3065.00,1550.00,3238.00,1607.00,10,9,108.24,up_normal,18.24,5.99
+Taurus II,1006203.tif,foot,3036.00,1533.00,3276.00,1612.00,5,5,108.22,up_normal,18.22,2.27
+Gemini,1006203.tif,none,,,,,,,,,,
+Leo,1006204.tif,foot,2097.00,1952.00,2524.00,2008.00,7,7,97.47,up_normal,7.47,1.86
+Virgo,1006204.tif,star,4603.38,1787.94,4436.00,1609.00,5,5,316.91,radius,316.91,2.34
+Libra,1006205.tif,beam,1525.00,1631.00,1812.00,1613.00,3,3,86.41,up_normal,356.41,1.20
+Scorpio,1006206.tif,foot,1198.00,1921.00,1355.00,1949.00,9,7,100.11,up_normal,10.11,5.76
+Scorpio,1006206.tif,star,1257.33,1741.27,1262.00,1605.00,5,7,1.96,radius,1.96,5.05

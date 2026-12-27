@@ -1,0 +1,13 @@
+ZL3b-n R 1.0759611929980488 different-spelling contribution 0.0598216965815275
+IT2a-n R 1.0748222680623338 different-spelling contribution 0.05896659776572296
+Agreement within 1e-11 on both contributions for 564 pairs across two readings.
+Six manuscript residuals match the source within 1e-10 bits.
+ZL3b-n verified normalized groups for 95 pages
+ZL3b-n raw CMI and fixed plus nested predictions checked across 24 sheets
+ZL3b-n interior CMI and fixed plus nested predictions checked across 24 sheets
+IT2a-n verified normalized groups for 95 pages
+IT2a-n raw CMI and fixed plus nested predictions checked across 24 sheets
+IT2a-n interior CMI and fixed plus nested predictions checked across 24 sheets
+Recomputed 18 tables with agreement to 1e-9.
+ZL3b-n matches the previous study.
+IT2a-n matches the previous study.

@@ -1,0 +1,1984 @@
+{
+ "note": "comparator corpora only; no Study #2 target computed",
+ "scope": "full",
+ "families": {
+  "naibbe": {
+   "text_kind": "generator",
+   "zero_shot": true,
+   "pools": {
+    "currierB_strict_holdout": {
+     "K_eff": 20,
+     "files": [
+      {
+       "k": 0,
+       "path": "naibbe/currierB_strict_holdout/0.jsonl",
+       "sha256": "756bded94a2868dc2935a7a1742c1ab172edf7be0c38990ad30a2ba89f240d75",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1941,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34645,
+        "seed": 20261224
+       }
+      },
+      {
+       "k": 1,
+       "path": "naibbe/currierB_strict_holdout/1.jsonl",
+       "sha256": "9cd9297a204c9c9e9edc85c6e5f5a53f71f172615396b325975fae60e4526278",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1845,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34748,
+        "seed": 20261225
+       }
+      },
+      {
+       "k": 2,
+       "path": "naibbe/currierB_strict_holdout/2.jsonl",
+       "sha256": "076d8e5785ffbcc821015501cb7b0b6fe573018065731cd47a4e0769b42ac9ce",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1885,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34824,
+        "seed": 20261226
+       }
+      },
+      {
+       "k": 3,
+       "path": "naibbe/currierB_strict_holdout/3.jsonl",
+       "sha256": "fac7d64e091ab1ce411a80a351892da362520e4ddfca3ade84e949116fcb2601",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1878,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34602,
+        "seed": 20261227
+       }
+      },
+      {
+       "k": 4,
+       "path": "naibbe/currierB_strict_holdout/4.jsonl",
+       "sha256": "e7c2197c257222d372c028d11ea8d09fe1e829798db3ecfcf8a36ed7023914b4",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1879,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34869,
+        "seed": 20261228
+       }
+      },
+      {
+       "k": 5,
+       "path": "naibbe/currierB_strict_holdout/5.jsonl",
+       "sha256": "8788a81a9fffc717197293f17d7e88ba675ff13f82420aa6b77ff0860ba232e0",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1916,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34725,
+        "seed": 20261229
+       }
+      },
+      {
+       "k": 6,
+       "path": "naibbe/currierB_strict_holdout/6.jsonl",
+       "sha256": "84af1dcbbdb4d234ff3393a83b4e66a22582186adbff92d9f766caf6fc892228",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1895,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34698,
+        "seed": 20261230
+       }
+      },
+      {
+       "k": 7,
+       "path": "naibbe/currierB_strict_holdout/7.jsonl",
+       "sha256": "efc1e47f35a061865666202f46dd7d8ba70687deffaf5666ce9d235a93a5f02c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1910,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34711,
+        "seed": 20261231
+       }
+      },
+      {
+       "k": 8,
+       "path": "naibbe/currierB_strict_holdout/8.jsonl",
+       "sha256": "09359a65f635c6fc4ca8734d199016bb443c5980e88efb447ad8cdc0b2a59abf",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1887,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34774,
+        "seed": 20261232
+       }
+      },
+      {
+       "k": 9,
+       "path": "naibbe/currierB_strict_holdout/9.jsonl",
+       "sha256": "48ca3ba718d6ae1812a9f55434a0e033a4299d695fdd245a42227be771d2f41b",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1865,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34745,
+        "seed": 20261233
+       }
+      },
+      {
+       "k": 10,
+       "path": "naibbe/currierB_strict_holdout/10.jsonl",
+       "sha256": "011a5497a07fdc4c0fab21f0e4205b7ed0f6f2d16c67ebfda65b7e5100a19438",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1902,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34644,
+        "seed": 20261234
+       }
+      },
+      {
+       "k": 11,
+       "path": "naibbe/currierB_strict_holdout/11.jsonl",
+       "sha256": "ff3d6375730a40cd72666acebe95f76c2d2f85aa3239703a72141a041aee95bd",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1913,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34650,
+        "seed": 20261235
+       }
+      },
+      {
+       "k": 12,
+       "path": "naibbe/currierB_strict_holdout/12.jsonl",
+       "sha256": "30aa89f8af9290c7f5eba12954f905b0cfe1b0f528efd5316eac50be6f673a68",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1886,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34814,
+        "seed": 20261236
+       }
+      },
+      {
+       "k": 13,
+       "path": "naibbe/currierB_strict_holdout/13.jsonl",
+       "sha256": "3fd2548ab32c8bf51542df72fb3851f950bb0cb1592f344a8e780c1c8c3bab8c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1890,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34700,
+        "seed": 20261237
+       }
+      },
+      {
+       "k": 14,
+       "path": "naibbe/currierB_strict_holdout/14.jsonl",
+       "sha256": "584571207d1f61f7760a53c06dfbbb96fe714cdfaf294e1730e8aae1b8d0955d",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1897,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34691,
+        "seed": 20261238
+       }
+      },
+      {
+       "k": 15,
+       "path": "naibbe/currierB_strict_holdout/15.jsonl",
+       "sha256": "a48f2e76b24040a85eceef761388408ad5aa0a79483959e400cc33812e8f19bd",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1937,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34548,
+        "seed": 20261239
+       }
+      },
+      {
+       "k": 16,
+       "path": "naibbe/currierB_strict_holdout/16.jsonl",
+       "sha256": "0aa645263f0847753796c878910bc354af95fd1b293a5f8392efdafbfaf66737",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1910,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34780,
+        "seed": 20261240
+       }
+      },
+      {
+       "k": 17,
+       "path": "naibbe/currierB_strict_holdout/17.jsonl",
+       "sha256": "9f4d3cfabbfcb2a0ed2e61f1b9880152b611bcf751a3538798ad6583b3f3bded",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1896,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34659,
+        "seed": 20261241
+       }
+      },
+      {
+       "k": 18,
+       "path": "naibbe/currierB_strict_holdout/18.jsonl",
+       "sha256": "3f5267be6e620ad9ed854dd0e1471b7919593ebbf160bf24948ef854cc5f88d6",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1900,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34641,
+        "seed": 20261242
+       }
+      },
+      {
+       "k": 19,
+       "path": "naibbe/currierB_strict_holdout/19.jsonl",
+       "sha256": "c9850a111b96c0f3401605248514826da19eac1dfbb8bd5eef94faf8e21eb299",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1905,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 34706,
+        "seed": 20261243
+       }
+      }
+     ],
+     "unavailable": [],
+     "seconds": 2.6
+    }
+   }
+  },
+  "cardan_rugg": {
+   "text_kind": "generator",
+   "zero_shot": false,
+   "pools": {
+    "currierB_strict_holdout": {
+     "K_eff": 20,
+     "files": [
+      {
+       "k": 0,
+       "path": "cardan_rugg/currierB_strict_holdout/0.jsonl",
+       "sha256": "88571d1ec96f22279808af13997a49bc7f6d16ee0f0eac631d80675eea6880c2",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2016,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261224
+       }
+      },
+      {
+       "k": 1,
+       "path": "cardan_rugg/currierB_strict_holdout/1.jsonl",
+       "sha256": "d1080ba8a6744c861c77ff6f3f748b1deef75dc1d2feb32809ab527086f1af46",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1978,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261225
+       }
+      },
+      {
+       "k": 2,
+       "path": "cardan_rugg/currierB_strict_holdout/2.jsonl",
+       "sha256": "145a4738e62bce2cc027ec800d685a42cbede2731a226cd293d50474fb746c85",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1840,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261226
+       }
+      },
+      {
+       "k": 3,
+       "path": "cardan_rugg/currierB_strict_holdout/3.jsonl",
+       "sha256": "fd445d66e15d0354895a9e0821d1e9a77e127f73549d70e90a2bc16287b0724f",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1592,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261227
+       }
+      },
+      {
+       "k": 4,
+       "path": "cardan_rugg/currierB_strict_holdout/4.jsonl",
+       "sha256": "9a5e36e113412991446cd6fb14d0b05d8fb3be2848680d922c355d84d682b6b5",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1800,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261228
+       }
+      },
+      {
+       "k": 5,
+       "path": "cardan_rugg/currierB_strict_holdout/5.jsonl",
+       "sha256": "ed84ec15c931b969b590b5f9e2776314e68eb2c3e7f8bfa750511cc5073b4096",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1596,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261229
+       }
+      },
+      {
+       "k": 6,
+       "path": "cardan_rugg/currierB_strict_holdout/6.jsonl",
+       "sha256": "85b700c7aea4ec49d6f39494c134dacbe2e00f0fb255bf74ca8c926aa8a2d5d7",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1916,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261230
+       }
+      },
+      {
+       "k": 7,
+       "path": "cardan_rugg/currierB_strict_holdout/7.jsonl",
+       "sha256": "7df4113961b4f7fd360db4dd776ab07440a2de998f302c97f1a782ee238a258b",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1914,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261231
+       }
+      },
+      {
+       "k": 8,
+       "path": "cardan_rugg/currierB_strict_holdout/8.jsonl",
+       "sha256": "2bbb25a87534697a5f391ce15161c5e5326f38c299d96db53ec95ef1221a694a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1882,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261232
+       }
+      },
+      {
+       "k": 9,
+       "path": "cardan_rugg/currierB_strict_holdout/9.jsonl",
+       "sha256": "525ba13c930d7aca7845af5c4fe6f076889b625ccc930f88272a08fceed73f46",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1875,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261233
+       }
+      },
+      {
+       "k": 10,
+       "path": "cardan_rugg/currierB_strict_holdout/10.jsonl",
+       "sha256": "82083fc5361410d3d563e7b4421640ad209c31c2ea9efbf7e06efd65a2bdaced",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1757,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261234
+       }
+      },
+      {
+       "k": 11,
+       "path": "cardan_rugg/currierB_strict_holdout/11.jsonl",
+       "sha256": "636174a21d08cf1e119ac50ab2a6efcad1d7e23ede680d59fb07ea216d76d2bf",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1875,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261235
+       }
+      },
+      {
+       "k": 12,
+       "path": "cardan_rugg/currierB_strict_holdout/12.jsonl",
+       "sha256": "aeaa2268ae005ed4196cb3365f25038e1db37aacf0de9e867f5ff90bb934a483",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1955,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261236
+       }
+      },
+      {
+       "k": 13,
+       "path": "cardan_rugg/currierB_strict_holdout/13.jsonl",
+       "sha256": "8bc6e4eb911f6c9f938cab03c3d15162ab7dfde9d7c05fa68446e26a4d16114e",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2029,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261237
+       }
+      },
+      {
+       "k": 14,
+       "path": "cardan_rugg/currierB_strict_holdout/14.jsonl",
+       "sha256": "e05ff12f695cee79e1b3e58a85c7b1950f2f800bab2bde135f89f8179d43b155",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1926,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261238
+       }
+      },
+      {
+       "k": 15,
+       "path": "cardan_rugg/currierB_strict_holdout/15.jsonl",
+       "sha256": "985963db662b4727f5f03d5e9d100c9766bb9272f7e9d92f25175ee9f2dfa043",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1821,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261239
+       }
+      },
+      {
+       "k": 16,
+       "path": "cardan_rugg/currierB_strict_holdout/16.jsonl",
+       "sha256": "f1357cf30ed192ed4752675a2a2681d7a161b2d091f3f0692e7529193b1a2fbd",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1869,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261240
+       }
+      },
+      {
+       "k": 17,
+       "path": "cardan_rugg/currierB_strict_holdout/17.jsonl",
+       "sha256": "92502bfce6837a7523720fdc23ca4c31fa00e8b574953d31af93bc2b8c1a44c4",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1685,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261241
+       }
+      },
+      {
+       "k": 18,
+       "path": "cardan_rugg/currierB_strict_holdout/18.jsonl",
+       "sha256": "bad93e91c1de701e5886d36c5fe12857db764ceb0c80a0a632d62c8f8e6af584",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1893,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261242
+       }
+      },
+      {
+       "k": 19,
+       "path": "cardan_rugg/currierB_strict_holdout/19.jsonl",
+       "sha256": "71118c582ef4e60e1ee60ca2dc68303026377e3d024feab19e413b7d567ec08a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1980,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261243
+       }
+      }
+     ],
+     "unavailable": [],
+     "seconds": 3.5
+    }
+   }
+  },
+  "slot_grammar_f3": {
+   "text_kind": "generator",
+   "zero_shot": false,
+   "pools": {
+    "currierB_strict_holdout": {
+     "K_eff": 20,
+     "files": [
+      {
+       "k": 0,
+       "path": "slot_grammar_f3/currierB_strict_holdout/0.jsonl",
+       "sha256": "3123ac09e32b8d90d87132e2053329c2789a9915e287b17beac0f63ca2fd85cb",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2372,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261224
+       }
+      },
+      {
+       "k": 1,
+       "path": "slot_grammar_f3/currierB_strict_holdout/1.jsonl",
+       "sha256": "76f3c63c1b5b1c1086b7f1655741dfcba3483ea459446dcd5c5ff94a4552b57a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2396,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261225
+       }
+      },
+      {
+       "k": 2,
+       "path": "slot_grammar_f3/currierB_strict_holdout/2.jsonl",
+       "sha256": "4c956de6b7f002d513bfc1e0a78d556e9b98b34b294d8f1de93b0e7b36c82f3f",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2275,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261226
+       }
+      },
+      {
+       "k": 3,
+       "path": "slot_grammar_f3/currierB_strict_holdout/3.jsonl",
+       "sha256": "bd4762fa0bb0b9edda073f43cad2ab9d375d37b0f65d4ecd57fc912e84650ca6",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2327,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261227
+       }
+      },
+      {
+       "k": 4,
+       "path": "slot_grammar_f3/currierB_strict_holdout/4.jsonl",
+       "sha256": "de03fa228cffded5c102d8f6f57305f1c0b8817f4b6c652dcb8ea4847af46d4f",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2392,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261228
+       }
+      },
+      {
+       "k": 5,
+       "path": "slot_grammar_f3/currierB_strict_holdout/5.jsonl",
+       "sha256": "4fbf9070019686bd73fe514bb6758d76db174ee29f7c3eaf89b1c2469b266526",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2348,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261229
+       }
+      },
+      {
+       "k": 6,
+       "path": "slot_grammar_f3/currierB_strict_holdout/6.jsonl",
+       "sha256": "cbda62d0ad8d54867c5a2ad72b5cfe14c69585447cef90f1ab9933fa582fe247",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2323,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261230
+       }
+      },
+      {
+       "k": 7,
+       "path": "slot_grammar_f3/currierB_strict_holdout/7.jsonl",
+       "sha256": "416a11213bd1dae62a01dafa75c8100cd165542ce8d8ca898aa55efcb878ddbb",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2367,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261231
+       }
+      },
+      {
+       "k": 8,
+       "path": "slot_grammar_f3/currierB_strict_holdout/8.jsonl",
+       "sha256": "27f6df5d6f237adb885ae3c1841a7784a6cdae66177fe57db40c217f5f7a1cf8",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2387,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261232
+       }
+      },
+      {
+       "k": 9,
+       "path": "slot_grammar_f3/currierB_strict_holdout/9.jsonl",
+       "sha256": "c3ac722a7e9be0db9203fc411736fae762e7384dcfd581975f2fb6b01ba8e815",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2406,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261233
+       }
+      },
+      {
+       "k": 10,
+       "path": "slot_grammar_f3/currierB_strict_holdout/10.jsonl",
+       "sha256": "6046787fad29575f642d1f915028d18f3cee4044a82a42db7852ed0f77aeb2e8",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2352,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261234
+       }
+      },
+      {
+       "k": 11,
+       "path": "slot_grammar_f3/currierB_strict_holdout/11.jsonl",
+       "sha256": "2df41eecd091ab4bb0d6c48dba92522e502d5dc338d980c86965d24a5f76291a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2359,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261235
+       }
+      },
+      {
+       "k": 12,
+       "path": "slot_grammar_f3/currierB_strict_holdout/12.jsonl",
+       "sha256": "9e86876712ea5b84a8c36c6f9738545d0514758c9d3711ef40944e42646f6e32",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2368,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261236
+       }
+      },
+      {
+       "k": 13,
+       "path": "slot_grammar_f3/currierB_strict_holdout/13.jsonl",
+       "sha256": "5dc8448861799b63044909fa2eb0969f2a8ac17f298b62ff3ca4914c84df9cc7",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2392,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261237
+       }
+      },
+      {
+       "k": 14,
+       "path": "slot_grammar_f3/currierB_strict_holdout/14.jsonl",
+       "sha256": "4abc75b19a6720de572aaee0155daf7c51f8dd5f8fa5924103d7d1c00f3ad12c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2332,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261238
+       }
+      },
+      {
+       "k": 15,
+       "path": "slot_grammar_f3/currierB_strict_holdout/15.jsonl",
+       "sha256": "eee94b5a3b890415d6e568b0ce881e7f816d121981a36b440afbf1b6132340f5",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2423,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261239
+       }
+      },
+      {
+       "k": 16,
+       "path": "slot_grammar_f3/currierB_strict_holdout/16.jsonl",
+       "sha256": "169fb873ba27715f161a8c5a54005554b21e392f4ebfdde407e9ee93cb66f764",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2358,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261240
+       }
+      },
+      {
+       "k": 17,
+       "path": "slot_grammar_f3/currierB_strict_holdout/17.jsonl",
+       "sha256": "b530818edb448d80413723725b54308d8c2a05b81741ba5ff965dd823a8f3953",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2348,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261241
+       }
+      },
+      {
+       "k": 18,
+       "path": "slot_grammar_f3/currierB_strict_holdout/18.jsonl",
+       "sha256": "2fdf2314ba38b29be97cf33db6806b6404ee89164eb22808d6f0982256692d29",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2351,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261242
+       }
+      },
+      {
+       "k": 19,
+       "path": "slot_grammar_f3/currierB_strict_holdout/19.jsonl",
+       "sha256": "411e8fab2e7d92425f33cfe7f7e2b609d05f8d6d0738002e865b7ca36d0d34c0",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2348,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "f3_model": "dependent_slot",
+        "seed": 20261243
+       }
+      }
+     ],
+     "unavailable": [],
+     "seconds": 4.4
+    }
+   }
+  },
+  "markov_char2": {
+   "text_kind": "generator",
+   "zero_shot": false,
+   "pools": {
+    "currierB_strict_holdout": {
+     "K_eff": 20,
+     "files": [
+      {
+       "k": 0,
+       "path": "markov_char2/currierB_strict_holdout/0.jsonl",
+       "sha256": "a0b57f951ba8d2de95f74dd66a29cedfbdb73e7b8c025bbffdd84ea0d3398c25",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2388,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261224
+       }
+      },
+      {
+       "k": 1,
+       "path": "markov_char2/currierB_strict_holdout/1.jsonl",
+       "sha256": "e078eadaae5e188d83605ba19504bb22d91fd97d15048f826c2e716a916f189c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2376,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261225
+       }
+      },
+      {
+       "k": 2,
+       "path": "markov_char2/currierB_strict_holdout/2.jsonl",
+       "sha256": "0e210181bcb62daf05daa8f2775fd02956dfcf610bf30ca67e492255c44e52e4",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2359,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261226
+       }
+      },
+      {
+       "k": 3,
+       "path": "markov_char2/currierB_strict_holdout/3.jsonl",
+       "sha256": "5c4f542e1218f2bdc37b3360e71f3d9c3b1812c3b9906c8fe4dcd1b42863f5dd",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2384,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261227
+       }
+      },
+      {
+       "k": 4,
+       "path": "markov_char2/currierB_strict_holdout/4.jsonl",
+       "sha256": "4ea9b65d23c9c28d370fdc9b86edaa23fbffd36af950a344aa521a73226202c0",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2339,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261228
+       }
+      },
+      {
+       "k": 5,
+       "path": "markov_char2/currierB_strict_holdout/5.jsonl",
+       "sha256": "952e276a8e3ca219c637a6aa1f45a859540dde1b0a9dca12759f67281f0ab7fa",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2380,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261229
+       }
+      },
+      {
+       "k": 6,
+       "path": "markov_char2/currierB_strict_holdout/6.jsonl",
+       "sha256": "2ec82cd7f7d9ecb9315fbc52ab5a4650ee0b5e5f72f2821419027b63619a93ce",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2341,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261230
+       }
+      },
+      {
+       "k": 7,
+       "path": "markov_char2/currierB_strict_holdout/7.jsonl",
+       "sha256": "5a5fdeeaa2dc4c7722e4a0168952533235f23e785e300efe922d71085cd63f97",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2362,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261231
+       }
+      },
+      {
+       "k": 8,
+       "path": "markov_char2/currierB_strict_holdout/8.jsonl",
+       "sha256": "372c4aba71161f6bdef9c062618ccf42a3203de64f14dcc4f88788437a84df3b",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2340,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261232
+       }
+      },
+      {
+       "k": 9,
+       "path": "markov_char2/currierB_strict_holdout/9.jsonl",
+       "sha256": "066bd70741049cf2f22093cc0b9d9a3f13676468e7e1c16464848f24c235943f",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2343,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261233
+       }
+      },
+      {
+       "k": 10,
+       "path": "markov_char2/currierB_strict_holdout/10.jsonl",
+       "sha256": "7cac40826e5366430547c84e79850d9aef7f2da682c124fe10e5639e41c2ffed",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2424,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261234
+       }
+      },
+      {
+       "k": 11,
+       "path": "markov_char2/currierB_strict_holdout/11.jsonl",
+       "sha256": "92931a5c5c885d688238ef8d62237a91ee54637e203cd45f74e04808b40d9d5d",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2413,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261235
+       }
+      },
+      {
+       "k": 12,
+       "path": "markov_char2/currierB_strict_holdout/12.jsonl",
+       "sha256": "82b4cebbb4f6cce9a69907e74f05ba00725f37e4d7fafd3033de8c8d1b9f0da4",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2367,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261236
+       }
+      },
+      {
+       "k": 13,
+       "path": "markov_char2/currierB_strict_holdout/13.jsonl",
+       "sha256": "0b376c5e0a1891396c1b72d4ab966c9da4867d47074e7d17e3d787aea948a67c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2367,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261237
+       }
+      },
+      {
+       "k": 14,
+       "path": "markov_char2/currierB_strict_holdout/14.jsonl",
+       "sha256": "5a6d240b69f1a695c7fdaeaeb2c7b9050821e2d0b3c91ca75614738e79c872f6",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2385,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261238
+       }
+      },
+      {
+       "k": 15,
+       "path": "markov_char2/currierB_strict_holdout/15.jsonl",
+       "sha256": "be25cb54aff05e533fcf4154a915057e6bf9267780ac6e88c9d616009fa3c08d",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2332,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261239
+       }
+      },
+      {
+       "k": 16,
+       "path": "markov_char2/currierB_strict_holdout/16.jsonl",
+       "sha256": "9574d410a63d91d09816d7dc8f2aff4a8bce3779a24258a827719f3f276bd2a3",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2337,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261240
+       }
+      },
+      {
+       "k": 17,
+       "path": "markov_char2/currierB_strict_holdout/17.jsonl",
+       "sha256": "51cc21f43a7d59dec9bb16c251d9db7c7d7834867e6b86e10d8fe899cb92164a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2326,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261241
+       }
+      },
+      {
+       "k": 18,
+       "path": "markov_char2/currierB_strict_holdout/18.jsonl",
+       "sha256": "3e6c91551fbb901755b01366d1e3e18a5da38bf9995c4011827b8e17f5946479",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2374,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261242
+       }
+      },
+      {
+       "k": 19,
+       "path": "markov_char2/currierB_strict_holdout/19.jsonl",
+       "sha256": "b5f476868825d914c3f8e5d2dca44c1ee0a8b43e20daa9fae4a60c8b92fda041",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2388,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261243
+       }
+      }
+     ],
+     "unavailable": [],
+     "seconds": 3.7
+    }
+   }
+  },
+  "markov_char3": {
+   "text_kind": "generator",
+   "zero_shot": false,
+   "pools": {
+    "currierB_strict_holdout": {
+     "K_eff": 20,
+     "files": [
+      {
+       "k": 0,
+       "path": "markov_char3/currierB_strict_holdout/0.jsonl",
+       "sha256": "e62be6117879126b348094d999dd6830cd986356af61951b1d014150f4b0e125",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2985,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261224
+       }
+      },
+      {
+       "k": 1,
+       "path": "markov_char3/currierB_strict_holdout/1.jsonl",
+       "sha256": "3c2d9cd0d4ec7c33be33f239bfb1006cc59fd8234b09c76c319cd92e3c95c32c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2964,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261225
+       }
+      },
+      {
+       "k": 2,
+       "path": "markov_char3/currierB_strict_holdout/2.jsonl",
+       "sha256": "49621c01336ce64bfaa878a2ac702bcd67f38b9b392dff762721d04a58ffd4dc",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 3041,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261226
+       }
+      },
+      {
+       "k": 3,
+       "path": "markov_char3/currierB_strict_holdout/3.jsonl",
+       "sha256": "2554e93f7f1090e99842a7cc2307ba88ff4b06a84f2f85f1610c3e1b44128f9c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 3029,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261227
+       }
+      },
+      {
+       "k": 4,
+       "path": "markov_char3/currierB_strict_holdout/4.jsonl",
+       "sha256": "67703af5de193e83bd9045ededbdabcba1b499fc5eaaf11b998a4018cfa5cd07",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2933,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261228
+       }
+      },
+      {
+       "k": 5,
+       "path": "markov_char3/currierB_strict_holdout/5.jsonl",
+       "sha256": "d91b2e0b17001c86878edef2118116adee7a2eaabcbd3eefb0694dc7361d7e53",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 3030,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261229
+       }
+      },
+      {
+       "k": 6,
+       "path": "markov_char3/currierB_strict_holdout/6.jsonl",
+       "sha256": "b2613f0d989eacdbb6791003f586df48f2dcc610a60643105a4093c7ac4779be",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2893,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261230
+       }
+      },
+      {
+       "k": 7,
+       "path": "markov_char3/currierB_strict_holdout/7.jsonl",
+       "sha256": "f92b375af34d7d45d032e6b0cad6a2f8efe7ed58095c15588731d2d5cf62bbd4",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2927,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261231
+       }
+      },
+      {
+       "k": 8,
+       "path": "markov_char3/currierB_strict_holdout/8.jsonl",
+       "sha256": "5920081dcb47012e85040602a19ebb7a47f3944bb49dc6ccda33d4bb5c29f3ac",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2912,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261232
+       }
+      },
+      {
+       "k": 9,
+       "path": "markov_char3/currierB_strict_holdout/9.jsonl",
+       "sha256": "a9afed3ce8076e2026ae0146b7235a9c7fad768aa91ec687fb0a9970072f221c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 3005,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261233
+       }
+      },
+      {
+       "k": 10,
+       "path": "markov_char3/currierB_strict_holdout/10.jsonl",
+       "sha256": "b8972868d1a5baa2df77789688815a80469470ee2b4b1a03dfd2919f0b39cb3c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 3035,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261234
+       }
+      },
+      {
+       "k": 11,
+       "path": "markov_char3/currierB_strict_holdout/11.jsonl",
+       "sha256": "894851935a3cfa4cc4c25eaa340496f38b3749d89eb9d9cc739f6cb882c22332",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2956,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261235
+       }
+      },
+      {
+       "k": 12,
+       "path": "markov_char3/currierB_strict_holdout/12.jsonl",
+       "sha256": "3da6a36f1e38d75003506f06e438019c2abe5a861cea7a3a1fcf421376ab17da",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2950,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261236
+       }
+      },
+      {
+       "k": 13,
+       "path": "markov_char3/currierB_strict_holdout/13.jsonl",
+       "sha256": "bb64229ace0e45ff0a43dbe5b782dc6ae64e5bb7e8fec5bf04bdd8d8e823a6c5",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2995,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261237
+       }
+      },
+      {
+       "k": 14,
+       "path": "markov_char3/currierB_strict_holdout/14.jsonl",
+       "sha256": "8a88c7c6d9c1716bb500cb97d13c79a1f90c00638e1bface301a6c08832d8bc8",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2944,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261238
+       }
+      },
+      {
+       "k": 15,
+       "path": "markov_char3/currierB_strict_holdout/15.jsonl",
+       "sha256": "cd94e64df79b40066373dd7b82ba89d5f28fb429b313648cc16d9fad11ee383b",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2957,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261239
+       }
+      },
+      {
+       "k": 16,
+       "path": "markov_char3/currierB_strict_holdout/16.jsonl",
+       "sha256": "403cc237bdc75b65abc4befeec1380b89d7953274a83a6b2f8af98daf079606a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2974,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261240
+       }
+      },
+      {
+       "k": 17,
+       "path": "markov_char3/currierB_strict_holdout/17.jsonl",
+       "sha256": "001809963fd5aca57b1aca1b2521af01132c438872e4544f8b27cba5a1ddec95",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2970,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261241
+       }
+      },
+      {
+       "k": 18,
+       "path": "markov_char3/currierB_strict_holdout/18.jsonl",
+       "sha256": "7f126128adae5385404a98d84113f7542fe404cbab28fcd7d87279e7307a3299",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2931,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261242
+       }
+      },
+      {
+       "k": 19,
+       "path": "markov_char3/currierB_strict_holdout/19.jsonl",
+       "sha256": "9414b48ba7cd25fdc808a8cb3b92d13db86d753460e0cd36291e37aa230e5b23",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2964,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261243
+       }
+      }
+     ],
+     "unavailable": [],
+     "seconds": 3.9
+    }
+   }
+  },
+  "markov_word2": {
+   "text_kind": "generator",
+   "zero_shot": false,
+   "pools": {
+    "currierB_strict_holdout": {
+     "K_eff": 20,
+     "files": [
+      {
+       "k": 0,
+       "path": "markov_word2/currierB_strict_holdout/0.jsonl",
+       "sha256": "e6407bc4e01320732c3c6b093d5083e72c47f73a64b69519c8907bff91fa2597",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1011,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261224
+       }
+      },
+      {
+       "k": 1,
+       "path": "markov_word2/currierB_strict_holdout/1.jsonl",
+       "sha256": "7bcecab3964a4cf30d428786e227d3fdbca8532d573b2dc6cdb3ee887d3cee59",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1009,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261225
+       }
+      },
+      {
+       "k": 2,
+       "path": "markov_word2/currierB_strict_holdout/2.jsonl",
+       "sha256": "083ab4270fc67e42d59677df191975628423d0837efa166730c65d38b8d4d790",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1009,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261226
+       }
+      },
+      {
+       "k": 3,
+       "path": "markov_word2/currierB_strict_holdout/3.jsonl",
+       "sha256": "e97b053e52bddb3978b032716c635b11845996ceb48ae13a6e1d9fa116ad6f0a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1008,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261227
+       }
+      },
+      {
+       "k": 4,
+       "path": "markov_word2/currierB_strict_holdout/4.jsonl",
+       "sha256": "0b63a50fdb88c3b1e6e10f69209731a9d2ad59eef9e4efe3e0f1ada3d37dcc18",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1011,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261228
+       }
+      },
+      {
+       "k": 5,
+       "path": "markov_word2/currierB_strict_holdout/5.jsonl",
+       "sha256": "6e9f24cd5fac233809c7394ae46a3e999b09eaca38e08d73fa38abbafdda1b4a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1012,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261229
+       }
+      },
+      {
+       "k": 6,
+       "path": "markov_word2/currierB_strict_holdout/6.jsonl",
+       "sha256": "889f98c8521481b3a4d139851514b4b98bd1292812e4f1a039e29f66d0660398",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1013,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261230
+       }
+      },
+      {
+       "k": 7,
+       "path": "markov_word2/currierB_strict_holdout/7.jsonl",
+       "sha256": "8fbc01b1448db79f4873f97ae59dc92ee5de74505782a66643ce2f4369ac7b18",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1012,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261231
+       }
+      },
+      {
+       "k": 8,
+       "path": "markov_word2/currierB_strict_holdout/8.jsonl",
+       "sha256": "c57886d652d1d5204022d78193eccbc110f7ea9d39723e6c556f23c5d4fb9a9e",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1011,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261232
+       }
+      },
+      {
+       "k": 9,
+       "path": "markov_word2/currierB_strict_holdout/9.jsonl",
+       "sha256": "59b01d20d0480d5b6300f5e262ba2f95df6ddc921bf93601c4ba6cf0032bc2d5",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1012,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261233
+       }
+      },
+      {
+       "k": 10,
+       "path": "markov_word2/currierB_strict_holdout/10.jsonl",
+       "sha256": "eeb2db799bbafab6c438905d1e3eeeb32ad822189fc69386fc57078596507710",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1009,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261234
+       }
+      },
+      {
+       "k": 11,
+       "path": "markov_word2/currierB_strict_holdout/11.jsonl",
+       "sha256": "6b2a842f0aa15e0859829eb8e197d7977c74cb6f71c3e8cef3a7e9e8ef2b7867",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1010,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261235
+       }
+      },
+      {
+       "k": 12,
+       "path": "markov_word2/currierB_strict_holdout/12.jsonl",
+       "sha256": "19020824c1f07111f0dfe4e3a924162b4b8332af7c4e0cd411b17d5b3da99564",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1010,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261236
+       }
+      },
+      {
+       "k": 13,
+       "path": "markov_word2/currierB_strict_holdout/13.jsonl",
+       "sha256": "b7475e8dbfe86f5a6a7aeb6cbf44af3da0b6459737fc2e9ebdec40fb21a858f5",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1016,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261237
+       }
+      },
+      {
+       "k": 14,
+       "path": "markov_word2/currierB_strict_holdout/14.jsonl",
+       "sha256": "1857e12bc5ae56ce4aa60d2d5e441b539908890807824b44d3c8ed2542e572da",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1011,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261238
+       }
+      },
+      {
+       "k": 15,
+       "path": "markov_word2/currierB_strict_holdout/15.jsonl",
+       "sha256": "a057804fa337046159593e30e7af580801dda738631ff546b141bdd0b73126a1",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1008,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261239
+       }
+      },
+      {
+       "k": 16,
+       "path": "markov_word2/currierB_strict_holdout/16.jsonl",
+       "sha256": "315a1ecd210b32b25ad71c757770876555a996f322e5bf2b1b2b87d77dceff76",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1014,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261240
+       }
+      },
+      {
+       "k": 17,
+       "path": "markov_word2/currierB_strict_holdout/17.jsonl",
+       "sha256": "8ad79014fdceff2fde426fa6af56af983627a82e4cf0f1871ee1519cc0a73416",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1007,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261241
+       }
+      },
+      {
+       "k": 18,
+       "path": "markov_word2/currierB_strict_holdout/18.jsonl",
+       "sha256": "f8824b586ce76716e867c72555c0ee05b705ebc910fd4ee18f00b2685a043902",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1010,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261242
+       }
+      },
+      {
+       "k": 19,
+       "path": "markov_word2/currierB_strict_holdout/19.jsonl",
+       "sha256": "8da1b79e631d7d19a9d50c06ceb0f0c3a2812464848ddd7c371b2911f0a0aeaf",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1010,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "seed": 20261243
+       }
+      }
+     ],
+     "unavailable": [],
+     "seconds": 11.8
+    }
+   }
+  }
+ }
+}

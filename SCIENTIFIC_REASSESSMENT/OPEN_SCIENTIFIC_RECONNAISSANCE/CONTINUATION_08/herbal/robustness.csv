@@ -1,0 +1,5 @@
+reading,clean_starts,eligible,with_y,f18_eligible,f18_with_y,sources
+ZL3b-n.txt,3394,473,7,7,4,f101r.4;f102v2.32;f18r.10;f18r.6;f18v.1;f18v.2;f1r.20
+RF1b-e.txt,3415,487,7,9,3,f101r.4;f18r.6;f18v.1;f18v.2;f1r.20;f56r.4;f79r.21
+RF1b-er.txt,3810,557,7,9,3,f101r.4;f18r.6;f18v.1;f18v.2;f1r.20;f56r.4;f79r.21
+IT2a-n.txt,3868,593,8,9,2,f101r.4;f102v2.32;f112v.33;f18r.6;f18v.2;f1r.20;f33v.6;f49r.8

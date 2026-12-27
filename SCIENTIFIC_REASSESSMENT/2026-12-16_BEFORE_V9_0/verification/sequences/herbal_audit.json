@@ -1,0 +1,204 @@
+{
+  "focal_remaining_counts_verified": 30,
+  "q3_ZL_crosssheet_pair_comparisons": 24,
+  "countable_comparisons": 10,
+  "equal_remaining_count_comparisons": [
+    {
+      "pair": "qotchy.qokchy",
+      "a": "f18v.9",
+      "a_remaining": 3,
+      "b": "f21v.2",
+      "b_remaining": 3
+    },
+    {
+      "pair": "qotol.daiin",
+      "a": "f19v.4",
+      "a_remaining": 1,
+      "b": "f21v.3",
+      "b_remaining": 1
+    },
+    {
+      "pair": "shol.daiin",
+      "a": "f20v.4",
+      "a_remaining": 0,
+      "b": "f22v.14",
+      "b_remaining": 0
+    },
+    {
+      "pair": "daiin.dal",
+      "a": "f21v.3",
+      "a_remaining": 0,
+      "b": "f23r.9",
+      "b_remaining": 0
+    }
+  ],
+  "qokchy": {
+    "occurrences": 14,
+    "countable": 10,
+    "three_remaining": [
+      {
+        "row": "f18v.2",
+        "segment": 1,
+        "start": 6,
+        "remaining": 3
+      },
+      {
+        "row": "f18v.4",
+        "segment": 1,
+        "start": 3,
+        "remaining": 3
+      },
+      {
+        "row": "f18v.9",
+        "segment": 1,
+        "start": 3,
+        "remaining": 3
+      },
+      {
+        "row": "f21v.2",
+        "segment": 1,
+        "start": 5,
+        "remaining": 3
+      }
+    ]
+  },
+  "q3_eligible_triples": 651,
+  "overlap_positions": [
+    {
+      "row": "f22r.5",
+      "segment": 1,
+      "start": 1,
+      "triple": "ol.daiin.qokchy",
+      "supports": [
+        [
+          "f23r.7",
+          "f18r.12"
+        ]
+      ]
+    },
+    {
+      "row": "f22v.8",
+      "segment": 1,
+      "start": 3,
+      "triple": "qokol.daiin.dam",
+      "supports": [
+        [
+          "f18v.7",
+          "f23r.2"
+        ]
+      ]
+    }
+  ],
+  "qokeees_positions": [
+    {
+      "reading": "ZL3b-n.txt",
+      "row": "f18v.6",
+      "segment": 1,
+      "rank_dots": 3,
+      "rank_split": 4,
+      "interior": true
+    },
+    {
+      "reading": "ZL3b-n.txt",
+      "row": "f23r.9",
+      "segment": 2,
+      "rank_dots": 3,
+      "rank_split": 3,
+      "interior": true
+    },
+    {
+      "reading": "ZL3b-n.txt",
+      "row": "f113r.35",
+      "segment": 1,
+      "rank_dots": 3,
+      "rank_split": 7,
+      "interior": true
+    },
+    {
+      "reading": "RF1b-e.txt",
+      "row": "f18v.6",
+      "segment": 1,
+      "rank_dots": 4,
+      "rank_split": 4,
+      "interior": true
+    },
+    {
+      "reading": "RF1b-e.txt",
+      "row": "f23r.9",
+      "segment": 2,
+      "rank_dots": 3,
+      "rank_split": 4,
+      "interior": true
+    },
+    {
+      "reading": "RF1b-e.txt",
+      "row": "f113r.35",
+      "segment": 1,
+      "rank_dots": 4,
+      "rank_split": 4,
+      "interior": true
+    },
+    {
+      "reading": "RF1b-er.txt",
+      "row": "f18v.6",
+      "segment": 1,
+      "rank_dots": 4,
+      "rank_split": 4,
+      "interior": true
+    },
+    {
+      "reading": "RF1b-er.txt",
+      "row": "f23r.9",
+      "segment": 2,
+      "rank_dots": 3,
+      "rank_split": 4,
+      "interior": true
+    },
+    {
+      "reading": "RF1b-er.txt",
+      "row": "f113r.35",
+      "segment": 1,
+      "rank_dots": 4,
+      "rank_split": 4,
+      "interior": true
+    },
+    {
+      "reading": "IT2a-n.txt",
+      "row": "f18v.6",
+      "segment": 1,
+      "rank_dots": 4,
+      "rank_split": 4,
+      "interior": true
+    },
+    {
+      "reading": "IT2a-n.txt",
+      "row": "f23r.9",
+      "segment": 2,
+      "rank_dots": 3,
+      "rank_split": 3,
+      "interior": true
+    },
+    {
+      "reading": "IT2a-n.txt",
+      "row": "f113r.35",
+      "segment": 1,
+      "rank_dots": 5,
+      "rank_split": 5,
+      "interior": true
+    }
+  ],
+  "daiin_before_lg": [
+    {
+      "row": "f23r.7",
+      "ending": "daiin.alg"
+    },
+    {
+      "row": "f23v.3",
+      "ending": "daiin.qotcholg"
+    },
+    {
+      "row": "f23v.7",
+      "ending": "daiin.ylg"
+    }
+  ]
+}

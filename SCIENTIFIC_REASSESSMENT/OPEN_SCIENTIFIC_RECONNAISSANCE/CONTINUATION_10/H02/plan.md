@@ -1,0 +1,5 @@
+# Before reading the traces
+
+The opening pair f1r.20 (E) and f68r1.1 (B) is primary because the next group begins with ch in each. The prediction inherited from 09 is B wider than E. We know the sites, readings, scans and previous threshold failures. Two new readers will see all six original sites in shuffled order without the pairs, key, readings, prior scores or predicted direction. The four other crops retain the limits stated in 09. Use the same body band in native scan coordinates. Compare the nearest facing columns by hand. Include the original threshold output separately.
+
+For each reader use xR − xL − 1. A secure difference requires both readers in the same direction with non-overlapping plausible gap ranges combining both readers. Otherwise leave the physical order uncertain. Also project the chosen edge points along the estimated local baseline as a sensitivity check. Give primacy to horizontal gaps as in the forecast. These checks can challenge a universal rule at the selected sites. They cannot prove it or identify a historical intention.

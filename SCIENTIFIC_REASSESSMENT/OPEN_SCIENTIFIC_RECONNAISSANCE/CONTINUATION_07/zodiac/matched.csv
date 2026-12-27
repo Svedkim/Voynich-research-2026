@@ -1,0 +1,181 @@
+file,policy,prefix,scope,comparison,shared_units,successes,starts,loci,last_successes,last_starts,last_loci
+ZL3b-n.txt,letters,oteos,all,outer,all,1,10,f70v1.1 f71v.1 f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,4,4,f70v1.12 f70v2.32 f72r1.18 f72r3.34
+ZL3b-n.txt,letters,oteos,all,middle,all,0,3,f71r.12 f72r3.14,4,4,f70v1.12 f70v2.32 f72r1.18 f72r3.34
+ZL3b-n.txt,letters,oteos,face,outer,f70v f72r,1,2,f70v1.1 f72r2.6,4,4,f70v1.12 f70v2.32 f72r1.18 f72r3.34
+ZL3b-n.txt,letters,oteos,face,middle,f72r,0,1,f72r3.14,2,2,f72r1.18 f72r3.34
+ZL3b-n.txt,letters,oteos,panel,outer,f70v1,0,1,f70v1.1,1,1,f70v1.12
+ZL3b-n.txt,letters,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+ZL3b-n.txt,letters,okeos,all,outer,all,0,1,f72r3.1,1,2,f71v.18 f72r3.34
+ZL3b-n.txt,letters,okeos,all,middle,all,0,1,f72v3.20,1,2,f71v.18 f72r3.34
+ZL3b-n.txt,letters,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+ZL3b-n.txt,letters,okeos,face,middle,,0,0,,0,0,
+ZL3b-n.txt,letters,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+ZL3b-n.txt,letters,okeos,panel,middle,,0,0,,0,0,
+ZL3b-n.txt,whole_prefix,oteos,all,outer,all,1,6,f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,3,3,f70v2.32 f72r1.18 f72r3.34
+ZL3b-n.txt,whole_prefix,oteos,all,middle,all,0,2,f71r.12 f72r3.14,3,3,f70v2.32 f72r1.18 f72r3.34
+ZL3b-n.txt,whole_prefix,oteos,face,outer,f72r,1,1,f72r2.6,2,2,f72r1.18 f72r3.34
+ZL3b-n.txt,whole_prefix,oteos,face,middle,f72r,0,1,f72r3.14,2,2,f72r1.18 f72r3.34
+ZL3b-n.txt,whole_prefix,oteos,panel,outer,,0,0,,0,0,
+ZL3b-n.txt,whole_prefix,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+ZL3b-n.txt,whole_prefix,okeos,all,outer,all,0,1,f72r3.1,1,1,f72r3.34
+ZL3b-n.txt,whole_prefix,okeos,all,middle,all,0,0,,1,1,f72r3.34
+ZL3b-n.txt,whole_prefix,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+ZL3b-n.txt,whole_prefix,okeos,face,middle,,0,0,,0,0,
+ZL3b-n.txt,whole_prefix,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+ZL3b-n.txt,whole_prefix,okeos,panel,middle,,0,0,,0,0,
+ZL3b-n.txt,whole_pair,oteos,all,outer,all,1,6,f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,2,3,f70v2.32 f72r1.18 f72r3.34
+ZL3b-n.txt,whole_pair,oteos,all,middle,all,0,2,f71r.12 f72r3.14,2,3,f70v2.32 f72r1.18 f72r3.34
+ZL3b-n.txt,whole_pair,oteos,face,outer,f72r,1,1,f72r2.6,1,2,f72r1.18 f72r3.34
+ZL3b-n.txt,whole_pair,oteos,face,middle,f72r,0,1,f72r3.14,1,2,f72r1.18 f72r3.34
+ZL3b-n.txt,whole_pair,oteos,panel,outer,,0,0,,0,0,
+ZL3b-n.txt,whole_pair,oteos,panel,middle,f72r3,0,1,f72r3.14,0,1,f72r3.34
+ZL3b-n.txt,whole_pair,okeos,all,outer,all,0,1,f72r3.1,0,1,f72r3.34
+ZL3b-n.txt,whole_pair,okeos,all,middle,all,0,0,,0,1,f72r3.34
+ZL3b-n.txt,whole_pair,okeos,face,outer,f72r,0,1,f72r3.1,0,1,f72r3.34
+ZL3b-n.txt,whole_pair,okeos,face,middle,,0,0,,0,0,
+ZL3b-n.txt,whole_pair,okeos,panel,outer,f72r3,0,1,f72r3.1,0,1,f72r3.34
+ZL3b-n.txt,whole_pair,okeos,panel,middle,,0,0,,0,0,
+RF1b-e.txt,letters,oteos,all,outer,all,1,8,f70v1.1 f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+RF1b-e.txt,letters,oteos,all,middle,all,1,4,f71r.12 f72r3.14 f72v3.20,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+RF1b-e.txt,letters,oteos,face,outer,f70v f72r f72v,1,5,f70v1.1 f72r2.6 f72v1.1 f72v2.1 f72v3.1,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+RF1b-e.txt,letters,oteos,face,middle,f72r f72v,1,2,f72r3.14 f72v3.20,3,3,f72r1.18 f72r3.34 f72v1.33
+RF1b-e.txt,letters,oteos,panel,outer,f70v1 f72v1,0,2,f70v1.1 f72v1.1,2,2,f70v1.12 f72v1.33
+RF1b-e.txt,letters,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+RF1b-e.txt,letters,okeos,all,outer,all,0,1,f72r3.1,1,2,f71v.18 f72r3.34
+RF1b-e.txt,letters,okeos,all,middle,all,0,1,f72v3.20,1,2,f71v.18 f72r3.34
+RF1b-e.txt,letters,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+RF1b-e.txt,letters,okeos,face,middle,,0,0,,0,0,
+RF1b-e.txt,letters,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+RF1b-e.txt,letters,okeos,panel,middle,,0,0,,0,0,
+RF1b-e.txt,whole_prefix,oteos,all,outer,all,1,5,f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,3,3,f70v2.32 f72r1.18 f72r3.34
+RF1b-e.txt,whole_prefix,oteos,all,middle,all,1,3,f71r.12 f72r3.14 f72v3.20,3,3,f70v2.32 f72r1.18 f72r3.34
+RF1b-e.txt,whole_prefix,oteos,face,outer,f72r,1,1,f72r2.6,2,2,f72r1.18 f72r3.34
+RF1b-e.txt,whole_prefix,oteos,face,middle,f72r,0,1,f72r3.14,2,2,f72r1.18 f72r3.34
+RF1b-e.txt,whole_prefix,oteos,panel,outer,,0,0,,0,0,
+RF1b-e.txt,whole_prefix,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+RF1b-e.txt,whole_prefix,okeos,all,outer,all,0,1,f72r3.1,1,1,f72r3.34
+RF1b-e.txt,whole_prefix,okeos,all,middle,all,0,1,f72v3.20,1,1,f72r3.34
+RF1b-e.txt,whole_prefix,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+RF1b-e.txt,whole_prefix,okeos,face,middle,,0,0,,0,0,
+RF1b-e.txt,whole_prefix,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+RF1b-e.txt,whole_prefix,okeos,panel,middle,,0,0,,0,0,
+RF1b-e.txt,whole_pair,oteos,all,outer,all,1,5,f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,3,3,f70v2.32 f72r1.18 f72r3.34
+RF1b-e.txt,whole_pair,oteos,all,middle,all,1,3,f71r.12 f72r3.14 f72v3.20,3,3,f70v2.32 f72r1.18 f72r3.34
+RF1b-e.txt,whole_pair,oteos,face,outer,f72r,1,1,f72r2.6,2,2,f72r1.18 f72r3.34
+RF1b-e.txt,whole_pair,oteos,face,middle,f72r,0,1,f72r3.14,2,2,f72r1.18 f72r3.34
+RF1b-e.txt,whole_pair,oteos,panel,outer,,0,0,,0,0,
+RF1b-e.txt,whole_pair,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+RF1b-e.txt,whole_pair,okeos,all,outer,all,0,1,f72r3.1,1,1,f72r3.34
+RF1b-e.txt,whole_pair,okeos,all,middle,all,0,1,f72v3.20,1,1,f72r3.34
+RF1b-e.txt,whole_pair,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+RF1b-e.txt,whole_pair,okeos,face,middle,,0,0,,0,0,
+RF1b-e.txt,whole_pair,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+RF1b-e.txt,whole_pair,okeos,panel,middle,,0,0,,0,0,
+RF1b-er.txt,letters,oteos,all,outer,all,1,9,f70v1.1 f71v.1 f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+RF1b-er.txt,letters,oteos,all,middle,all,1,4,f71r.12 f72r3.14 f72v3.20,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+RF1b-er.txt,letters,oteos,face,outer,f70v f72r f72v,1,5,f70v1.1 f72r2.6 f72v1.1 f72v2.1 f72v3.1,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+RF1b-er.txt,letters,oteos,face,middle,f72r f72v,1,2,f72r3.14 f72v3.20,3,3,f72r1.18 f72r3.34 f72v1.33
+RF1b-er.txt,letters,oteos,panel,outer,f70v1 f72v1,0,2,f70v1.1 f72v1.1,2,2,f70v1.12 f72v1.33
+RF1b-er.txt,letters,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+RF1b-er.txt,letters,okeos,all,outer,all,0,1,f72r3.1,1,2,f71v.18 f72r3.34
+RF1b-er.txt,letters,okeos,all,middle,all,0,1,f72v3.20,1,2,f71v.18 f72r3.34
+RF1b-er.txt,letters,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+RF1b-er.txt,letters,okeos,face,middle,,0,0,,0,0,
+RF1b-er.txt,letters,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+RF1b-er.txt,letters,okeos,panel,middle,,0,0,,0,0,
+RF1b-er.txt,whole_prefix,oteos,all,outer,all,1,5,f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,3,3,f70v2.32 f72r1.18 f72r3.34
+RF1b-er.txt,whole_prefix,oteos,all,middle,all,1,3,f71r.12 f72r3.14 f72v3.20,3,3,f70v2.32 f72r1.18 f72r3.34
+RF1b-er.txt,whole_prefix,oteos,face,outer,f72r,1,1,f72r2.6,2,2,f72r1.18 f72r3.34
+RF1b-er.txt,whole_prefix,oteos,face,middle,f72r,0,1,f72r3.14,2,2,f72r1.18 f72r3.34
+RF1b-er.txt,whole_prefix,oteos,panel,outer,,0,0,,0,0,
+RF1b-er.txt,whole_prefix,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+RF1b-er.txt,whole_prefix,okeos,all,outer,all,0,1,f72r3.1,1,1,f72r3.34
+RF1b-er.txt,whole_prefix,okeos,all,middle,all,0,1,f72v3.20,1,1,f72r3.34
+RF1b-er.txt,whole_prefix,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+RF1b-er.txt,whole_prefix,okeos,face,middle,,0,0,,0,0,
+RF1b-er.txt,whole_prefix,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+RF1b-er.txt,whole_prefix,okeos,panel,middle,,0,0,,0,0,
+RF1b-er.txt,whole_pair,oteos,all,outer,all,1,5,f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,3,3,f70v2.32 f72r1.18 f72r3.34
+RF1b-er.txt,whole_pair,oteos,all,middle,all,1,3,f71r.12 f72r3.14 f72v3.20,3,3,f70v2.32 f72r1.18 f72r3.34
+RF1b-er.txt,whole_pair,oteos,face,outer,f72r,1,1,f72r2.6,2,2,f72r1.18 f72r3.34
+RF1b-er.txt,whole_pair,oteos,face,middle,f72r,0,1,f72r3.14,2,2,f72r1.18 f72r3.34
+RF1b-er.txt,whole_pair,oteos,panel,outer,,0,0,,0,0,
+RF1b-er.txt,whole_pair,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+RF1b-er.txt,whole_pair,okeos,all,outer,all,0,1,f72r3.1,1,1,f72r3.34
+RF1b-er.txt,whole_pair,okeos,all,middle,all,0,1,f72v3.20,1,1,f72r3.34
+RF1b-er.txt,whole_pair,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+RF1b-er.txt,whole_pair,okeos,face,middle,,0,0,,0,0,
+RF1b-er.txt,whole_pair,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+RF1b-er.txt,whole_pair,okeos,panel,middle,,0,0,,0,0,
+GC2a-n.txt,letters,okcos,all,outer,all,1,9,f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+GC2a-n.txt,letters,okcos,all,middle,all,1,3,f71r.12 f72r3.14 f72v3.20,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+GC2a-n.txt,letters,okcos,face,outer,f72r f72v,1,5,f72r2.6 f72v1.1 f72v2.1 f72v3.1,3,3,f72r1.18 f72r3.34 f72v1.33
+GC2a-n.txt,letters,okcos,face,middle,f72r f72v,1,2,f72r3.14 f72v3.20,3,3,f72r1.18 f72r3.34 f72v1.33
+GC2a-n.txt,letters,okcos,panel,outer,f72v1,0,2,f72v1.1,1,1,f72v1.33
+GC2a-n.txt,letters,okcos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+GC2a-n.txt,letters,ohcos,all,outer,all,0,1,f72r3.1,1,2,f71v.18 f72r3.34
+GC2a-n.txt,letters,ohcos,all,middle,all,0,1,f72v3.20,1,2,f71v.18 f72r3.34
+GC2a-n.txt,letters,ohcos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+GC2a-n.txt,letters,ohcos,face,middle,,0,0,,0,0,
+GC2a-n.txt,letters,ohcos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+GC2a-n.txt,letters,ohcos,panel,middle,,0,0,,0,0,
+GC2a-n.txt,whole_prefix,okcos,all,outer,all,1,7,f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,2,2,f70v2.32 f72r3.34
+GC2a-n.txt,whole_prefix,okcos,all,middle,all,1,3,f71r.12 f72r3.14 f72v3.20,2,2,f70v2.32 f72r3.34
+GC2a-n.txt,whole_prefix,okcos,face,outer,f72r,1,1,f72r2.6,1,1,f72r3.34
+GC2a-n.txt,whole_prefix,okcos,face,middle,f72r,0,1,f72r3.14,1,1,f72r3.34
+GC2a-n.txt,whole_prefix,okcos,panel,outer,,0,0,,0,0,
+GC2a-n.txt,whole_prefix,okcos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+GC2a-n.txt,whole_prefix,ohcos,all,outer,all,0,1,f72r3.1,1,1,f72r3.34
+GC2a-n.txt,whole_prefix,ohcos,all,middle,all,0,1,f72v3.20,1,1,f72r3.34
+GC2a-n.txt,whole_prefix,ohcos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+GC2a-n.txt,whole_prefix,ohcos,face,middle,,0,0,,0,0,
+GC2a-n.txt,whole_prefix,ohcos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+GC2a-n.txt,whole_prefix,ohcos,panel,middle,,0,0,,0,0,
+GC2a-n.txt,whole_pair,okcos,all,outer,all,1,7,f72r2.6 f72v1.1 f72v2.1 f72v3.1 f73r.5,2,2,f70v2.32 f72r3.34
+GC2a-n.txt,whole_pair,okcos,all,middle,all,1,3,f71r.12 f72r3.14 f72v3.20,2,2,f70v2.32 f72r3.34
+GC2a-n.txt,whole_pair,okcos,face,outer,f72r,1,1,f72r2.6,1,1,f72r3.34
+GC2a-n.txt,whole_pair,okcos,face,middle,f72r,0,1,f72r3.14,1,1,f72r3.34
+GC2a-n.txt,whole_pair,okcos,panel,outer,,0,0,,0,0,
+GC2a-n.txt,whole_pair,okcos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+GC2a-n.txt,whole_pair,ohcos,all,outer,all,0,1,f72r3.1,1,1,f72r3.34
+GC2a-n.txt,whole_pair,ohcos,all,middle,all,0,1,f72v3.20,1,1,f72r3.34
+GC2a-n.txt,whole_pair,ohcos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+GC2a-n.txt,whole_pair,ohcos,face,middle,,0,0,,0,0,
+GC2a-n.txt,whole_pair,ohcos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+GC2a-n.txt,whole_pair,ohcos,panel,middle,,0,0,,0,0,
+IT2a-n.txt,letters,oteos,all,outer,all,1,8,f70v1.1 f72r2.6 f72v1.1 f72v2.1 f73r.5,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,letters,oteos,all,middle,all,1,4,f71r.12 f72r3.14 f72v3.20,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,letters,oteos,face,outer,f70v f72r f72v,1,5,f70v1.1 f72r2.6 f72v1.1 f72v2.1,5,5,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,letters,oteos,face,middle,f72r f72v,1,2,f72r3.14 f72v3.20,3,3,f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,letters,oteos,panel,outer,f70v1 f72v1,0,3,f70v1.1 f72v1.1,2,2,f70v1.12 f72v1.33
+IT2a-n.txt,letters,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+IT2a-n.txt,letters,okeos,all,outer,all,0,1,f72r3.1,1,2,f71v.18 f72r3.34
+IT2a-n.txt,letters,okeos,all,middle,all,0,1,f72v3.20,1,2,f71v.18 f72r3.34
+IT2a-n.txt,letters,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+IT2a-n.txt,letters,okeos,face,middle,,0,0,,0,0,
+IT2a-n.txt,letters,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+IT2a-n.txt,letters,okeos,panel,middle,,0,0,,0,0,
+IT2a-n.txt,whole_prefix,oteos,all,outer,all,1,6,f72r2.6 f72v1.1 f72v2.1 f73r.5,4,4,f70v2.32 f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,whole_prefix,oteos,all,middle,all,1,3,f71r.12 f72r3.14 f72v3.20,4,4,f70v2.32 f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,whole_prefix,oteos,face,outer,f72r f72v,1,4,f72r2.6 f72v1.1 f72v2.1,3,3,f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,whole_prefix,oteos,face,middle,f72r f72v,1,2,f72r3.14 f72v3.20,3,3,f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,whole_prefix,oteos,panel,outer,f72v1,0,2,f72v1.1,1,1,f72v1.33
+IT2a-n.txt,whole_prefix,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+IT2a-n.txt,whole_prefix,okeos,all,outer,all,0,1,f72r3.1,1,1,f72r3.34
+IT2a-n.txt,whole_prefix,okeos,all,middle,all,0,1,f72v3.20,1,1,f72r3.34
+IT2a-n.txt,whole_prefix,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+IT2a-n.txt,whole_prefix,okeos,face,middle,,0,0,,0,0,
+IT2a-n.txt,whole_prefix,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+IT2a-n.txt,whole_prefix,okeos,panel,middle,,0,0,,0,0,
+IT2a-n.txt,whole_pair,oteos,all,outer,all,1,6,f72r2.6 f72v1.1 f72v2.1 f73r.5,4,4,f70v2.32 f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,whole_pair,oteos,all,middle,all,1,3,f71r.12 f72r3.14 f72v3.20,4,4,f70v2.32 f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,whole_pair,oteos,face,outer,f72r f72v,1,4,f72r2.6 f72v1.1 f72v2.1,3,3,f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,whole_pair,oteos,face,middle,f72r f72v,1,2,f72r3.14 f72v3.20,3,3,f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,whole_pair,oteos,panel,outer,f72v1,0,2,f72v1.1,1,1,f72v1.33
+IT2a-n.txt,whole_pair,oteos,panel,middle,f72r3,0,1,f72r3.14,1,1,f72r3.34
+IT2a-n.txt,whole_pair,okeos,all,outer,all,0,1,f72r3.1,1,1,f72r3.34
+IT2a-n.txt,whole_pair,okeos,all,middle,all,0,1,f72v3.20,1,1,f72r3.34
+IT2a-n.txt,whole_pair,okeos,face,outer,f72r,0,1,f72r3.1,1,1,f72r3.34
+IT2a-n.txt,whole_pair,okeos,face,middle,,0,0,,0,0,
+IT2a-n.txt,whole_pair,okeos,panel,outer,f72r3,0,1,f72r3.1,1,1,f72r3.34
+IT2a-n.txt,whole_pair,okeos,panel,middle,,0,0,,0,0,

@@ -1,0 +1,348 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "title": "Current scientific interpretation after both recovery batches",
+    "study_id": "senior_postfreeze_current_scientific_view_v0_4",
+    "created": "2026-12-14",
+    "version": "0.4",
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "authoritative_role": "SCIENTIFIC_INTERPRETATION_CANDIDATE",
+    "supersedes": "senior_postfreeze_current_scientific_view_v0_3"
+  },
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "reading_precedence": "Read result and treatment together. The cited procedures reuse observations and controls. Original study decisions control at their recorded scope. Earlier views remain available for provenance.",
+  "summary": [
+    {
+      "id": "CV-01",
+      "topic": "Internal form",
+      "result": "Strongly constrained component order. The broad historical executable accepted 31,061/32,052 (96.91%); the written single-peak rule accepts 30,478/32,052 (95.09%), 583 fewer occurrences. Exact twelve-slot rule fits 77.17% of occurrences and 36.93% of distinct types versus 19.57% of internally shuffled instances.",
+      "source_root": "senior_november_reconciliation_evidence_v0_1",
+      "treatment": "Use matched denominators from NOV26-R113. Among 31,693 recognized instances the historic executable is 98.0059% versus 87.0739% shuffled, the literal rule 96.1663% versus 80.8876% on separate draws. No change to the historical BND2 cohort. No inference about native signs.",
+      "scope_notes": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "CV-02",
+      "topic": "Generators and long exact recurrence",
+      "result": "All eleven Step 4D implementations failed the joint profile with layout supplied. Each failed vocabulary productivity or local and paragraph behavior, seven both. Nine reproduced zero repeated five-token types in every draw. All eleven ranges include the observed zero in 16,383 windows.",
+      "source_root": "senior_november_reconciliation_evidence_v0_1",
+      "treatment": "Shorter recurrences and the line-boundary repeat deficit remain constraints. The five-token zero alone needs no deliberate suppression. No MGML1 setting passed robustly. Sealed evaluation and conditional Stage 6 arms never ran. Preserve the July hybrid preference as history and the November withdrawal as current. A failure neither eliminates a historical family nor supports a rival.",
+      "scope_notes": [
+        "E03",
+        "E05",
+        "M05",
+        "M01"
+      ],
+      "batch2_routes": [
+        "1-11"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1"
+    },
+    {
+      "id": "CV-03",
+      "topic": "Locality and layout",
+      "result": "Length and format carried recognition information. Stage 7B missed its required incremental gain. Size-balanced 7C retained inventory recognition without an advantage from actual order on the residual adjacency measure. Opposite-leaf transfer missed its stipulated magnitude. OPEN03 exact paragraph recognition favored the true paragraph but ZL 0.579029 fell below 0.580. N1 stability covers four of six views. Neither ambiguity exclusion was executable.",
+      "source_roots": [
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ],
+      "treatment": "The previous line exceeded length-matched older lines by 3.68 percentage points. An exploratory direction effect depended on comparator and relation. Matched MU1 failed. The paragraph discontinuity survives, while GM1 failed to show renewal toward the new initial line. Preserve weaker associations without assuming copying, a unique spatial scale or a uniform sheet state. The plant follow-up reuses text scores. Six unscored Step 5C comparisons remain untested and Q13 discovery negatives stand. See CV-14 for interruptions.",
+      "scope_notes": [
+        "E04",
+        "E06",
+        "E07",
+        "E08",
+        "L01",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "M03",
+        "M02"
+      ],
+      "batch1_treatment": "1-01 finds 14/22 collision targets with at least one same-control co-win; no excess coupling or precedence is established. 3-02 reports two positive disjoint pairs of width versus resumed spelling length but insufficient matched support. Retain opening, ending, stopping, actual opportunity and realized extent as separate outcomes.",
+      "batch2_routes": [
+        "1-04",
+        "1-05",
+        "1-06"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+      "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1"
+    },
+    {
+      "id": "CV-04",
+      "topic": "Exact form and predictive models",
+      "result": "October CAR recovery gained 0.0144750864 nats/event on 18,983 events over 50 bifolios with one-sided lower bound 0.0084300049, separate from the August abort. November C gained 0.014141 bits/character over B on 15 equally weighted bifolios, mainly in continuation-letter identity. The interval clears zero and includes 0.020. The point estimate missed that threshold. Raw ZL missed coverage. IT met coverage. C-minus retained 96.1% of the point gain. The added sharing benefit remains unresolved.",
+      "source_roots": [
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ],
+      "treatment": "Profile weights accumulate evidence about the predictor’s fit. Known classes, sparse counts and position matter. No historical production-state change follows. Stage 3 losses were 1.8000 within and 1.8383 across lines. Two implementations disagree on the same 708 biological opening targets. The distant opening beat substitution without a demonstrated gain over local context. Reusing sheets, predictions or alternative readings adds no independent physical replication.",
+      "scope_notes": [
+        "B04",
+        "B05",
+        "B06",
+        "D02",
+        "D03",
+        "D04"
+      ],
+      "batch2_routes": [
+        "1-10",
+        "1-11"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1"
+    },
+    {
+      "id": "CV-05",
+      "topic": "Historical music and notation",
+      "result": "CAL2/CAL3 establish genuine external chant context effects; CAL4 specificity failure stopped before Voynich scoring. The later pitch-order pilot gives v101 27.52 pp, intermediate between tested written controls and chant; raw EVA 36.42 pp is representation-sensitive. Six-sheet height pilot found no reproducible levels. Readable Sloane and Oxford musical ciphers, and numeral alphabets, establish actual medieval precedent for combining graphical features to encode language.",
+      "source_roots": [
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ],
+      "treatment": "CAL4 failed its control comparison before manuscript scoring. External known-function successes and separate descriptive tests give no Voynich pitch assignment.",
+      "scope_notes": [
+        "D01",
+        "M04",
+        "M02"
+      ]
+    },
+    {
+      "id": "CV-06",
+      "topic": "Gallows construction and use",
+      "result": "All eight ordinary feature combinations exist; 1,773 benched occurrences. One-legged preference survives identical-frame same-paragraph comparison (6.48 relative odds, 19/21 pairs). k/t loop contrast 1.84 pooled odds; bench inconclusive. Physical photographs show one-legged forms taller and farther left; no shared close-clearance pair between readings.",
+      "source_root": "senior_late_november_december_research_v0_1",
+      "treatment": "The physical form contrast survives. Lack of agreed matched clearance prevents causal attribution. | 13 December 2026: 3-02 did not test gallows selection or bench presence; the earlier matched physical contrast and lack of jointly confirmed close clearances still control. No causal attribution.",
+      "scope_notes": [
+        "D07",
+        "D08"
+      ],
+      "batch1_treatment": "3-02 did not test gallows selection or bench presence; the earlier matched physical contrast and lack of jointly confirmed close clearances still control. No causal attribution."
+    },
+    {
+      "id": "CV-07",
+      "topic": "Direct reading and candidate equivalence",
+      "result": "The f84r parallels, four f57v correspondences, f115r variants and f102v1 label/prose recurrence remain comparison sites. At f76r the neighbors located a place but the figure-eight prediction failed. The first eligible prose reveal at f15v.12 also missed. The separate commissioned marked-line comparison was completed in 2-01. See CV-12.",
+      "source_root": "senior_late_november_december_research_v0_1",
+      "treatment": "Concealed position and concealed form differ. Blind pairing sensitivity remained inadequate. The later English comparison favored same-form numerically with the paired difference unresolved. Neither photographic location nor recurring spelling identifies an invariant item. Pilot 3-01 did not test cross-hand function and 3-02 did not test fragment joining.",
+      "scope_notes": [
+        "D05",
+        "D06",
+        "D09",
+        "D10",
+        "M07",
+        "B07"
+      ],
+      "batch1_treatment": "3-01 did not identify an invariant historical item or test cross-hand function; 3-02 did not test real-fragment joining. The historical-equivalence gap remains.",
+      "batch2_routes": [
+        "1-03",
+        "1-07",
+        "1-09",
+        "1-10"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+      "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1"
+    },
+    {
+      "id": "CV-08",
+      "topic": "Image resources and evidence",
+      "result": "VDI-1 reproduced 5,670 line boxes directly and 99 after fitting. Annotation and EVA inform cuts and labels. Images can still supply additional shape information. The OCR atlas helps locate passages. Stage 5A preserved coarse agreement at 74/84 high-confidence locations while specific conversions lost distinctions. Grouping Study v1 and both 3-01 criteria retain their failures. BGT-1 stopped at calibration.",
+      "source_roots": [
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ],
+      "treatment": "Export replay does not validate registration to photographs, and file integrity alone cannot verify Yale master identity. Neither inherited labels nor reconstructed templates validate historical characters. Preserve VIGA failure, VMP and LC3 support limits, and unrun geometry outcomes. Pilot 3-02 measured selected corridor chords under incomplete masking with inadequate matched support. Demonstrated information loss does not establish the cause of earlier analytical difficulties.",
+      "scope_notes": [
+        "D11",
+        "L05"
+      ],
+      "batch1_treatment": "3-02 establishes a bounded set of accepted visible corridor chords, not general token geometry qualification, and has incomplete masking and matched support. 3-01 provides local image annotations, not an independently validated segmentation system.",
+      "batch2_routes": [
+        "1-03",
+        "1-09"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+      "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1"
+    },
+    {
+      "id": "CV-09",
+      "topic": "Current frontier",
+      "result": "Eleven existing-evidence procedures and the commissioned omitted comparison are complete. Two completed photographic pilots retain unresolved questions. Nine additional Category 3 routes remain unstarted and unranked here. Successful and failed extensions of earlier findings both occur. The selected records lack a denominator for their general prevalence.",
+      "source_roots": [
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ],
+      "treatment": "Language, notation, cipher, hybrid and structured nonsemantic possibilities remain unresolved. No production or reading algorithm, unique carrier or new historical ranking follows. WT-03 is a working proposal. Each observation counts once. Senior remains paused and Junior independent. Reconciliation authorizes no new investigation.",
+      "scope_notes": [
+        "L02",
+        "M01",
+        "M02",
+        "M06",
+        "M07"
+      ],
+      "batch1_treatment": "Batch I completes five recovery procedures, not five resolved broad questions. Same-manuscript reuse, localized new observations and inconclusive pilots add no independent mechanism vote through integration. Senior remains paused, no successor authorized.",
+      "batch2_routes": [
+        "1-03",
+        "1-04",
+        "1-05",
+        "1-06",
+        "1-07",
+        "1-08",
+        "1-09",
+        "1-10",
+        "1-11"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+      "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1"
+    },
+    {
+      "id": "CV-10",
+      "topic": "Plant correspondence",
+      "result": "Visual correspondences support component-level similarities. Whole-prose tests did not detect excess concordance. Local exact label hits were 0/20 against 2/60, three-layer evidence showed no advantage on 14 tasks and zero complete slot tasks were evaluable. Study B never ran.",
+      "treatment": "No species identification or general rejection of naming. The f102v1 recurrence has a different comparator.",
+      "scope_notes": [
+        "B01",
+        "B02",
+        "B03"
+      ],
+      "source_roots": [
+        "plant_external_grounding_programme_closeout_v0_1",
+        "plant_visual_to_text_bridge_navigation_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ]
+    },
+    {
+      "id": "CV-11",
+      "topic": "Grouping and visible recurrence",
+      "result": "URT-0 remains MIXED_UNIT_SENSITIVITY. U1 and U2 failed. U3 crossed 388/1,812 uncertain versus 527/20,100 certain separators. Discovery witnesses survive with specific reading differences. No strict new four-versus-five match appeared outside the discovery sheets in ZL or later IT. All 199 ZL shuffles also yielded zero.",
+      "treatment": "The null census cannot distinguish grouping mechanisms. Separate published-box spacing from limited ink-gap measurements. Editorial classes matter without identifying historical units. OPEN04-B0 stopped before grouping tests. Local contact in 3-01 and separator-stripped projections in XTR1 cannot validate general segmentation.",
+      "scope_notes": [
+        "D05",
+        "D11",
+        "L02",
+        "M07"
+      ],
+      "source_roots": [
+        "open04_b0_scope_control_closeout_v0_1",
+        "urt0_final_scientific_closeout_v0_1",
+        "frontier_historical_equivalence_red_thread_discussion_v0_1",
+        "senior_late_november_december_research_v0_1",
+        "senior_december_08_research_evidence_v0_1"
+      ],
+      "batch1_treatment": "3-01 tested one rival grouping with photographed contacts; both criteria unmet. Do not infer historical units from contact, repeated codes or native punctuation. XTR1 used separator-stripped span projections, not a new segmentation validation.",
+      "batch2_routes": [
+        "1-03",
+        "1-09"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+      "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1"
+    },
+    {
+      "id": "CV-12",
+      "topic": "The marginal registers",
+      "result": "On f49v, 26 stronger marks track 26 prose rows. Prose advance peaks at 13–14. Margin readers measured a larger gap at 1–2. Including the faint curve yields 27 marks and shifts 3/11/18 to 3/11/19 while breaking the second run. No consistent paragraph-role selector emerged. Recovery 2-01 completed the separate f76r comparison on all 29 lines with nine marks.",
+      "treatment": "The last f76r placement on row 28 or 29 reverses the width contrast. Neighbor sharing remains exploratory and no reliable measured discriminator emerged. Retain earlier nulls. Neither placement nor repetition establishes shared function with running text or recipe stars.",
+      "scope_notes": [
+        "D10"
+      ],
+      "source_roots": [
+        "senior_december_08_research_evidence_v0_1"
+      ],
+      "commission_record": "r7",
+      "batch1_treatment": "2-01 freshly reconstructed all 29 f76r lines and nine marks; final mark could belong to row 28 or 29. No reliable measured distinction; prior f49v and f76r results stand.",
+      "batch2_routes": [
+        "1-03",
+        "1-07"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+      "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1"
+    },
+    {
+      "id": "CV-13",
+      "topic": "L06 exact-echo transcription stability",
+      "result": "The original executor scored all 163 projected occurrences on 76 frozen lines in each alternate. RF1b-er agrees 71/76 (A 12/13, B 59/63), IT2a-n 72/76 (A 12/13, B 60/63); both exceed the frozen overall and stratum thresholds and retain positive raw D_echo. ZL A/B exact lines 9/13 and 11/63; RF 8/13 and 11/63; IT 8/13 and 14/63. Raw D_echo decreases from 0.5177045 to 0.4407814 and 0.3931624. Both primaries agree with ZL on 70/76 lines; six distinct lines change under at least one. RF1b-e reproduces RF primary classifications.",
+      "treatment": "STRONG refers to classification stability on the selected Step4B family and fixed ZL spans only. Normalized continuous-character alignment removes separators and specified markup; agreement is not physical segmentation, historical sign identity, complete spelling fidelity or general EVA validation. The historical MC1/POS1 positional residuals and decisions were not recomputed. No independent replication or new significance test; GC deferred.",
+      "source_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "recovery_id": "1-02",
+      "scope_notes": [
+        "B07"
+      ]
+    },
+    {
+      "id": "CV-14",
+      "topic": "Stopping, terminal forms and interruption populations",
+      "source_roots": [
+        "senior_scientific_recovery_batch2_evidence_v0_1"
+      ],
+      "scope_notes": [
+        "L01",
+        "L03",
+        "L05",
+        "M02"
+      ],
+      "result": "Terminal-form transfer recurs before interruptions. Ordinary opening superiority was 0.634 after first interruptions and 0.480 in the later population. Later recurrence was not promoted. The shared 25-line contrast is descriptive. Across 752 pooled interruptions endings remained closest before breaks. After breaks the nearest class shifted from all line starts to interiors on full support.",
+      "treatment": "No reliable ordinal difference or absence follows. Keep paragraph openings distinct. BND6 recovered 14/22 co-wins without establishing excess coupling or precedence. LC1 shows an interior gradient and a sharp final contrast. Form conditional on closure differs from the probability of stopping. MECH1-T2 failed the positive-coupling condition. Transcribed length, realized extent and actual capacity differ. Pilot 3-02 lacked matched support.",
+      "batch2_routes": [
+        "1-04",
+        "1-05"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1"
+    },
+    {
+      "id": "CV-15",
+      "topic": "Star order, reliability and entry linkage",
+      "source_roots": [
+        "senior_scientific_recovery_batch2_evidence_v0_1"
+      ],
+      "scope_notes": [
+        "L02",
+        "L04",
+        "M03"
+      ],
+      "result": "The survey recorded qualifying runs on 17 of 23 marked sides, covering 235 of the 322 markers across all 23. Prospective recurrence within the survey differs from independent observer replication. DP1 passed placement and failed centre reliability. DP2 stopped after calibration. A0 recovered 322 crop identities. A1 recovered 12 usable unique mappings in 48 cases.",
+      "treatment": "The reliability stop leaves independent alternation untested and preserves the survey. A1 left 274 cases sealed. RS0 described visible entries by another procedure. Neither placement nor order establishes marker function or a code. No independent striping or textual linkage test ran through those gates.",
+      "batch2_routes": [
+        "1-07"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1"
+    },
+    {
+      "id": "CV-16",
+      "topic": "The f116r transition",
+      "source_roots": [
+        "senior_scientific_recovery_batch2_evidence_v0_1"
+      ],
+      "scope_notes": [
+        "L04",
+        "M03"
+      ],
+      "result": "Ten starred entries with eight editorial paragraph starts on f116r end at line 30. Eight exact within-line pairs connect seven entries to seven lines of the first unstarred paragraph. The shorter second paragraph shares no pair but keeps single forms. External preferences shift from f103v to f111v while the associations overlap. The three saved equal excerpts show 0, 0 and 1 shared pairs.",
+      "treatment": "The discovery page contributes to its own comparison set. Passage opportunities differ. RRT1 concerns isolated labels with prior exposure. RRT2 did not reproduce the full retrospective profile in 22 strict and 109 broader comparisons, though individual components recur. No reliable change point, directional copying, source switch, summary or semantic synthesis follows.",
+      "batch2_routes": [
+        "1-07",
+        "1-08"
+      ],
+      "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1"
+    }
+  ],
+  "corrected_source_reference_root": "senior_november_reconciliation_evidence_v0_1",
+  "historic_working_theory_modified": false,
+  "discarded_prototype_adopted": false,
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "junior_independence": true,
+  "automatic_successor_authorized": false,
+  "question_register": "scientific_question_reconciliation_v1_2",
+  "previous_scientific_view": "senior_postfreeze_current_scientific_view_v0_3",
+  "december_record": "senior_december_08_research_evidence_v0_1",
+  "external_evidence": "senior_external_evidence_reconciliation_eer1_v0_1",
+  "recovery_batch": "senior_scientific_recovery_batch2_evidence_v0_1",
+  "recovery_batches": [
+    "senior_scientific_recovery_batch1_evidence_v0_1",
+    "senior_scientific_recovery_batch2_evidence_v0_1"
+  ]
+}

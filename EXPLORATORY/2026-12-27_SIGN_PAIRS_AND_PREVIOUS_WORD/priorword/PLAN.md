@@ -1,0 +1,3 @@
+# Exploratory design · 27 December 2026
+
+The external numbers are already known. Intended question: can a previous group's next-to-last sign predict the following initial on a withheld sheet, beyond the final sign and length? Keep real line slots, period boundaries and the two Hand 1 readings. Reproduce neither the generator nor its corpus. Compare the full Hand 1 herbal frame with the partner-study targets and filtered interiors. Use a fixed smoothed held-out model, compare with reassignments conditioned within page, and check length plus frequent forms and pairs. Report mobility of each restricted reference and losses as well as gains.

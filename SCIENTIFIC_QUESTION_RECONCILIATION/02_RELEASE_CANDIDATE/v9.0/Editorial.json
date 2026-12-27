@@ -1,0 +1,641 @@
+{
+  "cases": {
+    "H01": {
+      "witness": "f18v.9 and f23r.9 on sheet C2 correspond to successive rows f21v.2 and f21v.3 on C4.",
+      "finding": "Three groups follow qotchy.qokchy in both occurrences, while daiin.dal ends both rows where it occurs in this comparison. Five readings and three treatments of uncertain spaces retain both counts.",
+      "limit": "Four of ten countable strict ZL pairs across sheets in quire 3 agree in remaining count. The three-group tails on f18v.9 and f21v.2 occupy 453 and 557 scan pixels.",
+      "alternative": "Common preferences near row endings could yield these matches. On f21v.3, qotol.daiin also matches f19v.4 with one group remaining."
+    },
+    "H02": {
+      "witness": "The f18 openings and three additional pairs, especially f1r.20 and f68r1.1 where both following groups start with ch.",
+      "finding": "A rule devised from known examples matches 4/7 eligible f18 openings and 3/466 elsewhere in ZL. Both readers traced narrower following gaps on the y side of the two weaker comparisons, defeating the forecast of widening in all three.",
+      "limit": "Before ch, the plausible widths overlap at 44–51 pixels on the r side and 40–49 on the y side. The other pairs differ in following signs or have disputed correspondence.",
+      "alternative": "Local letter shapes and the choice of alignment can change the apparent relation. Both darchey and dar.chey correspond to dar.cheor in ZL and IT."
+    },
+    "H03": {
+      "witness": "The second rows of f18v and f21v, also used in H02. H01 reuses f21v.2.",
+      "finding": "Only these two of 58 strict ZL rows containing qokchy have it twice. The copies are adjacent on f18v and separated by two groups on f21v.",
+      "limit": "The three following ZL groups occupy 283 and 557 scan pixels, or 1.45 and 2.80 times the selected qokchy widths. GC leaves the division on f18v.2 uncertain.",
+      "alternative": "The short s and g on f18v.2 explain much of the distance difference. The occupied spans cannot establish the intended margins."
+    },
+    "H04": {
+      "witness": "Passages on f18v and f21v containing ykcho, with a third strict ZL occurrence at f86v3.20.",
+      "finding": "All five readings retain ykcho, otchy and s in that order on the two herbal pages. The third strict ZL ykcho continues with dar.",
+      "limit": "The herbal comparison skips nine then two fields on one page and two then zero on the other. In quire 3, 29/96 equal-window comparisons yield longer matches.",
+      "alternative": "Local vocabulary and flexible omissions can account for this short resemblance. The later search for ykcho provides no prospective support for an extended formula."
+    },
+    "H05": {
+      "witness": "Rows 6–7 of f23r and f23v, with a competing ending on f23v.3.",
+      "finding": "Both sixth rows start with tshol and reach okol. Four EVA readings retain the next-row endings ol.daiin.alg and sol.daiin.ylg, and the gaps flanking daiin change in opposite directions across 48 settings.",
+      "limit": "The combined gap width varies with measurement choices. The two faces share a leaf, and the editorial row numbers do not guarantee the same paragraph role.",
+      "alternative": "Local opening and ending preferences could recur separately. The daiin before an lg ending on f23v.3 occurs without the selected opening."
+    },
+    "H06": {
+      "witness": "The concealed rows f21v.4 and f21v.7 in the herbal forecast.",
+      "finding": "All three exact-row predictions failed. Neither qokchy nor qotchy appeared on row 4, and daiin was absent from row 7.",
+      "limit": "The reader had seen all three forms on row 2, and the project already knew the pages. Only daiin occurs elsewhere in the hidden rows.",
+      "alternative": "Short formulae could recur without fixing these particular later groups. The retrospective H04 resemblance leaves the three misses intact."
+    },
+    "S01": {
+      "witness": "Sheet C2, f18 and f23, compared with C4, f20 and f21, in quire 3.",
+      "finding": "ZL rows ending in g or m number 17/46 on C2 and 0/44 on C4. Removing every drawing-interrupted row leaves 11/29 against 0/42, ruling out interruption frequency alone.",
+      "limit": "The contrast survives in direction across the four EVA readings. The shared ending daiin.dal on f23r.9 and f21v.3 shows that some endings persist across this difference.",
+      "alternative": "Subject, exemplar, scribal practice or production session could produce local clustering. The physical sheet alone has no demonstrated causal role."
+    },
+    "S02": {
+      "witness": "Sheet A3, f3 and f6, especially ckham on f6r.6, cthom on f6r.12 and dam on f6v.5.",
+      "finding": "All sixteen selected A3 cuts have over 240 pixels of subsequent writing. Both readers saw at least 266 pixels after each f6 cut, excluding an immediate stopping obstacle at those sites.",
+      "limit": "Selection required two clean following groups. Requiring three in ZL leaves 7/72 eligible starts on f3 and 0/48 on f6, although RF and IT admit longer sequences on f6v.5.",
+      "alternative": "The writer may have anticipated an approaching end, or these forms may belong to the local repertoire. Equal extension across both leaves remains open."
+    },
+    "S03": {
+      "witness": "Eight comparable terminal additions on C2, a curl on C4 and a paragraph-ending comparison.",
+      "finding": "All eight C2 additions bring the endpoint closer to the preceding row’s endpoint. Two pass it by 12 and 10 scan pixels, contradicting a hard limit at the preceding ink edge.",
+      "limit": "One paragraph ending stops about 862 pixels short. The original writing plane and intended right limit remain unknown.",
+      "alternative": "A preceding row might serve as a flexible visual guide. An ordinary terminal stroke could also reduce a shortfall without a special fitting function."
+    },
+    "S04": {
+      "witness": "Seven dotted ZL occurrences of daiin.dam, including facing pages f22v.8 and f23r.2.",
+      "finding": "Five occurrences end rows, one meets a drawing boundary before writing resumes, and one continues uninterrupted. The facing examples include both a row ending and the uninterrupted continuation.",
+      "limit": "Detailed readings qualify some cases. Removing the drawing break on f42r.14 would create an additional apparent adjacency.",
+      "alternative": "The same pair could recur in different local contexts or respond to available room. Existing writing alone cannot show when the writer could have continued but stopped."
+    },
+    "S05": {
+      "witness": "The first dam at the blue petal tip on f23v.8 and five daiin shapes from that page.",
+      "finding": "Under the selected alignment, two wider shapes clear the modeled petal while the narrowest collides. Retaining a disputed descending stroke as an obstacle blocks all five.",
+      "limit": "The clearance depends on the modeled outline, the alignment and the attribution of the descent. The reconstruction cannot demonstrate a necessary substitution.",
+      "alternative": "The less distinct loop may reflect obscuration or a different stroke formation. The colour photograph cannot settle the order of ink and paint."
+    },
+    "S06": {
+      "witness": "Raised shapes at broad qod endings on f22v.1 and f50v.8, compared with f104r.5 and f111r.29.",
+      "finding": "The first line on f22v has a mark without preceding overhang. Despite am above both endings, f50v.8 has an extra shape and f111r.29 lacks one, ruling out a deterministic overhang rule.",
+      "limit": "The two herbal marks differ in shape, both unmarked cases come from the starred section, and the broad lookup suppresses detailed distinctions.",
+      "alternative": "A correction, a sign component, a flourish or a local convention remains possible. These four cases cannot separate hand from section."
+    },
+    "S07": {
+      "witness": "A patch on f78v, its proposed source on f81r and a pale patch on the reverse at f78r.",
+      "finding": "The photographs supply no distinctive mirrored contour linking f78v to f81r. Apparent registration varies with the crop and filtering.",
+      "limit": "A transfer, its direction and date, and any implications for earlier leaf order remain unestablished.",
+      "alternative": "An effect from the reverse face could explain the patch. Distinctive mirrored pigment features and independent surface evidence would discriminate these accounts."
+    },
+    "S08": {
+      "witness": "Approaches to y.s on f18v.2 and f21r.9 across sheets C2 and C4.",
+      "finding": "Both gaps before s measure 22 columns through the bodies. Including the upper curl gives 22 against 11 columns, and only f18v.2 carries the additional 42-pixel stroke.",
+      "limit": "The preceding passages, curl dimensions and previous-row endpoints differ. Bare parchment on f21r does not establish an intended margin.",
+      "alternative": "Local stroke geometry or layout could account for the contrast. Matching the reduced endings alone cannot isolate a sheet preference."
+    },
+    "P01": {
+      "witness": "The large drawings on f18v and f23r, on one face of sheet C2, and the corresponding miniatures on f102r2.",
+      "finding": "Two readers selected this pair from twenty drawings. Both designs have lobed foliage and horizontal roots, and the two known miniature counterparts retain their order.",
+      "limit": "Flowers, stems and root construction differ. The pairings predate this programme, and the readers evaluated the same images.",
+      "alternative": "A shared design, common subject or proximity during production could yield the resemblance. The drawings alone cannot identify a species."
+    },
+    "P02": {
+      "witness": "The three indexed qokeees occurrences on f18v.6, f23r.9 and f113r.35.",
+      "finding": "All four EVA readings place each occurrence inside its uninterrupted run. Counting from drawing breaks gives ranks 3/3/3 with ZL dots, 4/3/4 in RF and 4/3/5 in IT.",
+      "limit": "Third position depends on the reading and reset rule. The starred passage on f113r lacks a visible plant drawing.",
+      "alternative": "Different divisions can shift the rank of the same span. A reference to a plant remains possible even on a page without a plant illustration."
+    },
+    "P03": {
+      "witness": "The lower design on f18v and miniature 212 on f102r2.",
+      "finding": "Both drawings preserve a bulb, hook, swept spur, uprights, waves and returning tail in order. Four plain uprights in the large drawing become three in the miniature.",
+      "limit": "The correspondence concerns features of a design. Species, copying direction and the referent of the nearby inscription remain unknown.",
+      "alternative": "The drawings could share a model or selectively repeat a component without depicting the same complete plant."
+    },
+    "P04": {
+      "witness": "The 1,900-pixel root bar on f23r, its proposed 965- and 935-pixel components, and miniature 213 on f102r2.",
+      "finding": "The miniature spans about 1,000 pixels and shows one branching attachment. Normalized by local leaf height, its width ratio is 0.548 against the whole bar and 1.078 or 1.113 against either component alone.",
+      "limit": "The fold and uncertain joint prevent secure identification of the retained unit. The apparent reduction depends on what is compared.",
+      "alternative": "The miniature may depict one component, merge or relocate the two attachments, or draw on a shared design. A clearer view of the joint could distinguish them."
+    },
+    "P05": {
+      "witness": "The ZL labels koldarod and odalydary near the f102r2 miniatures and the corresponding herbal prose searches.",
+      "finding": "Neither complete label occurs in the joined prose under the tested exact rules. Selected fragments koldar and odal occur near the herbal passages.",
+      "limit": "RF reads odalydyry, and changing fragment rules admits competing matches. The earlier exact-label comparison found 0/20 targets and 2/60 alternatives, while a separate structural comparison had no eligible complete cases.",
+      "alternative": "Shared letter sequences and discretionary joins could produce the fragments. Naming remains possible without verbatim repetition in prose."
+    },
+    "P06": {
+      "witness": "One row, f18v.7, and the occurrence of qokol.daiin on f102r2.18.",
+      "finding": "The herbal row contributes a fragment from qokol.dar, the shared qokol.daiin pair and an unsuccessful prediction of sheey for chod. The miniature page also helped supply the wrong prediction.",
+      "limit": "These uses share one row, and the prose on f102r2 lacks a secure individual attachment to miniature 212. The pair also recurs on f22v.8 and f23v.7.",
+      "alternative": "Ordinary shared vocabulary can link pages. Of 199 other prose page IDs, 65 share at least one clean pair with C2."
+    },
+    "P07": {
+      "witness": "The interval before dom in ykol.dom on f18v.10 and in pydchdom.chy on f23r.1, with two additional measured intervals.",
+      "finding": "The selected stroke separations measure 34.2 and 5.1 pixels respectively, with the other two between them. On f23r.1, dom ends the first transcribed group and the row continues.",
+      "limit": "The measurements give unequal visual support for a boundary. They cannot establish a shared historical word or a direction for reading between sheets.",
+      "alternative": "The same ending letters could belong to longer forms. Identifying a separate caption would require an independent boundary or attachment."
+    },
+    "T01": {
+      "witness": "Two adjacent copies of olkain on f81v.2.",
+      "finding": "At cutoff 125 the internal space falls from 27 to 9 clear columns. The ink bodies together gain four columns, leaving the second copy 14 columns shorter overall.",
+      "limit": "The 57-column gap between the copies belongs to both comparisons. Its width cannot tell us whether the writer redistributed the space.",
+      "alternative": "Similar contractions occur away from immediate repetitions, so ordinary local variation remains sufficient."
+    },
+    "T02": {
+      "witness": "Repeated openings on f20v and f22v and the placement exercise on f101v.19.",
+      "finding": "The measured gap expands from 8 to 22 pixels on f20v and contracts from 50 to 14 on f22v. Two consecutive intervals on f20v change in opposite directions, ruling out universal contraction.",
+      "limit": "Moving the middle block digitally on f101v.19 shows that another arrangement fits. The writer’s intended endpoints and sequence of execution remain unknown.",
+      "alternative": "Independent local adjustments could produce the apparent exchange of space without a fixed total."
+    },
+    "T03": {
+      "witness": "Adjacent and separated copies on f75v, including f75v.47, and the longer resemblance on f79v and f81r.",
+      "finding": "Two nonadjacent contrasts on f75v change from 26 to 8 and 29 to 10 pixels. Both changes exceed the 19 to 27 pixel change in the adjacent pair.",
+      "limit": "Neighbours or detailed readings vary. The 27-character alignment across f79v and f81r requires two selected deletions and omission of final y.",
+      "alternative": "A limited local repertoire and variable spacing could produce these comparisons without a special effect of adjacency."
+    },
+    "T04": {
+      "witness": "The triple chol.daiin.chkaiin on f21r.12 and f28v.5, followed by the separate screen of 19 cross-sheet pairs.",
+      "finding": "All five readings preserve the triple. In all twelve earlier settings, the larger gap falls after daiin on f21r and before it on f28v, while the largest measured internal interval stays smaller than either exterior gap.",
+      "limit": "No persistent internal switch emerged in 46 comparisons, 13 with incomplete coverage. Only two pairs had a precedent for an alternate division, both relying on the same single d.aiin among 352 pooled instances.",
+      "alternative": "Local spacing can vary around recurring forms. The screen favours stable readings, and losing a faint oval at f106v.12 inflated a gap to 45 columns, leaving historical grouping unresolved."
+    },
+    "T05": {
+      "witness": "The opening or.aiin and later return ol.kor on f33r.5 and f39v.5 in expanded RF.",
+      "finding": "The opening gap widens from 17–19 to 38–40 columns while the gap before ol.kor narrows from 39–41 to 18–20. One scale factor cannot explain both changes.",
+      "limit": "Only two of 44 surveyed openings show the return. Different signs face the second gap, and the sum of these two spaces omits other intervals.",
+      "alternative": "Local letter shapes and spacing preferences could explain the opposed shifts without a conserved space budget."
+    },
+    "T06": {
+      "witness": "The M1 quartet ol.shedy.qokedy.qokeedy on f75v.47 and f84r.22 in ZL.",
+      "finding": "The same three divisions recur with all three gaps wider on f75v.47. Expanded RF distinguishes two of the four groups between sites, and GC distinguishes three.",
+      "limit": "Exact agreement depends on the representation. A separate M2 comparison retains four positions under detailed readings, with no independent evidence of shared meaning.",
+      "alternative": "Local reuse and copying with variation both remain plausible."
+    },
+    "T07": {
+      "witness": "Thirty-two new crops on f108v and f111r, both on sheet T6, with eight earlier examples used only as a guide.",
+      "finding": "Two masked AI readers agreed with GC on the same 13/16 sites before 7 and 14/16 before 8. They were jointly correct on all 16 C examples and 11 of 16 cc examples.",
+      "limit": "The readers shared a model and guide, and jointly recovered just 1/4 cc cases before 7 on f108v. The separate finding that interline contact is neither necessary nor sufficient for RF code @152; remains intact.",
+      "alternative": "A continuum of stroke joining and local image quality could yield guided recognition without two discrete historical characters."
+    },
+    "T08": {
+      "witness": "Five bounded olkor runs on f33r.5, f39v.5, f95r1.8, f95r2.6 and f101v.15 in that order.",
+      "finding": "At cutoff 155 their internal gaps measure 19, 17, 4, 0 and 0 clear columns. On f95r2.6 the following gap measures 45 columns to ink on the same row and 29 to any ink.",
+      "limit": "Zero projected blank columns permits separate strokes. The first two sites also supply T05, and the label was noticed after the plant was revealed.",
+      "alternative": "Hand, section, sheet and position vary together, preventing a clear attribution to label or prose function."
+    },
+    "T09": {
+      "witness": "The 64 single-answer ZL masks among 12,978 eligible quartets, spanning 62 target rows on 21 sheets.",
+      "finding": "Given the same three visible groups, overlap recovered 7/64, separate neighbour counts 3/64 and pooled triple frequencies 6/64. Excluding training windows touching any scored position left both triple methods with the same five hits.",
+      "limit": "The sole extra hit over pooling relies on reciprocal support between f103v.6 and f107v.35 across sheets. The earlier forecast at f15v.12 still missed cthor despite its retrospective recovery.",
+      "alternative": "Joint local context accounts for most of the gain over separate counts. The selected masks cannot establish that the writer used an overlap rule or that it will predict fresh answers."
+    },
+    "T10": {
+      "witness": "The pair daiin.chkaiin on f28v.5 and the right-aligned row f28v.6.",
+      "finding": "One row down, the pair appears about 870 pixels farther right and the gap shrinks from 33–37 to 24–26 columns. This was the sole matching preceding-row pair among twelve right-aligned ZL rows.",
+      "limit": "The regular prose filter omits the second occurrence and the paragraph division is disputed. The first occurrence also enters T04.",
+      "alternative": "A repeat, caption, correction or reading instruction would require independent evidence of its function."
+    },
+    "T11": {
+      "witness": "The f99v prose and label readings of doldam in IT.",
+      "finding": "IT divides the prose example at zero clear columns and joins the label at four to five. A rule that always divides at the wider gap fails here.",
+      "limit": "This single reversal can coexist with wider gaps on average at certain divisions elsewhere. It supplies no independent label attachment.",
+      "alternative": "Other graphical cues or editorial conventions may influence the division alongside gap width."
+    },
+    "T12": {
+      "witness": "The second copy in ytedy.ytedy.dar on f81v.13 and the corresponding tedy.dar on f84r.32.",
+      "finding": "A loop and tail precede the second tall sign on f81v.13 and are absent at the compared start on f84r.32. The pair tedy.dar recurs farther along f84r.",
+      "limit": "A crease and an uncertain boundary complicate f81v, and RF joins the comparison on f48r.4.",
+      "alternative": "An optional initial, omission, local imitation and distinct expressions all remain possible."
+    },
+    "R01": {
+      "witness": "The sequence chy.daiin.chey at f27r.3 and f32v.2.",
+      "finding": "A stem interrupts the sequence after chy on f27r, while the sequence runs uninterrupted on f32v. The search found 45 pairs, two triples and no quartets with changed interruptions.",
+      "limit": "The two returns in 578 recorded joins versus none in 578 exchanged joins reuse those same triples. The other triple consists of three copies of qokedy.",
+      "alternative": "Local recurrence can make a continuation plausible without establishing the writer’s execution order or a historical reading route."
+    },
+    "R02": {
+      "witness": "Gemini on f72r2, with sixteen figures, fifteen apparent raised stars and fifteen labels.",
+      "finding": "Apparent omissions at figures 8 and 14 shift six rank-matched labels, .14–.19, ahead by one figure before the lists realign at .20.",
+      "limit": "Equal totals leave ownership unresolved. Character widths give ties and ink width favours skipping figure 15.",
+      "alternative": "Fading could account for an apparent omission, and editorial ordering may influence the proposed correspondence."
+    },
+    "R03": {
+      "witness": "Ten stacks of writing beside ten curved streams on f75v.",
+      "finding": "Adjacency allows 512 assignments. Requiring one stack per stream leaves a single solution, while permitting one empty stream and one double assignment adds 45.",
+      "limit": "Complete coverage is assumed. The unique solution under that assumption establishes neither historical attachment nor reading direction.",
+      "alternative": "Stream curvature could explain why the right stream is nearer for 3/9 stacks at writing height and 9/9 at the heads."
+    },
+    "R04": {
+      "witness": "The reversed f100 motifs selected while the writing was hidden.",
+      "finding": "Neither chalsain nor dakocth followed the predicted motif. The specified literal forecasts failed.",
+      "limit": "No whole entry matched across the three selected page IDs, and 98/105 page pairs in the wider ZL survey lacked literal matches.",
+      "alternative": "The comparison could not distinguish lettering tied to an object from lettering tied to rank, and the motifs lack independent plant identifications."
+    },
+    "R05": {
+      "witness": "The order of inscriptions on f88r and f99v with vessel inscriptions excluded, and the masked comparison of roots A3 and B5.",
+      "finding": "The group otoky moves from fourth to eighth while otaly stays fifth. Neither orald nor oldar beside the preferred root A3 occurs in the row containing B5.",
+      "limit": "Both directions of attachment on A remain plausible. The weaker A4/B8 and A5/B5 resemblances gained appeal after the lettering was revealed.",
+      "alternative": "The order reversal survives, but either an uncertain root match or an uncertain label attachment could explain the failed correspondence."
+    },
+    "R06": {
+      "witness": "A stem crossing on f27r, split blocks on f99v and stream assignments on f75v, also used in R01, R08 and R03.",
+      "finding": "A bare linear copy loses cues to continuation, grouping and attachment. Spatial annotation can preserve some of these relations.",
+      "limit": "The 119-mark pilot found no reproducible staff levels in its sample. The separate chant comparison stopped at calibration before manuscript scoring.",
+      "alternative": "Layout could help readers navigate while sign values remain stable. Position-dependent value needs an independently checkable change in output with grouping and attachment held fixed."
+    },
+    "R07": {
+      "witness": "The inscription daiisaly between the bulb and cylinder on f102v1.4.",
+      "finding": "Rank points to the left bulb. At the selected height the right cylinder is about 14 pixels away and the bulb about 31.",
+      "limit": "A faint contour reduces the bulb distance to 25 pixels, and changes in outline selection can reverse the ranking. Editorial numbering already assumes an association.",
+      "alternative": "Rank and proximity remain competing cues because no independent connector fixes the intended object."
+    },
+    "R08": {
+      "witness": "The f99v blocks also used in the f88r comparison, with the vessel inscription outside the masked crop.",
+      "finding": "Both AI readers preferred the same grouping. They paired otor with chy in blocks 2 and 3 and dar with ary in blocks 5 and 6.",
+      "limit": "Both allowed an alternative for blocks 2 and 3. The readers shared a model background, and the preparer knew the strings when choosing the masks.",
+      "alternative": "Visible layout can support a shared modern preference while the original entry boundaries and root attachments remain uncertain."
+    },
+    "Z01": {
+      "witness": "Five selected outer oteos starts in ZL and a second Libra occurrence on f72v1.1.",
+      "finding": "The five starts span 14.8°. Including the other Libra start at 27.7° expands the arc to 96.8°.",
+      "limit": "Four selected panels share f72. RF reads oteeos.alar at the selected Libra site.",
+      "alternative": "The choice of occurrence and reading can produce a tight cluster. A compulsory bearing lacks support."
+    },
+    "Z02": {
+      "witness": "The gap on Leo, f72v3, and the step on Scorpio, f73r, relative to the selected openings.",
+      "finding": "The Leo gap precedes the opening by about 45°. The Scorpio step follows it by about 31°, ruling out a shared preceding seam at these features.",
+      "limit": "Neither feature independently identifies where the pen began. The Scorpio writing and guide shift together.",
+      "alternative": "Closure of a ruled circle, a repair or a scratch could leave a discontinuity unrelated to the start of the writing."
+    },
+    "Z03": {
+      "witness": "The running pair al.oteey on the two Taurus panels, f71v.1 and f72r1.1, on sheet K1.",
+      "finding": "The writing shifts −9.7°, the perpendicular to the ground −9.4°, the star −9.2° and the face −8.9°. The bull’s back shifts only −2.3°.",
+      "limit": "The three closest landmarks move together on a single sheet. The measured ground direction depends on curve and endpoint choices.",
+      "alternative": "The ground, star and face predict similar positions here. The pair cannot identify which, if any, guided placement."
+    },
+    "Z04": {
+      "witness": "The selected outer openings and inner stars on Virgo, f72v2, and Scorpio, f73r.",
+      "finding": "The star shifts about 45° while the writing shifts about −9°. The opening’s fractional position within the measured interval changes from 64% to 9%.",
+      "limit": "These two cases from Z01 rule out exact star tracking and a constant interval fraction at those sites.",
+      "alternative": "A broad sector preference could accommodate both starts, but these selected examples cannot establish one."
+    },
+    "Z05": {
+      "witness": "Twelve zodiac panels and 24 inner inscriptions, with an interruption on Cancer, f72r3.",
+      "finding": "The survey found no sixth panel with a readable strict outer match in the selected sector. None of the five whole inner ZL oteos starts falls between 290° and 306°.",
+      "limit": "The interrupted Cancer passage near 47° is partly illegible. Missing writing cannot count as a contrary reading.",
+      "alternative": "A broader spelling family or a different landmark within the written span could change the inventory. Either choice requires separate justification."
+    },
+    "Z06": {
+      "witness": "Inner oteos starts on Dark Taurus, f72r1.18, and Cancer, f72r3.34.",
+      "finding": "The two starts lie at 168.2° and 170.8°. Varying the estimated centre can widen their separation to about 6°.",
+      "limit": "Both lie on f72r at short radii. The Dark Aries resemblance at 175.4° requires ignoring divisions, and the Pisces start lies near 222°.",
+      "alternative": "Local placement on the same foldout could explain the similarity. A general lower-sector rule remains unestablished."
+    },
+    "Z07": {
+      "witness": "Light Aries f71r, the reversed held star on Dark Aries f70v1.6 and 32 interfigure gaps on f73r and f73v.",
+      "finding": "Light Aries label and running oteos starts differ by about 10°, while the fixed star offset misses Dark Aries by 14.38° against 1.31° for the face offset. In the 12 clearly separated f73 comparisons, estimated body gaps reduce mean absolute error from 4.68° to 1.55° relative to eye midpoints.",
+      "limit": "The mask hides the actual bends, and only 15 of 32 gaps qualify. All three earlier full-span misses, f73r.17, f73v.8 and f73v.9, fall outside that set.",
+      "alternative": "Across all 15, a shared shift per side nearly matches local interpolation at 1.96° versus 1.82°. Individual contour tracking remains uncertain, and placement alone cannot identify what a label denotes."
+    },
+    "Z08": {
+      "witness": "Label and running-band otaiin on the Taurus panels, f71v and f72r1.",
+      "finding": "The respective offsets are −51.4° and +73.9°, ruling out universal angular alignment of the same form across these roles. The Dark Taurus label lies close to the running pair oteos.aiin.",
+      "limit": "The full labels differ. The close alternative reuses the Dark Taurus site in Z06, Z09 and Z11.",
+      "alternative": "A narrower association remains possible, but spelling and proximity do not independently identify a counterpart."
+    },
+    "Z09": {
+      "witness": "The 783 adjacent ZL positions in 36 zodiac running inscriptions, including Pisces f70v2.32, Dark Taurus f72r1.18 and Gemini f72r2.6.",
+      "finding": "Only oteos.aiin reaches three panels in this ZL census. Its counterpart leads by panel count under all 30 combinations of rendering and boundary treatment.",
+      "limit": "The 30 comparisons reuse the same ink. With commas joined and no wrap, only Pisces and Gemini are common to all five readings, and omitting f72r removes the sole lead.",
+      "alternative": "Concentration on one foldout and locally common forms could account for the ranking. A portable formula remains unproven."
+    },
+    "Z10": {
+      "witness": "The divided pair in Z09 and the 4,551 nine-character windows obtained by ignoring divisions in ZL zodiac running text.",
+      "finding": "The string oteosaiin occurs on five panels. No shared adjacent letter extends the match on more than two panels without wrapping around a band.",
+      "limit": "Overlapping windows reuse signs, including the divided examples in Z09. The ranking depends on whether one counts panels or physical leaves.",
+      "alternative": "A common ending or a match assembled across divisions could recur without a longer passage being shared."
+    },
+    "Z11": {
+      "witness": "ZL oteos starts in the innermost and outermost bands, including Dark Taurus f72r1.18.",
+      "finding": "Immediate aiin follows four of four inner starts and one of ten outer starts. No ZL panel supplies qualifying whole openings at both extremes.",
+      "limit": "Holding final s and following initial a fixed leaves only Dark Taurus .18 informative in ZL. GC splits that opening.",
+      "alternative": "Local availability of continuations could produce the pooled contrast. The available matches cannot separate that effect from band position."
+    },
+    "Z12": {
+      "witness": "The two inner openings on Cancer f72r3.34 and their proposed counterparts farther out.",
+      "finding": "The first aiin follows okeos and oteos immediately inside, with two and five intervening letters respectively farther out. After okeos, matching the whole olaiin in RF and IT instead places an extra group inside before the return.",
+      "limit": "Both inner examples share one short inscription rich in aiin. Only okeos supplies the alternative whole-group alignment.",
+      "alternative": "The apparent direction of expansion depends on which return is matched. Neither correspondence has independent priority."
+    },
+    "Z13": {
+      "witness": "The proposed inner Libra start and the two outer occurrences on f72v1.1.",
+      "finding": "The inner start lies about 11.3° from outer oteos.alal and about 108° from the other outer occurrence selected for Z01.",
+      "limit": "The inner strokes remain disputed. Only IT supplies a complete comparison between the extreme bands.",
+      "alternative": "Choosing the closest outer form can create an apparent alignment. The narrow sector and the nearby inner return use different outer sites."
+    },
+    "Z14": {
+      "witness": "Shared labels on Dark Taurus f72r1.8 and .16 and Gemini f72r2.7 and .12.",
+      "finding": "The bearing of otaraldy changes from 121.5° to 306.2° and that of okeey.ary from 159.9° to 62.8°. Fixed bearing and simple pose transfer both fail in these comparisons.",
+      "limit": "The two panels share a foldout. The Gemini arm resemblance was selected after the textual match and depends on which neighbouring figure receives the label.",
+      "alternative": "The same wording could occupy different positions for reasons of layout or sequence. Neither the intended figure nor its ordinal role is established."
+    },
+    "Z15": {
+      "witness": "Pisces labels on f70v2 and prose on f107r, with a separate comparison between f57v and f77v.",
+      "finding": "Three Pisces readings recur across 40 prose groups and a paragraph break, and the fourth fails. Between f57v and f77v, ZL links olkeedal while RF and IT link dairol.",
+      "limit": "The scattered prose matches supply no continuous passage or additional zodiac panels. Claiming both wheel links together requires switching readings.",
+      "alternative": "Reuse of individual forms and selection among competing readings can account for these echoes. A shared ordered passage and a double wheel link remain unconfirmed."
+    }
+  },
+  "topics": {
+    "CV-01": {
+      "related_claims": [
+        "T07",
+        "T12"
+      ],
+      "update": "Guided readers distinguished low curves on one sheet, and a loop varies in a repeated local context. Neither observation establishes historical sign units or changes the earlier component-order scores."
+    },
+    "CV-02": {
+      "related_claims": [
+        "T04",
+        "T06",
+        "R01"
+      ],
+      "update": "Short ordered runs recur with different spacing and across a stem. A longer apparent match on sheet M1 loses exact agreement in more detailed readings. These examples leave the five-group census and the eleven generator failures in force without favouring any historical mechanism."
+    },
+    "CV-03": {
+      "related_claims": [
+        "S01",
+        "H01",
+        "H03",
+        "H05"
+      ],
+      "update": "After removing drawing-interrupted rows, final g or m occurs on 11 of 29 ZL rows on C2 and none of 42 on C4. Yet daiin.dal ends both f23r.9 and f21v.3, and the same remaining group count can occupy different lengths elsewhere. A local inventory difference can coexist with shared sequences, and the earlier opposite-leaf transfer result remains below target."
+    },
+    "CV-04": {
+      "related_claims": [
+        "T09",
+        "P06"
+      ],
+      "update": "On 64 selected masks, overlap recovered seven answers, separate counts for the same three visible positions recovered three, and pooled triple frequencies recovered six. Two successes draw on each other across sheets, with no use of a target's own sheet for training. Removing all scored positions from training leaves both triple methods with the same five hits, so a special overlap advantage and performance on fresh answers remain unproved."
+    },
+    "CV-05": {
+      "related_claims": [
+        "R06"
+      ],
+      "update": "A linear copy can lose cues to grouping, continuation and attachment. This does not show that moving a sign changes its value or establish a pitch reading. The earlier calibration stop still leaves the manuscript unscored by that procedure."
+    },
+    "CV-06": {
+      "related_claims": [],
+      "update": "No new comparison holds the surrounding form steady while establishing close clearance for gallows under both readings. The previous shape and placement contrasts stand, with the influence of available room unresolved."
+    },
+    "CV-07": {
+      "related_claims": [
+        "T04",
+        "T09",
+        "H06",
+        "R01",
+        "R08",
+        "Z12"
+      ],
+      "update": "Ask which differences are tolerable for recognizing, grouping, locating or interpreting a passage. The f99v readers preferred the same grouping while allowing alternatives, and on Cancer the inferred direction of expansion depends on which return is matched. The missed forecasts at f76r, f15v.12 and all three herbal sites stand despite retrospective recovery of cthor at f15v.12."
+    },
+    "CV-08": {
+      "related_claims": [
+        "T07",
+        "H02",
+        "T04",
+        "Z07"
+      ],
+      "update": "On T6 two guided AI readers jointly matched GC on 27 of 32 new crops, including all 16 C and 11 of 16 cc examples. A threshold can lose a faint oval or pick up another row, and agreement at visible edges can miss a bend behind a mask. These checks qualify specific measurements and leave the historical alphabet and the cause of earlier analytical limits unresolved."
+    },
+    "CV-09": {
+      "related_claims": [
+        "S02",
+        "T07",
+        "T09",
+        "Z07",
+        "H02",
+        "T04"
+      ],
+      "update": "Of six completed follow-ups, three gave bounded answers, one left zodiac placement partially resolved, one left the matched opening gap undecided and one exhausted the internal-gap screen. The observations allow interactions among local repertoire, order, execution and layout without establishing a common code. Senior remains paused, Junior remains independent and this candidate authorizes no new investigation or activation."
+    },
+    "CV-10": {
+      "related_claims": [
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "R04"
+      ],
+      "update": "Several ordered parts recur between f18v and miniature 212. Much of the apparent shrinkage of miniature 213 would disappear if it represents just one of the two f23r root components, a choice still obscured by the fold and uncertain attachment. Whole-label and literal motif forecast failures stand, while zero eligible slot comparisons supply no test of naming."
+    },
+    "CV-11": {
+      "related_claims": [
+        "T04",
+        "T11",
+        "H02",
+        "T02"
+      ],
+      "update": "Across f21r.12 and f28v.5, chol.daiin.chkaiin keeps its order while the larger gap around daiin switches sides. No internal switch survived the later 46 comparisons, but 13 lacked complete measurements and only two pairs had a precedent for another division. The named blanket widening forecast failed, while the comparison with ch following both openings remains undecided and no universal boundary rule follows."
+    },
+    "CV-12": {
+      "related_claims": [],
+      "update": "The f49v count and the final f76r mark still depend on how ambiguous ink is assigned. No new evidence fixes those assignments or establishes a shared function between marginal marks and zodiac inscriptions."
+    },
+    "CV-13": {
+      "related_claims": [
+        "T06",
+        "T09"
+      ],
+      "update": "Expanded RF and GC distinguish parts of the apparent M1 quartet and the final group in the shared f103v.6 and f107v.35 triple. These are separate examples of representation sensitivity. The original stability finding remains confined to classification on its 76 frozen lines."
+    },
+    "CV-14": {
+      "related_claims": [
+        "S02",
+        "S03",
+        "S04",
+        "H01",
+        "H03"
+      ],
+      "update": "All three selected f6 cuts after m have at least 266 scan pixels of continued writing, ruling out an immediate obstruction at those cuts. Selection required two following groups, and alternative divisions on f6v.5 change the longer count. Anticipated closure and local repertoire remain plausible, since occupied distance and remaining group count alone cannot establish available room or the probability of stopping."
+    },
+    "CV-15": {
+      "related_claims": [
+        "Z07",
+        "R02"
+      ],
+      "update": "On Dark Aries a fixed held-star offset misses by 14.38°. On f73 only 15 of 32 gaps qualified, a common shift nearly matched individual contour estimates and all three motivating whole-span misses were excluded. Zodiac placement leaves ownership unresolved and supplies no independent check on recipe-star reliability or entry linkage."
+    },
+    "CV-16": {
+      "related_claims": [],
+      "update": "No independent evidence identifies a change of source or function at f116r. The local pair counts and failed extension of the full profile stand, and no new comparison resolves the unequal opportunities across passages."
+    }
+  },
+  "framework": {
+    "central_question": "Which differences could a maker or reader tolerate, and for which task?",
+    "anchors": [
+      "r19",
+      "r217",
+      "r218",
+      "r378"
+    ],
+    "interpretation": "Treat historical equivalence as a question for each task. A short sequence may remain recognizable across different gaps while its place on the page helps a reader continue or group the writing. The evidence does not identify a historical word, referent or operation. The earlier discussion remains the record of the historical question.",
+    "tasks": [
+      {
+        "task": "Recognize a form",
+        "evidence": "Guided readers distinguished many C and cc examples on T6.",
+        "missing": "Independent transfer and historically grounded identity.",
+        "links": [
+          "T07",
+          "T12"
+        ]
+      },
+      {
+        "task": "Recognize or reproduce an order",
+        "evidence": "The same three groups recur at different depths and with different exterior spacing.",
+        "missing": "A basis for identifying the original act of copying, remembering or composing.",
+        "links": [
+          "T04",
+          "T09",
+          "T10"
+        ]
+      },
+      {
+        "task": "Continue or group a passage",
+        "evidence": "A stem crossing has a continuous counterpart. Two readers preferred the same f99v grouping.",
+        "missing": "An independently known route or original grouping.",
+        "links": [
+          "R01",
+          "R08"
+        ]
+      },
+      {
+        "task": "Place an inscription",
+        "evidence": "In Dark Aries an inscription stays in the following gap when a held star changes sides.",
+        "missing": "A second separating configuration and a clear model of usable space.",
+        "links": [
+          "Z03",
+          "Z07",
+          "Z14"
+        ]
+      },
+      {
+        "task": "Associate writing with an object",
+        "evidence": "Order, count and distance can give different allocations. The component selected for comparison can change an apparent scale difference.",
+        "missing": "Independent evidence of attachment or a repeated referent.",
+        "links": [
+          "P04",
+          "R02",
+          "R03",
+          "R07"
+        ]
+      },
+      {
+        "task": "Interpret a passage",
+        "evidence": "A linear copy may discard information that a modern reader uses to navigate.",
+        "missing": "A historically checkable change of value with other relations held fixed. Meaning remains unresolved.",
+        "links": [
+          "R06",
+          "P05",
+          "H06"
+        ]
+      }
+    ],
+    "models": [
+      {
+        "status": "Supported description",
+        "account": "Some short sequences recur across changes of spacing and position. Local inventories differ. Layout matters for some placement and continuation judgments."
+      },
+      {
+        "status": "Working explanation",
+        "account": "Local repertoire, line and paragraph conventions, penmanship and available space could interact. This account is flexible and still owes a joint prediction that separates it from rivals."
+      },
+      {
+        "status": "Open hypothesis",
+        "account": "A common operation coordinating sign choice, interval and location would need to predict independent outcomes beyond those local effects. No universal exchange rule, encoded remainder count or conserved width follows."
+      }
+    ],
+    "opportunities": [
+      {
+        "priority": 1,
+        "question": "Does a terminal form follow anticipated closure or immediate physical clearance?",
+        "witnesses": [
+          "S01",
+          "S02",
+          "H01",
+          "T04"
+        ],
+        "comparison": "First check for a securely corresponding run with ample room and few groups left versus a tighter run with more groups to come. Establish clearance at an independent boundary. Preserve detailed readings.",
+        "decision": "A specific difference following ordinal depth would favour anticipated closure. One following clearance would favour accommodation. Unchanged forms constrain compulsory conversion. Repertoire remains an alternative. Stop if no credible counterpart exists. Earlier strict searches found no cross-sheet triple within quire 1 or within quire 3."
+      },
+      {
+        "priority": 2,
+        "question": "Does miniature 213 preserve one component or both?",
+        "witnesses": [
+          "P03",
+          "P04"
+        ],
+        "comparison": "Inspect the central joint, hatching, bases and lower outline against the f23r units and miniature 240.",
+        "decision": "Two bases and a joint favour a reduced double structure. One securely matched component would change the scale comparison. The fold may require another exposure. Neither outcome identifies a name."
+      },
+      {
+        "priority": 3,
+        "question": "Can a second zodiac configuration separate placement rules?",
+        "witnesses": [
+          "Z03",
+          "Z07",
+          "Z14"
+        ],
+        "comparison": "Seek a configuration on another support where faces, available gaps and stars move differently. Retain f73r.17 and f73v.8–9 as excluded from the primary comparison.",
+        "decision": "A divergent configuration can challenge a placement reference. A reference for placement need not identify ownership. The same interpolation cannot recover missing contours."
+      },
+      {
+        "priority": 4,
+        "question": "Does guided low-curve recognition transfer beyond T6?",
+        "witnesses": [
+          "T07"
+        ],
+        "comparison": "Keep the guide and both GC contexts before 7 and 8 fixed on another support. Track errors separately in both directions.",
+        "decision": "Success across sheets would broaden the graphical observation. Failure could reflect local joining or image quality. The RF contact question remains separate."
+      },
+      {
+        "priority": 5,
+        "question": "Can correspondence be fixed independently of resemblance?",
+        "witnesses": [
+          "R05",
+          "P04",
+          "R08"
+        ],
+        "comparison": "Look for a connector, a securely ordered correction, an independently identified component or an external historical witness.",
+        "decision": "Such a witness could outrank the other proposals. Keep f88r and f99v closed on the present evidence. A weaker visual match chosen after seeing lettering would not qualify."
+      }
+    ],
+    "carry_forward": [
+      "Paragraph interiors at matched distance",
+      "Unoccupied opportunities for resumption",
+      "Marker usability",
+      "Recipe-star reliability",
+      "f116r transition",
+      "Gallows clearance",
+      "Stroke chronology",
+      "Historical sources and reader function"
+    ],
+    "deprioritized": [
+      "More f18 substring searches",
+      "Another broad oteos sector census",
+      "Retuning the same 64 masks",
+      "Repeating the same internal-gap screen"
+    ]
+  },
+  "headings": {
+    "R08": "Two readers preferred the same grouping on f99v",
+    "S01": "Can drawing breaks explain the sheet contrast?",
+    "S03": "Does the preceding line set a hard limit?",
+    "S06": "Does overhang determine the raised mark?",
+    "P02": "Does the third position survive other readings?",
+    "T02": "Must a repeated gap contract?",
+    "T05": "Can one scale explain both returns?",
+    "T11": "Does the wider gap always get the division?",
+    "T07": "Guided low-curve recognition on T6",
+    "Z07": "Do stars or gaps better locate the writing?",
+    "Z12": "Which return on Cancer should be compared?",
+    "H06": "Did the three exact-row herbal forecasts succeed?",
+    "R04": "Did the reversed motif predict the written labels?",
+    "Z04": "Do the star and interval rules predict the inner position?",
+    "Z08": "Does bearing persist across graphical roles?",
+    "Z14": "Does a fixed bearing or pose predict these labels?",
+    "T04": "Exterior gap reversal and the limits of the internal search"
+  }
+}

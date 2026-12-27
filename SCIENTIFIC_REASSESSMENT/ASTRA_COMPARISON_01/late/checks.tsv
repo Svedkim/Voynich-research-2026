@@ -1,0 +1,49 @@
+study	version	test	result
+559	ZL	ends of f111r.28 and f111v.3	qotain alam | qotain otaim
+560	ZL	qotain followers f111v.20	chedy shcthy ar
+560	ZL	ar ain ar alam at f104r.20	1
+561	ZL	oteedy okedy chedy	f111v.4,f111v.41
+561	ZL	common flanks of okedy and oteedy	0
+562	ZL	common flanks of otedy and oteedy	[('qokedy', 'shedy')]
+562	ZL	qokan chedy qotain	f80r.45
+562	ZL	qokan otedy qotain	-
+562	ZL	qokan oteedy qotain	f103v.25
+564	ZL	qok→d same ending	14/25
+565	ZL	cheey chey	f79r.14 qol cheey chey dain | f103r.50 qol cheey chey qokeey | f108r.15 orain cheey chey qokeey
+565	ZL	chey cheey	-
+566	ZL	qokaiin _ qokain	f103r.19 chedy | f106r.46 ykar | f79r.18 chey | f80r.13 qokar | f80v.8 shedy
+566	ZL	qokain _ qotain	f103r.50 cheey | f79r.41 shedy | f80r.12 okal
+567	ZL	shedy qotain oteedy	f79r.41,f108v.30
+568	ZL	other shared pairs f79r.39–44 and f108v.30–33	[]
+559	IT	ends of f111r.28 and f111v.3	qotain alam | qotain otaim
+560	IT	qotain followers f111v.20	chedy shcthy ar
+560	IT	ar ain ar alam at f104r.20	1
+561	IT	oteedy okedy chedy	f111v.4,f111v.41
+561	IT	common flanks of okedy and oteedy	0
+562	IT	common flanks of otedy and oteedy	[('qokedy', 'shedy')]
+562	IT	qokan chedy qotain	f80r.45
+562	IT	qokan otedy qotain	-
+562	IT	qokan oteedy qotain	f103v.25
+564	IT	qok→d same ending	13/26
+565	IT	cheey chey	f79r.14 qol cheey chey dain | f103r.50 qol cheey chey qokeey | f108r.15 orain cheey chey qokeey
+565	IT	chey cheey	-
+566	IT	qokaiin _ qokain	f103r.19 chedy | f103r.20 shey | f106r.46 ykar | f79r.18 chey | f80v.8 shedy
+566	IT	qokain _ qotain	f103r.50 cheey | f79r.41 shedy | f80r.12 okal
+567	IT	shedy qotain oteedy	f79r.41,f108v.30
+568	IT	other shared pairs f79r.39–44 and f108v.30–33	[]
+559	ZL_join	ends of f111r.28 and f111v.3	qotain alam | qotain otaim
+560	ZL_join	qotain followers f111v.20	chedy shcthy ar
+560	ZL_join	ar ain ar alam at f104r.20	1
+561	ZL_join	oteedy okedy chedy	f111v.4,f111v.41
+561	ZL_join	common flanks of okedy and oteedy	0
+562	ZL_join	common flanks of otedy and oteedy	[('qokedy', 'shedy')]
+562	ZL_join	qokan chedy qotain	f80r.45
+562	ZL_join	qokan otedy qotain	-
+562	ZL_join	qokan oteedy qotain	f103v.25
+564	ZL_join	qok→d same ending	11/22
+565	ZL_join	cheey chey	f79r.14 qol cheey chey dain | f103r.50 qol cheey chey qokeey | f108r.15 orain cheey chey qokeey
+565	ZL_join	chey cheey	-
+566	ZL_join	qokaiin _ qokain	f103r.19 chedy | f106r.46 ykar | f79r.18 chey | f80r.13 qokar | f80v.8 shedy
+566	ZL_join	qokain _ qotain	f103r.50 cheey | f79r.41 shedy | f80r.12 okal
+567	ZL_join	shedy qotain oteedy	f79r.41,f108v.30
+568	ZL_join	other shared pairs f79r.39–44 and f108v.30–33	[]

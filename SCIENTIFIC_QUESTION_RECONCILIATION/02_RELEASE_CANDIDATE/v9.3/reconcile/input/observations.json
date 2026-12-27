@@ -1,0 +1,150 @@
+{
+  "Quire_M/main/summary.csv": {
+    "study_id": "passage-quire-m",
+    "member_sha256": "ae5b3190b15a1d7c48c6a08809991ca850de62fb4344a199d093a74378fcd4d7",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M_Evidence.zip"
+  },
+  "Study12/outputs/longest_per_pair.csv": {
+    "study_id": "passage-networks-12",
+    "member_sha256": "82e13086e5967dfc678f6060d410ed5751338e7d876f465caeaa04f5ff1b7aa8",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Character_Evidence_12.zip"
+  },
+  "Study12/outputs/thresholds.csv": {
+    "study_id": "passage-networks-12",
+    "member_sha256": "97d4522d7a9480d5d19491b3d96392b1d4a98257285b10b330c39e77a6b68890",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Character_Evidence_12.zip"
+  },
+  "Study13/analysis/local_olchedy.csv": {
+    "study_id": "passage-networks-13",
+    "member_sha256": "38c69d781f8bbe702381e265d609c2657b1f0f8e61a458964a3902cc7d8b4deb",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip"
+  },
+  "Study13/analysis/comparison.csv": {
+    "study_id": "passage-networks-13",
+    "member_sha256": "eb22af08be8d9fd0a79575f6f6b49cfa7a53f1cc73de471fded6ef7286c9ded7",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip"
+  },
+  "Study14/exact/summary.csv": {
+    "study_id": "passage-networks-14",
+    "member_sha256": "41e9729c2fe6ecfd4bdbf3ee8bed1d2f8f934833fa06577eec071ae1f7dc66f5",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip"
+  },
+  "Study14/control_edited/references.csv": {
+    "study_id": "passage-networks-14",
+    "member_sha256": "ce0f814fbbb7adb43de3ff15ddda9862540e2ffdf7dccfabbf096dbeed761f7d",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip"
+  },
+  "Study15/analysis/pairs.csv": {
+    "study_id": "passage-networks-15",
+    "member_sha256": "c7c7782cd0c2f63154340aee64142c3b778c28511360148f54cbe7b924411b2a",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Evidence_15.zip"
+  },
+  "Study16/network/local_exact.csv": {
+    "study_id": "passage-networks-16",
+    "member_sha256": "68a495a0873719e472b22aeda565dcccb10605fdf0d98c08df96a3c8603b83dd",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip"
+  },
+  "Study16/network/shift.csv": {
+    "study_id": "passage-networks-16",
+    "member_sha256": "c90df579d7912342b62a12a9a1189cd66dab7bd6094bcedd378f9d420a93f5eb",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip"
+  },
+  "Study16/network/highlights.csv": {
+    "study_id": "passage-networks-16",
+    "member_sha256": "1adb0f858c8b9344718ac5a1d176bf3ad7620f74ef88e72369e541bf606217a8",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip"
+  },
+  "F108/census/summary.csv": {
+    "study_id": "passage-f108",
+    "member_sha256": "e08deeedbf58134d980f9eef0597104ebc51b46b346fb6d269b46681fb91a9f6",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip"
+  },
+  "F108/census/rectangles.csv": {
+    "study_id": "passage-f108",
+    "member_sha256": "582dfd958f7f8acc8edf944bf5682f4b0110bbc8adc63b1b0c56e3d0b3f087dc",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip"
+  },
+  "Combo/direct/totals.csv": {
+    "study_id": "passage-missing-fourth",
+    "member_sha256": "578b425748eebb77dd9edc4b944f8a5f343e926f055ade3d75a66e4ec770ca1c",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Evidence.zip"
+  },
+  "Combo/direct/pairs.csv": {
+    "study_id": "passage-missing-fourth",
+    "member_sha256": "0f7ec9ec691fda4a7c308660a0b55e96b6bf46d4b4038a5a05c68f3577cacd44",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Evidence.zip"
+  },
+  "Combo/support/missing.csv": {
+    "study_id": "passage-missing-fourth",
+    "member_sha256": "2df3e0edb3394f21da2378da5534829a65bf8d1477a3080946024db7fa4312b0",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Evidence.zip"
+  },
+  "Place/predict/contrasts.csv": {
+    "study_id": "passage-local-placement",
+    "member_sha256": "3a413c4417f62d6c3c98f4407fd1d808dd5e4437658fb39e2e5dfb1417436f8c",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_Evidence.zip"
+  },
+  "Bridge/recovery/conditional.csv": {
+    "study_id": "passage-m1-f108",
+    "member_sha256": "f720110b38efe4c4c4c1832f5121200795f984e7756fc4c6bb73d7570035737f",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip"
+  },
+  "IPR-1/custody/prior_counts.csv": {
+    "study_id": "passage-m1-f108",
+    "member_sha256": "c262719a738524712f692c2cace7e2e65142d05fccad11664fc2b31ce5f8477c",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip",
+    "archive_study_id": "passage-ipr-1"
+  },
+  "Bridge/recovery/facewide.csv": {
+    "study_id": "passage-m1-f108",
+    "member_sha256": "6230df22469db130397ffd74265fa2286a893174e4985b0b74117a1a80babd17",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip"
+  },
+  "Bridge/recovery/summary.csv": {
+    "study_id": "passage-m1-f108",
+    "member_sha256": "fe510d5ae36676ab6d6dee0efa6a07d3c4d3487d8af93c9ab2149d2b4a2bbe59",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip"
+  },
+  "IPR-1/results/summary.csv": {
+    "study_id": "passage-ipr-1",
+    "member_sha256": "c61e064375f31787dbea5aeb8cf5a950fa25539658fd930b7a87a8e9c4b04121",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip",
+    "archive_study_id": "passage-ipr-1"
+  },
+  "IPR-1/verify/split_check.json": {
+    "study_id": "passage-ipr-1",
+    "member_sha256": "c8020106b61d45450efece51519e291fc5dceda3e71fc73562266c4f64308c29",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip",
+    "archive_study_id": "passage-ipr-1"
+  },
+  "IPR-1/network/counts.csv": {
+    "study_id": "passage-ipr-1",
+    "member_sha256": "566a27d2a6e6718587f19c5c7bb5aae8efb9d32c5b2d938c1a68001b31e2130f",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip",
+    "archive_study_id": "passage-ipr-1"
+  },
+  "IPR-1/network/tests.csv": {
+    "study_id": "passage-ipr-1",
+    "member_sha256": "c5bcced030c0f1c63271b52d80a7c8075c6c58b64fa56b5fc9787979c7b506d8",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip",
+    "archive_study_id": "passage-ipr-1"
+  },
+  "IPR-1/network/README.md": {
+    "study_id": "passage-ipr-1",
+    "member_sha256": "4a69cd1881d36df85cceab7ff94842722e83ea24d9631b37eace5018bc7fd055",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip",
+    "archive_study_id": "passage-ipr-1"
+  },
+  "IPR-1/custody/dependencies.csv": {
+    "study_id": "passage-ipr-1",
+    "member_sha256": "a7740234f6d8ad706a12657f801feed89bcab2c51f96d4356f65d3eb395a5401",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip",
+    "archive_study_id": "passage-ipr-1"
+  },
+  "IPR-1/custody/edges.csv": {
+    "study_id": "passage-ipr-1",
+    "member_sha256": "3203499a968ed62521a79e6f10b6b6f5c985e7491da2b5b778e0910e193ea43a",
+    "source_archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip",
+    "archive_study_id": "passage-ipr-1"
+  }
+}

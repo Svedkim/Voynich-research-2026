@@ -1,0 +1,16 @@
+source	subset	P0_rows	dot_g	dot_or_comma_g	final_g
+ZL3b-n.txt	all	3885	6	7	72
+ZL3b-n.txt	Q3	214	4	5	12
+ZL3b-n.txt	C2	46	4	5	11
+RF1b-e.txt	all	3885	7	9	91
+RF1b-e.txt	Q3	214	4	4	13
+RF1b-e.txt	C2	46	4	4	11
+RF1b-er.txt	all	3885	7	9	91
+RF1b-er.txt	Q3	214	4	4	13
+RF1b-er.txt	C2	46	4	4	11
+GC2a-n.txt	all	3885	-	-	-
+GC2a-n.txt	Q3	214	-	-	-
+GC2a-n.txt	C2	46	-	-	-
+IT2a-n.txt	all	3884	8	8	53
+IT2a-n.txt	Q3	214	5	5	10
+IT2a-n.txt	C2	46	5	5	9

@@ -1,0 +1,52 @@
+index,page,y,x0,id,curtain,screen_reason
+1,f9r,815,1820,P01,1788,advance
+2,f9r,1041,1820,P02,1795,advance
+3,f9r,1262,1830,P03,1814,advance
+4,f9v,1190,1900,P04,,flower in upper guide
+5,f9v,1411,1910,P05,1892,advance
+6,f10r,930,1530,P06,,arch
+7,f10r,1164,1495,P07,1466,advance
+8,f10r,1417,1495,P08,1471,advance
+9,f11v,1984,1780,P09,,fan
+10,f11v,2218,1840,P10,1810,advance
+11,f11v,2453,1865,P11,1840,advance
+12,f13v,2267,1500,P12,,flower shoulder
+13,f13v,2482,1550,P13,,axis bends beyond slope
+14,f14r,759,1660,P14,1640,advance
+15,f14r,1001,1670,P15,1660,advance
+16,f14r,2454,1705,P16,,bundle of diverging shoots
+17,f15r,1291,1015,P17,,flower cup
+18,f15r,1561,1155,P18,,sloping stem
+19,f15v,864,1890,P19,,flower cup
+20,f15v,1092,1935,P20,1902,advance
+21,f16r,849,1620,P21,,branches and fruit
+22,f16r,1064,1595,P22,,branches and fruit
+23,f16r,1302,1750,P23,,branch fan
+24,f16v,1275,1980,P24,,flower base
+25,f16v,1514,1965,P25,1950,advance
+26,f17r,1150,1630,P26,1610,advance
+27,f17r,1403,1660,P27,1630,advance
+28,f17v,899,2060,P28,,inclined axis
+29,f17v,1353,2240,P29,,leaf junction
+30,f17v,1650,2240,P30,,leaf junction
+31,f17v,1898,2210,P31,,leaf junction
+32,f17v,2141,2180,P32,2155,advance
+33,f17v,2379,2110,P33,,two possible outlines
+34,f18r,1055,1610,P34,1595,advance
+35,f18r,1273,1610,P35,1596,advance
+36,f19r,1170,1430,P36,,flower
+37,f19r,1395,1485,P37,1469,advance
+38,f22r,1593,1605,P38,,flower cluster
+39,f22r,1810,1605,P39,1590,advance
+40,f22r,2027,1615,P40,1602,advance
+41,f22v,968,1935,P41,,flower base
+42,f22v,1202,1950,P42,1930,advance
+43,f22v,1432,1975,P43,1955,advance
+44,f22v,1695,1980,P44,1958,advance
+45,f24r,955,1455,P45,,flower transition
+46,f24r,1179,1460,P46,1430,advance
+47,f24r,1399,1465,P47,1439,advance
+48,f24r,1608,1465,P48,1438,advance
+49,f24r,1821,1480,P49,1450,advance
+50,f24v,1276,1800,P50,1780,advance
+51,f24v,1545,1850,P51,,leaf mass

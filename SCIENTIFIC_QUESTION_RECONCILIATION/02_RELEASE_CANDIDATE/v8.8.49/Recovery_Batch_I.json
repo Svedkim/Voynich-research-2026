@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-13",
+  "version": "8.8.49",
+  "source_commit": "14f375d8f42805670b3100e258762afc13eb1c38",
+  "parent": {
+    "version": "8.8.48",
+    "bytes": 41003704,
+    "sha256": "e624db4d9a9624c4db8d133790f0bdf165b2784ff2762cf2a75cf035faf97c5a",
+    "git_blob_sha1": "140b31c48b192ab388d94a043ea4af3990fe3149",
+    "root_count": 649
+  },
+  "studies": [
+    {
+      "id": "1-01",
+      "title": "BND6 joint-regime recovery",
+      "source_directory": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-01_BND6_Joint_Regime_Recovery",
+      "source_commit": "14f375d8f42805670b3100e258762afc13eb1c38",
+      "formal_disposition": "DESCRIPTIVE_ANSWER_RECOVERED_PRECEDENCE_UNCHANGED",
+      "question_rows": [
+        "r122"
+      ],
+      "observations": "Same collision targets can beat the same control on both inherited scorers: 14/22 targets have at least one joint win; six win jointly on all controls. Among eight with no joint win, one wins on each axis against different controls, one OPEN only, four STOP only, and two never win. Equal-bifolio joint-win rate is 0.5145833. Observed 36 joint wins lie at the lower bound of 36–37 allowed by the per-target marginal win counts.",
+      "claim_ceiling": "Paired score overlap is observed, not simultaneous historical regimes or excess coupling. Controls are sparse and reused. No validated target-level absence or equivalence rule. Original BND6 STOP-minus-OPEN +0.2020833, sign p=0.08984375, NO_PROMOTABLE_COLLISION_PRECEDENCE_UNDER_BND6 remains unchanged. No classifier retraining or replication.",
+      "metrics": {
+        "targets": 22,
+        "bifolios": 10,
+        "mappings": 68,
+        "distinct_controls": 49,
+        "both": 36,
+        "open_only": 7,
+        "stop_only": 21,
+        "neither": 4,
+        "ties": 0,
+        "targets_joint_win": 14,
+        "targets_all_joint_win": 6,
+        "targets_each_axis_win": 15,
+        "possible_joint_count": [
+          36,
+          37
+        ],
+        "equal_bifolio_both": 0.5145833333333333,
+        "equal_bifolio_open": 0.6083333333333333,
+        "equal_bifolio_stop": 0.8104166666666666,
+        "targets_with_at_most_two_controls": 13,
+        "precedence_margin": 0.20208333333333334,
+        "precedence_sign_p": 0.08984375
+      },
+      "source_git_blobs": {
+        "BND6_1-01_targets.csv": "29ec29fe720a2532c37ad014fc5d735fb638205d",
+        "BND6_1-01_recovery.py": "11fa9cfe1d7638691f028fc692b8916f967a5dca",
+        "BND6_1-01_report.pdf": "3c7020b9b097ac469a9d0db1cf5f0eb6671b64dc",
+        "BND6_1-01_paired_scores.png": "a4255c50540f3c437d77237e9ccc4e2ec8e2c8bd"
+      },
+      "dependency_context": {
+        "parent_roots": [
+          "bnd6_one_token_dual_role_collision_precedence_v0_1",
+          "post_BND6_collision_constraint_composition_synthesis_v0_1",
+          "bnd3_post_drawing_line_open_regime_transfer_v0_1",
+          "bnd4s_later_interruption_stop_regime_recurrence_v0_1"
+        ],
+        "graph_nodes": [
+          "BOUND-BND6",
+          "BOUND-BND3",
+          "BOUND-BND4S",
+          "OPEN-LO1",
+          "TERM-TC1"
+        ],
+        "relation": "RETROSPECTIVE_SAME_TARGET_AND_SCORER_REANALYSIS",
+        "independent_replication": false
+      },
+      "remaining_question": "How much, if any, joint historical regime expression or coupling exists beyond the descriptive scores?"
+    },
+    {
+      "id": "1-02",
+      "title": "L06-XTR1 transcription stability",
+      "source_directory": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-02_L06-XTR1",
+      "source_commit": "14f375d8f42805670b3100e258762afc13eb1c38",
+      "formal_disposition": "STRONG",
+      "question_rows": [
+        "r242"
+      ],
+      "observations": "The original executor scored all 163 projected occurrences on 76 frozen lines in each alternate. RF1b-er agrees 71/76 (A 12/13, B 59/63), IT2a-n 72/76 (A 12/13, B 60/63); both exceed the frozen overall and stratum thresholds and retain positive raw D_echo. ZL A/B exact lines 9/13 and 11/63; RF 8/13 and 11/63; IT 8/13 and 14/63. Raw D_echo decreases from 0.5177045 to 0.4407814 and 0.3931624. Both primaries agree with ZL on 70/76 lines; six distinct lines change under at least one. RF1b-e reproduces RF primary classifications.",
+      "claim_ceiling": "STRONG refers to classification stability on the selected Step4B family and fixed ZL spans only. Normalized continuous-character alignment removes separators and specified markup; agreement is not physical segmentation, historical sign identity, complete spelling fidelity or general EVA validation. The historical MC1/POS1 positional residuals and decisions were not recomputed. No independent replication or new significance test; GC deferred.",
+      "metrics": {
+        "occurrences": 163,
+        "lines": 76,
+        "A_lines": 13,
+        "B_lines": 63,
+        "unscorable": 0,
+        "ZL_echo_A": 9,
+        "ZL_echo_B": 11,
+        "ZL_D": 0.5177045177045176,
+        "RF_agreement": [
+          71,
+          76
+        ],
+        "RF_A": [
+          12,
+          13
+        ],
+        "RF_B": [
+          59,
+          63
+        ],
+        "RF_D": 0.4407814407814408,
+        "IT_agreement": [
+          72,
+          76
+        ],
+        "IT_A": [
+          12,
+          13
+        ],
+        "IT_B": [
+          60,
+          63
+        ],
+        "IT_D": 0.3931623931623932,
+        "all_primary_agreement": 70,
+        "changed_loci": [
+          "f36v.2",
+          "f77v.39",
+          "f82r.5",
+          "f86v6.5",
+          "f104r.34",
+          "f115r.16"
+        ]
+      },
+      "source_git_blobs": {
+        "README.md": "7ae3157f6096cdf762d0b912803ca1aae2e7004a",
+        "L06-XTR1_native.json": "3e5d9a0b58f426cc0ab2897b0807f84766c92acc",
+        "L06-XTR1_lines.csv": "58c1a1efaf4877eb633c1f3b641617ae30a0df35",
+        "L06-XTR1_occurrences.csv": "2715349c66e03832eb942bb646ac56543a4553e2",
+        "L06-XTR1_summary.csv": "f1dcb2ab09deefb4ff5a3cf0c05cffce5fd4716a",
+        "L06-XTR1_transitions.csv": "0900d05326b4d6930de023c73adb42b840010fdf",
+        "run_L06_XTR1.py": "84651cb5a22ef3e35d66789859e5b90244ae1133",
+        "source_manifest.json": "32ba9960fd17644fab64ab2a2cc7248b8b33ae71"
+      },
+      "dependency_context": {
+        "parent_roots": [
+          "l06_cross_transcription_lock_test_design_v0_1",
+          "l06_treasure_chest_bank_v0_1",
+          "svr0_l06_residual_exact_echo_lineage_v0_1"
+        ],
+        "graph_nodes": [
+          "SVR0-L06-RECON",
+          "SVR0-L06-MC1",
+          "SVR0-L06-POS1"
+        ],
+        "relation": "SAME_MANUSCRIPT_FIXED_FAMILY_MEASUREMENT_ROBUSTNESS",
+        "independent_replication": false
+      },
+      "remaining_question": "The frozen question is answered at scope; other families, physical grouping and the mechanism remain open; do not repeat XTR1."
+    },
+    {
+      "id": "2-01",
+      "title": "MRT-1 f76r completion",
+      "source_directory": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/2-01_MRT-1_f76r",
+      "source_commit": "14f375d8f42805670b3100e258762afc13eb1c38",
+      "formal_disposition": "COMMISSIONED_COMPARISON_COMPLETED_NO_RELIABLE_MEASURED_SEPARATOR",
+      "question_rows": [
+        "r7"
+      ],
+      "observations": "Two margin readers counted nine signs; two prose readers counted 29 physical rows. Preferred marked rows 4,6,8,11,14,17,21,24,29 reproduce the previous roster, with last association ambiguous between rows 28 and 29. All 29 rows are compared. Marked-minus-unmarked mean written span is -115 px or +52 px under the alternative last pairing; interiors +3.3 or +0.8 px. Immediate-neighbor token sharing differs by +3.50 or +5.21 percentage points. No measured property reliably separates the groups. Earlier f76r nulls and f49v findings remain intact.",
+      "claim_ceiling": "One paragraph, weak positional controls (three other nonwrapping placements for primary, five total for alternative), several variables examined, same-model reader contexts, instruction-based masking without enforced technical isolation, imperfect strip-based gap proxy. No equivalence, historical reading value, annotation function, dating, writer identity, or causal claim.",
+      "metrics": {
+        "lines": 29,
+        "marks": 9,
+        "unmarked": 20,
+        "marked_rows": [
+          4,
+          6,
+          8,
+          11,
+          14,
+          17,
+          21,
+          24,
+          29
+        ],
+        "alternative_final_row": 28,
+        "span_delta_px": -115.0,
+        "alternative_span_delta_px": 52.0,
+        "interior_span_delta_px": [
+          3.3,
+          0.8
+        ],
+        "neighbor_share_delta_pp": [
+          3.5,
+          5.21
+        ],
+        "local_neighbor_delta_pp": 3.64
+      },
+      "source_git_blobs": {
+        "README.md": "53ba82f89b22c8b2c4249db8af9e7907ef1d9fa4",
+        "commission.md": "d00b30e00f79f1d4dbc0b5fc960c0a5aa830a5a2",
+        "lines.csv": "27be610d0bee42ec6ed1489dc19a1de7e69e4b08",
+        "crosswalk.csv": "8142deb59c8343e565dfc53d6daee78a7a8be5e5",
+        "comparison.csv": "430a1c5511541f8f825b45e562e185bccd605627",
+        "MRT1_f76r_evidence.zip": "316ae6f9683bcc741cf992421f922224b54cf387",
+        "measurement_rules.md": "383d2ffdd82874a321fa29fe481114aebb8a60fd",
+        "source_manifest.json": "1943e55a06efc66f5d0417d6da573311e49ffab8"
+      },
+      "dependency_context": {
+        "parent_roots": [
+          "senior_december_08_research_evidence_v0_1"
+        ],
+        "graph_nodes": [],
+        "relation": "NEW_BOUNDED_PHOTOGRAPHIC_RECONSTRUCTION_OF_PREVIOUSLY_STUDIED_FOLIO",
+        "independent_replication": false
+      },
+      "remaining_question": "The omitted comparison is complete. The role and historical purpose of the marginal signs, and association with unmeasured content, remain open."
+    },
+    {
+      "id": "3-01",
+      "title": "Minimal graphical grouping pilot",
+      "source_directory": "GRAPHICAL_RESEARCH_EVIDENCE/RECOVERY_3-01_GRAPHICAL_GROUPING",
+      "source_commit": "14f375d8f42805670b3100e258762afc13eb1c38",
+      "formal_disposition": "BOTH_FROZEN_CRITERIA_UNMET",
+      "question_rows": [
+        "r147",
+        "r269",
+        "r378"
+      ],
+      "observations": "44 regions on 23 registered lines across four sheets (20 four-like targets, 24 controls). Grouping agreement 36/44; joint left-pair 13/20 targets, including 8/8 low followers but only 5/12 tall posts; two all-three and five disagreements before posts. Both verified contour assignments 36/44, scored 27. All seven complete matched pairs favor left contact, but each follower type contributes only two pages (required three). Missing-score stress range -0.46 to +1.29 is not a confidence interval. Both native sources preserve qo at all 20 targets; 12/13 jointly left-grouped targets run on after the ring. The two native sources share separator results; these are not physical ground truth.",
+      "claim_ceiling": "Both frozen criteria unmet; no grouping or functional unit promoted. Generic rightward exit stroke / pen movement is not excluded; neither ink reader called a definite right contact, so forward-binding leverage was weak. Visual selection not exhaustive; instruction-based separation and reported activity only; no technical isolation, independent human ground truth or pristine manuscript holdout. No cross-hand function or persistent item identity tested. Duplicate graphical and Senior copies count once.",
+      "metrics": {
+        "regions": 44,
+        "registered_lines": 23,
+        "sheets": 4,
+        "targets": 20,
+        "controls": 24,
+        "group_agree": 36,
+        "joint_left_targets": 13,
+        "low_joint_left": [
+          8,
+          8
+        ],
+        "post_joint_left": [
+          5,
+          12
+        ],
+        "contour_verified": 36,
+        "scored": 27,
+        "complete_pairs": 7,
+        "planned_pairs": 24,
+        "positive_pairs": 7,
+        "pages_per_follower": 2,
+        "required_pages_per_follower": 3,
+        "missing_score_stress_range": [
+          -0.46,
+          1.29
+        ],
+        "frozen_criteria_passed": 0,
+        "criteria": 2
+      },
+      "source_git_blobs": {
+        "README.md": "8363aad282f4981413d687ec24ccaa375298942f",
+        "comparison.csv": "6d9c33b99bdfb047af7332fada9dc8d3e5ad369f",
+        "Report_3-01.pdf": "f4f81fcab0ad2702aef3447f9cd03a4fcf24c430",
+        "Atlas_3-01.pdf": "ec4909d3dc5f54ce5572c567ebf7835806165168",
+        "Recovery_3-01_Graphical_Grouping.zip": "221d78877a969d6db932323075f5c7265f3ab506",
+        "SHA256SUMS": "a20d8ce262722a2511b53d3b5bae7c6a71815e01"
+      },
+      "dependency_context": {
+        "parent_roots": [
+          "open04_b0_scope_control_closeout_v0_1",
+          "urt0_final_scientific_closeout_v0_1",
+          "notation_adaptation_collision_matrix_v0_1",
+          "senior_late_november_december_research_v0_1"
+        ],
+        "graph_nodes": [],
+        "relation": "NEW_PHOTOGRAPHIC_PILOT_NOMINATED_FAMILY_NOT_REOPENING_NOT_INDEPENDENT_MECHANISM_VOTE",
+        "independent_replication": false
+      },
+      "remaining_question": "Rival grouping unresolved; cross-hand functional equivalence and underlying item identity remain untested. No automatic successor."
+    },
+    {
+      "id": "3-02",
+      "title": "Physical writing-space pilot",
+      "source_directory": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space",
+      "source_commit": "14f375d8f42805670b3100e258762afc13eb1c38",
+      "formal_disposition": "UNRESOLVED_INSUFFICIENT_MATCHED_SUPPORT",
+      "question_rows": [
+        "r29",
+        "r142",
+        "r145",
+        "r174",
+        "r193",
+        "r309",
+        "r312",
+        "r377",
+        "r396",
+        "r398"
+      ],
+      "observations": "Selected resumed writing (B) before outcome join. 62 occupied internal intervals on seven herbal sheets; all located, 23 accepted corridor widths and 21 accepted ink boxes, 12 jointly available. Five eligible comparisons reuse six lines; the two disjoint primary pairs on f33v and f34r have wider-minus-tighter first resumed Step4A spelling lengths +2 and +3 characters (mean +2.5), versus required eight pairs and four bifolios; only two bifolios, both quire E/hand 2/Currier B. All four primary sites have target-band visibility in other masked panels. LO1 scores incomplete and first/later role unresolved.",
+      "claim_ceiling": "Width is a horizontal chord between visible plant edges normalized by body height, not a proven production-time corridor. No denominator for empty gaps or choice to resume. Masking was instruction-based; cross-panel exposure and possible form-dependent veto prevent complete blinding. Two-sheet bootstrap cannot bound general uncertainty. No supported capacity mechanism; no line-stop, final form, shortening, physical prefix extent, ordinary-versus-drawing contrast, real-fragment joining, gallows/bench/overhead clearance test. Do not reinterpret old capability stops as negatives or successes.",
+      "metrics": {
+        "sites": 62,
+        "sheets": 7,
+        "accepted_widths": 23,
+        "accepted_ink_boxes": 21,
+        "both_geometry_and_ink": 12,
+        "all_comparable_pairs": 5,
+        "primary_pairs": 2,
+        "required_pairs": 8,
+        "primary_sheets": 2,
+        "required_sheets": 4,
+        "pair_deltas_characters": [
+          2,
+          3
+        ],
+        "mean_delta_characters": 2.5,
+        "primary_exposed_sites": 4,
+        "primary_sites": 4
+      },
+      "source_git_blobs": {
+        "README.md": "0c0c6eabdf4bacf0a8d28a0691102d20c13362eb",
+        "measurements.csv": "03c3c3db7333a35d58cef28cca5921b74436b4e3",
+        "agreement.csv": "76c808a8a43f698f9bed317b58e1308c61db7eaf",
+        "estimates.csv": "6994ca242b4bf15cfc7708dfd912e4a2f83dafa3",
+        "matched.csv": "72244e17870bbeca35023994b9f144b34e350b3b",
+        "Recovery_3-02_Evidence.zip": "a46717852c64cfb4093d373169b72000ca20391c",
+        "Report_3-02.pdf": "5c45042f7fb439d882e7cb91f46d03220eb83dc1",
+        "SHA256SUMS.txt": "e23881757ce13342fec8978e04cd6c84b5cf059d"
+      },
+      "dependency_context": {
+        "parent_roots": [
+          "mech1_t1_capacity_vs_first_interruption_v0_1",
+          "phaseC_formal_closeout_v0_1",
+          "lc3_visual_prefix_extent_pilot_v0_1",
+          "sob1_same_obstacle_yale_geometry_stop_recurrence_v0_1",
+          "senior_late_november_december_research_v0_1"
+        ],
+        "graph_nodes": [
+          "MECH1-T1",
+          "CAP-PHASEC",
+          "TERM-LC3",
+          "BOUND-SOB1"
+        ],
+        "relation": "NEW_BOUNDED_CORRIDOR_ANNOTATION_WITH_INHERITED_TEXT_READINGS_NOT_RESCUE",
+        "independent_replication": false
+      },
+      "remaining_question": "Resumed-writing capacity association unresolved; separate ending, stopping, compression, gallows selection, corridor reliability and real-fragment rejoining questions remain open at their original scopes."
+    }
+  ],
+  "question_updates": {
+    "r122": [
+      "1-01",
+      "PARTLY_ANSWERED_DESCRIPTIVE_CO_OCCURRENCE",
+      "Joint wins observed on 14/22 targets (36/68 mappings); no excess coupling or validated individual regime classification. Original precedence failure stands."
+    ],
+    "r242": [
+      "1-02",
+      "ANSWERED_AT_FROZEN_SCOPE",
+      "STRONG in both primary alternate readings, 71/76 and 72/76 agreement, full coverage and positive but attenuated raw A–B difference. No boundary or mechanism inference."
+    ],
+    "r7": [
+      "2-01",
+      "OMITTED_COMPARISON_COMPLETED_SCOPED_NO_RELIABLE_DISTINCTION",
+      "New 29-line inventory and all marked/unmarked comparisons complete; last pairing uncertain and width reverses; local repetition descriptive only. Function unresolved."
+    ],
+    "r147": [
+      "3-01",
+      "NEW_BOUNDED_PILOT_UNRESOLVED",
+      "Both criteria unmet; seven usable pairs favor left contact but coverage insufficient and generic exit-stroke alternative viable. OPEN04-B0/CR1 remain closed."
+    ],
+    "r269": [
+      "3-01",
+      "UNTESTED_CROSS_HAND_FUNCTION",
+      "New image pilot tested local contours and contact, not cross-hand functional transfer."
+    ],
+    "r378": [
+      "3-01",
+      "INCONCLUSIVE_HISTORICAL_IDENTITY",
+      "No independently identified persistent item; local contact cannot establish contextual rendering of the same item."
+    ],
+    "r29": [
+      "3-02",
+      "PRIOR_PARTIAL_ANSWER_UNCHANGED_NEW_CONTRAST_NOT_RUN",
+      "Final-token shortening versus remaining room not tested in this resumed-writing pilot."
+    ],
+    "r142": [
+      "3-02",
+      "PRIOR_PARTIAL_ANSWER_UNCHANGED_NEW_CONTRAST_NOT_RUN",
+      "No new margin-reaching versus early-ending comparison."
+    ],
+    "r145": [
+      "3-02",
+      "UNTESTED_AT_LC3_SCOPE",
+      "Internal chord widths do not test physical prefix endpoints at similar character counts or incremental stopping prediction."
+    ],
+    "r174": [
+      "3-02",
+      "NEW_RELATED_COMPARISON_UNRESOLVED",
+      "Two disjoint corridor/first-spelling-length pairs positive, insufficient support; first-versus-later opening affinity at comparable capacity remains unresolved."
+    ],
+    "r193": [
+      "3-02",
+      "PARTLY_ANSWERED_BOUNDED_MEASUREMENT",
+      "New direct chord measurement on 23/62 occupied intervals; not a validated general writable corridor, no prewriting chronology, masking leak. Historical Phase C C3 did not run."
+    ],
+    "r309": [
+      "3-02",
+      "UNTESTED_AT_VMP1_SCOPE",
+      "No comparison of spacing at drawings versus ordinary endings; chord-width pilot does not supply missing VMP1 pairs."
+    ],
+    "r312": [
+      "3-02",
+      "UNTESTED_AT_VIGA_SCOPE",
+      "No physical-clearance/form contrast or VIGA qualification performed."
+    ],
+    "r377": [
+      "3-02",
+      "INCONCLUSIVE_REAL_FRAGMENT_REJOINING",
+      "No new matched real-fragment puzzles or continuation test."
+    ],
+    "r396": [
+      "3-02",
+      "INCONCLUSIVE_BENCH_UNCHANGED",
+      "Bench presence not tested."
+    ],
+    "r398": [
+      "3-02",
+      "INCONCLUSIVE_GALLOWS_UNCHANGED",
+      "Gallows selection/overhead clearance not tested; no resolution of opening versus room."
+    ]
+  },
+  "dependency_note_updates": {
+    "L01": "1-01 now establishes descriptive co-wins on the same controls; group-level averages alone are no longer the only available evidence. Joint count 36 is almost fixed by margins (36–37). Original precedence failure and limits on causal hierarchy remain.",
+    "B07": "1-02 completes XTR1: STRONG for the fixed L06 line classification in RF1b-er and IT2a-n, full coverage, attenuated raw contrast. Preserve MC1/POS1 as one controlled lineage; no new position-controlled replication or other-family generalization.",
+    "D10": "2-01 completes the omitted f76r comparison; nine/29 with last mark ambiguous; width contrast reverses, local neighbor-sharing modest and exploratory. No reliable measured discriminator; f49v findings and prior f76r nulls stand.",
+    "L02": "3-01 supplies a new limited rival-partition photographic pilot, not OPEN04 rescue. Both criteria unmet; no language/notation discriminator or historical grouping established.",
+    "M03": "3-01 does not reactivate B0/CR1 or A2. Historical coordinate and star results unchanged; local left-link evidence insufficient to identify a unit.",
+    "M04": "3-01 does not test P17 cross-hand functional equivalence, and no dormant notation proposal becomes active.",
+    "M06": "3-01 does not identify a persistent item independently of appearance; WT-03 remains hypothetical and conditioned whole-form selection remains viable.",
+    "D06": "3-01 and 3-02 do not provide independent item equivalence or new real-fragment joining tests. Historical restoration and class-transfer limits remain.",
+    "L03": "3-02 measures chords between plant edges, not prefix extent or stop prediction at matched character counts. LC3 historical untested scope and LC2 text-length interpretation stand.",
+    "L05": "3-02 measures 23 accepted chord widths in a separate pilot. Two disjoint pairs versus required eight, two sheets versus four, and cross-panel exposure prevent promotion. General token endpoint/corridor capability, first/later role, ending, and gallows tests remain unresolved. Phase C historic stops unchanged.",
+    "D07": "3-02 selected resumed text only. Gallows leg/loop/bench historical findings and unresolved bench comparison unchanged.",
+    "D08": "3-02 does not measure gallows clearance or compare opening/later sites with matching headroom. Prior physical accommodation remains plausible, not causal."
+  },
+  "current_view_updates": {
+    "CV-03": "1-01 finds 14/22 collision targets with at least one same-control co-win; no excess coupling or precedence is established. 3-02 reports two positive disjoint pairs of width versus resumed spelling length but insufficient matched support. Retain opening, ending, stopping, actual opportunity and realized extent as separate outcomes.",
+    "CV-06": "3-02 did not test gallows selection or bench presence; the earlier matched physical contrast and lack of jointly confirmed close clearances still control. No causal attribution.",
+    "CV-07": "3-01 did not identify an invariant historical item or test cross-hand function; 3-02 did not test real-fragment joining. The historical-equivalence gap remains.",
+    "CV-08": "3-02 establishes a bounded set of accepted visible corridor chords, not general token geometry qualification, and has incomplete masking and matched support. 3-01 provides local image annotations, not an independently validated segmentation system.",
+    "CV-09": "Batch I completes five recovery procedures, not five resolved broad questions. Same-manuscript reuse, localized new observations and inconclusive pilots add no independent mechanism vote through integration. Senior remains paused, no successor authorized.",
+    "CV-11": "3-01 tested one rival grouping with photographed contacts; both criteria unmet. Do not infer historical units from contact, repeated codes or native punctuation. XTR1 used separator-stripped span projections, not a new segmentation validation.",
+    "CV-12": "2-01 freshly reconstructed all 29 f76r lines and nine marks; final mark could belong to row 28 or 29. No reliable measured distinction; prior f49v and f76r results stand."
+  },
+  "verification_scope": {
+    "parent": "Original Library v8.8.48 ZIP extracted; local corpus SHA-256 and Git blob identity match live main.",
+    "source_checks": "Pinned GitHub tree and exact structured outputs inspected; BND6 target counts and bounds, XTR1 reported classification metrics, f76r report and comparisons, 3-01 grouping counts and 3-02 measurement and pair counts checked. The 3-01 Library evidence ZIP, its embedded report and comparison CSV match the pinned Git blobs; the BND6 Library target CSV and script match pinned Git blobs. The separately rendered BND6 Library PDF is not byte-identical to the GitHub report and is supplemental only; use matching numeric records for reconciliation. No independent full replay of all five archives, image reannotation, or general semantic-linter pass claimed.",
+    "source_archive_3_01_sha256": "2cc803278e8973f74a1075ce7db0e796ffc85e171bb379d277a12aa1c17becf6",
+    "source_archive_3_01_git_blob": "221d78877a969d6db932323075f5c7265f3ab506",
+    "new_experiments_in_reconciliation": false,
+    "new_independent_vote_from_merge": false
+  },
+  "reconciliation_policy": "Append-only dated interpretation. Original audit fields, measurements, thresholds, verdicts, evidence graph, WT and all inherited nonmetadata roots remain immutable. Original v8.8.48 audit counts are historical. No automatic next investigation. Candidate not activated."
+}

@@ -1,0 +1,68 @@
+{
+ "check": "S1b + S2 reproduction of the published CAR-R1D1R parent result",
+ "S1b": {
+  "result": {
+   "N": 18983,
+   "B": 50,
+   "delta": 0.014475086367733125,
+   "LB": 0.008430004866682158,
+   "p_boot": 9.999000099990002e-05,
+   "events": 19197
+  },
+  "known": {
+   "N": 18983,
+   "B": 50,
+   "delta": 0.014475086367733125,
+   "LB": 0.008430004866682158
+  },
+  "exact": true,
+  "mismatches": {}
+ },
+ "S2": {
+  "step4a_lines": 3986,
+  "retokenised_lines": 3986,
+  "missing_loci": 0,
+  "identical_token_lines": 3986,
+  "tokens_identical": true,
+  "rebuilt_result": {
+   "N": 18983,
+   "B": 50,
+   "delta": 0.014475086367733125,
+   "LB": 0.008430004866682158
+  },
+  "result_identical": true,
+  "bridge": true
+ },
+ "S1a": "skipped (optional; runbook allows relying on S1b)",
+ "status": "PASS",
+ "input_sha256": {
+  "/workspace/car_verify/h/INPUTS/voynich_step4a_line_records_v0.6.jsonl": "1232410bef6548f78408f19b5068621be9eb970683b810be2299f6deb739de9b",
+  "/workspace/car_verify/h/INPUTS/voynich_step4b_token_types_v0.7(1).csv": "d36b27bfe4536775a4550c5db71899573ee484148c28cf943c5ba3a1ebddee9a",
+  "/workspace/voynich-study4-prep/sources/runbook_src/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "/workspace/voynich-study4-prep/sources/runbook_src/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+  "/workspace/voynich-study4-prep/sources/runbook_src/RF1b-e.txt": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+  "/workspace/voynich-study4-prep/addendum/scripts/car_core.py": "db7a489ab304d6074ef4df9a214af4fde0c29d3fe3542e3a8f230c3f71bdd01d",
+  "/workspace/voynich-study4-prep/addendum/scripts/ivtff_parse.py": "12ca460527b3255b7b5b643198038d674abb64d08fd73b38b6304c892e3a5f4c",
+  "/workspace/voynich-study2-prep/STUDY_02_BIFOLIO_SPLIT_2026-12-24.json": "7efa848a0d177875b2aabe91fb0dab045e7f734f20a725c0741a25a4997953c4",
+  "/workspace/voynich-study4-prep/STUDY_04_PREREGISTRATION_v3_2026-12-24.md": "08438f291f3a83c01a4d3e5c365ceca22de2ce977cdc24d6ce2aefe4eba134b8",
+  "/workspace/voynich-study4-prep/_superseded/STUDY_04_PREREGISTRATION_v2_2026-12-24.md": "c679c5ac9d0b44251bef9050fd57b4f75aba99bb6616074f5a58c944b45ca3c9",
+  "/workspace/voynich-study4-prep/_superseded/STUDY_04_PREREGISTRATION_2026-12-24.md": "80360085e9c2b4038520d451911329ce040ecf10029fdd141e9fd334fa99e7ad"
+ },
+ "new_test_authorized": false,
+ "preregistration": {
+  "file": "/workspace/voynich-study4-prep/STUDY_04_PREREGISTRATION_v3_2026-12-24.md",
+  "sha256": "08438f291f3a83c01a4d3e5c365ceca22de2ce977cdc24d6ce2aefe4eba134b8",
+  "version": "draft v3",
+  "superseded": [
+   {
+    "file": "_superseded/STUDY_04_PREREGISTRATION_v2_2026-12-24.md",
+    "sha256": "c679c5ac9d0b44251bef9050fd57b4f75aba99bb6616074f5a58c944b45ca3c9"
+   },
+   {
+    "file": "_superseded/STUDY_04_PREREGISTRATION_2026-12-24.md",
+    "sha256": "80360085e9c2b4038520d451911329ce040ecf10029fdd141e9fd334fa99e7ad"
+   }
+  ]
+ },
+ "record_note": "Re-issued 24 December 2026 for addendum v2 / prereg v3; S1b and S2 results identical to the previous record (kept in addendum/_superseded/). Published parent reproduction only; nothing new scored."
+}

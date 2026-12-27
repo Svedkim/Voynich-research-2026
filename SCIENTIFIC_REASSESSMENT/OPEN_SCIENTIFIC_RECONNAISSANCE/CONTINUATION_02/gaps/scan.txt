@@ -1,0 +1,105 @@
+Corpus SHA256 8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52
+Locus pattern P0 group pattern [a-zA-Z0-9]+
+ZL3b-n.txt 3885 rows
+literal 0
+join 0
+split 1
+  ('shedy', 'qolchedy', 'qokain') [('f75r.33', 0, 7, 'qo.l.chedy'), ('f81v.17', 0, 15, 'qolchedy')]
+local 1
+  ('shedy', 'qolchedy', 'qokain') [('f75r.33', 0, 7, 'qo.l.chedy'), ('f75r.33', 0, 7, 'qol.chedy'), ('f81v.17', 0, 15, 'qolchedy')]
+f17v.20 ykeey.okeey.cheor.chol.sho.odaiin
+f75r.24 qokain.olkeey.qolkary<->sain.checthy.lor.ol
+f75r.33 qokeey.l,shedy.qo,l.chedy.qokain.chcthedy.ltedy.darom
+f75v.47 qokain.olshey.qokain.dar.ol.shedy.qokedy.qokeedy.qotar.olshedy.oldy
+f79r.31 <%>polshey.oltshedy.sheol.ykeey.okeey.cheor,sheedy.ol
+f80v.31 qol.ol,oiin.olkain.ol.chedy.qokain.olshey.qokain
+f81v.17 sshkchdy.chedy.ol.shedy.qolchedy.qokain.{ch'}ckhy.dl.ral
+f116r.39 qokain.chey.olr.ain.shey.qokain.o,l,keey,keeey.lkeal.or.al.lom
+RF1b-e.txt 3885 rows
+literal 0
+join 0
+split 0
+local 0
+f17v.20 ykeey.okeey.cheor.chol.sho.odaiin
+f75r.24 qokain.olkeey.qolkary<->sain.checthy.lor.ol
+f75r.33 qokeey.lshedy.qol.ched@222;.qokain.chcthedy.ltedy.darom
+f75v.47 qokain.olshey.qokain.dar.ol.shedy.qokedy.qokeedy.qotar.olshedy.oldy
+f79r.31 polshey.oltshedy.sheol.ykeey.okeey.cheor.shee@152;y.@221;l
+f80v.31 qol.ol.oiin.olkain.@221;l.che@152;y.qokain.olshey.qokain
+f81v.17 sshkchdy.chedy.ol.shedy.qolchedy.qokain.{ch'}ckhy.dl.ral
+f116r.39 qokain.chey.olr.ain.{ch'}ey.qokain.ol.keey.keeey.lkeal.or.al.lom
+RF1b-er.txt 3885 rows
+literal 0
+join 0
+split 0
+local 0
+f17v.20 ykeey.okeey.cheor.chol.sho.odaiin
+f75r.24 qokain.olkeey.qolkary<->sain.checthy.lor.ol
+f75r.33 qokeey.lshedy.qol.chedy.qokain.chcthedy.ltedy.darom
+f75v.47 qokain.olshey.qokain.dar.ol.shedy.qokedy.qokeedy.qotar.olshedy.oldy
+f79r.31 polshey.oltshedy.sheol.ykeey.okeey.cheor.sheedy.al
+f80v.31 qol.ol.oiin.olkain.al.chedy.qokain.olshey.qokain
+f81v.17 sshkchdy.chedy.ol.shedy.qolchedy.qokain.shckhy.dl.ral
+f116r.39 qokain.chey.olr.ain.shey.qokain.ol.keey.keeey.lkeal.or.al.lom
+GC2a-n.txt 3885 rows
+literal 0
+join 0
+split 2
+  ('9hC9', 'ohC9', '1coy') [('f17v.20', 0, 0, 'ohC9'), ('f79r.31', 0, 17, 'o.hC9')]
+  ('4ohan', 'oe', 'hC9') [('f116r.39', 0, 16, 'o.e'), ('f75r.24', 0, 0, 'oe')]
+local 2
+  ('9hC9', 'ohC9', '1coy') [('f17v.20', 0, 0, 'ohC9'), ('f79r.31', 0, 17, 'o.hC9'), ('f79r.31', 0, 17, 'ohC9')]
+  ('4ohan', 'oe', 'hC9') [('f116r.39', 0, 16, 'o.e'), ('f116r.39', 0, 16, 'oe'), ('f75r.24', 0, 0, 'oe')]
+f17v.20 9hC9.ohC9.1coy.1oe.!o.o8am
+f75r.24 4ohan.oe,hC9.4oehay9.san.1cK9.eoy.oe
+f75r.33 4ohC9.e,2c89.4oe.1c8(.4ohan.1Kc69.ekc89.8ayop
+f75v.47 4ohan.oe2cc9.4ohan.8ay.oe.2c89.4ohc89.4ohC89.4okay.oe%c89.oe89
+f79r.31 <%>goe,2c9.oek2c89.#coe.9hC9.o,hC9.1coy.2cc79.Ae
+f80v.31 4oe.oe.om.oehan.Ae.1c79.4ohan.oe2c9.4ohan
+f81v.17 s2h189.1c89.oe.2c89.4oe,1c89.4ohan.5H9.8e.yae
+f116r.39 4ohan.1c9.oey.an.5c9.4ohan.o,e.hC9.hd9.ehcae.oy.ae.eop
+IT2a-n.txt 3884 rows
+literal 0
+join 0
+split 0
+local 0
+f17v.20 ykeey.okeey.cheor.chol.sho.ydaiin
+f75r.24 qokain.olkeey.qolkary<->sain.checthy.lor.ol
+f75r.33 qokeey.lshedy.qol.chedy.qokain.chcthedy.ltedy.darom
+f75v.47 qokain.olshey.qokain.dar.ol.shedy.qokedy.qokeedy.qokar.olshedy.oldy
+f79r.31 <%>pol.shey.oltshedy.sheol.ykeey.okeey.cheor.sheedy.ol
+f80v.31 qol.oloiin.olkain.ol.chedy.qokain.olshey.qokain
+f81v.17 sshkchdy.chedy.ol.shedy.qolchedy.qokain.shckhy.dl.ral
+f116r.39 qokain.chey.olr.ain.shey.qokain.olkeey.keeey.lkeal.or.al.lom
+Locus pattern P. group pattern [^\[\],.<>?\s]+
+ZL3b-n.txt 4130 rows
+literal 0
+join 0
+split 1
+  ('shedy', 'qolchedy', 'qokain') [('f75r.33', 0, 7, 'qo.l.chedy'), ('f81v.17', 0, 15, 'qolchedy')]
+local 1
+  ('shedy', 'qolchedy', 'qokain') [('f75r.33', 0, 7, 'qo.l.chedy'), ('f75r.33', 0, 7, 'qol.chedy'), ('f81v.17', 0, 15, 'qolchedy')]
+RF1b-e.txt 4130 rows
+literal 0
+join 0
+split 0
+local 0
+RF1b-er.txt 4130 rows
+literal 0
+join 0
+split 0
+local 0
+GC2a-n.txt 4130 rows
+literal 0
+join 0
+split 2
+  ('9hC9', 'ohC9', '1coy') [('f17v.20', 0, 0, 'ohC9'), ('f79r.31', 0, 17, 'o.hC9')]
+  ('4ohan', 'oe', 'hC9') [('f116r.39', 0, 16, 'o.e'), ('f75r.24', 0, 0, 'oe')]
+local 2
+  ('9hC9', 'ohC9', '1coy') [('f17v.20', 0, 0, 'ohC9'), ('f79r.31', 0, 17, 'o.hC9'), ('f79r.31', 0, 17, 'ohC9')]
+  ('4ohan', 'oe', 'hC9') [('f116r.39', 0, 16, 'o.e'), ('f116r.39', 0, 16, 'oe'), ('f75r.24', 0, 0, 'oe')]
+IT2a-n.txt 4118 rows
+literal 0
+join 0
+split 0
+local 0

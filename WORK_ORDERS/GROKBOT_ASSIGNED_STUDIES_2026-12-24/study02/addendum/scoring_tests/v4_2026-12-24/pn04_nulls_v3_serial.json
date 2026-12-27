@@ -1,0 +1,19 @@
+{
+ "code": "scripts_v3",
+ "workers": 1,
+ "n_per_kind": 3,
+ "S": {
+  "variable": [
+   14,
+   1,
+   0
+  ],
+  "fixed": [
+   0,
+   0,
+   0
+  ]
+ },
+ "seconds": 601.4,
+ "peak_rss_gb": 1.724
+}

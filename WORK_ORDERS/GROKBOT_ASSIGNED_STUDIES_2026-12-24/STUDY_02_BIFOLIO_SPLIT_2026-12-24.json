@@ -1,0 +1,2389 @@
+{
+ "bifolio_assignment": {
+  "A-1": "excluded_f8v_bifolio",
+  "A-2": "pool_currierA_secondary",
+  "A-3": "pool_currierA_secondary",
+  "A-4": "pool_currierA_secondary",
+  "B-1": "pool_currierA_secondary",
+  "B-2": "pool_currierA_secondary",
+  "B-3": "pool_currierA_secondary",
+  "B-4": "pool_currierA_secondary",
+  "C-1": "pool_currierA_secondary",
+  "C-2": "pool_currierA_secondary",
+  "C-3": "pool_currierA_secondary",
+  "C-4": "pool_currierA_secondary",
+  "D-1": "pool_currierA_secondary",
+  "D-2": "pool_currierB_strict_holdout_sensitivity_nonM",
+  "D-3": "pool_currierA_secondary",
+  "D-4": "pool_currierA_secondary",
+  "E-1": "pool_currierB_strict_holdout_sensitivity_nonM",
+  "E-2": "pool_currierB_strict_holdout_sensitivity_nonM",
+  "E-3": "pool_currierA_secondary",
+  "E-4": "pool_currierA_secondary",
+  "F-1": "pool_currierB_strict_holdout_sensitivity_nonM",
+  "F-2": "pool_currierA_secondary",
+  "F-3": "pool_currierB_strict_holdout_sensitivity_nonM",
+  "F-4": "pool_currierA_secondary",
+  "G-1": "pool_currierA_secondary",
+  "G-2": "pool_currierB_strict_holdout_sensitivity_nonM",
+  "G-3": "pool_currierA_secondary",
+  "G-4": "pool_currierA_secondary",
+  "H-1": "pool_currierB_strict_holdout_sensitivity_nonM",
+  "H-2": "pool_currierA_secondary",
+  "I-1": "unlabelled_currier_documented",
+  "J-1": "unlabelled_currier_documented",
+  "M-1": "excluded_M1",
+  "M-2": "pool_currierB_primary_nonfocal_quireM",
+  "M-3": "pool_currierB_primary_nonfocal_quireM",
+  "M-4": "pool_currierB_primary_nonfocal_quireM",
+  "M-5": "pool_currierB_primary_nonfocal_quireM",
+  "N-1": "pool_currierB_strict_holdout_sensitivity_nonM",
+  "O-1": "pool_currierA_secondary",
+  "O-2": "pool_currierA_secondary",
+  "Q-1": "pool_currierA_secondary",
+  "Q-2": "pool_currierB_strict_holdout_sensitivity_nonM",
+  "S-1": "pool_currierA_secondary",
+  "S-2": "pool_currierA_secondary",
+  "T-1": "excluded_quire20",
+  "T-2": "excluded_quire20",
+  "T-3": "excluded_quire20",
+  "T-4": "excluded_quire20",
+  "T-5": "excluded_quire20",
+  "T-6": "excluded_quire20"
+ },
+ "bifolio_metadata": {
+  "A-1": {
+   "bifolio": "A-1",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 68
+   },
+   "hand_lines": {
+    "1": 68
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 336,
+    "T": 196
+   },
+   "lfd_hand": "1",
+   "lines_all": 69,
+   "lines_kept": 68,
+   "locus_types": {
+    "P0": 69
+   },
+   "pages": [
+    "f1r",
+    "f1v",
+    "f8r",
+    "f8v"
+   ],
+   "paragraphs_kept": 11,
+   "quire_code": "A",
+   "single_token_lines_dropped": [
+    "f8v.11,+P0"
+   ],
+   "tokens_kept": 532
+  },
+  "A-2": {
+   "bifolio": "A-2",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 40
+   },
+   "hand_lines": {
+    "1": 40
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 280
+   },
+   "lfd_hand": "1",
+   "lines_all": 40,
+   "lines_kept": 40,
+   "locus_types": {
+    "P0": 40
+   },
+   "pages": [
+    "f2r",
+    "f2v",
+    "f7r",
+    "f7v"
+   ],
+   "paragraphs_kept": 8,
+   "quire_code": "A",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 280
+  },
+  "A-3": {
+   "bifolio": "A-3",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 69
+   },
+   "hand_lines": {
+    "1": 69
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 380
+   },
+   "lfd_hand": "1",
+   "lines_all": 69,
+   "lines_kept": 69,
+   "locus_types": {
+    "P0": 69
+   },
+   "pages": [
+    "f3r",
+    "f3v",
+    "f6r",
+    "f6v"
+   ],
+   "paragraphs_kept": 9,
+   "quire_code": "A",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 380
+  },
+  "A-4": {
+   "bifolio": "A-4",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 40
+   },
+   "hand_lines": {
+    "1": 40
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 226
+   },
+   "lfd_hand": "1",
+   "lines_all": 40,
+   "lines_kept": 40,
+   "locus_types": {
+    "P0": 40
+   },
+   "pages": [
+    "f4r",
+    "f4v",
+    "f5r",
+    "f5v"
+   ],
+   "paragraphs_kept": 7,
+   "quire_code": "A",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 226
+  },
+  "B-1": {
+   "bifolio": "B-1",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 48
+   },
+   "hand_lines": {
+    "1": 48
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 304
+   },
+   "lfd_hand": "1",
+   "lines_all": 48,
+   "lines_kept": 48,
+   "locus_types": {
+    "P0": 46,
+    "Pc": 2
+   },
+   "pages": [
+    "f9r",
+    "f9v",
+    "f16r",
+    "f16v"
+   ],
+   "paragraphs_kept": 9,
+   "quire_code": "B",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 304
+  },
+  "B-2": {
+   "bifolio": "B-2",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 46
+   },
+   "hand_lines": {
+    "1": 46
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 290
+   },
+   "lfd_hand": "1",
+   "lines_all": 46,
+   "lines_kept": 46,
+   "locus_types": {
+    "P0": 46
+   },
+   "pages": [
+    "f10r",
+    "f10v",
+    "f15r",
+    "f15v"
+   ],
+   "paragraphs_kept": 6,
+   "quire_code": "B",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 290
+  },
+  "B-3": {
+   "bifolio": "B-3",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 35
+   },
+   "hand_lines": {
+    "1": 35
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 230
+   },
+   "lfd_hand": "1",
+   "lines_all": 35,
+   "lines_kept": 35,
+   "locus_types": {
+    "P0": 35
+   },
+   "pages": [
+    "f11r",
+    "f11v",
+    "f14r",
+    "f14v"
+   ],
+   "paragraphs_kept": 6,
+   "quire_code": "B",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 230
+  },
+  "B-4": {
+   "bifolio": "B-4",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 20
+   },
+   "hand_lines": {
+    "1": 20
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 134
+   },
+   "lfd_hand": "1",
+   "lines_all": 20,
+   "lines_kept": 20,
+   "locus_types": {
+    "P0": 20
+   },
+   "pages": [
+    "f13r",
+    "f13v"
+   ],
+   "paragraphs_kept": 4,
+   "quire_code": "B",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 134
+  },
+  "C-1": {
+   "bifolio": "C-1",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 71
+   },
+   "hand_lines": {
+    "1": 71
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 395
+   },
+   "lfd_hand": "1",
+   "lines_all": 71,
+   "lines_kept": 71,
+   "locus_types": {
+    "P0": 70,
+    "Pc": 1
+   },
+   "pages": [
+    "f17r",
+    "f17v",
+    "f24r",
+    "f24v"
+   ],
+   "paragraphs_kept": 7,
+   "quire_code": "C",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 395
+  },
+  "C-2": {
+   "bifolio": "C-2",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 47
+   },
+   "hand_lines": {
+    "1": 47
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 331
+   },
+   "lfd_hand": "1",
+   "lines_all": 47,
+   "lines_kept": 47,
+   "locus_types": {
+    "P0": 46,
+    "Pc": 1
+   },
+   "pages": [
+    "f18r",
+    "f18v",
+    "f23r",
+    "f23v"
+   ],
+   "paragraphs_kept": 8,
+   "quire_code": "C",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 331
+  },
+  "C-3": {
+   "bifolio": "C-3",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 56
+   },
+   "hand_lines": {
+    "1": 56
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 325
+   },
+   "lfd_hand": "1",
+   "lines_all": 56,
+   "lines_kept": 56,
+   "locus_types": {
+    "P0": 54,
+    "Pc": 1,
+    "Pr": 1
+   },
+   "pages": [
+    "f19r",
+    "f19v",
+    "f22r",
+    "f22v"
+   ],
+   "paragraphs_kept": 9,
+   "quire_code": "C",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 325
+  },
+  "C-4": {
+   "bifolio": "C-4",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 44
+   },
+   "hand_lines": {
+    "1": 44
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 314
+   },
+   "lfd_hand": "1",
+   "lines_all": 44,
+   "lines_kept": 44,
+   "locus_types": {
+    "P0": 44
+   },
+   "pages": [
+    "f20r",
+    "f20v",
+    "f21r",
+    "f21v"
+   ],
+   "paragraphs_kept": 9,
+   "quire_code": "C",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 314
+  },
+  "D-1": {
+   "bifolio": "D-1",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 43
+   },
+   "hand_lines": {
+    "1": 43
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 245
+   },
+   "lfd_hand": "1",
+   "lines_all": 43,
+   "lines_kept": 43,
+   "locus_types": {
+    "P0": 43
+   },
+   "pages": [
+    "f25r",
+    "f25v",
+    "f32r",
+    "f32v"
+   ],
+   "paragraphs_kept": 6,
+   "quire_code": "D",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 245
+  },
+  "D-2": {
+   "bifolio": "D-2",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 46
+   },
+   "hand_lines": {
+    "2": 46
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 365
+   },
+   "lfd_hand": "2",
+   "lines_all": 46,
+   "lines_kept": 46,
+   "locus_types": {
+    "P0": 45,
+    "Pc": 1
+   },
+   "pages": [
+    "f26r",
+    "f26v",
+    "f31r",
+    "f31v"
+   ],
+   "paragraphs_kept": 8,
+   "quire_code": "D",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 365
+  },
+  "D-3": {
+   "bifolio": "D-3",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 44
+   },
+   "hand_lines": {
+    "1": 44
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 290
+   },
+   "lfd_hand": "1",
+   "lines_all": 45,
+   "lines_kept": 44,
+   "locus_types": {
+    "P0": 44,
+    "Pc": 1
+   },
+   "pages": [
+    "f27r",
+    "f27v",
+    "f30r",
+    "f30v"
+   ],
+   "paragraphs_kept": 6,
+   "quire_code": "D",
+   "single_token_lines_dropped": [
+    "f27r.13,+Pc"
+   ],
+   "tokens_kept": 290
+  },
+  "D-4": {
+   "bifolio": "D-4",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 39
+   },
+   "hand_lines": {
+    "1": 39
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 282
+   },
+   "lfd_hand": "1",
+   "lines_all": 39,
+   "lines_kept": 39,
+   "locus_types": {
+    "P0": 38,
+    "Pr": 1
+   },
+   "pages": [
+    "f28r",
+    "f28v",
+    "f29r",
+    "f29v"
+   ],
+   "paragraphs_kept": 9,
+   "quire_code": "D",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 282
+  },
+  "E-1": {
+   "bifolio": "E-1",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 48
+   },
+   "hand_lines": {
+    "2": 48
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 370
+   },
+   "lfd_hand": "2",
+   "lines_all": 48,
+   "lines_kept": 48,
+   "locus_types": {
+    "P0": 47,
+    "Pc": 1
+   },
+   "pages": [
+    "f33r",
+    "f33v",
+    "f40r",
+    "f40v"
+   ],
+   "paragraphs_kept": 7,
+   "quire_code": "E",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 370
+  },
+  "E-2": {
+   "bifolio": "E-2",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 56
+   },
+   "hand_lines": {
+    "2": 56
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 533
+   },
+   "lfd_hand": "2",
+   "lines_all": 56,
+   "lines_kept": 56,
+   "locus_types": {
+    "P0": 55,
+    "Pc": 1
+   },
+   "pages": [
+    "f34r",
+    "f34v",
+    "f39r",
+    "f39v"
+   ],
+   "paragraphs_kept": 9,
+   "quire_code": "E",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 533
+  },
+  "E-3": {
+   "bifolio": "E-3",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 50
+   },
+   "hand_lines": {
+    "1": 50
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 270
+   },
+   "lfd_hand": "1",
+   "lines_all": 50,
+   "lines_kept": 50,
+   "locus_types": {
+    "P0": 50
+   },
+   "pages": [
+    "f35r",
+    "f35v",
+    "f38r",
+    "f38v"
+   ],
+   "paragraphs_kept": 5,
+   "quire_code": "E",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 270
+  },
+  "E-4": {
+   "bifolio": "E-4",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 56
+   },
+   "hand_lines": {
+    "1": 56
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 278
+   },
+   "lfd_hand": "1",
+   "lines_all": 57,
+   "lines_kept": 56,
+   "locus_types": {
+    "P0": 47,
+    "P1": 10
+   },
+   "pages": [
+    "f36r",
+    "f36v",
+    "f37r",
+    "f37v"
+   ],
+   "paragraphs_kept": 10,
+   "quire_code": "E",
+   "single_token_lines_dropped": [
+    "f37v.13,+P0"
+   ],
+   "tokens_kept": 278
+  },
+  "F-1": {
+   "bifolio": "F-1",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 38
+   },
+   "hand_lines": {
+    "5": 38
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 356
+   },
+   "lfd_hand": "5",
+   "lines_all": 38,
+   "lines_kept": 38,
+   "locus_types": {
+    "P0": 36,
+    "Pc": 1,
+    "Pr": 1
+   },
+   "pages": [
+    "f41r",
+    "f41v",
+    "f48r",
+    "f48v"
+   ],
+   "paragraphs_kept": 6,
+   "quire_code": "F",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 356
+  },
+  "F-2": {
+   "bifolio": "F-2",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 63
+   },
+   "hand_lines": {
+    "1": 63
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 386
+   },
+   "lfd_hand": "1",
+   "lines_all": 63,
+   "lines_kept": 63,
+   "locus_types": {
+    "P0": 60,
+    "Pc": 1,
+    "Pr": 2
+   },
+   "pages": [
+    "f42r",
+    "f42v",
+    "f47r",
+    "f47v"
+   ],
+   "paragraphs_kept": 9,
+   "quire_code": "F",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 386
+  },
+  "F-3": {
+   "bifolio": "F-3",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 57
+   },
+   "hand_lines": {
+    "2": 57
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 542
+   },
+   "lfd_hand": "2",
+   "lines_all": 57,
+   "lines_kept": 57,
+   "locus_types": {
+    "P0": 52,
+    "P1": 5
+   },
+   "pages": [
+    "f43r",
+    "f43v",
+    "f46r",
+    "f46v"
+   ],
+   "paragraphs_kept": 12,
+   "quire_code": "F",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 542
+  },
+  "F-4": {
+   "bifolio": "F-4",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 46
+   },
+   "hand_lines": {
+    "1": 46
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 324
+   },
+   "lfd_hand": "1",
+   "lines_all": 46,
+   "lines_kept": 46,
+   "locus_types": {
+    "P0": 46
+   },
+   "pages": [
+    "f44r",
+    "f44v",
+    "f45r",
+    "f45v"
+   ],
+   "paragraphs_kept": 11,
+   "quire_code": "F",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 324
+  },
+  "G-1": {
+   "bifolio": "G-1",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 82
+   },
+   "hand_lines": {
+    "1": 82
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 409
+   },
+   "lfd_hand": "1",
+   "lines_all": 82,
+   "lines_kept": 82,
+   "locus_types": {
+    "P0": 82
+   },
+   "pages": [
+    "f49r",
+    "f49v",
+    "f56r",
+    "f56v"
+   ],
+   "paragraphs_kept": 10,
+   "quire_code": "G",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 409
+  },
+  "G-2": {
+   "bifolio": "G-2",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 46
+   },
+   "hand_lines": {
+    "2": 46
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 399
+   },
+   "lfd_hand": "2",
+   "lines_all": 46,
+   "lines_kept": 46,
+   "locus_types": {
+    "P0": 46
+   },
+   "pages": [
+    "f50r",
+    "f50v",
+    "f55r",
+    "f55v"
+   ],
+   "paragraphs_kept": 6,
+   "quire_code": "G",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 399
+  },
+  "G-3": {
+   "bifolio": "G-3",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 56
+   },
+   "hand_lines": {
+    "1": 56
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 350
+   },
+   "lfd_hand": "1",
+   "lines_all": 56,
+   "lines_kept": 56,
+   "locus_types": {
+    "P0": 56
+   },
+   "pages": [
+    "f51r",
+    "f51v",
+    "f54r",
+    "f54v"
+   ],
+   "paragraphs_kept": 5,
+   "quire_code": "G",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 350
+  },
+  "G-4": {
+   "bifolio": "G-4",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 44
+   },
+   "hand_lines": {
+    "1": 44
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 263
+   },
+   "lfd_hand": "1",
+   "lines_all": 44,
+   "lines_kept": 44,
+   "locus_types": {
+    "P0": 44
+   },
+   "pages": [
+    "f52r",
+    "f52v",
+    "f53r",
+    "f53v"
+   ],
+   "paragraphs_kept": 5,
+   "quire_code": "G",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 263
+  },
+  "H-1": {
+   "bifolio": "H-1",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 56
+   },
+   "hand_lines": {
+    "5": 56
+   },
+   "illustration_code_majority_tokens": "T",
+   "illustration_tokens": {
+    "H": 193,
+    "T": 266
+   },
+   "lfd_hand": "5",
+   "lines_all": 56,
+   "lines_kept": 56,
+   "locus_types": {
+    "P0": 56
+   },
+   "pages": [
+    "f57r",
+    "f66r",
+    "f66v"
+   ],
+   "paragraphs_kept": 10,
+   "quire_code": "H",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 459
+  },
+  "H-2": {
+   "bifolio": "H-2",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 80,
+    "None": 6
+   },
+   "hand_lines": {
+    "3": 86
+   },
+   "illustration_code_majority_tokens": "S",
+   "illustration_tokens": {
+    "H": 42,
+    "S": 691
+   },
+   "lfd_hand": "3",
+   "lines_all": 86,
+   "lines_kept": 86,
+   "locus_types": {
+    "P0": 85,
+    "Pc": 1
+   },
+   "pages": [
+    "f58r",
+    "f58v",
+    "f65v"
+   ],
+   "paragraphs_kept": 9,
+   "quire_code": "H",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 733
+  },
+  "I-1": {
+   "bifolio": "I-1",
+   "currier_language": null,
+   "currier_lines": {
+    "None": 25
+   },
+   "hand_lines": {
+    "4": 25
+   },
+   "illustration_code_majority_tokens": "A",
+   "illustration_tokens": {
+    "A": 180,
+    "C": 43
+   },
+   "lfd_hand": "4",
+   "lines_all": 25,
+   "lines_kept": 25,
+   "locus_types": {
+    "P0": 25
+   },
+   "pages": [
+    "f67r1",
+    "f67r2",
+    "f68r1",
+    "f68r2",
+    "f68v3",
+    "f68v2"
+   ],
+   "paragraphs_kept": 6,
+   "quire_code": "I",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 223
+  },
+  "J-1": {
+   "bifolio": "J-1",
+   "currier_language": null,
+   "currier_lines": {
+    "None": 18
+   },
+   "hand_lines": {
+    "4": 18
+   },
+   "illustration_code_majority_tokens": "C",
+   "illustration_tokens": {
+    "C": 129
+   },
+   "lfd_hand": "4",
+   "lines_all": 18,
+   "lines_kept": 18,
+   "locus_types": {
+    "P0": 4,
+    "P1": 14
+   },
+   "pages": [
+    "f69r",
+    "f70r2"
+   ],
+   "paragraphs_kept": 2,
+   "quire_code": "J",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 129
+  },
+  "M-1": {
+   "bifolio": "M-1",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 155
+   },
+   "hand_lines": {
+    "2": 155
+   },
+   "illustration_code_majority_tokens": "B",
+   "illustration_tokens": {
+    "B": 1292
+   },
+   "lfd_hand": "2",
+   "lines_all": 155,
+   "lines_kept": 155,
+   "locus_types": {
+    "P0": 132,
+    "P1": 23
+   },
+   "pages": [
+    "f75r",
+    "f75v",
+    "f84r",
+    "f84v"
+   ],
+   "paragraphs_kept": 17,
+   "quire_code": "M",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 1292
+  },
+  "M-2": {
+   "bifolio": "M-2",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 163
+   },
+   "hand_lines": {
+    "2": 163
+   },
+   "illustration_code_majority_tokens": "B",
+   "illustration_tokens": {
+    "B": 923,
+    "T": 516
+   },
+   "lfd_hand": "2",
+   "lines_all": 163,
+   "lines_kept": 163,
+   "locus_types": {
+    "P0": 143,
+    "P1": 20
+   },
+   "pages": [
+    "f76r",
+    "f76v",
+    "f83r",
+    "f83v"
+   ],
+   "paragraphs_kept": 18,
+   "quire_code": "M",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 1439
+  },
+  "M-3": {
+   "bifolio": "M-3",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 143
+   },
+   "hand_lines": {
+    "2": 143
+   },
+   "illustration_code_majority_tokens": "B",
+   "illustration_tokens": {
+    "B": 1153
+   },
+   "lfd_hand": "2",
+   "lines_all": 143,
+   "lines_kept": 143,
+   "locus_types": {
+    "P0": 142,
+    "Pr": 1
+   },
+   "pages": [
+    "f77r",
+    "f77v",
+    "f82r",
+    "f82v"
+   ],
+   "paragraphs_kept": 15,
+   "quire_code": "M",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 1153
+  },
+  "M-4": {
+   "bifolio": "M-4",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 131
+   },
+   "hand_lines": {
+    "2": 131
+   },
+   "illustration_code_majority_tokens": "B",
+   "illustration_tokens": {
+    "B": 967
+   },
+   "lfd_hand": "2",
+   "lines_all": 131,
+   "lines_kept": 131,
+   "locus_types": {
+    "P0": 131
+   },
+   "pages": [
+    "f78r",
+    "f78v",
+    "f81r",
+    "f81v"
+   ],
+   "paragraphs_kept": 8,
+   "quire_code": "M",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 967
+  },
+  "M-5": {
+   "bifolio": "M-5",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 173
+   },
+   "hand_lines": {
+    "2": 173
+   },
+   "illustration_code_majority_tokens": "B",
+   "illustration_tokens": {
+    "B": 1440
+   },
+   "lfd_hand": "2",
+   "lines_all": 173,
+   "lines_kept": 173,
+   "locus_types": {
+    "P0": 173
+   },
+   "pages": [
+    "f79r",
+    "f79v",
+    "f80r",
+    "f80v"
+   ],
+   "paragraphs_kept": 28,
+   "quire_code": "M",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 1440
+  },
+  "N-1": {
+   "bifolio": "N-1",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 132
+   },
+   "hand_lines": {
+    "2": 132
+   },
+   "illustration_code_majority_tokens": "T",
+   "illustration_tokens": {
+    "C": 97,
+    "T": 1141
+   },
+   "lfd_hand": "2",
+   "lines_all": 132,
+   "lines_kept": 132,
+   "locus_types": {
+    "P0": 128,
+    "Pc": 2,
+    "Pr": 2
+   },
+   "pages": [
+    "f85r1",
+    "f86v4",
+    "f86v6",
+    "f86v5",
+    "f86v3"
+   ],
+   "paragraphs_kept": 21,
+   "quire_code": "N",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 1238
+  },
+  "O-1": {
+   "bifolio": "O-1",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 66
+   },
+   "hand_lines": {
+    "1": 66
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 447
+   },
+   "lfd_hand": "1",
+   "lines_all": 66,
+   "lines_kept": 66,
+   "locus_types": {
+    "P0": 65,
+    "Pr": 1
+   },
+   "pages": [
+    "f87r",
+    "f87v",
+    "f90r1",
+    "f90r2",
+    "f90v2",
+    "f90v1"
+   ],
+   "paragraphs_kept": 10,
+   "quire_code": "O",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 447
+  },
+  "O-2": {
+   "bifolio": "O-2",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 89
+   },
+   "hand_lines": {
+    "1": 89
+   },
+   "illustration_code_majority_tokens": "P",
+   "illustration_tokens": {
+    "P": 841
+   },
+   "lfd_hand": "1",
+   "lines_all": 89,
+   "lines_kept": 89,
+   "locus_types": {
+    "P0": 89
+   },
+   "pages": [
+    "f88r",
+    "f88v",
+    "f89r1",
+    "f89r2",
+    "f89v2",
+    "f89v1"
+   ],
+   "paragraphs_kept": 17,
+   "quire_code": "O",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 841
+  },
+  "Q-1": {
+   "bifolio": "Q-1",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 68
+   },
+   "hand_lines": {
+    "1": 68
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 370
+   },
+   "lfd_hand": "1",
+   "lines_all": 68,
+   "lines_kept": 68,
+   "locus_types": {
+    "P0": 68
+   },
+   "pages": [
+    "f93r",
+    "f93v",
+    "f96r",
+    "f96v"
+   ],
+   "paragraphs_kept": 4,
+   "quire_code": "Q",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 370
+  },
+  "Q-2": {
+   "bifolio": "Q-2",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 61
+   },
+   "hand_lines": {
+    "3": 61
+   },
+   "illustration_code_majority_tokens": "H",
+   "illustration_tokens": {
+    "H": 501
+   },
+   "lfd_hand": "3",
+   "lines_all": 61,
+   "lines_kept": 61,
+   "locus_types": {
+    "P0": 60,
+    "Pc": 1
+   },
+   "pages": [
+    "f94r",
+    "f94v",
+    "f95r1",
+    "f95r2",
+    "f95v2",
+    "f95v1"
+   ],
+   "paragraphs_kept": 13,
+   "quire_code": "Q",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 501
+  },
+  "S-1": {
+   "bifolio": "S-1",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 95
+   },
+   "hand_lines": {
+    "1": 95
+   },
+   "illustration_code_majority_tokens": "P",
+   "illustration_tokens": {
+    "P": 769
+   },
+   "lfd_hand": "1",
+   "lines_all": 96,
+   "lines_kept": 95,
+   "locus_types": {
+    "P0": 96
+   },
+   "pages": [
+    "f99r",
+    "f99v",
+    "f102r1",
+    "f102r2",
+    "f102v2",
+    "f102v1"
+   ],
+   "paragraphs_kept": 18,
+   "quire_code": "S",
+   "single_token_lines_dropped": [
+    "f99v.43,+P0"
+   ],
+   "tokens_kept": 769
+  },
+  "S-2": {
+   "bifolio": "S-2",
+   "currier_language": "A",
+   "currier_lines": {
+    "A": 39
+   },
+   "hand_lines": {
+    "1": 39
+   },
+   "illustration_code_majority_tokens": "P",
+   "illustration_tokens": {
+    "P": 551
+   },
+   "lfd_hand": "1",
+   "lines_all": 39,
+   "lines_kept": 39,
+   "locus_types": {
+    "P0": 38,
+    "Pc": 1
+   },
+   "pages": [
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v"
+   ],
+   "paragraphs_kept": 9,
+   "quire_code": "S",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 551
+  },
+  "T-1": {
+   "bifolio": "T-1",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 150
+   },
+   "hand_lines": {
+    "3": 150
+   },
+   "illustration_code_majority_tokens": "S",
+   "illustration_tokens": {
+    "S": 1439
+   },
+   "lfd_hand": "3",
+   "lines_all": 150,
+   "lines_kept": 150,
+   "locus_types": {
+    "P0": 150
+   },
+   "pages": [
+    "f103r",
+    "f103v",
+    "f116r"
+   ],
+   "paragraphs_kept": 39,
+   "quire_code": "T",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 1439
+  },
+  "T-2": {
+   "bifolio": "T-2",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 179
+   },
+   "hand_lines": {
+    "3": 134,
+    "@": 45
+   },
+   "illustration_code_majority_tokens": "S",
+   "illustration_tokens": {
+    "S": 1666
+   },
+   "lfd_hand": "3",
+   "lines_all": 179,
+   "lines_kept": 179,
+   "locus_types": {
+    "P0": 179
+   },
+   "pages": [
+    "f104r",
+    "f104v",
+    "f115r",
+    "f115v"
+   ],
+   "paragraphs_kept": 52,
+   "quire_code": "T",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 1666
+  },
+  "T-3": {
+   "bifolio": "T-3",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 160
+   },
+   "hand_lines": {
+    "3": 160
+   },
+   "illustration_code_majority_tokens": "S",
+   "illustration_tokens": {
+    "S": 1499
+   },
+   "lfd_hand": "3",
+   "lines_all": 161,
+   "lines_kept": 160,
+   "locus_types": {
+    "P0": 158,
+    "Pc": 1,
+    "Pr": 2
+   },
+   "pages": [
+    "f105r",
+    "f105v",
+    "f114r",
+    "f114v"
+   ],
+   "paragraphs_kept": 45,
+   "quire_code": "T",
+   "single_token_lines_dropped": [
+    "f114r.3,+P0"
+   ],
+   "tokens_kept": 1499
+  },
+  "T-4": {
+   "bifolio": "T-4",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 194
+   },
+   "hand_lines": {
+    "3": 194
+   },
+   "illustration_code_majority_tokens": "S",
+   "illustration_tokens": {
+    "S": 1750
+   },
+   "lfd_hand": "3",
+   "lines_all": 194,
+   "lines_kept": 194,
+   "locus_types": {
+    "P0": 194
+   },
+   "pages": [
+    "f106r",
+    "f106v",
+    "f113r",
+    "f113v"
+   ],
+   "paragraphs_kept": 61,
+   "quire_code": "T",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 1750
+  },
+  "T-5": {
+   "bifolio": "T-5",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 192
+   },
+   "hand_lines": {
+    "3": 192
+   },
+   "illustration_code_majority_tokens": "S",
+   "illustration_tokens": {
+    "S": 1640
+   },
+   "lfd_hand": "3",
+   "lines_all": 192,
+   "lines_kept": 192,
+   "locus_types": {
+    "P0": 192
+   },
+   "pages": [
+    "f107r",
+    "f107v",
+    "f112r",
+    "f112v"
+   ],
+   "paragraphs_kept": 53,
+   "quire_code": "T",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 1640
+  },
+  "T-6": {
+   "bifolio": "T-6",
+   "currier_language": "B",
+   "currier_lines": {
+    "B": 208
+   },
+   "hand_lines": {
+    "3": 208
+   },
+   "illustration_code_majority_tokens": "S",
+   "illustration_tokens": {
+    "S": 2098
+   },
+   "lfd_hand": "3",
+   "lines_all": 208,
+   "lines_kept": 208,
+   "locus_types": {
+    "P0": 207,
+    "Pr": 1
+   },
+   "pages": [
+    "f108r",
+    "f108v",
+    "f111r",
+    "f111v"
+   ],
+   "paragraphs_kept": 35,
+   "quire_code": "T",
+   "single_token_lines_dropped": [],
+   "tokens_kept": 2098
+  }
+ },
+ "created": "2026-12-24",
+ "currierB_limitation_check": {
+  "nonQ20_currierB_excluding_all_quireM": {
+   "bifolio_count": 9,
+   "bifolios": [
+    "D-2",
+    "E-1",
+    "E-2",
+    "F-1",
+    "F-3",
+    "G-2",
+    "H-1",
+    "N-1",
+    "Q-2"
+   ],
+   "lines": 540,
+   "paragraphs": 92,
+   "tokens": 4763
+  },
+  "nonQ20_currierB_including_nonfocal_quireM": {
+   "bifolio_count": 13,
+   "bifolios": [
+    "D-2",
+    "E-1",
+    "E-2",
+    "F-1",
+    "F-3",
+    "G-2",
+    "H-1",
+    "M-2",
+    "M-3",
+    "M-4",
+    "M-5",
+    "N-1",
+    "Q-2"
+   ],
+   "lines": 1150,
+   "paragraphs": 161,
+   "tokens": 9762
+  },
+  "nonfocal_quireM": {
+   "bifolio_count": 4,
+   "bifolios": [
+    "M-2",
+    "M-3",
+    "M-4",
+    "M-5"
+   ],
+   "lines": 610,
+   "paragraphs": 69,
+   "tokens": 4999
+  }
+ },
+ "disclosure": "M-2..M-5 contribute 4,999 of 9,762 tokens (about half) of the 13-bifolio primary Currier B pool and are adjacent to mined M-1; both pools are reported.",
+ "eligibility": {
+  "drop_single_token_lines": true,
+  "running_paragraph_text": "locus_type begins with 'P' (all 3,986 Step 4A retained lines are P0/P1/Pc/Pr; standalone labels and non-paragraph loci are already absent from Step 4A v0.6)",
+  "single_token_lines_in_input": [
+   "f8v.11,+P0",
+   "f27r.13,+Pc",
+   "f37v.13,+P0",
+   "f99v.43,+P0",
+   "f114r.3,+P0"
+  ]
+ },
+ "file": "STUDY_02_BIFOLIO_SPLIT_2026-12-24.json",
+ "group_counts": {
+  "excluded_M1": {
+   "bifolio_count": 1,
+   "bifolios": [
+    "M-1"
+   ],
+   "lines": 155,
+   "paragraphs": 17,
+   "tokens": 1292
+  },
+  "excluded_f8v_bifolio": {
+   "bifolio_count": 1,
+   "bifolios": [
+    "A-1"
+   ],
+   "lines": 68,
+   "paragraphs": 11,
+   "tokens": 532
+  },
+  "excluded_quire20": {
+   "bifolio_count": 6,
+   "bifolios": [
+    "T-1",
+    "T-2",
+    "T-3",
+    "T-4",
+    "T-5",
+    "T-6"
+   ],
+   "lines": 1083,
+   "paragraphs": 285,
+   "tokens": 10092
+  },
+  "pool_currierA_secondary": {
+   "bifolio_count": 27,
+   "bifolios": [
+    "A-2",
+    "A-3",
+    "A-4",
+    "B-1",
+    "B-2",
+    "B-3",
+    "B-4",
+    "C-1",
+    "C-2",
+    "C-3",
+    "C-4",
+    "D-1",
+    "D-3",
+    "D-4",
+    "E-3",
+    "E-4",
+    "F-2",
+    "F-4",
+    "G-1",
+    "G-3",
+    "G-4",
+    "H-2",
+    "O-1",
+    "O-2",
+    "Q-1",
+    "S-1",
+    "S-2"
+   ],
+   "lines": 1482,
+   "paragraphs": 225,
+   "tokens": 10017
+  },
+  "pool_currierB_primary_nonfocal_quireM": {
+   "bifolio_count": 4,
+   "bifolios": [
+    "M-2",
+    "M-3",
+    "M-4",
+    "M-5"
+   ],
+   "lines": 610,
+   "paragraphs": 69,
+   "tokens": 4999
+  },
+  "pool_currierB_strict_holdout_sensitivity_nonM": {
+   "bifolio_count": 9,
+   "bifolios": [
+    "D-2",
+    "E-1",
+    "E-2",
+    "F-1",
+    "F-3",
+    "G-2",
+    "H-1",
+    "N-1",
+    "Q-2"
+   ],
+   "lines": 540,
+   "paragraphs": 92,
+   "tokens": 4763
+  },
+  "unlabelled_currier_documented": {
+   "bifolio_count": 2,
+   "bifolios": [
+    "I-1",
+    "J-1"
+   ],
+   "lines": 43,
+   "paragraphs": 8,
+   "tokens": 352
+  }
+ },
+ "hard_exclusions_whole_bifolios": {
+  "M1": {
+   "pages": [
+    "f75r",
+    "f75v",
+    "f84r",
+    "f84v"
+   ],
+   "reason": "frozen f75v/f84r and Study 04 junction f84v.14",
+   "rule": "physical_bifolio == 'M-1'"
+  },
+  "f8v_bifolio": {
+   "bifolio": "A-1",
+   "pages": [
+    "f1r",
+    "f1v",
+    "f8r",
+    "f8v"
+   ],
+   "reason": "Study 15 X08-X10 site f8v.16"
+  },
+  "quire20": {
+   "bifolios": [
+    "T-1",
+    "T-2",
+    "T-3",
+    "T-4",
+    "T-5",
+    "T-6"
+   ],
+   "includes": "f103-f108, f111-f116 (f108r/v on T-6)",
+   "rule": "quire_code == 'T'"
+  }
+ },
+ "input": {
+  "fields_used": [
+   "quire_code",
+   "physical_bifolio",
+   "page_id",
+   "locus_id",
+   "locus_type",
+   "currier_language",
+   "lfd_hand",
+   "illustration_code",
+   "paragraph_index",
+   "token_count"
+  ],
+  "path": "/workspace/car_verify/h/INPUTS/voynich_step4a_line_records_v0.6.jsonl",
+  "records": 3986,
+  "sha256": "1232410bef6548f78408f19b5068621be9eb970683b810be2299f6deb739de9b"
+ },
+ "kim_decision_2026_12_24": "Primary Currier B pool = 13 bifolios including non-focal Quire M (M-2..M-5, f76-f83), still excluding all of M-1, Q20 and A-1. The 9-bifolio pool without Quire M is the strict-holdout sensitivity stratum. Only labels changed; bifolio membership and arm assignments are identical to v1.",
+ "metadata_only": true,
+ "no_target_scores_computed": true,
+ "nonfocal_quire_m_in_primary": {
+  "pages": [
+   "f76r",
+   "f76v",
+   "f77r",
+   "f77v",
+   "f78r",
+   "f78v",
+   "f79r",
+   "f79v",
+   "f80r",
+   "f80v",
+   "f81r",
+   "f81v",
+   "f82r",
+   "f82v",
+   "f83r",
+   "f83v"
+  ],
+  "quire_m_sensitivity": [
+   "M-2",
+   "M-3",
+   "M-4",
+   "M-5"
+  ]
+ },
+ "revision": "v2",
+ "seed": 20261224,
+ "splits": {
+  "currierA_secondary": {
+   "assignment_log": [
+    {
+     "arm": "calibration",
+     "bifolio": "A-2",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "A-3",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "A-4",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "B-1",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "B-2",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "B-3",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "B-4",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "C-1",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "C-2",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "C-3",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "C-4",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "D-1",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "D-3",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "D-4",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "E-3",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "E-4",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "F-2",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "F-4",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "G-1",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "G-3",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "G-4",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "H-2",
+     "stratum": "hand3|S"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "O-1",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "O-2",
+     "stratum": "hand1|P"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "Q-1",
+     "stratum": "hand1|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "S-1",
+     "stratum": "hand1|P"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "S-2",
+     "stratum": "hand1|P"
+    }
+   ],
+   "calibration": {
+    "bifolio_count": 14,
+    "bifolios": [
+     "A-2",
+     "A-3",
+     "A-4",
+     "B-1",
+     "B-2",
+     "B-4",
+     "D-1",
+     "D-4",
+     "E-4",
+     "F-2",
+     "H-2",
+     "O-1",
+     "O-2",
+     "Q-1"
+    ],
+    "lines": 773,
+    "paragraphs": 117,
+    "tokens": 5196
+   },
+   "evaluation": {
+    "bifolio_count": 13,
+    "bifolios": [
+     "B-3",
+     "C-1",
+     "C-2",
+     "C-3",
+     "C-4",
+     "D-3",
+     "E-3",
+     "F-4",
+     "G-1",
+     "G-3",
+     "G-4",
+     "S-1",
+     "S-2"
+    ],
+    "lines": 709,
+    "paragraphs": 108,
+    "tokens": 4821
+   },
+   "odd_strata": [
+    "hand1|H",
+    "hand1|P",
+    "hand3|S"
+   ],
+   "pool": "non-Q20 Currier A (secondary)",
+   "pool_counts": {
+    "bifolio_count": 27,
+    "bifolios": [
+     "A-2",
+     "A-3",
+     "A-4",
+     "B-1",
+     "B-2",
+     "B-3",
+     "B-4",
+     "C-1",
+     "C-2",
+     "C-3",
+     "C-4",
+     "D-1",
+     "D-3",
+     "D-4",
+     "E-3",
+     "E-4",
+     "F-2",
+     "F-4",
+     "G-1",
+     "G-3",
+     "G-4",
+     "H-2",
+     "O-1",
+     "O-2",
+     "Q-1",
+     "S-1",
+     "S-2"
+    ],
+    "lines": 1482,
+    "paragraphs": 225,
+    "tokens": 10017
+   },
+   "stratification": "lfd_hand x majority-token illustration_code; strata sorted; members sorted by bifolio code then shuffled with random.Random(SEED); alternating arms; odd-stratum extra goes to the arm with fewer bifolios so far (tie -> calibration)"
+  },
+  "currierB_primary_with_nonfocal_quireM": {
+   "assignment_log": [
+    {
+     "arm": "calibration",
+     "bifolio": "D-2",
+     "stratum": "hand2|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "E-1",
+     "stratum": "hand2|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "E-2",
+     "stratum": "hand2|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "F-1",
+     "stratum": "hand5|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "F-3",
+     "stratum": "hand2|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "G-2",
+     "stratum": "hand2|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "H-1",
+     "stratum": "hand5|T"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "M-2",
+     "stratum": "hand2|B"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "M-3",
+     "stratum": "hand2|B"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "M-4",
+     "stratum": "hand2|B"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "M-5",
+     "stratum": "hand2|B"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "N-1",
+     "stratum": "hand2|T"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "Q-2",
+     "stratum": "hand3|H"
+    }
+   ],
+   "calibration": {
+    "bifolio_count": 7,
+    "bifolios": [
+     "D-2",
+     "F-3",
+     "G-2",
+     "H-1",
+     "M-3",
+     "M-5",
+     "Q-2"
+    ],
+    "lines": 582,
+    "paragraphs": 92,
+    "tokens": 4859
+   },
+   "evaluation": {
+    "bifolio_count": 6,
+    "bifolios": [
+     "E-1",
+     "E-2",
+     "F-1",
+     "M-2",
+     "M-4",
+     "N-1"
+    ],
+    "lines": 568,
+    "paragraphs": 69,
+    "tokens": 4903
+   },
+   "odd_strata": [
+    "hand2|H",
+    "hand2|T",
+    "hand3|H",
+    "hand5|H",
+    "hand5|T"
+   ],
+   "pool": "non-Q20 Currier B including non-focal Quire M M-2..M-5 (PRIMARY confirmatory pool, 13 bifolios; locked by Kim 24 December 2026)",
+   "pool_counts": {
+    "bifolio_count": 13,
+    "bifolios": [
+     "D-2",
+     "E-1",
+     "E-2",
+     "F-1",
+     "F-3",
+     "G-2",
+     "H-1",
+     "M-2",
+     "M-3",
+     "M-4",
+     "M-5",
+     "N-1",
+     "Q-2"
+    ],
+    "lines": 1150,
+    "paragraphs": 161,
+    "tokens": 9762
+   },
+   "stratification": "lfd_hand x majority-token illustration_code; strata sorted; members sorted by bifolio code then shuffled with random.Random(SEED); alternating arms; odd-stratum extra goes to the arm with fewer bifolios so far (tie -> calibration)"
+  },
+  "currierB_strict_holdout_sensitivity_without_quireM": {
+   "assignment_log": [
+    {
+     "arm": "calibration",
+     "bifolio": "D-2",
+     "stratum": "hand2|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "E-1",
+     "stratum": "hand2|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "E-2",
+     "stratum": "hand2|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "F-1",
+     "stratum": "hand5|H"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "F-3",
+     "stratum": "hand2|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "G-2",
+     "stratum": "hand2|H"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "H-1",
+     "stratum": "hand5|T"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "N-1",
+     "stratum": "hand2|T"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "Q-2",
+     "stratum": "hand3|H"
+    }
+   ],
+   "calibration": {
+    "bifolio_count": 5,
+    "bifolios": [
+     "D-2",
+     "E-1",
+     "G-2",
+     "H-1",
+     "Q-2"
+    ],
+    "lines": 257,
+    "paragraphs": 44,
+    "tokens": 2094
+   },
+   "evaluation": {
+    "bifolio_count": 4,
+    "bifolios": [
+     "E-2",
+     "F-1",
+     "F-3",
+     "N-1"
+    ],
+    "lines": 283,
+    "paragraphs": 48,
+    "tokens": 2669
+   },
+   "odd_strata": [
+    "hand2|H",
+    "hand2|T",
+    "hand3|H",
+    "hand5|H",
+    "hand5|T"
+   ],
+   "pool": "non-Q20 Currier B, Quire M excluded (strict-holdout sensitivity stratum, 9 bifolios)",
+   "pool_counts": {
+    "bifolio_count": 9,
+    "bifolios": [
+     "D-2",
+     "E-1",
+     "E-2",
+     "F-1",
+     "F-3",
+     "G-2",
+     "H-1",
+     "N-1",
+     "Q-2"
+    ],
+    "lines": 540,
+    "paragraphs": 92,
+    "tokens": 4763
+   },
+   "stratification": "lfd_hand x majority-token illustration_code; strata sorted; members sorted by bifolio code then shuffled with random.Random(SEED); alternating arms; odd-stratum extra goes to the arm with fewer bifolios so far (tie -> calibration)"
+  },
+  "nonfocal_quireM_only": {
+   "assignment_log": [
+    {
+     "arm": "evaluation",
+     "bifolio": "M-2",
+     "stratum": "hand2|B"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "M-3",
+     "stratum": "hand2|B"
+    },
+    {
+     "arm": "evaluation",
+     "bifolio": "M-4",
+     "stratum": "hand2|B"
+    },
+    {
+     "arm": "calibration",
+     "bifolio": "M-5",
+     "stratum": "hand2|B"
+    }
+   ],
+   "calibration": {
+    "bifolio_count": 2,
+    "bifolios": [
+     "M-3",
+     "M-5"
+    ],
+    "lines": 316,
+    "paragraphs": 43,
+    "tokens": 2593
+   },
+   "evaluation": {
+    "bifolio_count": 2,
+    "bifolios": [
+     "M-2",
+     "M-4"
+    ],
+    "lines": 294,
+    "paragraphs": 26,
+    "tokens": 2406
+   },
+   "odd_strata": [],
+   "pool": "non-focal Quire M alone (M-2..M-5), recorded for transparency",
+   "pool_counts": {
+    "bifolio_count": 4,
+    "bifolios": [
+     "M-2",
+     "M-3",
+     "M-4",
+     "M-5"
+    ],
+    "lines": 610,
+    "paragraphs": 69,
+    "tokens": 4999
+   },
+   "stratification": "lfd_hand x majority-token illustration_code; strata sorted; members sorted by bifolio code then shuffled with random.Random(SEED); alternating arms; odd-stratum extra goes to the arm with fewer bifolios so far (tie -> calibration)"
+  }
+ },
+ "status": "FROZEN SPLIT DRAFT - AWAITING KIM'S SIGN-OFF (new_test_authorized: false)",
+ "study": "Study #2 - 4-Target Joint Benchmark on Non-Q20 Quires",
+ "supersedes": {
+  "file": "_superseded/STUDY_02_BIFOLIO_SPLIT_2026-12-24_v1_a124148b.json",
+  "sha256": "a124148b7435b7f8e116a3da6d565cfb76266ffe9df1a3a86b43976120636990"
+ },
+ "unlabelled_currier": {
+  "bifolios": [
+   "I-1",
+   "J-1"
+  ],
+  "note": "I-1 and J-1 have no Currier label; documented, not in primary or secondary pools. H-2 is Currier A on f58r/f58v with 6 unlabelled lines on f65v; kept in Currier A as a whole sheet, f65v lines flagged."
+ }
+}

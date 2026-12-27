@@ -1,0 +1,207 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "title": "Which differences are tolerable for which task?",
+    "study_id": "senior_historical_equivalence_by_task_v0_1",
+    "created": "2026-12-16",
+    "version": "0.1",
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "authoritative_role": "SCIENTIFIC_QUESTION_REFINEMENT_AND_UNCOMMISSIONED_OPPORTUNITIES"
+  },
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "candidate_only": true,
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "junior_independent": true,
+  "automatic_successor_authorized": false,
+  "central_question": "Which differences could a maker or reader tolerate, and for which task?",
+  "anchors": [
+    "r19",
+    "r217",
+    "r218",
+    "r378"
+  ],
+  "interpretation": "Treat historical equivalence as a question for each task. A short sequence may remain recognizable across different gaps while its place on the page helps a reader continue or group the writing. The evidence does not identify a historical word, referent or operation. The earlier discussion remains the record of the historical question.",
+  "tasks": [
+    {
+      "task": "Recognize a form",
+      "evidence": "Guided readers distinguished many C and cc examples on T6.",
+      "missing": "Independent transfer and historically grounded identity.",
+      "links": [
+        "T07",
+        "T12"
+      ]
+    },
+    {
+      "task": "Recognize or reproduce an order",
+      "evidence": "The same three groups recur at different depths and with different exterior spacing.",
+      "missing": "A basis for identifying the original act of copying, remembering or composing.",
+      "links": [
+        "T04",
+        "T09",
+        "T10"
+      ]
+    },
+    {
+      "task": "Continue or group a passage",
+      "evidence": "A stem crossing has a continuous counterpart. Two readers preferred the same f99v grouping.",
+      "missing": "An independently known route or original grouping.",
+      "links": [
+        "R01",
+        "R08"
+      ]
+    },
+    {
+      "task": "Place an inscription",
+      "evidence": "In Dark Aries an inscription stays in the following gap when a held star changes sides.",
+      "missing": "A second separating configuration and a clear model of usable space.",
+      "links": [
+        "Z03",
+        "Z07",
+        "Z14"
+      ]
+    },
+    {
+      "task": "Associate writing with an object",
+      "evidence": "Order, count and distance can give different allocations. The component selected for comparison can change an apparent scale difference.",
+      "missing": "Independent evidence of attachment or a repeated referent.",
+      "links": [
+        "P04",
+        "R02",
+        "R03",
+        "R07"
+      ]
+    },
+    {
+      "task": "Interpret a passage",
+      "evidence": "A linear copy may discard information that a modern reader uses to navigate.",
+      "missing": "A historically checkable change of value with other relations held fixed. Meaning remains unresolved.",
+      "links": [
+        "R06",
+        "P05",
+        "H06"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "status": "Supported description",
+      "account": "Some short sequences recur across changes of spacing and position. Local inventories differ. Layout matters for some placement and continuation judgments."
+    },
+    {
+      "status": "Working explanation",
+      "account": "Local repertoire, line and paragraph conventions, penmanship and available space could interact. This account is flexible and still owes a joint prediction that separates it from rivals."
+    },
+    {
+      "status": "Open hypothesis",
+      "account": "A common operation coordinating sign choice, interval and location would need to predict independent outcomes beyond those local effects. No universal exchange rule, encoded remainder count or conserved width follows."
+    }
+  ],
+  "opportunities": [
+    {
+      "priority": 1,
+      "question": "Does a terminal form follow anticipated closure or immediate physical clearance?",
+      "witnesses": [
+        "S01",
+        "S02",
+        "H01",
+        "T04"
+      ],
+      "comparison": "First check for a securely corresponding run with ample room and few groups left versus a tighter run with more groups to come. Establish clearance at an independent boundary. Preserve detailed readings.",
+      "decision": "A specific difference following ordinal depth would favour anticipated closure. One following clearance would favour accommodation. Unchanged forms constrain compulsory conversion. Repertoire remains an alternative. Stop if no credible counterpart exists. Earlier strict searches found no cross-sheet triple within quire 1 or within quire 3."
+    },
+    {
+      "priority": 2,
+      "question": "Does miniature 213 preserve one component or both?",
+      "witnesses": [
+        "P03",
+        "P04"
+      ],
+      "comparison": "Inspect the central joint, hatching, bases and lower outline against the f23r units and miniature 240.",
+      "decision": "Two bases and a joint favour a reduced double structure. One securely matched component would change the scale comparison. The fold may require another exposure. Neither outcome identifies a name."
+    },
+    {
+      "priority": 3,
+      "question": "Can a second zodiac configuration separate placement rules?",
+      "witnesses": [
+        "Z03",
+        "Z07",
+        "Z14"
+      ],
+      "comparison": "Seek a configuration on another support where faces, available gaps and stars move differently. Retain f73r.17 and f73v.8–9 as excluded from the primary comparison.",
+      "decision": "A divergent configuration can challenge a placement reference. A reference for placement need not identify ownership. The same interpolation cannot recover missing contours."
+    },
+    {
+      "priority": 4,
+      "question": "Does guided low-curve recognition transfer beyond T6?",
+      "witnesses": [
+        "T07"
+      ],
+      "comparison": "Keep the guide and both GC contexts before 7 and 8 fixed on another support. Track errors separately in both directions.",
+      "decision": "Success across sheets would broaden the graphical observation. Failure could reflect local joining or image quality. The RF contact question remains separate."
+    },
+    {
+      "priority": 5,
+      "question": "Can correspondence be fixed independently of resemblance?",
+      "witnesses": [
+        "R05",
+        "P04",
+        "R08"
+      ],
+      "comparison": "Look for a connector, a securely ordered correction, an independently identified component or an external historical witness.",
+      "decision": "Such a witness could outrank the other proposals. Keep f88r and f99v closed on the present evidence. A weaker visual match chosen after seeing lettering would not qualify."
+    }
+  ],
+  "carry_forward": [
+    "Paragraph interiors at matched distance",
+    "Unoccupied opportunities for resumption",
+    "Marker usability",
+    "Recipe-star reliability",
+    "f116r transition",
+    "Gallows clearance",
+    "Stroke chronology",
+    "Historical sources and reader function"
+  ],
+  "deprioritized": [
+    "More f18 substring searches",
+    "Another broad oteos sector census",
+    "Retuning the same 64 masks",
+    "Repeating the same internal-gap screen"
+  ],
+  "discussion_basis": "frontier_historical_equivalence_red_thread_discussion_v0_1",
+  "route": "3-06",
+  "new_audit_rows": 0,
+  "execution_authorized": false,
+  "earlier_priorities": [
+    {
+      "priority": 1,
+      "topic": "Paragraph interiors at matched distance",
+      "status": "STOP_BEFORE_TARGET_SCORING",
+      "closeout": "SCIENTIFIC_REASSESSMENT/PRIORITY_1_PARAGRAPH_INTERIORS/README.md",
+      "publication_commit": "8260939bbcb3e336d1b47b2983ed61b37143b227",
+      "scientific_question": "UNRESOLVED",
+      "manuscript_scoring": false
+    },
+    {
+      "priority": 2,
+      "topic": "Physical opportunities for resumption",
+      "status": "STOPPED_AT_FEASIBILITY",
+      "closeout": "SCIENTIFIC_REASSESSMENT/PRIORITY_2_PHYSICAL_RESUMPTION/README.md",
+      "publication_commit": "3a31031ed054f0ed9c3f72023f3947605de08f71",
+      "scientific_question": "UNRESOLVED",
+      "eligible_pilot_onsets": 0,
+      "pilot_outcome_scoring": false
+    },
+    {
+      "priority": 3,
+      "topic": "Marker usability",
+      "status": "DEFERRED_NOT_STARTED"
+    }
+  ],
+  "order_scope": "Five proposals in review order. No change to inherited route priority or activation. Occupied extent is distinct from available room.",
+  "source": {
+    "path": "SCIENTIFIC_REASSESSMENT/2026-12-16_BEFORE_V9_0/Unresolved_Opportunities.md",
+    "bytes": 8421,
+    "git_blob_sha1": "2731ef8a426e49e508db6d4b23bfe2930c10baa9",
+    "sha256": "39dddb2e6eedc3546ae0bc94e15a8c7cfc938e011c53ad536b0095a6f066ff40"
+  }
+}

@@ -1,0 +1,23 @@
+target_id,physical_bifolio,locus,token_ordinal_1based,controls,open_superiority,stop_superiority,open_wins,stop_wins,both,open_only,stop_only,neither,open_win_stop_tie,open_tie_stop_win,both_tie,open_tie_stop_loss,open_loss_stop_tie,any_tie,both_rate,both_min_given_win_counts,both_max_given_win_counts,open_reference,stop_reference,each_wins_somewhere,same_control_co_win,same_control_all,control_outcomes_1based,plot_key
+"f8v.3,+P0::b1-b2::collision@3",A-1,f8v.3,4,5,0.2,1.0,1,5,1,0,4,0,0,0,0,0,0,0,0.2,1,1,<=0.40,>=0.60,1,1,0,f1r.2#4=stop_only | f1r.3#4=stop_only | f1r.8#4=stop_only | f1r.13#4=both | f1r.25#4=stop_only,B
+"f8v.4,+P0::b1-b2::collision@2",A-1,f8v.4,3,4,1.0,0.75,4,3,3,1,0,0,0,0,0,0,0,0,0.75,3,3,>=0.60,>=0.60,1,1,0,f1r.12#3=open_only | f1r.18#3=both | f1r.19#3=both | f1r.26#3=both,H
+"f9v.6,+P0::b1-b2::collision@4",B-1,f9v.6,5,2,1.0,1.0,2,2,2,0,0,0,0,0,0,0,0,0,1.0,2,2,>=0.60,>=0.60,1,1,1,f16v.8#5=both | f16v.9#5=both,G
+"f9v.7,+P0::b1-b2::collision@5",B-1,f9v.7,6,2,0.0,1.0,0,2,0,0,2,0,0,0,0,0,0,0,0.0,0,0,<=0.40,>=0.60,0,0,0,f16v.8#6=stop_only | f16v.9#6=stop_only,A
+"f26r.8,+P0::b1-b2::collision@5",D-2,f26r.8,6,8,0.625,0.125,5,1,0,5,1,2,0,0,0,0,0,0,0.0,0,1,>=0.60,<=0.40,1,0,0,f26v.2#6=open_only | f26v.4#6=neither | f26v.5#6=neither | f26v.7#6=stop_only | f26v.8#6=open_only | f31v.3#6=open_only | f31v.4#6=open_only | f31v.7#6=open_only,I
+"f26r.9,+P0::b1-b2::collision@5",D-2,f26r.9,6,8,0.875,1.0,7,8,7,0,1,0,0,0,0,0,0,0,0.875,7,7,>=0.60,>=0.60,1,1,0,f26v.2#6=both | f26v.4#6=stop_only | f26v.5#6=both | f26v.7#6=both | f26v.8#6=both | f31v.3#6=both | f31v.4#6=both | f31v.7#6=both,F
+"f27v.7,+P0::b1-b2::collision@3",D-3,f27v.7,4,3,0.6666666666666666,1.0,2,3,2,0,1,0,0,0,0,0,0,0,0.6666666666666666,2,2,>=0.60,>=0.60,1,1,0,f27r.11#4=both | f30r.5#4=stop_only | f30v.4#4=both,D
+"f30r.11,+P0::b1-b2::collision@6",D-3,f30r.11,7,1,1.0,0.0,1,0,0,1,0,0,0,0,0,0,0,0,0.0,0,0,>=0.60,<=0.40,0,0,0,f30v.2#7=open_only,K
+"f28v.8,+P0::b1-b2::collision@5",D-4,f28v.8,6,1,0.0,0.0,0,0,0,0,0,1,0,0,0,0,0,0,0.0,0,0,<=0.40,<=0.40,0,0,0,f28v.2#6=neither,J
+"f29v.6,+P0::b1-b2::collision@5",D-4,f29v.6,6,2,1.0,1.0,2,2,2,0,0,0,0,0,0,0,0,0,1.0,2,2,>=0.60,>=0.60,1,1,1,f28v.5#6=both | f29r.2#6=both,G
+"f29v.7,+P0::b1-b2::collision@5",D-4,f29v.7,6,2,0.5,1.0,1,2,1,0,1,0,0,0,0,0,0,0,0.5,1,1,interior,>=0.60,1,1,0,f28v.5#6=stop_only | f29r.2#6=both,C
+"f33v.2,+P0::b1-b2::collision@3",E-1,f33v.2,4,1,0.0,0.0,0,0,0,0,0,1,0,0,0,0,0,0,0.0,0,0,<=0.40,<=0.40,0,0,0,f33r.2#4=neither,J
+"f33v.9,+P0::b1-b2::collision@8",E-1,f33v.9,9,2,1.0,1.0,2,2,2,0,0,0,0,0,0,0,0,0,1.0,2,2,>=0.60,>=0.60,1,1,1,f33r.4#9=both | f33r.5#9=both,G
+"f42v.4,+P0::b1-b2::collision@4",F-2,f42v.4,5,1,1.0,1.0,1,1,1,0,0,0,0,0,0,0,0,0,1.0,1,1,>=0.60,>=0.60,1,1,1,f42r.8#5=both,G
+"f42v.5,+P0::b1-b2::collision@3",F-2,f42v.5,4,3,0.6666666666666666,1.0,2,3,2,0,1,0,0,0,0,0,0,0,0.6666666666666666,2,2,>=0.60,>=0.60,1,1,0,f42r.18#4=stop_only | f47r.4#4=both | f47r.9#4=both,D
+"f75r.17,+P0::b1-b2::collision@3",M-1,f75r.17,4,6,0.8333333333333334,1.0,5,6,5,0,1,0,0,0,0,0,0,0,0.8333333333333334,5,5,>=0.60,>=0.60,1,1,0,f75r.33#4=both | f75r.34#4=both | f75r.35#4=stop_only | f84r.33#4=both | f84v.33#4=both | f84v.38#4=both,E
+"f90v1.3,+P0::b1-b2::collision@5",O-1,f90v1.3,6,2,1.0,1.0,2,2,2,0,0,0,0,0,0,0,0,0,1.0,2,2,>=0.60,>=0.60,1,1,1,f90r1.7#6=both | f90r1.8#6=both,G
+"f90v1.4,+P0::b1-b2::collision@5",O-1,f90v1.4,6,2,0.0,1.0,0,2,0,0,2,0,0,0,0,0,0,0,0.0,0,0,<=0.40,>=0.60,0,0,0,f90r1.7#6=stop_only | f90r1.8#6=stop_only,A
+"f90v1.5,+P0::b1-b2::collision@5",O-1,f90v1.5,6,2,0.0,1.0,0,2,0,0,2,0,0,0,0,0,0,0,0.0,0,0,<=0.40,>=0.60,0,0,0,f90r1.7#6=stop_only | f90r1.8#6=stop_only,A
+"f96r.11,+P0::b1-b2::collision@4",Q-1,f96r.11,5,5,1.0,1.0,5,5,5,0,0,0,0,0,0,0,0,0,1.0,5,5,>=0.60,>=0.60,1,1,1,f96r.2#5=both | f96r.3#5=both | f96r.5#5=both | f96r.6#5=both | f96r.7#5=both,G
+"f96r.12,+P0::b1-b2::collision@4",Q-1,f96r.12,5,1,0.0,1.0,0,1,0,0,1,0,0,0,0,0,0,0,0.0,0,0,<=0.40,>=0.60,0,0,0,f96r.4#5=stop_only,A
+"f96v.3,+P0::b1-b2::collision@4",Q-1,f96v.3,5,5,0.2,1.0,1,5,1,0,4,0,0,0,0,0,0,0,0.2,1,1,<=0.40,>=0.60,1,1,0,f96r.2#5=stop_only | f96r.3#5=both | f96r.5#5=stop_only | f96r.6#5=stop_only | f96r.7#5=stop_only,B

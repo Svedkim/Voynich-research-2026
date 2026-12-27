@@ -1,0 +1,213 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "title": "Current scientific reading with reconciled question scope",
+    "study_id": "senior_postfreeze_current_scientific_view_v0_2",
+    "created": "2026-12-12",
+    "version": "0.2",
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "authoritative_role": "SCIENTIFIC_INTERPRETATION_CANDIDATE",
+    "supersedes": "senior_postfreeze_current_scientific_view_v0_1"
+  },
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "reading_precedence": "For this candidate, use these treatments and the linked question limits before the old summaries. Consult original closeouts for the tests actually run. Native November corrections control the corrected computations. External comparisons remain source-reported. Reconciliation supplies no new independent evidence.",
+  "summary": [
+    {
+      "id": "CV-01",
+      "topic": "Internal form",
+      "result": "Strongly constrained component order. The broad historical executable accepted 31,061/32,052 (96.91%); the written single-peak rule accepts 30,478/32,052 (95.09%), 583 fewer occurrences. Exact twelve-slot rule fits 77.17% of occurrences and 36.93% of distinct types versus 19.57% of internally shuffled instances.",
+      "source_root": "senior_november_reconciliation_evidence_v0_1",
+      "treatment": "Use matched denominators from NOV26-R113. Among 31,693 recognized instances the historic executable is 98.0059% versus 87.0739% shuffled, the literal rule 96.1663% versus 80.8876% on separate draws. No change to the historical BND2 cohort. No inference about native signs.",
+      "scope_notes": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "CV-02",
+      "topic": "Generators and long exact recurrence",
+      "result": "All eleven tested implementations missed vocabulary productivity, local priming/paragraph reset, or both. Zero repeated five-token runs in 16,383 opportunities is not a distinctive discriminator: nine implementations matched zero in all 30 draws. The November audit withdraws evidential preference for the meaningful/operational hybrid.",
+      "source_root": "senior_november_reconciliation_evidence_v0_1",
+      "treatment": "Preserve all original failures. Sealed MGML evaluation and unactivated conditional Stage 6 arms give no additional negatives. No ranking of historical mechanisms follows.",
+      "scope_notes": [
+        "E03",
+        "E05",
+        "M05",
+        "M01"
+      ]
+    },
+    {
+      "id": "CV-03",
+      "topic": "Locality and layout",
+      "result": "Previous-line near-match advantage over length-matched older lines +3.68 pp; directional past/future contrast does not establish copying direction. Before-drawing STOP-like and first-post-drawing ordinary OPEN-like effects remain supported in their populations. Later post-break generalization not promoted. Plant photographic followup reuses native text scores.",
+      "source_roots": [
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ],
+      "treatment": "Transcribed length differs from measured free space. Post-break rankings depend on support. First and later contrasts are not a direct difference test. BND6 cannot identify both versus neither. Six unscored Step 5C contrasts give no result about local text. Q13 discovery negatives stand.",
+      "scope_notes": [
+        "E04",
+        "E06",
+        "E07",
+        "E08",
+        "L01",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "M03"
+      ]
+    },
+    {
+      "id": "CV-04",
+      "topic": "Exact form and predictive models",
+      "result": "October CAR recovery bounded positive: +0.0144750864 nats/event, one-sided lower bound 0.0084300049, 18,983 events on 50 physical bifolios. November frozen predictor +0.01414 bpc over B on 15 sheets, C-minus retains 96.1% point gain, chiefly interior-letter identity. Stage 3 within-line 1.8000 bpc versus cross-line 1.8383; separate model biological subgroup disagrees with official recomputation.",
+      "source_roots": [
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ],
+      "treatment": "October resolves the bounded CAR question after the separate August abort. The November gain fell below the 0.020 practical criterion. Statistical prediction is not recovery of production rules.",
+      "scope_notes": [
+        "B04",
+        "B05",
+        "B06",
+        "D02",
+        "D03",
+        "D04"
+      ]
+    },
+    {
+      "id": "CV-05",
+      "topic": "Historical music and notation",
+      "result": "CAL2/CAL3 establish genuine external chant context effects; CAL4 specificity failure stopped before Voynich scoring. The later pitch-order pilot gives v101 27.52 pp, intermediate between tested written controls and chant; raw EVA 36.42 pp is representation-sensitive. Six-sheet height pilot found no reproducible levels. Readable Sloane and Oxford musical ciphers, and numeral alphabets, establish actual medieval precedent for combining graphical features to encode language.",
+      "source_roots": [
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ],
+      "treatment": "CAL4 failed its control comparison before manuscript scoring. External known-function successes and separate descriptive tests give no Voynich pitch assignment.",
+      "scope_notes": [
+        "D01",
+        "M04",
+        "M02"
+      ]
+    },
+    {
+      "id": "CV-06",
+      "topic": "Gallows construction and use",
+      "result": "All eight ordinary feature combinations exist; 1,773 benched occurrences. One-legged preference survives identical-frame same-paragraph comparison (6.48 relative odds, 19/21 pairs). k/t loop contrast 1.84 pooled odds; bench inconclusive. Physical photographs show one-legged forms taller and farther left; no shared close-clearance pair between readings.",
+      "source_root": "senior_late_november_december_research_v0_1",
+      "treatment": "The physical form contrast survives. Lack of agreed matched clearance prevents causal attribution.",
+      "scope_notes": [
+        "D07",
+        "D08"
+      ]
+    },
+    {
+      "id": "CV-07",
+      "topic": "Direct reading and candidate equivalence",
+      "result": "f84r approximate parallel passages, f57v four masked-neighbor correspondences, f115r exact spelling-frame variants, and f102v1 label/prose recurrence provide concrete loci. Blind pairing calibration lacks adequate sensitivity; later English same-form arm outperforms base-to-past numerically without resolved paired difference.",
+      "source_root": "senior_late_november_december_research_v0_1",
+      "treatment": "Concealed place and concealed form are different targets. No independent identity follows from similarity. f49v alignment does not explain sign choice. The fresh f76r comparison remains undocumented.",
+      "scope_notes": [
+        "D05",
+        "D06",
+        "D09",
+        "D10",
+        "M07",
+        "B07"
+      ]
+    },
+    {
+      "id": "CV-08",
+      "topic": "Image resources and evidence",
+      "result": "OCR atlas and VoynichDuctus provide useful locator/shape resources but no established historical character segmentation or unseen-folio recognition accuracy. VIGA broad detection gate failed; VMP not estimable; new gallows measurements are bounded physical measurements, not retroactive general geometry qualification.",
+      "source_roots": [
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ],
+      "treatment": "Software reconstruction is distinct from independent segmentation. Unrun obstacle and token geometry cannot be treated as a measured null.",
+      "scope_notes": [
+        "D11",
+        "L05"
+      ]
+    },
+    {
+      "id": "CV-09",
+      "topic": "Current frontier",
+      "result": "Senior has learned more about the written system and historical comparanda. A historical production or reading algorithm has not been recovered. The owner requests evidence incorporation, not a new experiment or adoption of invented machinery.",
+      "source_roots": [
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ],
+      "treatment": "The language versus notation comparison remains open. No historical reading rule, unique carrier or ranking was established. Recovery priorities are for consideration only.",
+      "scope_notes": [
+        "L02",
+        "M01",
+        "M02",
+        "M06",
+        "M07"
+      ]
+    },
+    {
+      "id": "CV-10",
+      "topic": "Plant correspondence",
+      "result": "Visual correspondences support component-level similarities. Whole-prose tests did not detect excess concordance. Local exact label hits were 0/20 against 2/60, three-layer evidence showed no advantage on 14 tasks and zero complete slot tasks were evaluable. Study B never ran.",
+      "treatment": "No species identification or general rejection of naming. The f102v1 recurrence has a different comparator.",
+      "scope_notes": [
+        "B01",
+        "B02",
+        "B03"
+      ],
+      "source_roots": [
+        "plant_external_grounding_programme_closeout_v0_1",
+        "plant_visual_to_text_bridge_navigation_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1"
+      ]
+    },
+    {
+      "id": "CV-11",
+      "topic": "Grouping and visible recurrence",
+      "result": "URT-0 was mixed. The crossing rate for uncertain separators was 21.41% versus 2.62% for certain ones. The strict changed-split search gave zero outside the discovery sheets, as did all 199 ZL shuffles. OPEN04-B0 stopped before grouping comparisons.",
+      "treatment": "Separator sensitivity is established at the transcription level. The correct physical segmentation, historical units and equivalence across appearances remain open.",
+      "scope_notes": [
+        "D05",
+        "D11",
+        "L02",
+        "M07"
+      ],
+      "source_roots": [
+        "open04_b0_scope_control_closeout_v0_1",
+        "urt0_final_scientific_closeout_v0_1",
+        "frontier_historical_equivalence_red_thread_discussion_v0_1",
+        "senior_late_november_december_research_v0_1",
+        "senior_december_08_research_evidence_v0_1"
+      ]
+    },
+    {
+      "id": "CV-12",
+      "topic": "The marginal registers",
+      "result": "On f49v, 26 countable marks align with 26 lines. Counting a faint curve changes intervals and disrupts one run. The paragraph-role test found no robust selector. The f76r paragraph has nine marked lines among 29 according to earlier work.",
+      "treatment": "Preserve the prior f76r nulls. The commissioned new marked/unmarked reconstruction was not reported in MRT-1. The role of the marks and their relationship to adjacent content remain open.",
+      "scope_notes": [
+        "D10"
+      ],
+      "source_roots": [
+        "senior_december_08_research_evidence_v0_1"
+      ],
+      "commission_record": "r7"
+    }
+  ],
+  "corrected_source_reference_root": "senior_november_reconciliation_evidence_v0_1",
+  "historic_working_theory_modified": false,
+  "discarded_prototype_adopted": false,
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "junior_independence": true,
+  "automatic_successor_authorized": false,
+  "question_register": "scientific_question_reconciliation_v1_0",
+  "previous_scientific_view": "senior_postfreeze_current_scientific_view_v0_1",
+  "december_record": "senior_december_08_research_evidence_v0_1",
+  "external_evidence": "senior_external_evidence_reconciliation_eer1_v0_1"
+}

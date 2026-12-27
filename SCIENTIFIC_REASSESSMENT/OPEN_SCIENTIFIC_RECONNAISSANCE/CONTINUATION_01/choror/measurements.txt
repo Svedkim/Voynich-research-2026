@@ -1,0 +1,125 @@
+Verified inputs
+e888eac1492a118bfa096f4d4449cba5f4f9f1928192629a58b030a00b022e86
+da5cddbda9eb2c0b5356ad1ffb1bec1aaeb58f0397da7f56a6166af668409df5
+8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52
+
+Pillow L < 125. Distances in native pixels. Sites A–K on f101v.
+site  row  ZL            Yale      nearest   proj   same-y   tall-r   raw    nearest pair (x,y)
+A      19  cheopor.or    1006250    39.3     37       43     39.3   39.3   (960, 2267) (998, 2277)
+B      19  or,ody        1006250    26.0     26       27     26.0   26.0   (1054, 2286) (1080, 2285)
+C      19  chor.or       1006251    66.3     64       71     66.3   66.3   (1085, 2426) (1151, 2420)
+D      19  choror        1006251     7.8      6        8      7.8    7.8   (1361, 2418) (1367, 2413)
+E      19  orolodain     1006251     8.1      8        9      8.1    8.1   (2588, 2395) (2596, 2394)
+F      20  or.o          1006250    31.0     30       31     31.0   31.0   (756, 2359) (787, 2359)
+G      20  or.odam       1006250    46.3     44       48     46.3   46.3   (886, 2335) (932, 2340)
+H      21  ycheor.o      1006250    52.6     50       54     51.5   46.9   (655, 2390) (706, 2403)
+I      22  or.ol         1006250    53.8     53       57     51.5   53.8   (1171, 2490) (1224, 2481)
+J      23  cheor.okeey   1006251    46.1     46       48     46.1   46.1   (2351, 2711) (2397, 2708)
+K      26  cheor.okeo    1006250    53.9     53       59     53.5   44.3   (2093, 2740) (2146, 2730)
+nearest = minimum Euclidean distance in body boxes after removing specks (<6 pixels, 8-connected)
+proj = difference of extreme x coordinates, same-y = least x difference at a shared y
+tall-r = nearest with r box extended upward, raw = nearest before removing specks
+Left edges of ch,o,o then ch,o,o = [961, 1032, 1151, 1236, 1307, 1367]
+ch to o, then o to o = [(71, 119), (71, 60)]
+r heights at C and D = [69, 70]
+Isolated o widths = [25, 26]
+Connected o to r in each of the four or bodies = [False, True, True, False]
+Between copies, nearest/proj/same-y, then pixel pair = (37.1, 37, 38, (1199, 2423), (1236, 2421))
+Move or.chor left 30. Three nearest distances = 36.5 37.1 36.3
+Clearance above and below moved block in checked boxes = 21.9 26.0
+Move final or.sy right. New D distance at +24 and +60 = 30.4 66.2
+y offset +0, first dx with y/root overlap = 25 , shared pixels at +60 = 71
+y offset -5, first dx with y/root overlap = 23 , shared pixels at +60 = 69
+y offset +5, first dx with y/root overlap = 26 , shared pixels at +60 = 43
+
+Pillow L < 120. Distances in native pixels. Sites A–K on f101v.
+site  row  ZL            Yale      nearest   proj   same-y   tall-r   raw    nearest pair (x,y)
+A      19  cheopor.or    1006250    39.5     37       44     39.5   39.5   (958, 2292) (997, 2286)
+B      19  or,ody        1006250    26.0     26       27     26.0   26.0   (1054, 2286) (1080, 2285)
+C      19  chor.or       1006251    66.4     65       71     66.4   66.4   (1085, 2426) (1151, 2419)
+D      19  choror        1006251     8.9      8       10      8.9    8.9   (1359, 2417) (1367, 2413)
+E      19  orolodain     1006251     8.2      8        9      8.2    8.2   (2588, 2395) (2596, 2393)
+F      20  or.o          1006250    31.1     31       33     31.1   31.1   (756, 2360) (787, 2358)
+G      20  or.odam       1006250    46.3     44       49     46.3   46.3   (886, 2335) (932, 2340)
+H      21  ycheor.o      1006250    52.8     50       54     52.8   52.8   (655, 2390) (705, 2407)
+I      22  or.ol         1006250    53.8     53       57     51.9   53.8   (1171, 2490) (1224, 2481)
+J      23  cheor.okeey   1006251    46.1     46       48     46.1   46.1   (2351, 2711) (2397, 2708)
+K      26  cheor.okeo    1006250    54.7     54       59     53.5   54.7   (2092, 2719) (2146, 2728)
+nearest = minimum Euclidean distance in body boxes after removing specks (<6 pixels, 8-connected)
+proj = difference of extreme x coordinates, same-y = least x difference at a shared y
+tall-r = nearest with r box extended upward, raw = nearest before removing specks
+Left edges of ch,o,o then ch,o,o = [961, 1032, 1151, 1236, 1307, 1367]
+ch to o, then o to o = [(71, 119), (71, 60)]
+r heights at C and D = [69, 69]
+Isolated o widths = [25, 26]
+Connected o to r in each of the four or bodies = [False, True, False, False]
+Between copies, nearest/proj/same-y, then pixel pair = (37.1, 37, 38, (1199, 2423), (1236, 2420))
+Move or.chor left 30. Three nearest distances = 36.7 37.1 38.2
+Clearance above and below moved block in checked boxes = 21.9 26.0
+Move final or.sy right. New D distance at +24 and +60 = 32.2 68.1
+y offset +0, first dx with y/root overlap = 27 , shared pixels at +60 = 19
+y offset -5, first dx with y/root overlap = 25 , shared pixels at +60 = 19
+y offset +5, first dx with y/root overlap = 27 , shared pixels at +60 = 19
+
+Pillow L < 135. Distances in native pixels. Sites A–K on f101v.
+site  row  ZL            Yale      nearest   proj   same-y   tall-r   raw    nearest pair (x,y)
+A      19  cheopor.or    1006250    39.1     37       43     39.1   39.1   (960, 2267) (998, 2276)
+B      19  or,ody        1006250    25.5     25       26     25.5   25.5   (1054, 2286) (1079, 2281)
+C      19  chor.or       1006251    66.2     64       70     66.2   64.1   (1085, 2425) (1151, 2420)
+D      19  choror        1006251     7.8      6        8      7.8    4.0   (1361, 2418) (1367, 2413)
+E      19  orolodain     1006251     7.6      6        9      7.6    7.6   (2588, 2395) (2595, 2392)
+F      20  or.o          1006250    30.1     29       31     30.1   28.1   (757, 2362) (787, 2359)
+G      20  or.odam       1006250    46.3     44       48     46.3   46.3   (886, 2335) (932, 2340)
+H      21  ycheor.o      1006250    52.5     50       54     51.5   46.7   (655, 2390) (705, 2406)
+I      22  or.ol         1006250    53.6     53       56     51.5   52.6   (1171, 2490) (1224, 2482)
+J      23  cheor.okeey   1006251    45.4     45       48     45.4   45.4   (2351, 2711) (2396, 2705)
+K      26  cheor.okeo    1006250    53.0     52       59     53.0   43.3   (2093, 2740) (2145, 2730)
+nearest = minimum Euclidean distance in body boxes after removing specks (<6 pixels, 8-connected)
+proj = difference of extreme x coordinates, same-y = least x difference at a shared y
+tall-r = nearest with r box extended upward, raw = nearest before removing specks
+Left edges of ch,o,o then ch,o,o = [961, 1032, 1151, 1235, 1307, 1367]
+ch to o, then o to o = [(71, 119), (72, 60)]
+r heights at C and D = [70, 70]
+Isolated o widths = [26, 26]
+Connected o to r in each of the four or bodies = [False, True, True, False]
+Between copies, nearest/proj/same-y, then pixel pair = (36.1, 36, 37, (1199, 2422), (1235, 2420))
+Move or.chor left 30. Three nearest distances = 36.3 36.1 36.3
+Clearance above and below moved block in checked boxes = 21.0 26.0
+Move final or.sy right. New D distance at +24 and +60 = 30.4 66.2
+y offset +0, first dx with y/root overlap = 25 , shared pixels at +60 = 172
+y offset -5, first dx with y/root overlap = 23 , shared pixels at +60 = 220
+y offset +5, first dx with y/root overlap = 26 , shared pixels at +60 = 105
+
+Native pack rows with literal ZL r[.,]?o in f101v P0. Numbering starts at 1.
+6514 ZL3b-n.txt <f101v.19,@P0>    <%>tolchor.cheopor.or,ody.cphey,r.shee.fol,s,oiin.otsheey.otch???y,kcho,pcholy.chor.or.choror.sy<->dorar<->okoraiin.orolodain
+6515 ZL3b-n.txt <f101v.20,+P0>    or.aiin.or.o.or.odam.chor.s.aiin.okor.cheeor.sheeol.qokol.et???ol.qoor.cheey.qykeod.oeeo.r.choy.s<->okeeody<->chodaiin.cthy.okody.dar
+6516 ZL3b-n.txt <f101v.21,+P0>    ycheor.o[?:e]o.dain.cheokal.{ykh}ody.cheeods.oraiin.qoeey.cthey.???eocthy.dain.cheod?.dydy<$>
+6518 ZL3b-n.txt <f101v.22,+P0>    <%>ksear.lol,keeol.otal.or.ol.aiin.okeod.{ykh}ey.dain.olcheol.???opcheol.cthey.qekeoldy.qocthor.sheody.qo{ckhh}ey.odaiin.shoytolaiin.?sodaiin,dy
+6519 ZL3b-n.txt <f101v.23,+P0>    yaiin.ol,olor.daiin.okeey.qok.ykeol.daiin.qockhy.daiin.olch???dar.qokeol.dol.oraiin.oldaiin.keeol@138;,rch.qokeeeor.s,ydy.cheor.okeey.choldy.dar
+6523 ZL3b-n.txt <f101v.26,+P0>    olaiin.okeol.cheo.kol.ches.sheey.qoor.qokeody.cheor.okeo.???oiin.cheey.cthey.ory.ctheey.qokeey.shol.ody.cheol.oralar.shey.qokar,ary
+12919 RF1b-e.txt <f101v.19,@P0>    tolchor.cheop,or.or.ody.cphe@221;.r.shee.fols.oiin.otsheey.otch???,y.kcho.pcholy.chor.or.choror.sy<->dorar<->okoraiin.orolojain
+12920 RF1b-e.txt <f101v.20,+P0>    or.aiin.or.o.o@243;.ojam.ch@221;r.s.aiin.okor.cheeor.sheeol.qokol.et??,eol.qoor.cheey.qokeod.oeeo.r.choy.s<->okeeo@152;y<->chodaiin.cthy.okody.dar
+12921 RF1b-e.txt <f101v.21,+P0>    ycheor.oeo.@152;ain.cheokal.{ykh}o@152;y.cheeods.or,aiin.qoeey.cthey.???eo,cthy.dain.cheody.dydy
+12922 RF1b-e.txt <f101v.22,+P0>    kseor.l,ol.keeol.otal.or.ol.aiin.okeod.{ykh}ey.@152;@221;in.ol,cheo,l,???,opcheol.cthey.qekeoldy.qocthos.sheody.qo{ckhh}ey.odaiin.shoyt,olaiin.osodaiin.dy
+12923 RF1b-e.txt <f101v.23,+P0>    yaiin.ol.olor.daiin.okeey.qok.ykeol.@152;aiin.qockhy.daiin.olch??,odar.qokeol.@152;ol.or,aiin.ol@152;aiin.keeol@138;.she.qokeeeor.s.ydy.cheor.okeey.chol@152;y.dar
+12926 RF1b-e.txt <f101v.26,+P0>    olaiin.okeol.cheo.kol.ches.sheey.qoor.qokeody.cheor.okeo.???,oiin.cheey.cthey.ory.ctheey.qokeey.shol.o@152;y.cheol.or,alar.shey.qokar.ary
+18541 RF1b-er.txt <f101v.19,@P0>    tolchor.cheop,or.or.ody.cphea.r.shee.fols.oiin.otsheey.otch???,y.kcho.pcholy.chor.or.choror.sy<->dorar<->okoraiin.orolojain
+18542 RF1b-er.txt <f101v.20,+P0>    or.aiin.or.o.or.ojam.char.s.aiin.okor.cheeor.sheeol.qokol.et??,eol.qoor.cheey.qokeod.oeeo.r.choy.s<->okeeody<->chodaiin.cthy.okody.dar
+18543 RF1b-er.txt <f101v.21,+P0>    ycheor.oeo.dain.cheokal.ykhody.cheeods.or,aiin.qoeey.cthey.???eo,cthy.dain.cheody.dydy
+18544 RF1b-er.txt <f101v.22,+P0>    kseor.l,ol.keeol.otal.or.ol.aiin.okeod.ykhey.dain.ol,cheo,l,???,opcheol.cthey.qekeoldy.qocthos.sheody.qockhhey.odaiin.shoyt,olaiin.osodaiin.dy
+18545 RF1b-er.txt <f101v.23,+P0>    yaiin.ol.olor.daiin.okeey.qok.ykeol.daiin.qockhy.daiin.olch??,odar.qokeol.dol.or,aiin.oldaiin.keeold.she.qokeeeor.s.ydy.cheor.okeey.choldy.dar
+18548 RF1b-er.txt <f101v.26,+P0>    olaiin.okeol.cheo.kol.ches.sheey.qoor.qokeody.cheor.okeo.???,oiin.cheey.cthey.ory.ctheey.qokeey.shol.ody.cheol.or,alar.shey.qokar.ary
+24347 GC2a-n.txt <f101v.19,@P0>    <%>koe1oy.1coj.oy.oy.o89.JcA.y.3C.uoe,s.om.ok2cc9.oko?.9.h1o.g1oe9.1oy.oy.1oyoy.s9.8oyay.ohoyam.oyoeo&an
+24348 GC2a-n.txt <f101v.20,+P0>    oy.am.oy.o.oX.o&ap.1Ay.s.am.ohoy.1ccoy.2Coe.4ohoe.A?.coe.4ooy.1C9.4ohco8.oCo.y.1o9.s.ohcco79.1o8am.K9.oho89.8ay
+24349 GC2a-n.txt <f101v.21,+P0>    91coy.oco,7an.1cohae.@247;o79.1cco6,s.oy.am.4oC9.Kc9.1co.K9.8an.1co89.8989<$>
+24350 GC2a-n.txt <f101v.22,+P0>    <%>hscoy.e.oe.hccoe.okae.oy.oe.am.ohco8.@247;c9.7An.oe.1co.e?.oj1coe.Kc9.4chcoe,89.4oKos.2co89.4olc9.o8am.!o,9k.oeam.oso8am.89
+24351 GC2a-n.txt <f101v.23,+P0>    9am.oe.oe,oy.8am.ohC9.4oh.9hcoe.7am.4oH9.8am.oe1?.o8ay.4ohcoe.7oe.oy.am.oe7am.hccoe@175;.2c.4ohdoy.s.989.1coy.ohC9.1oe79.8ay
+24354 GC2a-n.txt <f101v.26,+P0>    oeam.ohcoe.1co.hoe.1S.2C9.4ooy.4ohco89.1coy.ohc?.om.1C9.Kc9.oy,9.KC9.4ohC9.2oe.o79.1coe.oy.aeay.2c9.4ohay.ax9
+29831 IT2a-n.txt <f101v.19,@P0>    <%>tolchor.cheopor.or.ody.cpheyr.shee.fol.soiin.otsheey.oto???<->???kcho.pcholy.chor.or.choror.sy<->dorar<->okoraiin.orolodain
+29832 IT2a-n.txt <f101v.20,+P0>    or.aiin.or.o.or.omam.chor.s.aiin.okor.cheeor.sheeol.qokol???<->???ol.qoor.cheey.qokeod.oeeo.r.choy.s<->okeeody<->chodaiin.cthy.okody.dar
+29833 IT2a-n.txt <f101v.21,+P0>    ycheor.oeo.dain.cheokal.ykhody.cheeods.oraiin.qoeey.cthey???<->???eocthy.dain.chedo.dydy<$>
+29834 IT2a-n.txt <f101v.22,+P0>    <%>kshar.lol.keeol.otal.or.ol.aiin.okeod.ykeey.dain.olcheol???<->???opcheol.cthey.qekeoldy.qocthor.sheody.qockheey.odaiin.sho.ytolaiir.sodaiin.dy
+29835 IT2a-n.txt <f101v.23,+P0>    oaiin.ol.olor.daiin.okeey.qok.ykeol.daiin.qockhy.daiin.olch???<->???dar.qokeol.dol.oraiin.oldaiin.keeol.?.rch.qokeeeor.sydy.cheor.okeey.chol.do.dar
+29838 IT2a-n.txt <f101v.26,+P0>    olaiin.okeol.cheo.kol.ches.sheey.qoor.qokeody.cheor.okey???<->???oiin.cheey.cthey.ory.ctheey.qokeey.shol.ody.cheol.oralar.shey.qokarary
+
+ZL hits by row {19: ['r.o', 'r,o', 'r.o', 'ro', 'ro'], 20: ['r.o', 'r.o'], 21: ['r.o'], 22: ['r.o'], 23: ['r.o'], 26: ['r.o']}

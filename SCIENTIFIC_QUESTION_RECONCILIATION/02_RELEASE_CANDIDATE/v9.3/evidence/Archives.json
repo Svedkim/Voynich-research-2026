@@ -1,0 +1,68 @@
+[
+  {
+    "study": "passage-quire-m",
+    "title": "Quire M",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M_Evidence.zip",
+    "sha256": "c2be69181f477ef416747a61ba39667b35a7faa961c3b18d9fd6df5954f8b9ab"
+  },
+  {
+    "study": "passage-networks-12",
+    "title": "12 · Character spans",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Character_Evidence_12.zip",
+    "sha256": "3d63b0d8954adebd1a3c4459198d7dd2d62d251fce66558b2e4be8e1294e7903"
+  },
+  {
+    "study": "passage-networks-13",
+    "title": "13 · Ink and intervals",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip",
+    "sha256": "47f5f9dc4aff2bc93316bbdcea2fbbbcc187c3897f7125e8574ff8518f85526c"
+  },
+  {
+    "study": "passage-networks-14",
+    "title": "14 · Spacing census",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip",
+    "sha256": "3bba115889688dd0306cfebf168f00d119836e6cd1bd42094c5f0c3fb1affec4"
+  },
+  {
+    "study": "passage-networks-15",
+    "title": "15 · Opening comparisons",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Evidence_15.zip",
+    "sha256": "420b9bd94fd3947f2d6d477ee2b991a3cca2159ec60e70395732adbb8ab320ce"
+  },
+  {
+    "study": "passage-networks-16",
+    "title": "16 · The M-1 passage",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip",
+    "sha256": "42c1f32d1de43cf69e11e6ab8fe129e1366b863ed11920d69ec7f327588d6cd0"
+  },
+  {
+    "study": "passage-f108",
+    "title": "Both faces of f108",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip",
+    "sha256": "660f1b58d5ac691835dc21722dfe11fead1a95b8ead9577f0c7adc5bf0e0ac95"
+  },
+  {
+    "study": "passage-missing-fourth",
+    "title": "The Missing Fourth",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Evidence.zip",
+    "sha256": "af0ad48e0b1624157d374aeb68818410db7a1f92d2edb2c5ab93ea4791674271"
+  },
+  {
+    "study": "passage-local-placement",
+    "title": "Local placement",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_Evidence.zip",
+    "sha256": "71572eccb5764bb6eff6099bc5772b4202264161553364af59e45e5b22d270d7"
+  },
+  {
+    "study": "passage-m1-f108",
+    "title": "M-1 to f108",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip",
+    "sha256": "422c82c65de6d93cee5d984eb05d968de8ed27566a73e9633ba987542c459f47"
+  },
+  {
+    "study": "passage-ipr-1",
+    "title": "IPR-1",
+    "archive": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip",
+    "sha256": "0d5a9aa7fa029265dfc4740fa24cf380df4ca69ffa77bf726a8f582c23cb5106"
+  }
+]

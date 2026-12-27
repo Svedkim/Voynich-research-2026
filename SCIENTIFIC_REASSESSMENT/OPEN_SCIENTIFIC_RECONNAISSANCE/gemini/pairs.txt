@@ -1,0 +1,10 @@
+ZL3b-n.txt literal pairs [(8, 7, 'otaraldy'), (16, 12, 'okeey.ary')]
+Taurus .8, .16 / Gemini .7-.12 otaraldy okeey.ary / otaraldy okalar okal okaly okal okeey.ary
+RF1b-e.txt literal pairs [(8, 7, 'otaraldy'), (16, 12, 'okeey.ary')]
+Taurus .8, .16 / Gemini .7-.12 otaraldy okeey.ary / otaraldy okalar okal okaly okal okeey.ary
+RF1b-er.txt literal pairs [(8, 7, 'otaraldy'), (16, 12, 'okeey.ary')]
+Taurus .8, .16 / Gemini .7-.12 otaraldy okeey.ary / otaraldy okalar okal okaly okal okeey.ary
+GC2a-n.txt literal pairs [(16, 12, 'ohC9.ay9')]
+Taurus .8, .16 / Gemini .7-.12 okayae89 ohC9.ay9 / okay,ae89 ohaeay ohae ohae9 ohae ohC9.ay9
+IT2a-n.txt literal pairs [(8, 7, 'otaraldy'), (16, 12, 'okeey.ary')]
+Taurus .8, .16 / Gemini .7-.12 otaraldy okeey.ary / otaraldy okalar okal okaly okal okeey.ary

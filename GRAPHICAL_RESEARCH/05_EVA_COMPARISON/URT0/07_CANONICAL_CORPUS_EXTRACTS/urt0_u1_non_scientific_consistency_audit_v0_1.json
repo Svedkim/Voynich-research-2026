@@ -1,0 +1,112 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "study_id": "URT-0",
+    "artifact_id": "URT0_U1_non_scientific_consistency_audit_v0_1",
+    "title": "URT-0 U1 Non-Scientific Consistency Audit",
+    "version": "0.1",
+    "created": "2026-09-01",
+    "status": "COMPLETE",
+    "scope": "NON_SCIENTIFIC_ARTIFACT_AND_ADJUDICATION_CONSISTENCY_ONLY",
+    "authoritative_parent": "voynich_project_compendium_v8.8.40",
+    "parent_sha256": "cbbedf4c7a8541f8a86569abf822bb94741d1ecbab034525a7b94433c91e27dd"
+  },
+  "authorization": {
+    "source": "explicit_user_coordinator_instruction_in_current_conversation",
+    "scope": "Explain the U1 pooled point-estimate versus frozen physical-bifolio bootstrap displacement without recomputing a new scientific statistic, changing a gate, reopening U1, or conducting a rescue study."
+  },
+  "source_bindings": {
+    "preregistration_sha256": "f24e8d8a001b3a5e16c5e4b4b839bc28bb8124fa4565eaaccfe0397a4437a17d",
+    "approved_annex_sha256": "96533e8c3d3f4bef95014cc43d4930a5bfc90d7c628084c1667e2f6e144fa4ee",
+    "composite_execution_freeze_id": "6ceb90584aadc5408b60af78aebe79bd0db0792785c091d131aa402d9caa1524",
+    "execution_freeze_manifest_sha256": "562d25acba9e45657d8d5e2207f0297d2016d6a26801d5a19c6ad0657c2ad9e8",
+    "implementation_archive_sha256": "6724ae89d12c1d4f2da26f9fb5db3b45e2466fd02706f4dccfb26f1eb55f0bd5",
+    "attempt_id": 4,
+    "joint_reveal_schema_id": "urn:urt0:joint-reveal-bundle:v1",
+    "U1_plaintext_sha256": "df70ce72bcde588dfec158ce7682afb452e03b0ea5d5e8617396d7396e6c4162",
+    "U1_container_sha256": "2cfcc7fdfc6baa0a87d205358e61057807671068025ec43ab2af6a8fbccd5c44"
+  },
+  "frozen_U1_adjudication": {
+    "disposition": "FAIL",
+    "clauses": {
+      "clause_1": true,
+      "clause_2": false,
+      "clause_3": true
+    },
+    "decision_inputs_exact": {
+      "edge_share_hex": "0x1.37ade6c6dd162p+2",
+      "whole_share_hex": "0x1.5ca5359185e98p-1",
+      "bootstrap_delta_interval_lower_hex": "-0x1.43791c09824c5p+1",
+      "bootstrap_delta_interval_upper_hex": "0x1.2d08dbc506f9dp+0"
+    },
+    "descriptive_decimal_summary_from_revealed_bundle": {
+      "edge_share_percent_approx": 4.87,
+      "whole_token_share_percent_approx": 0.681,
+      "pooled_edge_minus_whole_percentage_points_approx": 4.19,
+      "physical_bifolio_bootstrap_95pct_lower_pp_approx": -2.53,
+      "physical_bifolio_bootstrap_95pct_upper_pp_approx": 1.18
+    }
+  },
+  "checks": [
+    {
+      "check": "freeze_and_attempt_binding",
+      "status": "PASS",
+      "finding": "The revealed U1 payload is attempt 4 and is bound to the authorized v0.1.4 composite execution freeze."
+    },
+    {
+      "check": "U1_gate_mapping",
+      "status": "PASS",
+      "finding": "Clause 1 passed because the pooled edge share exceeds the pooled whole-token share; clause 3 passed because the edge share exceeds the frozen 2.0 percentage-point floor; clause 2 failed because the physical-bifolio bootstrap lower bound is not greater than zero. The formal FAIL follows the frozen all-clauses rule."
+    },
+    {
+      "check": "checkpoint_scientific_invariant_preservation",
+      "status": "PASS",
+      "finding": "The v0.1.4 successor changed only U1 bootstrap orchestration by splitting the 1,500 global replicate identities into [0,750) and [750,1500) around one plain durable midpoint checkpoint. The U1 estimator mathematics, bootstrap definition, 100 paired shuffles, RNG/random schedule, final interval reduction, thresholds, and gate remained unchanged."
+    },
+    {
+      "check": "delta_direction_and_sign",
+      "status": "PASS",
+      "finding": "The revealed full-data edge share is greater than the whole-token share and the adjudicator records clause 1 true. Revealed bootstrap records use edge-share minus whole-share as the registered contrast; no sign-reversal inconsistency was identified."
+    },
+    {
+      "check": "bootstrap_interval_convention",
+      "status": "PASS",
+      "finding": "The frozen annex specifies an unstudentized two-sided Hyndman-Fan type-7 percentile interval over 1,500 finite binary64 bootstrap contrasts, with no BCa, studentization, or continuity correction."
+    },
+    {
+      "check": "point_estimate_vs_bootstrap_displacement",
+      "status": "PASS_WITH_DOCUMENTED_LARGE_DISPLACEMENT",
+      "finding": "The pooled approximately +4.19 pp contrast lies well above the displaced approximately -2.53 to +1.18 pp physical-bifolio percentile interval. This is unusual-looking but is not by itself an artifact inconsistency because each bootstrap pseudo-manuscript prospectively re-estimates the complete nonlinear U1 statistic rather than holding the full-data estimator fixed."
+    }
+  ],
+  "registered_bootstrap_explanation": {
+    "reestimated_components_per_bifolio_bootstrap_draw": [
+      "data-adaptive 1,999-token identity cap plus <OTHER>",
+      "observed edge mutual information",
+      "observed capped whole-token mutual information",
+      "predicted-variable marginal entropies",
+      "fresh 100-shuffle correction for each representation",
+      "normalized edge and whole-token shares",
+      "edge-share minus whole-token-share contrast"
+    ],
+    "interpretation": "The registered percentile interval summarizes the distribution of the fully re-estimated clustered-bootstrap contrast. Such a percentile interval is not mathematically required to contain the original full-data point estimate. A materially displaced bootstrap distribution is therefore compatible with the registered procedure.",
+    "scientific_boundary": "This audit does not determine why the registered statistic is displaced under physical-bifolio resampling. Possible regional concentration or heterogeneity is not established; estimator nonlinearity and data-adaptive refitting also change under resampling. Separating those explanations would be new science and is outside this audit."
+  },
+  "not_authorized_or_not_inferred": [
+    "No U1 rerun.",
+    "No alternate bootstrap interval.",
+    "No threshold change.",
+    "No rescue or promotion of U1.",
+    "No Currier, hand, section, bifolio, or production-block heterogeneity claim.",
+    "No claim that the pooled full-data estimate is erroneous.",
+    "No change to the overall URT-0 adjudication."
+  ],
+  "audit_verdict": "PASS_WITH_DOCUMENTED_LARGE_BOOTSTRAP_DISPLACEMENT__NO_ARTIFACT_FAILURE_FOUND",
+  "formal_decision": "URT0_U1_NONSCIENTIFIC_CONSISTENCY_AUDIT_PASS_LARGE_BOOTSTRAP_DISPLACEMENT_DOCUMENTED_NO_ARTIFACT_FAILURE_NO_SCIENTIFIC_RESCUE",
+  "effect_on_science": {
+    "U1": "FAIL_UNCHANGED",
+    "U2": "UNCHANGED",
+    "U3": "UNCHANGED",
+    "overall": "MIXED_UNIT_SENSITIVITY_UNCHANGED"
+  }
+}

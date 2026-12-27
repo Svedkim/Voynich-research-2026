@@ -1,0 +1,67 @@
+view,above,below,raw_locus_distance,break_above,group_above,break_below,group_below,form
+Step4A,f23r.8,f23r.9,1,1,9,1,3,dal
+Step4A,f26r.4,f26r.5,1,2,7,1,6,daiin
+Step4A,f28v.7,f28v.8,1,2,8,2,7,chy
+Step4A,f36r.4,f36r.5,1,2,6,3,8,chy
+Step4A,f38v.6,f38v.7,1,1,7,1,8,dain
+Step4A,f90v1.4,f90v1.5,1,1,6,2,7,sy
+Step4A,f90v1.4,f90v1.5,1,3,8,3,8,olcheey
+Step4A,f93v.2,f93v.3,1,2,7,1,7,daiin
+ZL3b-n.txt join,f23r.8,f23r.9,1,1,,1,,dal
+ZL3b-n.txt join,f26r.4,f26r.5,1,2,,1,,daiin
+ZL3b-n.txt join,f28v.7,f28v.8,1,2,,2,,chy
+ZL3b-n.txt join,f36r.4,f36r.5,1,2,,3,,chy
+ZL3b-n.txt join,f38v.6,f38v.7,1,1,,1,,dain
+ZL3b-n.txt join,f90v1.4,f90v1.5,1,1,,2,,sy
+ZL3b-n.txt join,f90v1.4,f90v1.5,1,3,,3,,olcheey
+ZL3b-n.txt join,f93v.2,f93v.3,1,2,,1,,daiin
+ZL3b-n.txt split,f23r.8,f23r.9,1,1,,1,,dal
+ZL3b-n.txt split,f26r.4,f26r.5,1,2,,1,,daiin
+ZL3b-n.txt split,f28v.7,f28v.8,1,2,,2,,chy
+ZL3b-n.txt split,f36r.4,f36r.5,1,2,,3,,chy
+ZL3b-n.txt split,f38v.6,f38v.7,1,1,,1,,dain
+ZL3b-n.txt split,f90v1.4,f90v1.5,1,1,,2,,sy
+ZL3b-n.txt split,f90v1.4,f90v1.5,1,3,,3,,olcheey
+ZL3b-n.txt split,f93v.2,f93v.3,1,2,,1,,daiin
+RF1b-e.txt join,f26r.4,f26r.5,1,2,,1,,daiin
+RF1b-e.txt join,f28v.7,f28v.8,1,2,,2,,chy
+RF1b-e.txt join,f36r.4,f36r.5,1,2,,3,,chy
+RF1b-e.txt join,f38v.6,f38v.7,1,1,,1,,dain
+RF1b-e.txt join,f90v1.4,f90v1.5,1,1,,2,,sy
+RF1b-e.txt join,f90v1.4,f90v1.5,1,3,,3,,olcheey
+RF1b-e.txt split,f26r.4,f26r.5,1,2,,1,,daiin
+RF1b-e.txt split,f28v.7,f28v.8,1,2,,2,,chy
+RF1b-e.txt split,f36r.4,f36r.5,1,2,,3,,chy
+RF1b-e.txt split,f38v.6,f38v.7,1,1,,1,,dain
+RF1b-e.txt split,f87v.12,f87v.13,1,1,,1,,s
+RF1b-e.txt split,f90v1.4,f90v1.5,1,1,,2,,sy
+RF1b-e.txt split,f90v1.4,f90v1.5,1,3,,3,,olcheey
+RF1b-er.txt join,f23r.8,f23r.9,1,1,,1,,dal
+RF1b-er.txt join,f26r.4,f26r.5,1,2,,1,,daiin
+RF1b-er.txt join,f28v.7,f28v.8,1,2,,2,,chy
+RF1b-er.txt join,f36r.4,f36r.5,1,2,,3,,chy
+RF1b-er.txt join,f38v.6,f38v.7,1,1,,1,,dain
+RF1b-er.txt join,f90v1.4,f90v1.5,1,1,,2,,sy
+RF1b-er.txt join,f90v1.4,f90v1.5,1,3,,3,,olcheey
+RF1b-er.txt join,f93v.2,f93v.3,1,2,,1,,daiin
+RF1b-er.txt split,f23r.8,f23r.9,1,1,,1,,dal
+RF1b-er.txt split,f26r.4,f26r.5,1,2,,1,,daiin
+RF1b-er.txt split,f28v.7,f28v.8,1,2,,2,,chy
+RF1b-er.txt split,f36r.4,f36r.5,1,2,,3,,chy
+RF1b-er.txt split,f38v.6,f38v.7,1,1,,1,,dain
+RF1b-er.txt split,f87v.12,f87v.13,1,1,,1,,s
+RF1b-er.txt split,f90v1.4,f90v1.5,1,1,,2,,sy
+RF1b-er.txt split,f90v1.4,f90v1.5,1,3,,3,,olcheey
+RF1b-er.txt split,f93v.2,f93v.3,1,2,,1,,daiin
+IT2a-n.txt join,f26r.4,f26r.5,1,2,,1,,daiin
+IT2a-n.txt join,f36r.4,f36r.5,1,2,,3,,chy
+IT2a-n.txt join,f90v1.3,f90v1.4,1,1,,2,,s
+IT2a-n.txt join,f90v1.4,f90v1.5,1,1,,1,,sy
+IT2a-n.txt join,f90v1.4,f90v1.5,1,3,,2,,olcheey
+IT2a-n.txt join,f93v.2,f93v.3,1,2,,1,,daiin
+IT2a-n.txt split,f26r.4,f26r.5,1,2,,1,,daiin
+IT2a-n.txt split,f36r.4,f36r.5,1,2,,3,,chy
+IT2a-n.txt split,f90v1.3,f90v1.4,1,1,,2,,s
+IT2a-n.txt split,f90v1.4,f90v1.5,1,1,,1,,sy
+IT2a-n.txt split,f90v1.4,f90v1.5,1,3,,2,,olcheey
+IT2a-n.txt split,f93v.2,f93v.3,1,2,,1,,daiin

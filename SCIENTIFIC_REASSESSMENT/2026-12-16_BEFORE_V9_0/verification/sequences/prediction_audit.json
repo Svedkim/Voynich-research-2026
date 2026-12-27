@@ -1,0 +1,152 @@
+{
+  "native_pack_sha256": "8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52",
+  "eligible_quartets": 12978,
+  "unique_roster": 64,
+  "candidate_count_distribution": {
+    "0": 12908,
+    "1": 64,
+    "2": 6
+  },
+  "actual_quartets_supported": 8,
+  "target_rows": 62,
+  "target_sheets": 21,
+  "historical_roster_and_supports_exact": true,
+  "published_model_decisions_exact": 960,
+  "summaries": [
+    {
+      "run": "standard",
+      "model": "overlap",
+      "n": 64,
+      "abstain": 0,
+      "ties": 0,
+      "sole_correct": 7,
+      "upper_correct": 7
+    },
+    {
+      "run": "standard",
+      "model": "neighbours",
+      "n": 64,
+      "abstain": 0,
+      "ties": 0,
+      "sole_correct": 3,
+      "upper_correct": 3
+    },
+    {
+      "run": "standard",
+      "model": "adjacent",
+      "n": 64,
+      "abstain": 0,
+      "ties": 1,
+      "sole_correct": 1,
+      "upper_correct": 1
+    },
+    {
+      "run": "standard",
+      "model": "triples",
+      "n": 64,
+      "abstain": 0,
+      "ties": 1,
+      "sole_correct": 6,
+      "upper_correct": 6
+    },
+    {
+      "run": "standard",
+      "model": "frequency",
+      "n": 64,
+      "abstain": 0,
+      "ties": 0,
+      "sole_correct": 0,
+      "upper_correct": 0
+    },
+    {
+      "run": "purged",
+      "model": "overlap",
+      "n": 64,
+      "abstain": 20,
+      "ties": 0,
+      "sole_correct": 5,
+      "upper_correct": 5
+    },
+    {
+      "run": "purged",
+      "model": "neighbours",
+      "n": 64,
+      "abstain": 0,
+      "ties": 0,
+      "sole_correct": 3,
+      "upper_correct": 3
+    },
+    {
+      "run": "purged",
+      "model": "adjacent",
+      "n": 64,
+      "abstain": 0,
+      "ties": 0,
+      "sole_correct": 1,
+      "upper_correct": 1
+    },
+    {
+      "run": "purged",
+      "model": "triples",
+      "n": 64,
+      "abstain": 0,
+      "ties": 9,
+      "sole_correct": 5,
+      "upper_correct": 5
+    },
+    {
+      "run": "purged",
+      "model": "frequency",
+      "n": 64,
+      "abstain": 0,
+      "ties": 0,
+      "sole_correct": 0,
+      "upper_correct": 0
+    },
+    {
+      "run": "positions",
+      "model": "overlap",
+      "n": 64,
+      "abstain": 13,
+      "ties": 0,
+      "sole_correct": 5,
+      "upper_correct": 5
+    },
+    {
+      "run": "positions",
+      "model": "neighbours",
+      "n": 64,
+      "abstain": 0,
+      "ties": 0,
+      "sole_correct": 2,
+      "upper_correct": 2
+    },
+    {
+      "run": "positions",
+      "model": "adjacent",
+      "n": 64,
+      "abstain": 0,
+      "ties": 1,
+      "sole_correct": 1,
+      "upper_correct": 1
+    },
+    {
+      "run": "positions",
+      "model": "triples",
+      "n": 64,
+      "abstain": 0,
+      "ties": 7,
+      "sole_correct": 5,
+      "upper_correct": 5
+    },
+    {
+      "run": "positions",
+      "model": "frequency",
+      "n": 64,
+      "abstain": 0,
+      "ties": 0,
+      "sole_correct": 0,
+      "upper_correct": 0
+    }
+  ]
+}

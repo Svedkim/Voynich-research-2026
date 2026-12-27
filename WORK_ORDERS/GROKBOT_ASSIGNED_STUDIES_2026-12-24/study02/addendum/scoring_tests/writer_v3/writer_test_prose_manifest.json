@@ -1,0 +1,4550 @@
+{
+ "note": "comparator corpora only; no Study #2 target computed",
+ "scope": "full",
+ "families": {
+  "cremma_diplomatic": {
+   "text_kind": "fixed_natural_text",
+   "zero_shot": true,
+   "pools": {
+    "currierB_primary": {
+     "K_eff": 5,
+     "files": [
+      {
+       "k": 0,
+       "path": "cremma_diplomatic/currierB_primary/0.jsonl",
+       "sha256": "2abaf966be6f1c484a9310756bc591cd0ee95d714b40d0bad6f605ba6ca0c9e8",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 3401,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "cremma_diplomatic/currierB_primary/1.jsonl",
+       "sha256": "cbb14938c6c5f622e871b2648f0060edbe0672845ce23529628b7b2bad11b8a4",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4734,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "cremma_diplomatic/currierB_primary/2.jsonl",
+       "sha256": "15dc006448a7c1ddbdd145d71c4aba7f107a6d9fb58892b5a29af11574cbea31",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4021,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 3,
+       "path": "cremma_diplomatic/currierB_primary/3.jsonl",
+       "sha256": "9f50e989555c0df8f0478ea59cbc5c3559c6311e32332a8dbba74c326942d91e",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 5248,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 4,
+       "path": "cremma_diplomatic/currierB_primary/4.jsonl",
+       "sha256": "3f995c3f19b0a928793d3ec0b5a2a71db44f8c03d3cf743260b6524523cea99a",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 3366,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 5,
+       "info": {
+        "k": 5,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "available": false
+       }
+      }
+     ],
+     "seconds": 4.4
+    },
+    "currierB_strict_holdout": {
+     "K_eff": 12,
+     "files": [
+      {
+       "k": 0,
+       "path": "cremma_diplomatic/currierB_strict_holdout/0.jsonl",
+       "sha256": "dc853470ca9fa2a3e67331ca4d15eb3a2501feabbc8905815f8ff7cf63aa2860",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2279,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "cremma_diplomatic/currierB_strict_holdout/1.jsonl",
+       "sha256": "6fa01c66fc322f5ff03c9053d01ab5a7f8dd0f20dbc7a0fbc8016452e4f1908c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1472,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "cremma_diplomatic/currierB_strict_holdout/2.jsonl",
+       "sha256": "f1d9fbddfa772c46e8b1031387b6559d9de23a3104cb1dae083b292e1d13759d",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2581,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 3,
+       "path": "cremma_diplomatic/currierB_strict_holdout/3.jsonl",
+       "sha256": "e279b546b3463a00192b42c1659841dec93fcdb3601de5cc18ec6bc428e45db6",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2383,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 4,
+       "path": "cremma_diplomatic/currierB_strict_holdout/4.jsonl",
+       "sha256": "b7dabd76061e23e9617adb4ebab480fc9083e2bbba2798ce9312f148098bec40",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2237,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 5,
+       "path": "cremma_diplomatic/currierB_strict_holdout/5.jsonl",
+       "sha256": "e375f4853b0b3b501973a3080e8aa760f9607e438fd2994e9eef19d3eefe9cfa",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1858,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 5,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 6,
+       "path": "cremma_diplomatic/currierB_strict_holdout/6.jsonl",
+       "sha256": "35f0ef06919728b1c164a53f3e9ec9d018b9c552be232c1e0066e568ed733bf3",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 3225,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 6,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 7,
+       "path": "cremma_diplomatic/currierB_strict_holdout/7.jsonl",
+       "sha256": "ad1c82ee941e9914af1247cec348d9e47a5f484b4b0eb17f7ae6304999b41041",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2483,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 7,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 8,
+       "path": "cremma_diplomatic/currierB_strict_holdout/8.jsonl",
+       "sha256": "fda437292417a56b414dabd2fa6b7f11e6ff05b6eeb7624fdec62b6c024eb64e",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1697,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 8,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 9,
+       "path": "cremma_diplomatic/currierB_strict_holdout/9.jsonl",
+       "sha256": "51e622c6d3bf330fe8a9c295590534b4e04c5666b5372d66df81d493dba8804d",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1878,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 9,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 10,
+       "path": "cremma_diplomatic/currierB_strict_holdout/10.jsonl",
+       "sha256": "ca3b26b6f5d799c945a95f75d9511e5976935aa9640403b643e42813a0996094",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2608,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 10,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 11,
+       "path": "cremma_diplomatic/currierB_strict_holdout/11.jsonl",
+       "sha256": "71cc83a10937f249d2bb8a4ae9bcf5dd13806a7d096c7f0717ff76a878ac837a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2107,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 11,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 12,
+       "info": {
+        "k": 12,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "available": false
+       }
+      }
+     ],
+     "seconds": 9.4
+    },
+    "currierA_secondary": {
+     "K_eff": 5,
+     "files": [
+      {
+       "k": 0,
+       "path": "cremma_diplomatic/currierA_secondary/0.jsonl",
+       "sha256": "681a0a7e86226e2b99066fa75600b928fd5e88ce7b9ee22c734dc553c2e68c75",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 3458,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "cremma_diplomatic/currierA_secondary/1.jsonl",
+       "sha256": "d69d4347d032643b6d710af56ecf54254d219b7b688346543b574ce7475940b4",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4857,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "cremma_diplomatic/currierA_secondary/2.jsonl",
+       "sha256": "d3905f2e67e085b66298091b634380b6151db4ce42517c395f3b735641561121",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4255,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 3,
+       "path": "cremma_diplomatic/currierA_secondary/3.jsonl",
+       "sha256": "d80cceba65a4651abd743c50a9b790c3e1b89f169aaf2e7468f1ff9422b15c7f",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 5226,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 4,
+       "path": "cremma_diplomatic/currierA_secondary/4.jsonl",
+       "sha256": "72304fbdb13cebbd6b419f4735d7aa99db063682a814655aeadd87be79ef2339",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 3626,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 5,
+       "info": {
+        "k": 5,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "diplomatic",
+        "available": false
+       }
+      }
+     ],
+     "seconds": 4.5
+    }
+   }
+  },
+  "cremma_perturbed": {
+   "text_kind": "fixed_natural_text",
+   "zero_shot": true,
+   "pools": {
+    "currierB_primary": {
+     "K_eff": 5,
+     "files": [
+      {
+       "k": 0,
+       "path": "cremma_perturbed/currierB_primary/0.jsonl",
+       "sha256": "00e6f31a3e65df39a5e7a8693b101bfdd4abf7a665dcefe6a36396a4ab4d6786",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4118,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 57886,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261224,
+         "p_space": 0.1171763401033967,
+         "spaces": 57886,
+         "changed_spaces": 6889,
+         "merges": 3445,
+         "splits_requested": 3444,
+         "splits_done": 3444,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7070
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true,
+        "seed": 20261224
+       }
+      },
+      {
+       "k": 1,
+       "path": "cremma_perturbed/currierB_primary/1.jsonl",
+       "sha256": "9219f5c7c061a6f860a1062d3ef0a74a47381f3bd4c27ec4ed9bf743b3e38dcd",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 5396,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261225,
+         "p_space": 0.23370691172081443,
+         "spaces": 57886,
+         "changed_spaces": 13472,
+         "merges": 6736,
+         "splits_requested": 6736,
+         "splits_done": 6736,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7036
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true,
+        "seed": 20261225
+       }
+      },
+      {
+       "k": 2,
+       "path": "cremma_perturbed/currierB_primary/2.jsonl",
+       "sha256": "632dafa44e9eaf27243a2a1907afa8faa05eb7ec9e7f8edd4f63173a8aef930b",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4994,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 57886,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261226,
+         "p_space": 0.24645320567496967,
+         "spaces": 57886,
+         "changed_spaces": 14215,
+         "merges": 7108,
+         "splits_requested": 7107,
+         "splits_done": 7107,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7027
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true,
+        "seed": 20261226
+       }
+      },
+      {
+       "k": 3,
+       "path": "cremma_perturbed/currierB_primary/3.jsonl",
+       "sha256": "b013bf3fb66e5e326d99ec2c794b7bf66d47c30587988e887eb874aede4ba126",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 5878,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261227,
+         "p_space": 0.24630776919149366,
+         "spaces": 57886,
+         "changed_spaces": 14040,
+         "merges": 7020,
+         "splits_requested": 7020,
+         "splits_done": 7020,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7006
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true,
+        "seed": 20261227
+       }
+      },
+      {
+       "k": 4,
+       "path": "cremma_perturbed/currierB_primary/4.jsonl",
+       "sha256": "21ff9daf3233beb5d18ce10a81e9f1453fcf0500be39ebc66bcbda32e641fba9",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4172,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 57886,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261228,
+         "p_space": 0.16163957310337468,
+         "spaces": 57886,
+         "changed_spaces": 9481,
+         "merges": 4741,
+         "splits_requested": 4740,
+         "splits_done": 4740,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7158
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true,
+        "seed": 20261228
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 5,
+       "info": {
+        "k": 5,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261229,
+         "p_space": 0.20206483415742638,
+         "spaces": 57886,
+         "changed_spaces": 11614,
+         "merges": 5807,
+         "splits_requested": 5807,
+         "splits_done": 5807,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7064
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261229
+       }
+      },
+      {
+       "k": 6,
+       "info": {
+        "k": 6,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261230,
+         "p_space": 0.2100868491735866,
+         "spaces": 57886,
+         "changed_spaces": 12082,
+         "merges": 6041,
+         "splits_requested": 6041,
+         "splits_done": 6041,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7219
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261230
+       }
+      },
+      {
+       "k": 7,
+       "info": {
+        "k": 7,
+        "stream_len": 57886,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261231,
+         "p_space": 0.21990998938878908,
+         "spaces": 57886,
+         "changed_spaces": 12743,
+         "merges": 6372,
+         "splits_requested": 6371,
+         "splits_done": 6371,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7076
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261231
+       }
+      },
+      {
+       "k": 8,
+       "info": {
+        "k": 8,
+        "stream_len": 57886,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261232,
+         "p_space": 0.17527339507725126,
+         "spaces": 57886,
+         "changed_spaces": 10057,
+         "merges": 5029,
+         "splits_requested": 5028,
+         "splits_done": 5028,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 6951
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261232
+       }
+      },
+      {
+       "k": 9,
+       "info": {
+        "k": 9,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261233,
+         "p_space": 0.10643350157969098,
+         "spaces": 57886,
+         "changed_spaces": 6188,
+         "merges": 3094,
+         "splits_requested": 3094,
+         "splits_done": 3094,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7067
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261233
+       }
+      },
+      {
+       "k": 10,
+       "info": {
+        "k": 10,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261234,
+         "p_space": 0.2464041349811891,
+         "spaces": 57886,
+         "changed_spaces": 14068,
+         "merges": 7034,
+         "splits_requested": 7034,
+         "splits_done": 7034,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7125
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261234
+       }
+      },
+      {
+       "k": 11,
+       "info": {
+        "k": 11,
+        "stream_len": 57886,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261235,
+         "p_space": 0.18778575050481994,
+         "spaces": 57886,
+         "changed_spaces": 10709,
+         "merges": 5355,
+         "splits_requested": 5354,
+         "splits_done": 5354,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7100
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261235
+       }
+      },
+      {
+       "k": 12,
+       "info": {
+        "k": 12,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261236,
+         "p_space": 0.23475387598921807,
+         "spaces": 57886,
+         "changed_spaces": 13760,
+         "merges": 6880,
+         "splits_requested": 6880,
+         "splits_done": 6880,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7102
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261236
+       }
+      },
+      {
+       "k": 13,
+       "info": {
+        "k": 13,
+        "stream_len": 57886,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261237,
+         "p_space": 0.19061127982629172,
+         "spaces": 57886,
+         "changed_spaces": 10809,
+         "merges": 5405,
+         "splits_requested": 5404,
+         "splits_done": 5404,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7004
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261237
+       }
+      },
+      {
+       "k": 14,
+       "info": {
+        "k": 14,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261238,
+         "p_space": 0.15471366607135384,
+         "spaces": 57886,
+         "changed_spaces": 9014,
+         "merges": 4507,
+         "splits_requested": 4507,
+         "splits_done": 4507,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 6943
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261238
+       }
+      },
+      {
+       "k": 15,
+       "info": {
+        "k": 15,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261239,
+         "p_space": 0.22274588671900197,
+         "spaces": 57886,
+         "changed_spaces": 12862,
+         "merges": 6431,
+         "splits_requested": 6431,
+         "splits_done": 6431,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7093
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261239
+       }
+      },
+      {
+       "k": 16,
+       "info": {
+        "k": 16,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261240,
+         "p_space": 0.22344882123319149,
+         "spaces": 57886,
+         "changed_spaces": 12872,
+         "merges": 6436,
+         "splits_requested": 6436,
+         "splits_done": 6436,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7039
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261240
+       }
+      },
+      {
+       "k": 17,
+       "info": {
+        "k": 17,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261241,
+         "p_space": 0.11004532380483524,
+         "spaces": 57886,
+         "changed_spaces": 6380,
+         "merges": 3190,
+         "splits_requested": 3190,
+         "splits_done": 3190,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7135
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261241
+       }
+      },
+      {
+       "k": 18,
+       "info": {
+        "k": 18,
+        "stream_len": 57887,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261242,
+         "p_space": 0.19798910966115657,
+         "spaces": 57886,
+         "changed_spaces": 11502,
+         "merges": 5751,
+         "splits_requested": 5751,
+         "splits_done": 5751,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7135
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261242
+       }
+      },
+      {
+       "k": 19,
+       "info": {
+        "k": 19,
+        "stream_len": 57886,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261243,
+         "p_space": 0.2056401801354199,
+         "spaces": 57886,
+         "changed_spaces": 11863,
+         "merges": 5932,
+         "splits_requested": 5931,
+         "splits_done": 5931,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7042
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261243
+       }
+      }
+     ],
+     "seconds": 72.7
+    },
+    "currierB_strict_holdout": {
+     "K_eff": 12,
+     "files": [
+      {
+       "k": 0,
+       "path": "cremma_perturbed/currierB_strict_holdout/0.jsonl",
+       "sha256": "c0831d100d49c0a111cda73c8d0c96afae0f6e4bd294fe661b70c7c1334e7262",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2571,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 57886,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261224,
+         "p_space": 0.1171763401033967,
+         "spaces": 57886,
+         "changed_spaces": 6889,
+         "merges": 3445,
+         "splits_requested": 3444,
+         "splits_done": 3444,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7070
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261224
+       }
+      },
+      {
+       "k": 1,
+       "path": "cremma_perturbed/currierB_strict_holdout/1.jsonl",
+       "sha256": "53fb3eb2cffa4d2e117fc15c099bb25d457db9516b80feb6cb484fadb256b227",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2000,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261225,
+         "p_space": 0.23370691172081443,
+         "spaces": 57886,
+         "changed_spaces": 13472,
+         "merges": 6736,
+         "splits_requested": 6736,
+         "splits_done": 6736,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7036
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261225
+       }
+      },
+      {
+       "k": 2,
+       "path": "cremma_perturbed/currierB_strict_holdout/2.jsonl",
+       "sha256": "da5d813ed7b3e5221ba78b36a6bbe45d60970e12d4e5f5188e44a6b72f763c36",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2940,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 57886,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261226,
+         "p_space": 0.24645320567496967,
+         "spaces": 57886,
+         "changed_spaces": 14215,
+         "merges": 7108,
+         "splits_requested": 7107,
+         "splits_done": 7107,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7027
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261226
+       }
+      },
+      {
+       "k": 3,
+       "path": "cremma_perturbed/currierB_strict_holdout/3.jsonl",
+       "sha256": "4340a0740f702fa4e6df21ba6ed46dd54c925156f251ad2ef03b76800c4abefc",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2761,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261227,
+         "p_space": 0.24630776919149366,
+         "spaces": 57886,
+         "changed_spaces": 14040,
+         "merges": 7020,
+         "splits_requested": 7020,
+         "splits_done": 7020,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7006
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261227
+       }
+      },
+      {
+       "k": 4,
+       "path": "cremma_perturbed/currierB_strict_holdout/4.jsonl",
+       "sha256": "eae77de315fe35fc4b0c7851098ed20d062bcaff6b3a5869b1be3b83d1fb0698",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2700,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 57886,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261228,
+         "p_space": 0.16163957310337468,
+         "spaces": 57886,
+         "changed_spaces": 9481,
+         "merges": 4741,
+         "splits_requested": 4740,
+         "splits_done": 4740,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7158
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261228
+       }
+      },
+      {
+       "k": 5,
+       "path": "cremma_perturbed/currierB_strict_holdout/5.jsonl",
+       "sha256": "17fc74f5382c9c0a06a49f195464943b5e63e4fb3f601d2e9ee66a0327ed9b5f",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2347,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 5,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261229,
+         "p_space": 0.20206483415742638,
+         "spaces": 57886,
+         "changed_spaces": 11614,
+         "merges": 5807,
+         "splits_requested": 5807,
+         "splits_done": 5807,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7064
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261229
+       }
+      },
+      {
+       "k": 6,
+       "path": "cremma_perturbed/currierB_strict_holdout/6.jsonl",
+       "sha256": "2da4db585018d35e347c505a6e8f332e2fec5bfebea3b37a403fcaa0c4560f7c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 3358,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 6,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261230,
+         "p_space": 0.2100868491735866,
+         "spaces": 57886,
+         "changed_spaces": 12082,
+         "merges": 6041,
+         "splits_requested": 6041,
+         "splits_done": 6041,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7219
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261230
+       }
+      },
+      {
+       "k": 7,
+       "path": "cremma_perturbed/currierB_strict_holdout/7.jsonl",
+       "sha256": "06fbcd6c5ccd5c201609389aa28b0ed6cc7c1caf26e8e445c1e3c8c2ffd000a0",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2907,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 7,
+        "stream_len": 57886,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261231,
+         "p_space": 0.21990998938878908,
+         "spaces": 57886,
+         "changed_spaces": 12743,
+         "merges": 6372,
+         "splits_requested": 6371,
+         "splits_done": 6371,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7076
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261231
+       }
+      },
+      {
+       "k": 8,
+       "path": "cremma_perturbed/currierB_strict_holdout/8.jsonl",
+       "sha256": "4548124b254baea39a67eaab3bd137792e330ec4c5b9f7c6d5bbf183ed331b76",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2148,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 8,
+        "stream_len": 57886,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261232,
+         "p_space": 0.17527339507725126,
+         "spaces": 57886,
+         "changed_spaces": 10057,
+         "merges": 5029,
+         "splits_requested": 5028,
+         "splits_done": 5028,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 6951
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261232
+       }
+      },
+      {
+       "k": 9,
+       "path": "cremma_perturbed/currierB_strict_holdout/9.jsonl",
+       "sha256": "a7032ffb7a0ee4308daa8c9513837b20ceaec8b34a8dba408f9af5033e069725",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2215,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 9,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261233,
+         "p_space": 0.10643350157969098,
+         "spaces": 57886,
+         "changed_spaces": 6188,
+         "merges": 3094,
+         "splits_requested": 3094,
+         "splits_done": 3094,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7067
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261233
+       }
+      },
+      {
+       "k": 10,
+       "path": "cremma_perturbed/currierB_strict_holdout/10.jsonl",
+       "sha256": "68ea316dc8592d11328c45442ab4d2ab3de795dab5a72ed958414f72f3964bc7",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 3009,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 10,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261234,
+         "p_space": 0.2464041349811891,
+         "spaces": 57886,
+         "changed_spaces": 14068,
+         "merges": 7034,
+         "splits_requested": 7034,
+         "splits_done": 7034,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7125
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261234
+       }
+      },
+      {
+       "k": 11,
+       "path": "cremma_perturbed/currierB_strict_holdout/11.jsonl",
+       "sha256": "0fd5a992a89351af427403b6ba080ec47950e86168cf8987d075a09a86d5778f",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2581,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 11,
+        "stream_len": 57886,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261235,
+         "p_space": 0.18778575050481994,
+         "spaces": 57886,
+         "changed_spaces": 10709,
+         "merges": 5355,
+         "splits_requested": 5354,
+         "splits_done": 5354,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7100
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true,
+        "seed": 20261235
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 12,
+       "info": {
+        "k": 12,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261236,
+         "p_space": 0.23475387598921807,
+         "spaces": 57886,
+         "changed_spaces": 13760,
+         "merges": 6880,
+         "splits_requested": 6880,
+         "splits_done": 6880,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7102
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261236
+       }
+      },
+      {
+       "k": 13,
+       "info": {
+        "k": 13,
+        "stream_len": 57886,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261237,
+         "p_space": 0.19061127982629172,
+         "spaces": 57886,
+         "changed_spaces": 10809,
+         "merges": 5405,
+         "splits_requested": 5404,
+         "splits_done": 5404,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7004
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261237
+       }
+      },
+      {
+       "k": 14,
+       "info": {
+        "k": 14,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261238,
+         "p_space": 0.15471366607135384,
+         "spaces": 57886,
+         "changed_spaces": 9014,
+         "merges": 4507,
+         "splits_requested": 4507,
+         "splits_done": 4507,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 6943
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261238
+       }
+      },
+      {
+       "k": 15,
+       "info": {
+        "k": 15,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261239,
+         "p_space": 0.22274588671900197,
+         "spaces": 57886,
+         "changed_spaces": 12862,
+         "merges": 6431,
+         "splits_requested": 6431,
+         "splits_done": 6431,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7093
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261239
+       }
+      },
+      {
+       "k": 16,
+       "info": {
+        "k": 16,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261240,
+         "p_space": 0.22344882123319149,
+         "spaces": 57886,
+         "changed_spaces": 12872,
+         "merges": 6436,
+         "splits_requested": 6436,
+         "splits_done": 6436,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7039
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261240
+       }
+      },
+      {
+       "k": 17,
+       "info": {
+        "k": 17,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261241,
+         "p_space": 0.11004532380483524,
+         "spaces": 57886,
+         "changed_spaces": 6380,
+         "merges": 3190,
+         "splits_requested": 3190,
+         "splits_done": 3190,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7135
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261241
+       }
+      },
+      {
+       "k": 18,
+       "info": {
+        "k": 18,
+        "stream_len": 57887,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261242,
+         "p_space": 0.19798910966115657,
+         "spaces": 57886,
+         "changed_spaces": 11502,
+         "merges": 5751,
+         "splits_requested": 5751,
+         "splits_done": 5751,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7135
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261242
+       }
+      },
+      {
+       "k": 19,
+       "info": {
+        "k": 19,
+        "stream_len": 57886,
+        "tokens_needed": 4763,
+        "K_eff": 12,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261243,
+         "p_space": 0.2056401801354199,
+         "spaces": 57886,
+         "changed_spaces": 11863,
+         "merges": 5932,
+         "splits_requested": 5931,
+         "splits_done": 5931,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7042
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261243
+       }
+      }
+     ],
+     "seconds": 73.2
+    },
+    "currierA_secondary": {
+     "K_eff": 5,
+     "files": [
+      {
+       "k": 0,
+       "path": "cremma_perturbed/currierA_secondary/0.jsonl",
+       "sha256": "55d66e2f4d5380187b8b41821bfa46438dd8d33b2da153449c08ae79f898b87e",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4202,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 57886,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261224,
+         "p_space": 0.1171763401033967,
+         "spaces": 57886,
+         "changed_spaces": 6889,
+         "merges": 3445,
+         "splits_requested": 3444,
+         "splits_done": 3444,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7070
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true,
+        "seed": 20261224
+       }
+      },
+      {
+       "k": 1,
+       "path": "cremma_perturbed/currierA_secondary/1.jsonl",
+       "sha256": "c957d56dba1929dfd0ee00bebeb89b60830d7949a99744633f53ecb455ead179",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 5530,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261225,
+         "p_space": 0.23370691172081443,
+         "spaces": 57886,
+         "changed_spaces": 13472,
+         "merges": 6736,
+         "splits_requested": 6736,
+         "splits_done": 6736,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7036
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true,
+        "seed": 20261225
+       }
+      },
+      {
+       "k": 2,
+       "path": "cremma_perturbed/currierA_secondary/2.jsonl",
+       "sha256": "dedc66a98f3cae2ec85d7e0ad334b4a9eb43a57d70321636232b8ea419ced255",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 5219,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 57886,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261226,
+         "p_space": 0.24645320567496967,
+         "spaces": 57886,
+         "changed_spaces": 14215,
+         "merges": 7108,
+         "splits_requested": 7107,
+         "splits_done": 7107,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7027
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true,
+        "seed": 20261226
+       }
+      },
+      {
+       "k": 3,
+       "path": "cremma_perturbed/currierA_secondary/3.jsonl",
+       "sha256": "f495a1d25e91a3c9aabea366eaabc6dd9aeba34fc66eb8f3e665e50e7febe6e6",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 5934,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261227,
+         "p_space": 0.24630776919149366,
+         "spaces": 57886,
+         "changed_spaces": 14040,
+         "merges": 7020,
+         "splits_requested": 7020,
+         "splits_done": 7020,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7006
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true,
+        "seed": 20261227
+       }
+      },
+      {
+       "k": 4,
+       "path": "cremma_perturbed/currierA_secondary/4.jsonl",
+       "sha256": "250f5e8ef5a6a6b542e7ccfa094b0fa4c68e08169a292ef07fece0136107f8c0",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4361,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 57886,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261228,
+         "p_space": 0.16163957310337468,
+         "spaces": 57886,
+         "changed_spaces": 9481,
+         "merges": 4741,
+         "splits_requested": 4740,
+         "splits_done": 4740,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7158
+        },
+        "cremma_variant": "diplomatic",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true,
+        "seed": 20261228
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 5,
+       "info": {
+        "k": 5,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261229,
+         "p_space": 0.20206483415742638,
+         "spaces": 57886,
+         "changed_spaces": 11614,
+         "merges": 5807,
+         "splits_requested": 5807,
+         "splits_done": 5807,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7064
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261229
+       }
+      },
+      {
+       "k": 6,
+       "info": {
+        "k": 6,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261230,
+         "p_space": 0.2100868491735866,
+         "spaces": 57886,
+         "changed_spaces": 12082,
+         "merges": 6041,
+         "splits_requested": 6041,
+         "splits_done": 6041,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7219
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261230
+       }
+      },
+      {
+       "k": 7,
+       "info": {
+        "k": 7,
+        "stream_len": 57886,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261231,
+         "p_space": 0.21990998938878908,
+         "spaces": 57886,
+         "changed_spaces": 12743,
+         "merges": 6372,
+         "splits_requested": 6371,
+         "splits_done": 6371,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7076
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261231
+       }
+      },
+      {
+       "k": 8,
+       "info": {
+        "k": 8,
+        "stream_len": 57886,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261232,
+         "p_space": 0.17527339507725126,
+         "spaces": 57886,
+         "changed_spaces": 10057,
+         "merges": 5029,
+         "splits_requested": 5028,
+         "splits_done": 5028,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 6951
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261232
+       }
+      },
+      {
+       "k": 9,
+       "info": {
+        "k": 9,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261233,
+         "p_space": 0.10643350157969098,
+         "spaces": 57886,
+         "changed_spaces": 6188,
+         "merges": 3094,
+         "splits_requested": 3094,
+         "splits_done": 3094,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7067
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261233
+       }
+      },
+      {
+       "k": 10,
+       "info": {
+        "k": 10,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261234,
+         "p_space": 0.2464041349811891,
+         "spaces": 57886,
+         "changed_spaces": 14068,
+         "merges": 7034,
+         "splits_requested": 7034,
+         "splits_done": 7034,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7125
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261234
+       }
+      },
+      {
+       "k": 11,
+       "info": {
+        "k": 11,
+        "stream_len": 57886,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261235,
+         "p_space": 0.18778575050481994,
+         "spaces": 57886,
+         "changed_spaces": 10709,
+         "merges": 5355,
+         "splits_requested": 5354,
+         "splits_done": 5354,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7100
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261235
+       }
+      },
+      {
+       "k": 12,
+       "info": {
+        "k": 12,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261236,
+         "p_space": 0.23475387598921807,
+         "spaces": 57886,
+         "changed_spaces": 13760,
+         "merges": 6880,
+         "splits_requested": 6880,
+         "splits_done": 6880,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7102
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261236
+       }
+      },
+      {
+       "k": 13,
+       "info": {
+        "k": 13,
+        "stream_len": 57886,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261237,
+         "p_space": 0.19061127982629172,
+         "spaces": 57886,
+         "changed_spaces": 10809,
+         "merges": 5405,
+         "splits_requested": 5404,
+         "splits_done": 5404,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7004
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261237
+       }
+      },
+      {
+       "k": 14,
+       "info": {
+        "k": 14,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261238,
+         "p_space": 0.15471366607135384,
+         "spaces": 57886,
+         "changed_spaces": 9014,
+         "merges": 4507,
+         "splits_requested": 4507,
+         "splits_done": 4507,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 6943
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261238
+       }
+      },
+      {
+       "k": 15,
+       "info": {
+        "k": 15,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261239,
+         "p_space": 0.22274588671900197,
+         "spaces": 57886,
+         "changed_spaces": 12862,
+         "merges": 6431,
+         "splits_requested": 6431,
+         "splits_done": 6431,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7093
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261239
+       }
+      },
+      {
+       "k": 16,
+       "info": {
+        "k": 16,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261240,
+         "p_space": 0.22344882123319149,
+         "spaces": 57886,
+         "changed_spaces": 12872,
+         "merges": 6436,
+         "splits_requested": 6436,
+         "splits_done": 6436,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7039
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261240
+       }
+      },
+      {
+       "k": 17,
+       "info": {
+        "k": 17,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261241,
+         "p_space": 0.11004532380483524,
+         "spaces": 57886,
+         "changed_spaces": 6380,
+         "merges": 3190,
+         "splits_requested": 3190,
+         "splits_done": 3190,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7135
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261241
+       }
+      },
+      {
+       "k": 18,
+       "info": {
+        "k": 18,
+        "stream_len": 57887,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261242,
+         "p_space": 0.19798910966115657,
+         "spaces": 57886,
+         "changed_spaces": 11502,
+         "merges": 5751,
+         "splits_requested": 5751,
+         "splits_done": 5751,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57887,
+         "tokens_respellable_changed": 7135
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261242
+       }
+      },
+      {
+       "k": 19,
+       "info": {
+        "k": 19,
+        "stream_len": 57886,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": {
+         "seed": 20261243,
+         "p_space": 0.2056401801354199,
+         "spaces": 57886,
+         "changed_spaces": 11863,
+         "merges": 5932,
+         "splits_requested": 5931,
+         "splits_done": 5931,
+         "tokens_in": 57887,
+         "tokens_after_space_ops": 57886,
+         "tokens_respellable_changed": 7042
+        },
+        "cremma_variant": "diplomatic",
+        "available": false,
+        "seed": 20261243
+       }
+      }
+     ],
+     "seconds": 74.7
+    }
+   }
+  },
+  "cremma_stripped_az": {
+   "text_kind": "fixed_natural_text",
+   "zero_shot": true,
+   "pools": {
+    "currierB_primary": {
+     "K_eff": 5,
+     "files": [
+      {
+       "k": 0,
+       "path": "cremma_stripped_az/currierB_primary/0.jsonl",
+       "sha256": "7581c9579e25a156be962e30985ef2424d37ce61059c80be5e6a1122d9c4457a",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 3192,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 54512,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "cremma_stripped_az/currierB_primary/1.jsonl",
+       "sha256": "bc04b08dc61fd7d45cb8632896af37c4eab20b39f7d680793425e341db1af0d8",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4325,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 54512,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "cremma_stripped_az/currierB_primary/2.jsonl",
+       "sha256": "bffe476d788a60ec5ae7d7258ffd390bd92685026d5888ef771920aadeefab6d",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 3888,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 54512,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 3,
+       "path": "cremma_stripped_az/currierB_primary/3.jsonl",
+       "sha256": "325eedfc08879714069245549373fab9c12af188d63585dfdc32d24ad870094f",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4559,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 54512,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 4,
+       "path": "cremma_stripped_az/currierB_primary/4.jsonl",
+       "sha256": "d8aac2b4e0226c75f422a307730885c7638ae8eb0553bab476f9d4e8a87bd795",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 3722,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 54512,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 5,
+       "info": {
+        "k": 5,
+        "stream_len": 54512,
+        "tokens_needed": 9762,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "available": false
+       }
+      }
+     ],
+     "seconds": 3.1
+    },
+    "currierB_strict_holdout": {
+     "K_eff": 11,
+     "files": [
+      {
+       "k": 0,
+       "path": "cremma_stripped_az/currierB_strict_holdout/0.jsonl",
+       "sha256": "d2c607aa627a91aca9acf1ba472e65487c99016eccc7df793fc68b5f600a4f3a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2093,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "cremma_stripped_az/currierB_strict_holdout/1.jsonl",
+       "sha256": "cc17aa5b1f4c7e26eddbc8d0ba8a20cd635db4a1c5dd3af1787fe492467f8eb3",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1478,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "cremma_stripped_az/currierB_strict_holdout/2.jsonl",
+       "sha256": "ba88123a074b131a042ac4805139034ab63732dbe30ae944d202a439d2dbb834",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2662,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 3,
+       "path": "cremma_stripped_az/currierB_strict_holdout/3.jsonl",
+       "sha256": "1679fa4ef525383f5064fa4af53919eb05a73e031bfe2a5850b965b7fa648eff",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1922,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 4,
+       "path": "cremma_stripped_az/currierB_strict_holdout/4.jsonl",
+       "sha256": "9be0e615f4a2f26fc703793d65f08f90727285ce6f5980f502c91fb6ebf8f39d",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1921,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 5,
+       "path": "cremma_stripped_az/currierB_strict_holdout/5.jsonl",
+       "sha256": "6bd4fe53307f4cd30e6eb5e057206990284f3893fea4501d7e78cf3c78b5f345",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2123,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 5,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 6,
+       "path": "cremma_stripped_az/currierB_strict_holdout/6.jsonl",
+       "sha256": "e67462149a71f343335157d2152f4ef90eee8e9e9bfe70ca56de07bca0c0398e",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2965,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 6,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 7,
+       "path": "cremma_stripped_az/currierB_strict_holdout/7.jsonl",
+       "sha256": "ec8b4a336447e93c6586a529d267307cf8401ce75a1c7020108ef2c6379ab94a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2267,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 7,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 8,
+       "path": "cremma_stripped_az/currierB_strict_holdout/8.jsonl",
+       "sha256": "416f61417c3ff48271c4998d7abc03be4b52e975148ded2ca35faa8b29980860",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1395,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 8,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 9,
+       "path": "cremma_stripped_az/currierB_strict_holdout/9.jsonl",
+       "sha256": "b02503e649bb38e4d2d7205d5aec9ff6cab26409e6f9375b466a58b52a7fb69d",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2400,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 9,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 10,
+       "path": "cremma_stripped_az/currierB_strict_holdout/10.jsonl",
+       "sha256": "680ee8bce72e0bba5bce4efc3f9f6c4171f12ca28dbd97b4e620caa1d4972027",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2211,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 10,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 11,
+       "info": {
+        "k": 11,
+        "stream_len": 54512,
+        "tokens_needed": 4763,
+        "K_eff": 11,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "available": false
+       }
+      }
+     ],
+     "seconds": 6.1
+    },
+    "currierA_secondary": {
+     "K_eff": 5,
+     "files": [
+      {
+       "k": 0,
+       "path": "cremma_stripped_az/currierA_secondary/0.jsonl",
+       "sha256": "134b7f52c437065aadb22d83ad7540db1fde9eeaee72d2961bbeb29a0a4f7f64",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 3254,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 54512,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "cremma_stripped_az/currierA_secondary/1.jsonl",
+       "sha256": "21491e2afee0a9cedf7c5fd78cf2de08fc3d1d25674269733f4aa39babfacfc4",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4393,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 54512,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "cremma_stripped_az/currierA_secondary/2.jsonl",
+       "sha256": "911994f02236fe67c64da7bc26fd9017eb724fa1148ffd15d3e6a9ea7f899a78",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4199,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 54512,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 3,
+       "path": "cremma_stripped_az/currierA_secondary/3.jsonl",
+       "sha256": "ad4c20fd91ab9c665ecfb19ca22462aab816e33d9f309402a5a8e3bd90d3910c",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4240,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 54512,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 4,
+       "path": "cremma_stripped_az/currierA_secondary/4.jsonl",
+       "sha256": "aede43542996179c35db378f3a5f74c1d9a74aab34c2100669e6f48b64378c94",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4028,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 54512,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 5,
+       "info": {
+        "k": 5,
+        "stream_len": 54512,
+        "tokens_needed": 10017,
+        "K_eff": 5,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": "stripped",
+        "available": false
+       }
+      }
+     ],
+     "seconds": 3.1
+    }
+   }
+  },
+  "forme_of_cury": {
+   "text_kind": "fixed_natural_text",
+   "zero_shot": true,
+   "pools": {
+    "currierB_primary": {
+     "K_eff": 1,
+     "files": [
+      {
+       "k": 0,
+       "path": "forme_of_cury/currierB_primary/0.jsonl",
+       "sha256": "923a1b32a3259f9dda31440fbb28d9fbc59b5a6e0cc5aef44052772e0dbaf75f",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 1068,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 10921,
+        "tokens_needed": 9762,
+        "K_eff": 1,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 1,
+       "info": {
+        "k": 1,
+        "stream_len": 10921,
+        "tokens_needed": 9762,
+        "K_eff": 1,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 0.1
+    },
+    "currierB_strict_holdout": {
+     "K_eff": 2,
+     "files": [
+      {
+       "k": 0,
+       "path": "forme_of_cury/currierB_strict_holdout/0.jsonl",
+       "sha256": "7bf6cbfa8afc792dd15261b80e9b919cfbf528c82731baf08ba680f57fcae85a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 676,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 10921,
+        "tokens_needed": 4763,
+        "K_eff": 2,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "forme_of_cury/currierB_strict_holdout/1.jsonl",
+       "sha256": "bf01198646d9c8216445b490fe7a3fe4db7bb20272b2c1d064c6b25ce9b70d31",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 720,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 10921,
+        "tokens_needed": 4763,
+        "K_eff": 2,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 2,
+       "info": {
+        "k": 2,
+        "stream_len": 10921,
+        "tokens_needed": 4763,
+        "K_eff": 2,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 0.2
+    },
+    "currierA_secondary": {
+     "K_eff": 1,
+     "files": [
+      {
+       "k": 0,
+       "path": "forme_of_cury/currierA_secondary/0.jsonl",
+       "sha256": "50ce7062b3c8fe174c335f25038df784cd50b53dd6987d319851c42736ca6e7d",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 1080,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 10921,
+        "tokens_needed": 10017,
+        "K_eff": 1,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 1,
+       "info": {
+        "k": 1,
+        "stream_len": 10921,
+        "tokens_needed": 10017,
+        "K_eff": 1,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 0.1
+    }
+   }
+  },
+  "viandier": {
+   "text_kind": "fixed_natural_text",
+   "zero_shot": true,
+   "pools": {
+    "currierB_primary": {
+     "K_eff": 1,
+     "files": [
+      {
+       "k": 0,
+       "path": "viandier/currierB_primary/0.jsonl",
+       "sha256": "439e9b696f7b3bfb294582c4da2db43ad0532ba99c91ffcd6bd0bcbecbee8b29",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 1278,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 12905,
+        "tokens_needed": 9762,
+        "K_eff": 1,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 1,
+       "info": {
+        "k": 1,
+        "stream_len": 12905,
+        "tokens_needed": 9762,
+        "K_eff": 1,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 0.1
+    },
+    "currierB_strict_holdout": {
+     "K_eff": 2,
+     "files": [
+      {
+       "k": 0,
+       "path": "viandier/currierB_strict_holdout/0.jsonl",
+       "sha256": "c6622bc117a5f7bf66b2a58e1a393b6af009b650489fd2d72f0c5ed39665794a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 771,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 12905,
+        "tokens_needed": 4763,
+        "K_eff": 2,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "viandier/currierB_strict_holdout/1.jsonl",
+       "sha256": "db0c47fc2c5d0e22e4bb080839eff503e2d751c5f872aa68fc727fae9fb84944",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 876,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 12905,
+        "tokens_needed": 4763,
+        "K_eff": 2,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 2,
+       "info": {
+        "k": 2,
+        "stream_len": 12905,
+        "tokens_needed": 4763,
+        "K_eff": 2,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 0.2
+    },
+    "currierA_secondary": {
+     "K_eff": 1,
+     "files": [
+      {
+       "k": 0,
+       "path": "viandier/currierA_secondary/0.jsonl",
+       "sha256": "dd57f88caa9900f809d677ea8f9b4fbc1b34642ee1abe3b9c3eb6cc7c60e8e8a",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 1295,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 12905,
+        "tokens_needed": 10017,
+        "K_eff": 1,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 1,
+       "info": {
+        "k": 1,
+        "stream_len": 12905,
+        "tokens_needed": 10017,
+        "K_eff": 1,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 0.1
+    }
+   }
+  },
+  "kalevala": {
+   "text_kind": "fixed_natural_text",
+   "zero_shot": true,
+   "pools": {
+    "currierB_primary": {
+     "K_eff": 6,
+     "files": [
+      {
+       "k": 0,
+       "path": "kalevala/currierB_primary/0.jsonl",
+       "sha256": "0d6bbf8a22a2516895134684ec1d0ac863fd3e0849f7fa98c5b68592fb341be6",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4648,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 68287,
+        "tokens_needed": 9762,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "kalevala/currierB_primary/1.jsonl",
+       "sha256": "6da1eb75f6f2d2b39d3c4c1557bbd2da4f185b94317f5ccfa8f3bbd5207a8840",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4591,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 68287,
+        "tokens_needed": 9762,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "kalevala/currierB_primary/2.jsonl",
+       "sha256": "44c4b3622de06b4708333504f523bfc34aff25cb1f6ea76d633698c797c3e6dd",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4800,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 68287,
+        "tokens_needed": 9762,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 3,
+       "path": "kalevala/currierB_primary/3.jsonl",
+       "sha256": "7ec951f8bc78f9a9bd4e5a200a038ef4230935da84600410313c698e9b2b86d3",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 5243,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 68287,
+        "tokens_needed": 9762,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 4,
+       "path": "kalevala/currierB_primary/4.jsonl",
+       "sha256": "6f5b497ec8e1e0af7416f3f33de7f1228dcb00800b059d9dc11f4f15f26224a8",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4806,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 68287,
+        "tokens_needed": 9762,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 5,
+       "path": "kalevala/currierB_primary/5.jsonl",
+       "sha256": "cb6d1c73dbea2dbafa627af659aa1b37790c16554b169593bc154596332a90f3",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 4259,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 5,
+        "stream_len": 68287,
+        "tokens_needed": 9762,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 6,
+       "info": {
+        "k": 6,
+        "stream_len": 68287,
+        "tokens_needed": 9762,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 0.9
+    },
+    "currierB_strict_holdout": {
+     "K_eff": 14,
+     "files": [
+      {
+       "k": 0,
+       "path": "kalevala/currierB_strict_holdout/0.jsonl",
+       "sha256": "46005c50deee717204b59ef045c9f40d5d8746c227de9c25db1e0b0608476003",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2709,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "kalevala/currierB_strict_holdout/1.jsonl",
+       "sha256": "adcfacf817cc5c864dd055ce0d60dab7788fec6438f6927e036ee9e1c51ce293",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2574,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "kalevala/currierB_strict_holdout/2.jsonl",
+       "sha256": "72d20ed148af017d3fd5e728bcff017ab6219609d221b81e8f018076a0767cd8",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2545,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 3,
+       "path": "kalevala/currierB_strict_holdout/3.jsonl",
+       "sha256": "97c7c7cd0fa24e2458d61fff953714493ae2c9066061a0ffca55b1616cdd041f",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2646,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 4,
+       "path": "kalevala/currierB_strict_holdout/4.jsonl",
+       "sha256": "718e4387dad95faa6f89224a61ffc3d70e94892684c80f443376451a7e540585",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2696,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 5,
+       "path": "kalevala/currierB_strict_holdout/5.jsonl",
+       "sha256": "92518ac72bcb593f63722a6846994e241309afb92594f409a9af5d4ad9c96b4a",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2506,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 5,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 6,
+       "path": "kalevala/currierB_strict_holdout/6.jsonl",
+       "sha256": "927c5bdb6d174f72f23f14a24ba5dad07d3402086e05cca28579157d1f4304c3",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2931,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 6,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 7,
+       "path": "kalevala/currierB_strict_holdout/7.jsonl",
+       "sha256": "ca43839314cb554b2a3ce86771606a6e5e95e3365a39b2789eda3f4e0b56fe0f",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2852,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 7,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 8,
+       "path": "kalevala/currierB_strict_holdout/8.jsonl",
+       "sha256": "5f5e52cf1e73c3075c2af5268bcd98049fc17c42a9480a5a8223d1439d101872",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2569,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 8,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 9,
+       "path": "kalevala/currierB_strict_holdout/9.jsonl",
+       "sha256": "ecc56f17f75b38a22a38c3253ebabe2be8cc0eb997033d329339192277b45b78",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2898,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 9,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 10,
+       "path": "kalevala/currierB_strict_holdout/10.jsonl",
+       "sha256": "6ce4285348e5ff76544dc262ed0f87ba060aa80c05caf4bb3fb2453e33977859",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2382,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 10,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 11,
+       "path": "kalevala/currierB_strict_holdout/11.jsonl",
+       "sha256": "382580766fa75533eb7adc1771ee4a265f8a7198931d3f46e64b1d8d305aa244",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2439,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 11,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 12,
+       "path": "kalevala/currierB_strict_holdout/12.jsonl",
+       "sha256": "57c51ec6d0abbaef65da5a84d9fbbc2e8e46141da552b86d31ae030a325d4cd1",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2835,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 12,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 13,
+       "path": "kalevala/currierB_strict_holdout/13.jsonl",
+       "sha256": "d610d302ae1f57239b18d1da3003445ea43407d143ddd2557f1d0066d94353fd",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 2523,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 13,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 14,
+       "info": {
+        "k": 14,
+        "stream_len": 68287,
+        "tokens_needed": 4763,
+        "K_eff": 14,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 2.0
+    },
+    "currierA_secondary": {
+     "K_eff": 6,
+     "files": [
+      {
+       "k": 0,
+       "path": "kalevala/currierA_secondary/0.jsonl",
+       "sha256": "bc3df6a71aeea072f691aad9df978f629de1f71382736995f7b7232a29fea394",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4774,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 68287,
+        "tokens_needed": 10017,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "kalevala/currierA_secondary/1.jsonl",
+       "sha256": "2bc81931bcd48e524fb6f62779e9312f0b1fe792787181b91fd5f69c941eb594",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4611,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 68287,
+        "tokens_needed": 10017,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "kalevala/currierA_secondary/2.jsonl",
+       "sha256": "48fe9279200caed5d9c84bc334093a74adea30422a15d08ffd403350066d2ef8",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4966,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 68287,
+        "tokens_needed": 10017,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 3,
+       "path": "kalevala/currierA_secondary/3.jsonl",
+       "sha256": "6f4e8cc5bbb4d81123c00162f0f1f177ce59c219b67a3986445d1c9a239e6ac9",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 5317,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 68287,
+        "tokens_needed": 10017,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 4,
+       "path": "kalevala/currierA_secondary/4.jsonl",
+       "sha256": "8370eefbd2ecbe4e8b1185bd04993e273a25dc64c238decbd70919b15ae241d5",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4859,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 68287,
+        "tokens_needed": 10017,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 5,
+       "path": "kalevala/currierA_secondary/5.jsonl",
+       "sha256": "bfecdfa7363ea944af6c01c4f95eb5cf45ef06a9f744783e3d5f13200dee1dc6",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 4485,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 5,
+        "stream_len": 68287,
+        "tokens_needed": 10017,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 6,
+       "info": {
+        "k": 6,
+        "stream_len": 68287,
+        "tokens_needed": 10017,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 1.0
+    }
+   }
+  },
+  "faust": {
+   "text_kind": "fixed_natural_text",
+   "zero_shot": true,
+   "pools": {
+    "currierB_primary": {
+     "K_eff": 3,
+     "files": [
+      {
+       "k": 0,
+       "path": "faust/currierB_primary/0.jsonl",
+       "sha256": "1fe469622b1f8c585454f6828f9b8baecedeca4e57ada6cf8235ebaf912dba15",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 3041,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 30892,
+        "tokens_needed": 9762,
+        "K_eff": 3,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "faust/currierB_primary/1.jsonl",
+       "sha256": "c6d4968877ec0c7b7ddb2804e80ac076335969881e4a3c3021c418e0025a78bc",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 2630,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 30892,
+        "tokens_needed": 9762,
+        "K_eff": 3,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "faust/currierB_primary/2.jsonl",
+       "sha256": "0dc4024fd63635c6d361304cce768b57055f7d7c945ee4e4afc764f167a897c2",
+       "counts": {
+        "lines": 1150,
+        "tokens": 9762,
+        "types": 2761,
+        "paragraphs": 161,
+        "bifolios": 13
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 30892,
+        "tokens_needed": 9762,
+        "K_eff": 3,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 9762,
+        "stream_tokens_used": 9762,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 9762,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 3,
+       "info": {
+        "k": 3,
+        "stream_len": 30892,
+        "tokens_needed": 9762,
+        "K_eff": 3,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 0.3
+    },
+    "currierB_strict_holdout": {
+     "K_eff": 6,
+     "files": [
+      {
+       "k": 0,
+       "path": "faust/currierB_strict_holdout/0.jsonl",
+       "sha256": "90d587e058d06cd41610f314be2f984bb108d13ec38f693ed004e6ddb6a5392e",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1759,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 30892,
+        "tokens_needed": 4763,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "faust/currierB_strict_holdout/1.jsonl",
+       "sha256": "d2da48f25cb075890671332fe0c6e1694f7427428bd091213279ac8dc276b6f9",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1820,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 30892,
+        "tokens_needed": 4763,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "faust/currierB_strict_holdout/2.jsonl",
+       "sha256": "8defa4fd5c51caca0ba7efda491f75753aa6e80c11648eb4cc1c3347af3fa0db",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1637,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 30892,
+        "tokens_needed": 4763,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 3,
+       "path": "faust/currierB_strict_holdout/3.jsonl",
+       "sha256": "361c85ed503abb72e269ab1e1433780e7cd6ff08313df39d9f2da85adc44db5f",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1534,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 3,
+        "stream_len": 30892,
+        "tokens_needed": 4763,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 4,
+       "path": "faust/currierB_strict_holdout/4.jsonl",
+       "sha256": "4442dd4ddd54804282f59d3d9d9e6d3b8eaa2e06cf1258e831f64ae594100486",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1464,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 4,
+        "stream_len": 30892,
+        "tokens_needed": 4763,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      },
+      {
+       "k": 5,
+       "path": "faust/currierB_strict_holdout/5.jsonl",
+       "sha256": "cdc24352c8d124705f869534f8e447b99c8ed5209fc4d5f2e8e0fe7fe7f088a8",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1717,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "k": 5,
+        "stream_len": 30892,
+        "tokens_needed": 4763,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 4763,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 6,
+       "info": {
+        "k": 6,
+        "stream_len": 30892,
+        "tokens_needed": 4763,
+        "K_eff": 6,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 0.5
+    },
+    "currierA_secondary": {
+     "K_eff": 3,
+     "files": [
+      {
+       "k": 0,
+       "path": "faust/currierA_secondary/0.jsonl",
+       "sha256": "c484bad3d71b2dd6b86d216229a659b40317708d93b63c6cd1a142be1c0de7fb",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 3102,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 0,
+        "stream_len": 30892,
+        "tokens_needed": 10017,
+        "K_eff": 3,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 1,
+       "path": "faust/currierA_secondary/1.jsonl",
+       "sha256": "adf7659bebdf25628dbb7a52ccc71e69d0b43fbb2ce3f7034f305c175fa5c986",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 2648,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 1,
+        "stream_len": 30892,
+        "tokens_needed": 10017,
+        "K_eff": 3,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      },
+      {
+       "k": 2,
+       "path": "faust/currierA_secondary/2.jsonl",
+       "sha256": "a419f011fdcd07b86368855ed0db0f5a3897a70ca507a38a69e1ca5c3e8b9fa4",
+       "counts": {
+        "lines": 1482,
+        "tokens": 10017,
+        "types": 2809,
+        "paragraphs": 225,
+        "bifolios": 27
+       },
+       "info": {
+        "k": 2,
+        "stream_len": 30892,
+        "tokens_needed": 10017,
+        "K_eff": 3,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "template_tokens": 10017,
+        "stream_tokens_used": 10017,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 10017,
+        "available": true
+       }
+      }
+     ],
+     "unavailable": [
+      {
+       "k": 3,
+       "info": {
+        "k": 3,
+        "stream_len": 30892,
+        "tokens_needed": 10017,
+        "K_eff": 3,
+        "chunking": "disjoint",
+        "perturbation": null,
+        "cremma_variant": null,
+        "available": false
+       }
+      }
+     ],
+     "seconds": 0.3
+    }
+   }
+  }
+ }
+}

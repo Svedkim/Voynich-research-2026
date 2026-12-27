@@ -1,0 +1,7 @@
+code	mode	eligible	qokain_2_3	mirror	m_up	m_down	parallel	p_up	p_down
+ZL3b	split	16410	179	10	1	0	10	0	0
+ZL3b	hard	15040	171	9	1	0	10	0	0
+ZL3b	join	14192	166	8	1	0	8	0	0
+ZL3b	join-hard	12957	160	7	1	0	8	0	0
+IT2a	split	18164	191	9	1	0	12	0	1
+IT2a	hard	16392	183	9	1	0	12	0	1

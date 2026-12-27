@@ -1,0 +1,48 @@
+Study #4 deviation 002 downstream dry pass (SYNTHETIC inputs only; no real Voynich tokens scored)
+2026-12-24 21:29 CET
+
+== dp_oldarms_normal
+control_corpora coverage_tables.json paired_descriptive.json prescoring_check.json robustness_arms.json sanity.json 
+no study04_result.json; log tail:
+    if d['locus_type'] != 'P0' or d['paragraph_start'] is not False or not keep(d):
+                                                                           ~~~~^^^
+TypeError: 'NoneType' object is not callable
+
+== dp_oldarms_fallback
+control_corpora coverage_tables.json paired_descriptive.json prescoring_check.json robustness_arms.json sanity.json 
+no study04_result.json; log tail:
+    if d['locus_type'] != 'P0' or d['paragraph_start'] is not False or not keep(d):
+                                                                           ~~~~^^^
+TypeError: 'NoneType' object is not callable
+
+== dp_fixedarms_normal
+control_corpora controls.json coverage_tables.json paired_descriptive.json prescoring_check.json robustness_arms.json sanity.json study04_result.json voynich_generic_references.json 
+status OK overall CONFIRMED specificity NON_SPECIFIC gate FAIL
+
+== dp_fixedarms_fallback
+control_corpora controls.json coverage_tables.json paired_descriptive.json prescoring_check.json robustness_arms.json sanity.json study04_result.json voynich_generic_references.json 
+status OK overall CONFIRMED specificity UNDERPOWERED gate UNDERPOWERED
+
+== dp_fixedarms_gating
+control_corpora controls.json coverage_tables.json paired_descriptive.json prescoring_check.json robustness_arms.json sanity.json study04_result.json voynich_generic_references.json 
+status OK overall CONFIRMED specificity NON_SPECIFIC gate FAIL
+
+== dp_fixedarms_specific2
+control_corpora controls.json coverage_tables.json paired_descriptive.json prescoring_check.json robustness_arms.json sanity.json study04_result.json voynich_generic_references.json 
+status OK overall CONFIRMED specificity SPECIFIC gate PASS
+
+== dp_fixedarms_vneg
+control_corpora controls.json coverage_tables.json paired_descriptive.json prescoring_check.json robustness_arms.json sanity.json study04_result.json voynich_generic_references.json 
+status OK overall CONFIRMED specificity NOT_EVALUABLE gate UNDERPOWERED
+
+== pre-crash outputs old vs fixed arms (synthetic dry pass)
+normal sanity.json IDENTICAL
+normal prescoring_check.json IDENTICAL
+normal coverage_tables.json IDENTICAL
+normal robustness_arms.json IDENTICAL
+normal paired_descriptive.json IDENTICAL
+fallback sanity.json IDENTICAL
+fallback prescoring_check.json IDENTICAL
+fallback coverage_tables.json IDENTICAL
+fallback robustness_arms.json IDENTICAL
+fallback paired_descriptive.json IDENTICAL

@@ -1,0 +1,87 @@
+{
+  "filename": "voynich_project_compendium_v8.8.50.json",
+  "sha256": "9ad1c31c2a4c1bcc567c865dfb2b78fb8b3da3d8e3517cd33f0c13783d773ce6",
+  "git_blob_sha1": "530b42f3a2e6f5f0e28cfdfdfd94d6c4b9766563",
+  "bytes": 43594351,
+  "root_count": 665,
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "junior_independent": true,
+  "status": "PASS_SCOPED_MECHANICAL_CHECKS_ONLY",
+  "release": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "parent": {
+    "repository": "Svedkim/Voynich-Research",
+    "version": "v8.8.49",
+    "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.49.json",
+    "bytes": 42203286,
+    "sha256": "3b63899d9038edbd555e91c9f0a962bbf9516582c2f841256a18688d57b7e10b",
+    "git_blob_sha1": "2016ded188795419f63982d5db06b6e0d5676b63",
+    "root_count": 657
+  },
+  "unchanged_nonmetadata_roots": 656,
+  "historical_merge_history_rows_preserved": 105,
+  "new_roots": [
+    "senior_scientific_recovery_batch2_evidence_v0_1",
+    "scientific_question_reconciliation_v1_2",
+    "senior_postfreeze_current_scientific_view_v0_4",
+    "active_research_state_v1_79",
+    "integrity_v8_8_50_scientific_recovery_batch2_v0_1",
+    "v8_8_50_scientific_recovery_batch2_release_manifest_v0_1",
+    "scientific_recovery_batch2_validation_v8_8_50_v0_1",
+    "root_object_registry_v1_52"
+  ],
+  "checks": [
+    {
+      "id": "exact_parent_sha256_git_blob_size_version_and_source_revision",
+      "status": "PASS"
+    },
+    {
+      "id": "nine_accepted_packages_exactly_33_unique_rows_and_23_dependency_treatments",
+      "status": "PASS"
+    },
+    {
+      "id": "398_historical_assessments_and_16_batch_I_dispositions_preserved",
+      "status": "PASS"
+    },
+    {
+      "id": "14_complete_including_two_unresolved_pilots_nine_unstarted_other_routes_preserved",
+      "status": "PASS"
+    },
+    {
+      "id": "scientific_view_linkage_f76r_completion_active_summary_keys_and_graphical_navigation",
+      "status": "PASS"
+    },
+    {
+      "id": "656_inherited_nonmetadata_roots_and_merge_history_preserved",
+      "status": "PASS"
+    },
+    {
+      "id": "registry_exact_and_live_references_resolve",
+      "status": "PASS"
+    },
+    {
+      "id": "graph_97_nodes_134_edges_unchanged",
+      "status": "PASS"
+    },
+    {
+      "id": "candidate_no_live_activation_no_new_execution",
+      "status": "PASS"
+    },
+    {
+      "id": "serialized_roundtrip",
+      "status": "PASS"
+    }
+  ],
+  "source_commit": "37ebfe9da7467f406a0f81f5a0272267ff9d0c10",
+  "patch_sha256": "2e740a5b5a9fdb14d52f53c7e7f1af43646faaf19e82d76b81ac87e3a26a7627",
+  "verification_scope": "Pinned parent and accepted source references, inherited values, mappings, interpretation consistency and release integrity. No scientific replay, reannotation, reclassification or independent integrated reassessment.",
+  "full_semantic_linter_run": false,
+  "new_scientific_runs": 0,
+  "installed": false,
+  "integration": {
+    "completed_procedures": 9,
+    "directly_touched_rows": 33,
+    "downstream_notes_updated": 23,
+    "historical_counts_reclassified": false,
+    "scope": "Use dated answers for the present interpretation. Measurement, stop, answer_and_limit and audit_verdict are historical audit fields. Completion does not imply resolution."
+  }
+}

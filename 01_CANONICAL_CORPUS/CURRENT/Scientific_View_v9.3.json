@@ -1,0 +1,778 @@
+{
+  "version": "v9.3",
+  "status": "AUTHOR_APPROVED_ACTIVE",
+  "authority": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.3_2026-12-21.json",
+  "activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.3_ACTIVATION_RECEIPT_2026-12-21.json",
+  "read_together": [
+    "senior_postfreeze_current_scientific_view_v0_5",
+    "senior_v9_1_scientific_supplement_v0_1",
+    "senior_v9_2_scientific_supplement_v0_1",
+    "senior_v9_3_scientific_supplement_v0_1"
+  ],
+  "baseline_extract": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Candidate_Scientific_View.json",
+  "previous_extract": "01_CANONICAL_CORPUS/CURRENT/Scientific_View_v9.2.json",
+  "baseline": {
+    "artifact_metadata": {
+      "project": "Voynich Manuscript Research Project",
+      "title": "Scientific reading through Continuation 10 and independent review",
+      "study_id": "senior_postfreeze_current_scientific_view_v0_5",
+      "created": "2026-12-16",
+      "version": "0.5",
+      "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+      "authoritative_role": "SCIENTIFIC_INTERPRETATION_CANDIDATE",
+      "supersedes": "senior_postfreeze_current_scientific_view_v0_4"
+    },
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "reading_precedence": "Read each inherited result with its treatment and v9_review. Use the current claim readings with their alternatives. Earlier thresholds and historical verdicts stand. Repeated analyses have no extra evidential weight.",
+    "summary": [
+      {
+        "id": "CV-01",
+        "topic": "Internal form",
+        "result": "Strongly constrained component order. The broad historical executable accepted 31,061/32,052 (96.91%); the written single-peak rule accepts 30,478/32,052 (95.09%), 583 fewer occurrences. Exact twelve-slot rule fits 77.17% of occurrences and 36.93% of distinct types versus 19.57% of internally shuffled instances.",
+        "source_root": "senior_november_reconciliation_evidence_v0_1",
+        "treatment": "Use matched denominators from NOV26-R113. Among 31,693 recognized instances the historic executable is 98.0059% versus 87.0739% shuffled, the literal rule 96.1663% versus 80.8876% on separate draws. No change to the historical BND2 cohort. No inference about native signs.",
+        "scope_notes": [
+          "E01",
+          "E02"
+        ],
+        "v9_review": {
+          "related_claims": [
+            "T07",
+            "T12"
+          ],
+          "update": "Guided readers distinguished low curves on one sheet, and a loop varies in a repeated local context. Neither observation establishes historical sign units or changes the earlier component-order scores."
+        }
+      },
+      {
+        "id": "CV-02",
+        "topic": "Generators and long exact recurrence",
+        "result": "All eleven Step 4D implementations failed the joint profile with layout supplied. Each failed vocabulary productivity or local and paragraph behavior, seven both. Nine reproduced zero repeated five-token types in every draw. All eleven ranges include the observed zero in 16,383 windows.",
+        "source_root": "senior_november_reconciliation_evidence_v0_1",
+        "treatment": "Shorter recurrences and the line-boundary repeat deficit remain constraints. The five-token zero alone needs no deliberate suppression. No MGML1 setting passed robustly. Sealed evaluation and conditional Stage 6 arms never ran. Preserve the July hybrid preference as history and the November withdrawal as current. A failure neither eliminates a historical family nor supports a rival.",
+        "scope_notes": [
+          "E03",
+          "E05",
+          "M05",
+          "M01"
+        ],
+        "batch2_routes": [
+          "1-11"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [
+            "T04",
+            "T06",
+            "R01"
+          ],
+          "update": "Short ordered runs recur with different spacing and across a stem. A longer apparent match on sheet M1 loses exact agreement in more detailed readings. These examples leave the five-group census and the eleven generator failures in force without favouring any historical mechanism."
+        }
+      },
+      {
+        "id": "CV-03",
+        "topic": "Locality and layout",
+        "result": "Length and format carried recognition information. Stage 7B missed its required incremental gain. Size-balanced 7C retained inventory recognition without an advantage from actual order on the residual adjacency measure. Opposite-leaf transfer missed its stipulated magnitude. OPEN03 exact paragraph recognition favored the true paragraph but ZL 0.579029 fell below 0.580. N1 stability covers four of six views. Neither ambiguity exclusion was executable.",
+        "source_roots": [
+          "senior_november_reconciliation_evidence_v0_1",
+          "senior_late_november_december_research_v0_1"
+        ],
+        "treatment": "The previous line exceeded length-matched older lines by 3.68 percentage points. An exploratory direction effect depended on comparator and relation. Matched MU1 failed. The paragraph discontinuity survives, while GM1 failed to show renewal toward the new initial line. Preserve weaker associations without assuming copying, a unique spatial scale or a uniform sheet state. The plant follow-up reuses text scores. Six unscored Step 5C comparisons remain untested and Q13 discovery negatives stand. See CV-14 for interruptions.",
+        "scope_notes": [
+          "E04",
+          "E06",
+          "E07",
+          "E08",
+          "L01",
+          "L03",
+          "L04",
+          "L05",
+          "L06",
+          "M03",
+          "M02"
+        ],
+        "batch1_treatment": "1-01 finds 14/22 collision targets with at least one same-control co-win; no excess coupling or precedence is established. 3-02 reports two positive disjoint pairs of width versus resumed spelling length but insufficient matched support. Retain opening, ending, stopping, actual opportunity and realized extent as separate outcomes.",
+        "batch2_routes": [
+          "1-04",
+          "1-05",
+          "1-06"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [
+            "S01",
+            "H01",
+            "H03",
+            "H05"
+          ],
+          "update": "After removing drawing-interrupted rows, final g or m occurs on 11 of 29 ZL rows on C2 and none of 42 on C4. Yet daiin.dal ends both f23r.9 and f21v.3, and the same remaining group count can occupy different lengths elsewhere. A local inventory difference can coexist with shared sequences, and the earlier opposite-leaf transfer result remains below target."
+        }
+      },
+      {
+        "id": "CV-04",
+        "topic": "Exact form and predictive models",
+        "result": "October CAR recovery gained 0.0144750864 nats/event on 18,983 events over 50 bifolios with one-sided lower bound 0.0084300049, separate from the August abort. November C gained 0.014141 bits/character over B on 15 equally weighted bifolios, mainly in continuation-letter identity. The interval clears zero and includes 0.020. The point estimate missed that threshold. Raw ZL missed coverage. IT met coverage. C-minus retained 96.1% of the point gain. The added sharing benefit remains unresolved.",
+        "source_roots": [
+          "senior_postfreeze_october_evidence_v0_1",
+          "senior_november_reconciliation_evidence_v0_1",
+          "senior_late_november_december_research_v0_1"
+        ],
+        "treatment": "Profile weights accumulate evidence about the predictor’s fit. Known classes, sparse counts and position matter. No historical production-state change follows. Stage 3 losses were 1.8000 within and 1.8383 across lines. Two implementations disagree on the same 708 biological opening targets. The distant opening beat substitution without a demonstrated gain over local context. Reusing sheets, predictions or alternative readings adds no independent physical replication.",
+        "scope_notes": [
+          "B04",
+          "B05",
+          "B06",
+          "D02",
+          "D03",
+          "D04"
+        ],
+        "batch2_routes": [
+          "1-10",
+          "1-11"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [
+            "T09",
+            "P06"
+          ],
+          "update": "On 64 selected masks, overlap recovered seven answers, separate counts for the same three visible positions recovered three, and pooled triple frequencies recovered six. Two successes draw on each other across sheets, with no use of a target's own sheet for training. Removing all scored positions from training leaves both triple methods with the same five hits, so a special overlap advantage and performance on fresh answers remain unproved."
+        }
+      },
+      {
+        "id": "CV-05",
+        "topic": "Historical music and notation",
+        "result": "CAL2/CAL3 establish genuine external chant context effects; CAL4 specificity failure stopped before Voynich scoring. The later pitch-order pilot gives v101 27.52 pp, intermediate between tested written controls and chant; raw EVA 36.42 pp is representation-sensitive. Six-sheet height pilot found no reproducible levels. Readable Sloane and Oxford musical ciphers, and numeral alphabets, establish actual medieval precedent for combining graphical features to encode language.",
+        "source_roots": [
+          "senior_postfreeze_october_evidence_v0_1",
+          "senior_late_november_december_research_v0_1"
+        ],
+        "treatment": "CAL4 failed its control comparison before manuscript scoring. External known-function successes and separate descriptive tests give no Voynich pitch assignment.",
+        "scope_notes": [
+          "D01",
+          "M04",
+          "M02"
+        ],
+        "v9_review": {
+          "related_claims": [
+            "R06"
+          ],
+          "update": "A linear copy can lose cues to grouping, continuation and attachment. This does not show that moving a sign changes its value or establish a pitch reading. The earlier calibration stop still leaves the manuscript unscored by that procedure."
+        }
+      },
+      {
+        "id": "CV-06",
+        "topic": "Gallows construction and use",
+        "result": "All eight ordinary feature combinations exist; 1,773 benched occurrences. One-legged preference survives identical-frame same-paragraph comparison (6.48 relative odds, 19/21 pairs). k/t loop contrast 1.84 pooled odds; bench inconclusive. Physical photographs show one-legged forms taller and farther left; no shared close-clearance pair between readings.",
+        "source_root": "senior_late_november_december_research_v0_1",
+        "treatment": "The physical form contrast survives. Lack of agreed matched clearance prevents causal attribution. | 13 December 2026: 3-02 did not test gallows selection or bench presence; the earlier matched physical contrast and lack of jointly confirmed close clearances still control. No causal attribution.",
+        "scope_notes": [
+          "D07",
+          "D08"
+        ],
+        "batch1_treatment": "3-02 did not test gallows selection or bench presence; the earlier matched physical contrast and lack of jointly confirmed close clearances still control. No causal attribution.",
+        "v9_review": {
+          "related_claims": [],
+          "update": "No new comparison holds the surrounding form steady while establishing close clearance for gallows under both readings. The previous shape and placement contrasts stand, with the influence of available room unresolved."
+        }
+      },
+      {
+        "id": "CV-07",
+        "topic": "Direct reading and candidate equivalence",
+        "result": "The f84r parallels, four f57v correspondences, f115r variants and f102v1 label/prose recurrence remain comparison sites. At f76r the neighbors located a place but the figure-eight prediction failed. The first eligible prose reveal at f15v.12 also missed. The separate commissioned marked-line comparison was completed in 2-01. See CV-12.",
+        "source_root": "senior_late_november_december_research_v0_1",
+        "treatment": "Concealed position and concealed form differ. Blind pairing sensitivity remained inadequate. The later English comparison favored same-form numerically with the paired difference unresolved. Neither photographic location nor recurring spelling identifies an invariant item. Pilot 3-01 did not test cross-hand function and 3-02 did not test fragment joining.",
+        "scope_notes": [
+          "D05",
+          "D06",
+          "D09",
+          "D10",
+          "M07",
+          "B07"
+        ],
+        "batch1_treatment": "3-01 did not identify an invariant historical item or test cross-hand function; 3-02 did not test real-fragment joining. The historical-equivalence gap remains.",
+        "batch2_routes": [
+          "1-03",
+          "1-07",
+          "1-09",
+          "1-10"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [
+            "T04",
+            "T09",
+            "H06",
+            "R01",
+            "R08",
+            "Z12"
+          ],
+          "update": "Ask which differences are tolerable for recognizing, grouping, locating or interpreting a passage. The f99v readers preferred the same grouping while allowing alternatives, and on Cancer the inferred direction of expansion depends on which return is matched. The missed forecasts at f76r, f15v.12 and all three herbal sites stand despite retrospective recovery of cthor at f15v.12."
+        }
+      },
+      {
+        "id": "CV-08",
+        "topic": "Image resources and evidence",
+        "result": "VDI-1 reproduced 5,670 line boxes directly and 99 after fitting. Annotation and EVA inform cuts and labels. Images can still supply additional shape information. The OCR atlas helps locate passages. Stage 5A preserved coarse agreement at 74/84 high-confidence locations while specific conversions lost distinctions. Grouping Study v1 and both 3-01 criteria retain their failures. BGT-1 stopped at calibration.",
+        "source_roots": [
+          "senior_postfreeze_october_evidence_v0_1",
+          "senior_late_november_december_research_v0_1"
+        ],
+        "treatment": "Export replay does not validate registration to photographs, and file integrity alone cannot verify Yale master identity. Neither inherited labels nor reconstructed templates validate historical characters. Preserve VIGA failure, VMP and LC3 support limits, and unrun geometry outcomes. Pilot 3-02 measured selected corridor chords under incomplete masking with inadequate matched support. Demonstrated information loss does not establish the cause of earlier analytical difficulties.",
+        "scope_notes": [
+          "D11",
+          "L05"
+        ],
+        "batch1_treatment": "3-02 establishes a bounded set of accepted visible corridor chords, not general token geometry qualification, and has incomplete masking and matched support. 3-01 provides local image annotations, not an independently validated segmentation system.",
+        "batch2_routes": [
+          "1-03",
+          "1-09"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [
+            "T07",
+            "H02",
+            "T04",
+            "Z07"
+          ],
+          "update": "On T6 two guided AI readers jointly matched GC on 27 of 32 new crops, including all 16 C and 11 of 16 cc examples. A threshold can lose a faint oval or pick up another row, and agreement at visible edges can miss a bend behind a mask. These checks qualify specific measurements and leave the historical alphabet and the cause of earlier analytical limits unresolved."
+        }
+      },
+      {
+        "id": "CV-09",
+        "topic": "Current frontier",
+        "result": "Eleven existing-evidence procedures and the commissioned omitted comparison are complete. Two completed photographic pilots retain unresolved questions. Nine additional Category 3 routes remain unstarted and unranked here. Successful and failed extensions of earlier findings both occur. The selected records lack a denominator for their general prevalence.",
+        "source_roots": [
+          "senior_postfreeze_october_evidence_v0_1",
+          "senior_november_reconciliation_evidence_v0_1",
+          "senior_late_november_december_research_v0_1"
+        ],
+        "treatment": "Language, notation, cipher, hybrid and structured nonsemantic possibilities remain unresolved. No production or reading algorithm, unique carrier or new historical ranking follows. WT-03 is a working proposal. Each observation counts once. Senior remains paused and Junior independent. Reconciliation authorizes no new investigation.",
+        "scope_notes": [
+          "L02",
+          "M01",
+          "M02",
+          "M06",
+          "M07"
+        ],
+        "batch1_treatment": "Batch I completes five recovery procedures, not five resolved broad questions. Same-manuscript reuse, localized new observations and inconclusive pilots add no independent mechanism vote through integration. Senior remains paused, no successor authorized.",
+        "batch2_routes": [
+          "1-03",
+          "1-04",
+          "1-05",
+          "1-06",
+          "1-07",
+          "1-08",
+          "1-09",
+          "1-10",
+          "1-11"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [
+            "S02",
+            "T07",
+            "T09",
+            "Z07",
+            "H02",
+            "T04"
+          ],
+          "update": "Of six completed follow-ups, three gave bounded answers, one left zodiac placement partially resolved, one left the matched opening gap undecided and one exhausted the internal-gap screen. The observations allow interactions among local repertoire, order, execution and layout without establishing a common code. Senior remains paused, Junior remains independent and this candidate authorizes no new investigation or activation."
+        }
+      },
+      {
+        "id": "CV-10",
+        "topic": "Plant correspondence",
+        "result": "Visual correspondences support component-level similarities. Whole-prose tests did not detect excess concordance. Local exact label hits were 0/20 against 2/60, three-layer evidence showed no advantage on 14 tasks and zero complete slot tasks were evaluable. Study B never ran.",
+        "treatment": "No species identification or general rejection of naming. The f102v1 recurrence has a different comparator.",
+        "scope_notes": [
+          "B01",
+          "B02",
+          "B03"
+        ],
+        "source_roots": [
+          "plant_external_grounding_programme_closeout_v0_1",
+          "plant_visual_to_text_bridge_navigation_v0_1",
+          "senior_november_reconciliation_evidence_v0_1",
+          "senior_late_november_december_research_v0_1"
+        ],
+        "v9_review": {
+          "related_claims": [
+            "P01",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "R04"
+          ],
+          "update": "Several ordered parts recur between f18v and miniature 212. Much of the apparent shrinkage of miniature 213 would disappear if it represents just one of the two f23r root components, a choice still obscured by the fold and uncertain attachment. Whole-label and literal motif forecast failures stand, while zero eligible slot comparisons supply no test of naming."
+        }
+      },
+      {
+        "id": "CV-11",
+        "topic": "Grouping and visible recurrence",
+        "result": "URT-0 remains MIXED_UNIT_SENSITIVITY. U1 and U2 failed. U3 crossed 388/1,812 uncertain versus 527/20,100 certain separators. Discovery witnesses survive with specific reading differences. No strict new four-versus-five match appeared outside the discovery sheets in ZL or later IT. All 199 ZL shuffles also yielded zero.",
+        "treatment": "The null census cannot distinguish grouping mechanisms. Separate published-box spacing from limited ink-gap measurements. Editorial classes matter without identifying historical units. OPEN04-B0 stopped before grouping tests. Local contact in 3-01 and separator-stripped projections in XTR1 cannot validate general segmentation.",
+        "scope_notes": [
+          "D05",
+          "D11",
+          "L02",
+          "M07"
+        ],
+        "source_roots": [
+          "open04_b0_scope_control_closeout_v0_1",
+          "urt0_final_scientific_closeout_v0_1",
+          "frontier_historical_equivalence_red_thread_discussion_v0_1",
+          "senior_late_november_december_research_v0_1",
+          "senior_december_08_research_evidence_v0_1"
+        ],
+        "batch1_treatment": "3-01 tested one rival grouping with photographed contacts; both criteria unmet. Do not infer historical units from contact, repeated codes or native punctuation. XTR1 used separator-stripped span projections, not a new segmentation validation.",
+        "batch2_routes": [
+          "1-03",
+          "1-09"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [
+            "T04",
+            "T11",
+            "H02",
+            "T02"
+          ],
+          "update": "Across f21r.12 and f28v.5, chol.daiin.chkaiin keeps its order while the larger gap around daiin switches sides. No internal switch survived the later 46 comparisons, but 13 lacked complete measurements and only two pairs had a precedent for another division. The named blanket widening forecast failed, while the comparison with ch following both openings remains undecided and no universal boundary rule follows."
+        }
+      },
+      {
+        "id": "CV-12",
+        "topic": "The marginal registers",
+        "result": "On f49v, 26 stronger marks track 26 prose rows. Prose advance peaks at 13–14. Margin readers measured a larger gap at 1–2. Including the faint curve yields 27 marks and shifts 3/11/18 to 3/11/19 while breaking the second run. No consistent paragraph-role selector emerged. Recovery 2-01 completed the separate f76r comparison on all 29 lines with nine marks.",
+        "treatment": "The last f76r placement on row 28 or 29 reverses the width contrast. Neighbor sharing remains exploratory and no reliable measured discriminator emerged. Retain earlier nulls. Neither placement nor repetition establishes shared function with running text or recipe stars.",
+        "scope_notes": [
+          "D10"
+        ],
+        "source_roots": [
+          "senior_december_08_research_evidence_v0_1"
+        ],
+        "commission_record": "r7",
+        "batch1_treatment": "2-01 freshly reconstructed all 29 f76r lines and nine marks; final mark could belong to row 28 or 29. No reliable measured distinction; prior f49v and f76r results stand.",
+        "batch2_routes": [
+          "1-03",
+          "1-07"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "batch1_source": "senior_scientific_recovery_batch1_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [],
+          "update": "The f49v count and the final f76r mark still depend on how ambiguous ink is assigned. No new evidence fixes those assignments or establishes a shared function between marginal marks and zodiac inscriptions."
+        }
+      },
+      {
+        "id": "CV-13",
+        "topic": "L06 exact-echo transcription stability",
+        "result": "The original executor scored all 163 projected occurrences on 76 frozen lines in each alternate. RF1b-er agrees 71/76 (A 12/13, B 59/63), IT2a-n 72/76 (A 12/13, B 60/63); both exceed the frozen overall and stratum thresholds and retain positive raw D_echo. ZL A/B exact lines 9/13 and 11/63; RF 8/13 and 11/63; IT 8/13 and 14/63. Raw D_echo decreases from 0.5177045 to 0.4407814 and 0.3931624. Both primaries agree with ZL on 70/76 lines; six distinct lines change under at least one. RF1b-e reproduces RF primary classifications.",
+        "treatment": "STRONG refers to classification stability on the selected Step4B family and fixed ZL spans only. Normalized continuous-character alignment removes separators and specified markup; agreement is not physical segmentation, historical sign identity, complete spelling fidelity or general EVA validation. The historical MC1/POS1 positional residuals and decisions were not recomputed. No independent replication or new significance test; GC deferred.",
+        "source_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+        "recovery_id": "1-02",
+        "scope_notes": [
+          "B07"
+        ],
+        "v9_review": {
+          "related_claims": [
+            "T06",
+            "T09"
+          ],
+          "update": "Expanded RF and GC distinguish parts of the apparent M1 quartet and the final group in the shared f103v.6 and f107v.35 triple. These are separate examples of representation sensitivity. The original stability finding remains confined to classification on its 76 frozen lines."
+        }
+      },
+      {
+        "id": "CV-14",
+        "topic": "Stopping, terminal forms and interruption populations",
+        "source_roots": [
+          "senior_scientific_recovery_batch2_evidence_v0_1"
+        ],
+        "scope_notes": [
+          "L01",
+          "L03",
+          "L05",
+          "M02"
+        ],
+        "result": "Terminal-form transfer recurs before interruptions. Ordinary opening superiority was 0.634 after first interruptions and 0.480 in the later population. Later recurrence was not promoted. The shared 25-line contrast is descriptive. Across 752 pooled interruptions endings remained closest before breaks. After breaks the nearest class shifted from all line starts to interiors on full support.",
+        "treatment": "No reliable ordinal difference or absence follows. Keep paragraph openings distinct. BND6 recovered 14/22 co-wins without establishing excess coupling or precedence. LC1 shows an interior gradient and a sharp final contrast. Form conditional on closure differs from the probability of stopping. MECH1-T2 failed the positive-coupling condition. Transcribed length, realized extent and actual capacity differ. Pilot 3-02 lacked matched support.",
+        "batch2_routes": [
+          "1-04",
+          "1-05"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [
+            "S02",
+            "S03",
+            "S04",
+            "H01",
+            "H03"
+          ],
+          "update": "All three selected f6 cuts after m have at least 266 scan pixels of continued writing, ruling out an immediate obstruction at those cuts. Selection required two following groups, and alternative divisions on f6v.5 change the longer count. Anticipated closure and local repertoire remain plausible, since occupied distance and remaining group count alone cannot establish available room or the probability of stopping."
+        }
+      },
+      {
+        "id": "CV-15",
+        "topic": "Star order, reliability and entry linkage",
+        "source_roots": [
+          "senior_scientific_recovery_batch2_evidence_v0_1"
+        ],
+        "scope_notes": [
+          "L02",
+          "L04",
+          "M03"
+        ],
+        "result": "The survey recorded qualifying runs on 17 of 23 marked sides, covering 235 of the 322 markers across all 23. Prospective recurrence within the survey differs from independent observer replication. DP1 passed placement and failed centre reliability. DP2 stopped after calibration. A0 recovered 322 crop identities. A1 recovered 12 usable unique mappings in 48 cases.",
+        "treatment": "The reliability stop leaves independent alternation untested and preserves the survey. A1 left 274 cases sealed. RS0 described visible entries by another procedure. Neither placement nor order establishes marker function or a code. No independent striping or textual linkage test ran through those gates.",
+        "batch2_routes": [
+          "1-07"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [
+            "Z07",
+            "R02"
+          ],
+          "update": "On Dark Aries a fixed held-star offset misses by 14.38°. On f73 only 15 of 32 gaps qualified, a common shift nearly matched individual contour estimates and all three motivating whole-span misses were excluded. Zodiac placement leaves ownership unresolved and supplies no independent check on recipe-star reliability or entry linkage."
+        }
+      },
+      {
+        "id": "CV-16",
+        "topic": "The f116r transition",
+        "source_roots": [
+          "senior_scientific_recovery_batch2_evidence_v0_1"
+        ],
+        "scope_notes": [
+          "L04",
+          "M03"
+        ],
+        "result": "Ten starred entries with eight editorial paragraph starts on f116r end at line 30. Eight exact within-line pairs connect seven entries to seven lines of the first unstarred paragraph. The shorter second paragraph shares no pair but keeps single forms. External preferences shift from f103v to f111v while the associations overlap. The three saved equal excerpts show 0, 0 and 1 shared pairs.",
+        "treatment": "The discovery page contributes to its own comparison set. Passage opportunities differ. RRT1 concerns isolated labels with prior exposure. RRT2 did not reproduce the full retrospective profile in 22 strict and 109 broader comparisons, though individual components recur. No reliable change point, directional copying, source switch, summary or semantic synthesis follows.",
+        "batch2_routes": [
+          "1-07",
+          "1-08"
+        ],
+        "batch2_root": "senior_scientific_recovery_batch2_evidence_v0_1",
+        "v9_review": {
+          "related_claims": [],
+          "update": "No independent evidence identifies a change of source or function at f116r. The local pair counts and failed extension of the full profile stand, and no new comparison resolves the unequal opportunities across passages."
+        }
+      }
+    ],
+    "corrected_source_reference_root": "senior_november_reconciliation_evidence_v0_1",
+    "historic_working_theory_modified": false,
+    "discarded_prototype_adopted": false,
+    "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+    "junior_independence": true,
+    "automatic_successor_authorized": false,
+    "question_register": "scientific_question_reconciliation_v1_3",
+    "previous_scientific_view": "senior_postfreeze_current_scientific_view_v0_4",
+    "december_record": "senior_december_08_research_evidence_v0_1",
+    "external_evidence": "senior_external_evidence_reconciliation_eer1_v0_1",
+    "recovery_batch": "senior_scientific_recovery_batch2_evidence_v0_1",
+    "recovery_batches": [
+      "senior_scientific_recovery_batch1_evidence_v0_1",
+      "senior_scientific_recovery_batch2_evidence_v0_1"
+    ],
+    "reconnaissance": "senior_open_scientific_reconnaissance_v1_0",
+    "independent_review": "senior_independent_reassessment_before_v9_0_v1_0",
+    "task_question": "senior_historical_equivalence_by_task_v0_1",
+    "ranked_evidence": [
+      {
+        "rank": "1",
+        "finding": "Ordered recurrence with changed exterior spacing",
+        "main_witnesses": "f21r.12; f28v.5; f32v.10",
+        "surviving_result": "chol.daiin.chkaiin repeats in all five readings; the ranking of the exterior gaps reverses in all 12 settings. In ZL, one occurrence ends the row and the other has 4 following groups.",
+        "limit": "One selected comparison; neither an internal boundary switch nor historical identity has been established.",
+        "dependencies": "T04, T09 and T10 share f21r/f28v material; the prediction uses these triples by construction.",
+        "source": "https://github.com/Svedkim/Voynich-Research/blob/da36ea1733c8feff3648964f757c43af9b47c6c5/SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_08/flanks/README.md"
+      },
+      {
+        "rank": "2",
+        "finding": "Local terminal inventories with internal uses away from immediate obstacles",
+        "main_witnesses": "C2/C4; A3/A2; f6r.6/.12; f6v.5",
+        "surviving_result": "C2/C4 final g/m counts are 17/46 versus 0/44; for uninterrupted rows they are 11/29 versus 0/42. The three f6 cuts continue for at least 266 pixels.",
+        "limit": "No causal sheet state is established. All three ZL f6 targets have exactly 2 following groups and were preselected to have at least 2.",
+        "dependencies": "S01, S02, S03, S04, S08 and H05 share material.",
+        "source": "https://github.com/Svedkim/Voynich-Research/blob/da36ea1733c8feff3648964f757c43af9b47c6c5/SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_10/S02/README.md"
+      },
+      {
+        "rank": "3",
+        "finding": "Star reversal separates placement rules",
+        "main_witnesses": "Dark Aries f70v1.6",
+        "surviving_result": "The constant star-offset miss is 14.375 degrees; the face-offset residual is -1.3125 degrees; centring the known span gives 0.65625 degrees.",
+        "limit": "One exception; no inference of ownership, meaning, chronology or general privilege for the face reference follows.",
+        "dependencies": "C09/C10 placement studies reuse panels; the two f73 faces belong to one leaf.",
+        "source": "https://github.com/Svedkim/Voynich-Research/blob/da36ea1733c8feff3648964f757c43af9b47c6c5/SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_09/zodiac/README.md"
+      },
+      {
+        "rank": "4",
+        "finding": "Selected remaining counts agree despite different occupied distances",
+        "main_witnesses": "f18v.9; f21v.2; f23r.9; f21v.3",
+        "surviving_result": "qotchy.qokchy leaves 3 groups in all 15 settings; daiin.dal ends both rows. The cleaner 3-group tails span 453 versus 557 pixels.",
+        "limit": "4/10 countable Q3 comparisons agree; rivals are available. Historical backward counting is not established.",
+        "dependencies": "H01, H02, H03 and the f22 links reuse a few rows.",
+        "source": "https://github.com/Svedkim/Voynich-Research/blob/da36ea1733c8feff3648964f757c43af9b47c6c5/SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_09/links/README.md"
+      },
+      {
+        "rank": "5",
+        "finding": "Guided low-curve recognition",
+        "main_witnesses": "f108v; f111r; T6",
+        "surviving_result": "Joint agreement is 13/16 before GC 7 and 14/16 before GC 8; 96 threshold values for the test sites were independently reproduced.",
+        "limit": "The sites belong to the same physical sheet; guides and selection are known. All errors favour C over cc. Historical character identities are not established.",
+        "dependencies": "Reader and measurement judgments reuse 32 sites; this is not the older RF @152; versus d problem.",
+        "source": "https://github.com/Svedkim/Voynich-Research/blob/da36ea1733c8feff3648964f757c43af9b47c6c5/SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_10/T07/README.md"
+      },
+      {
+        "rank": "6",
+        "finding": "Joint triple contexts aid selected retrospective reconstruction",
+        "main_witnesses": "64 ZL masks; 62 rows; 21 target sheets",
+        "surviving_result": "There are 7 overlap successes versus 3 for neighbours at all three visible positions and 6 for pooled triples; 960 decisions were verified.",
+        "limit": "There are 57 misses. The retrospective roster was selected for a unique proposal; the advantage specific to overlap disappears after the purges.",
+        "dependencies": "f103v.6 and f107v.35 share one support triple; the f21r case also contributes to rank 1.",
+        "source": "https://github.com/Svedkim/Voynich-Research/blob/da36ea1733c8feff3648964f757c43af9b47c6c5/SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_10/T09/README.md"
+      },
+      {
+        "rank": "7",
+        "finding": "Recurring drawing components constrain visual correspondence",
+        "main_witnesses": "f18v/212; f23r/213; f19r/240",
+        "surviving_result": "The ordered f18v component sequence survives with 4 uprights becoming 3; miniature 213 has one visible branching attachment.",
+        "limit": "The pairings were already known. Species, name and direction remain unknown; whether 213 depicts a module or the whole remains unresolved.",
+        "dependencies": "The P01, P03 and P04 size and attachment observations are not independent proofs of compression.",
+        "source": "https://github.com/Svedkim/Voynich-Research/blob/da36ea1733c8feff3648964f757c43af9b47c6c5/SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_03/roots/README.md"
+      },
+      {
+        "rank": "8",
+        "finding": "Layout preserves distinct organizational relations",
+        "main_witnesses": "f27r/f32v; f99v; f75v; Gemini",
+        "surviving_result": "Stem crossings, preferred grouping of split blocks and conditional allocation clarify what a bare text copy loses.",
+        "limit": "Modern recoverability does not establish historical use. Allocation depends on coverage assumptions; association remains unknown.",
+        "dependencies": "R05 and R08 share f99v; geometric judgments reuse the original ink.",
+        "source": "https://github.com/Svedkim/Voynich-Research/blob/da36ea1733c8feff3648964f757c43af9b47c6c5/SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_06/reader/README.md"
+      }
+    ],
+    "working_accounts": [
+      {
+        "status": "Supported description",
+        "account": "Some short sequences recur across changes of spacing and position. Local inventories differ. Layout matters for some placement and continuation judgments."
+      },
+      {
+        "status": "Working explanation",
+        "account": "Local repertoire, line and paragraph conventions, penmanship and available space could interact. This account is flexible and still owes a joint prediction that separates it from rivals."
+      },
+      {
+        "status": "Open hypothesis",
+        "account": "A common operation coordinating sign choice, interval and location would need to predict independent outcomes beyond those local effects. No universal exchange rule, encoded remainder count or conserved width follows."
+      }
+    ],
+    "boundary": "A change of spacing is compatible with repeated order. Neither semantic equivalence nor a shared encoding operation follows. No study family has been promoted by this merge."
+  },
+  "supplement_v9_1": {
+    "artifact_metadata": {
+      "project": "Voynich Manuscript Research Project",
+      "title": "Structural evidence since v9.0",
+      "study_id": "senior_v9_1_scientific_supplement_v0_1",
+      "created": "2026-12-20",
+      "version": "0.1",
+      "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+      "authoritative_role": "CANDIDATE_VIEW"
+    },
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "candidate_only": true,
+    "automatic_successor_authorized": false,
+    "junior_independent": true,
+    "read_with": "senior_postfreeze_current_scientific_view_v0_5",
+    "markdown": "# Where the repeated text survives\n\n**Senior v9.1 candidate · 20 December 2026** · [Candidate and verification](README.md) · [Evidence by study](CROSSWALK.md)\n\n**What changed since v9.0?** We can now point to the particular places where a passage repeats with small changes, follow those changes across pages and measure how much of the map survives different rules. The strongest result is the map itself. How the manuscript acquired that structure remains open.\n\n## From one extra character to four passages\n\nRead across each row. The two middle groups stay fixed while the first takes all four combinations of an extra e and a d. The last group shows where the longer match breaks.\n\n| Line and start | First | Second | Third | Fourth |\n| --- | --- | --- | --- | --- |\n| f112v.16 · 5 | qokey | chedy | qokeey | qokeey |\n| f103r.53 · 5 | qokeey | chedy | qokeey | qokeey |\n| f111v.5 · 5 | qokedy | chedy | qokeey | qokeedy |\n| f108v.52 · 4 | qokeedy | chedy | qokeey | cheal |\n\nThe first three are mutually close over four groups under the two-edit rule. The fourth completes a different observation over **three** groups. On f108v.52, ASTRA compares groups 3–5 with f84r.22, and [05](../../../SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/README.md) uses 4–6. Both touch 4–5. The overlap adds context to a known passage. It supplies no independent replication.\n\nThe same four alternatives also occur **after** `qokeedy qokeedy`. In the prose inventory, 23,348 sets have all four forms somewhere. Only four combinations of set and two-neighbour context survive the exact context requirement, spanning three sets. Both examples here depend on allowing one short diagonal. The stricter rule leaves two other combinations, of which only set 143675 keeps all four displayed locations across the compared readings. These nested counts describe the search. They give no probability of chance occurrence.\n\n## What the larger map changes\n\n| Question | Evidence | Judgment |\n| --- | --- | --- |\n| Are exact long sequences scarce? | One exact four-group pair across eligible prose lines, zero between sheets. The narrower Grey Mass sample has none. | Yes within those rules. The scopes agree. |\n| How many close neighbours were missed? | Up to two edits gives 83 four-group and five five-group pairs. Four edits with at most two per group gives 1,196 four-group pairs. | Report nested totals separately. Wider rules change the object being counted. |\n| Is the 198-passage component a single tight family? | Only 325 of its 19,503 possible pairs are direct neighbours. The busiest start has 13 partners. A different start at f84v.14 holds the two sides together. | Connectivity permits distant endpoints. A central location supplies no parent or time order. |\n| Are gradual routes distinctive? | 317 endpoint pairs give 341 routes. At most 31 routes can avoid reusing groups together. Four distinct chains extend to five groups and none to six under the extension rule. Comparable adjacent-pair reconstructions have a median of 330 routes. | Local pair structure explains much of the route count. The absence of a six does not establish a manuscript-wide ceiling. |\n| What remains unusual? | Removing f84v.14 groups 5–8 leaves 138 and 59 starts separated by ch/sh in group three. The specified split criterion occurred in 2 of 9,999 variable-length and 11 of 9,999 fixed-length reconstructions. | Preserve this lead. The marker was selected after inspection, fixed-length draws share an intermediate arrangement, and one extra permitted edit opens a bypass. |\n\n## What we can and cannot infer\n\n**Local order survives a correction.** In the Atlas, 11,072 joins had the target outside a catalogued pattern. Requiring the preceding group outside as well leaves 8,473. Correct first-character predictions still increase from 2,014 to 2,171. Guessing the whole group is harder. This narrow signal coexists with sparse exact long matches. [Earlier evidence](reviews/FOUNDATIONS.md)\n\n**The controls answer different questions.** Blind recovery returned 12,612 known links already inside the rule. In contrast, the fixed detection tests failed even on books deliberately constructed with reuse. Variable spelling can obscure an exact match or make unchanged material look edited. These controls give no historical spelling categories. In the 88-pair analysis, 61.1% counts pairs differing in two groups. The 29.9-point gap counts end positions. Either can occur without the other. [Recovery review](reviews/RECOVERY.md) · [Methods history](../../../SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/README.md)\n\n**External agreement needs a location check.** Valery35’s ASTRA snapshot, our remeasurement and the network reconstruction have distinct roles. Preserving adjacent pairs accounts for the separated d result and much of the gradual route count. The Hand 3 e advantage concentrates on T6. These controls leave the split above as a narrower observation. Bouchard’s Round 8B requires an exact triple, which excludes all six pairings on example route 323. Two @BTTP1605 counts still need the original site lists. [External review](reviews/EXTERNAL.md) · [Network review](reviews/NETWORKS.md)\n\n**Recommendation for author review.** Carry forward the locations, matching rules, corrections, failed controls and explicit overlaps. Keep the 398 historical questions and 56 reconnaissance claims intact. Evidence of historical equivalence, direction, common source, meaning or production system remains insufficient. Physical Boundary stays closed. Experiment 01 remains held. The proposed 25,140-pair classification, Option A and the 37/57/43 comparison have no new results here. Senior v9.0 remains active. Junior remains independent.\n",
+    "relative_link_base": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/",
+    "held": [
+      "Experiment 01",
+      "Option A",
+      "37/57/43",
+      "25,140-pair design"
+    ],
+    "closed": [
+      "Physical Boundary"
+    ],
+    "scientific_vote": false
+  },
+  "supplement_v9_2": {
+    "artifact_metadata": {
+      "project": "Voynich Manuscript Research Project",
+      "title": "Structural evidence since v9.1",
+      "study_id": "senior_v9_2_scientific_supplement_v0_1",
+      "created": "2026-12-20",
+      "version": "0.1",
+      "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+      "authoritative_role": "CANDIDATE_VIEW"
+    },
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "candidate_only": true,
+    "automatic_successor_authorized": false,
+    "junior_independent": true,
+    "read_with": [
+      "senior_postfreeze_current_scientific_view_v0_5",
+      "senior_v9_1_scientific_supplement_v0_1"
+    ],
+    "markdown": "# What survives across the eight investigations?\n\n**Senior v9.2 · review candidate only · 20 December 2026**\n\nThe strongest finding is local. Many short passages have recognisable approximate partners under several readings. Following a chain of those matches can take us much farther than any single partner continues. A single uncertain space can also change which chains join up. We can preserve the individual comparisons with much greater confidence than the outlines of the networks.\n\n[Study crosswalk](CROSSWALK.md) · [Shared evidence](Shared_Evidence.json) · [Reading register](Reading_Register.json) · [Sheet register](Physical_Bifolios.json)\n\n## One alignment answers three different questions\n\nGroups 5–10 on two lines of M-5 give the clearest example. Positions here follow the main transcription. The table shows recorded groups with the cost of comparing each column.\n\n| Source | 5 | 6 | 7 | 8 | 9 | 10 |\n| --- | --- | --- | --- | --- | --- | --- |\n| f79r.7 | ol | cheey | qokain | chey | qoty | qokar |\n| f80r.35 | qol | shedy | qokain | shey | qoty | qokain |\n| Main edit cost | 1 | 2 | 0 | 1 | 0 | 2 |\n| IT edit cost | 1 | 2 | 1 | 1 | 0 | 3 |\n\nThe rule allows one edit per group on average and at most two at any one position. In IT the first four exceed their allowance, five edits against four. Group 9 adds no cost, so the first five qualify at five against five. Group 10 brings the total to eight against six and independently exceeds the single-position ceiling. The same five-group comparison qualifies across all four readings, although IT changes the recorded forms. Split ZL moves the second start to group 6.\n\nThis is the sole six-group match among 68 maximal direct matches on the assigned M pairs. The earlier gradual-variation archive listed it without a gradual route. Study 06 records it as a direct extension. The two five-group gradual routes on f80r.35 have other partners. The return on that line starts at group 3, so it shares four groups with this alignment. Studies 08–11 and the midpoint and bifolio work reuse these locations. Count this as one nested comparison for questions about independent evidence. Keep the separate lengths for questions about survival.\n\nThe three masked AI readers in 10 favoured short forms at both disputed positions on f80r.35, with less certainty at group 7. Only that combination preserves the six in the controlled local comparison. The readers shared a model and images. The crops support a local reading choice and leave wider transcription questions open.\n\n[Independent reading review](reviews/Readings.md) · [Dependency review](reviews/Independence.md)\n\n## How much of the network is stable?\n\nIn 11, among 1,196 main four-group links, 716 preserve the original forms across four readings and 123 still qualify with changes. Another 173 can be aligned in all versions and fail in at least one. The remaining 184 lack a placement somewhere, including 28 with a known failure elsewhere. A second alignment method retains 835 versus 839 under the main method. Among the longer main links, 51 of 76 fives and five of seven sixes qualify across all four. These counts include nested windows and cover only within-line links. The four readings describe the same manuscript.\n\nA single added division on f75v.41 connects all 198 original starts to all 43 via a new window. A division on f75v.44 connects 197 of the 198 to all 43. These were the only such individual divisions among 2,435 tested. Each exposes a repeated two-group sequence. That detail was noticed after the mergers and the photographs leave the boundaries open. A large number of newly connected pairs can therefore reflect a small number of local decisions.\n\nIn 06 the 37 are selected starts inside the 198. The 57 and 43 are whole components. Of 177 gradual routes only 20 can coexist without reusing a group. Two distinct triples extend to five, none to six. In 09 five of 143 fully linked three-window runs return to their first component after visiting another. The opposite returns on f80r.35 and f103r.19 survive at the original budget across the four treatments. Their pairing depends on a bridge. Removing link 22987 preserves each return while breaking the shared pairing. Bridges 22987 and 22993 are two views of a single five-group match.\n\n## What page reach and overlaps establish\n\nIn 07 only three f103r lines are needed to reach all 13 of its partner pages in the 23 retained Quire 20 pages. Requiring disjoint placements reduces their reach to five. Ascending and descending paragraph sequences both reach five destinations. The page has concentrated contacts. Their order gives little support to an ordered summary.\n\nIn 08 the 211 between-page matches in that quire reduce to 177 maximal alignments at fixed offsets. Overlapping paths cover 98 central spans with approved line turns, or 84 when restricted to lines. Of the 57 spans at least six groups long, only f111v.5 groups 5–10 has a qualifying whole partner anywhere in the retained prose, at f82v.8 groups 3–8. These 57 spans and the 57-member component in 06 are different populations.\n\n[Independent network review](reviews/Networks.md)\n\n## Midpoints and physical sheets\n\nTwo different triples, on f111v.38 and f79v.24, sit exactly halfway between the same two f103 triples by edit distance. Only the first extends toward both partners. All five sites including the repeated endpoint on f116r.17 have literal support across treatments. Of 95 exact cross-page triple pairs, 25 extend in place. Both flanks are present and fail for 61. The remaining nine have missing flanks. The 22 midpoint combinations with a repeated modification at each step covering all three positions reduce to seven combinations of forms. Rearrangements preserving adjacent pairs within pages reach at least 22 such site combinations in 3,078 of 9,999 draws. This limits what the pattern can tell us about how the text arose.\n\nThe two long stretches of consecutive repeated triples on f103r.50 and f84r.22 each have a unique approximate whole partner on another page, on f111v.38 and f108r.48 respectively. Both destinations are on T-6. Both stretches lose their original length when T-6 is withheld during selection. The same evidence helped pick the examples and supplied the destination. T-6 leads 36 opposite-half pairs in raw joint overlaps on third leaves, with 34 on 26 central intervals. By share of opportunities, 34 of 464 ranks eighth. The replay reused earlier draws. It checks consistency.\n\nQuire M is a separate observation. Of 945 complete pairings, three reach the assigned total of 68 direct matches. Requiring literal support across readings leaves 35 matches, reached by 42 pairings. Separately, requiring five or more groups leaves seven, reached by 150 pairings. Eighteen of the original 68 use a line turn. Applying the within-line retention rate from 11 here would mix populations. Keep the concentration exploratory. Sheet assignments come from metadata. No physical reconstruction or inference about copying follows.\n\n[Independent sheet review](reviews/Sheets.md)\n\n## Decision\n\nPreserve the matches, local photographic preferences, selection dependencies and sensitivity results together. Carry forward the v9.1 scientific baseline and supplement unchanged. The candidate adds no scientific vote, assigns no meaning or direction, changes no transcription and settles no historical question. The character search across presumed group boundaries, dedicated Quire M study and Option A remain on hold. No experiment was run for this consolidation.\n",
+    "relative_link_base": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/",
+    "held": [
+      "Character-sequence search across presumed group boundaries",
+      "Dedicated Quire M follow-up",
+      "Option A",
+      "Experiment 01",
+      "25,140-pair design"
+    ],
+    "closed": [
+      "Physical Boundary"
+    ],
+    "scientific_vote": false
+  },
+  "supplement": {
+    "artifact_metadata": {
+      "project": "Voynich Manuscript Research Project",
+      "title": "What repeats, and what lets us find it?",
+      "study_id": "senior_v9_3_scientific_supplement_v0_1",
+      "created": "2026-12-21",
+      "version": "0.1",
+      "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+      "authoritative_role": "CANDIDATE_VIEW"
+    },
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "candidate_only": true,
+    "automatic_successor_authorized": false,
+    "junior_independent": true,
+    "read_with": [
+      "senior_postfreeze_current_scientific_view_v0_5",
+      "senior_v9_1_scientific_supplement_v0_1",
+      "senior_v9_2_scientific_supplement_v0_1"
+    ],
+    "markdown": "# What repeats, and what lets us find it?\n\n**Senior v9.3 release candidate · 21 December 2026.** Senior v9.2 remains active. Read after the v9.0 baseline and v9.1 and v9.2 supplements. This reassessment covers Quire M, Studies 12–16, f108, The Missing Fourth, Local Placement, M-1–f108 and IPR-1.\n\n## The distinction that changes the picture\n\nA reader can recognise a striking similarity after seeing both passages. A searcher given only the surroundings of one blank faces a different problem. The new work gives us stronger grounds for recognising recurring order across different physical divisions than for predicting where a particular comparison should occur.\n\nThat distinction affects how we use the network. Preserve each observed match with its reading, location, allowed edits, physical evidence and alternatives. Do not count successive descriptions of the same strokes as independent confirmations. In particular, a path made of valid short matches need not preserve a single long passage.\n\n## What the photographs settle\n\nOn f75v.44, the same continuous sequence recorded as olchedy has openings of 25, 25 and 4 native pixels at the same internal position. That contrast occurs within one line. Across 12 instances on nine of the 29 photographed lines, the openings at recorded divisions ranged from 18 to 27 pixels and the others from 4 to 9. The separation persisted under nine measurement settings. The photographs establish real variation. The transcribers could see the gaps, and the words “division” and “join” describe recorded decisions. Neither the intended units nor a general rule follows.\n\nStudy 15 tested five same-line contrasts, 19 exact comparison pairs and 12 edited pairs. At the standard setting the anticipated direction held for 5, 17 and 12 respectively. Across all 27 settings the corresponding counts fell to 3, 11 and 9. Three difficult comparisons, X08–X10, share the disputed site on f8v.16. The multiple settings reuse each image. Reader exercises reused cues and a model family. Treat these as tests of sensitivity to measurement and reading.\n\n## A longer character match can cut through writing\n\nStudy 12 found 92 line pairs matching at least 30 transliteration characters per side under its edit rule. Of the 44 without a previous four- to six-group direct link, 36 needed an internal endpoint. Across all 92, 71 lacked an equivalent whole-group match at that threshold under the generous test. At 39 of the 40 internal endpoints photographed in Study 13, the gap was narrower than the selected nearby division. One tied. These comparisons are sound reasons to record the endpoint type with each match.\n\nPreserving adjacent pairs within a face gave a median 87.5 long line pairs, near the observed 92. Only about 2.4–2.9% of positions moved in those controls. The figures limit a claim of unusual long-range repetition. Such limited movement also leaves open what would happen with more varied local arrangements.\n\nStudy 14 separates an extra division on one side from a division shifted between the two. Of 93,706 maximal comparisons with different layouts, 88,681 had unmatched cuts on only one side. In a separate edited comparison, 216 of 283 paired positions were adjacent. A uniform model expected 34.0 and a model using local character context from other pages expected 215.5. The latter result concerns placement among qualifying cases. It does not predict how many such cases the manuscript contains.\n\n## How far the M-1 and f108 evidence travels\n\nThe Quire M physical comparison retained 28 disjoint matches across readings. The assigned arrangement exceeded most alternative assignments. None of the five sheets met the complete comparison-coverage rule. Vocabulary, volume and location could not be adequately separated from physical pairing.\n\nOn M-1 the exact four on f75v.47 and f84r.22 shares 18 characters on f84r.22 with the one-edit five involving f84r.15. Six records in three studies point to the exact pair of locations. Preserve the original script-specific qualifications of claim T06. A match that qualifies under four later readings need not be letter-for-letter identical in every alphabet. With the two focal lines removed, M-1 is first among 45 pairs under the primary rule and eleventh under a stricter cost. The two rankings describe the same physical sheet.\n\nOf the 92 long pairs, 39 touch f108. At most 13 of those 39 coexist without sharing characters. The four links between f108r.48–49 and f84r.15 and .22 at length 30 reduce to one when both ends must be whole groups. In a different comparison, four overlapping triples on f84r.22 groups 4–9 have partners on four distinct f108 lines. Six groups supply all four triples. A fixed-length adjacent-pair control produced a comparable configuration somewhere in 454 of 999 draws. The exact named placement and the probability of finding an arrangement somewhere answer different questions.\n\n## Which changes appear coordinated?\n\nThe missing triple qokeedy chedy qokeedy needs two adjacent pairs. The first appears on seven faces and the second on nine, with no face in common. A control preserving each face’s pairs forces the triple to remain absent. The regional separation still merits description. There is no evidence here of an independent prohibition against the triple. The earlier complete sets in v9.1 varied a different position.\n\nLocal Placement found initial d at line start in 1,051 of 1,088 eligible contrasts, including 270 of 292 after disjoint selection. A masked prediction for d before final y improved on only eight of sixteen reserved sheets. The later result using immediate ending states was exploratory. Among 805 double insertions or deletions, 66 preserve inventory, including 19 whole-group exchanges. The other 47 compare with a control median of 48. All five same-face instances of those 66 are on f108. These conditional counts support position-specific observations without establishing a general conservation rule.\n\n## Conditional completion and independent location\n\nIn the main reading, given the .33 and .38 comparison locations for f108v.52, the archived forward task gave 12 completions, then three with known groups and one with known adjacent pairs. Reversing the supplied order gave zero even before that filter in all four readings. Thus the locations mattered. Separate knowledge of their order was never shown necessary. Hiding the addresses on the known face left 47 distinct outputs from 52 ordered assignments. One additional restriction involving different letters and a shared group left ten including the answer. A different restriction requiring both exterior joins also gave ten and excluded the answer.\n\nAcross 11,008 eligible blanks on 2,811 lines only the motivating case appeared in its list. The 731 single-output misses came from 196 lines with lists reused across windows. The earlier T09 comparisons used different masks and cannot be combined with these counts.\n\nIPR-1 asks for the address before examining the four groups that defined the link. Its 1,196 direct links reduce to 38 strict test pairs, all modified. Of these, 21 retain the same readings, three change but still qualify, seven fail another reading and seven are unresolved. In 76 directions the combined method reached one target among its first 100 choices and the simpler comparator reached four. For the 24 reading-stable links the figures were one and two in 48 directions. The strongest physical top-five face result was confined to same-sheet comparisons. The scoring rule explicitly favours that outcome. A face here is a project location code, which may distinguish foldout panels.\n\nThe network could evaluate 16 of the 38 pairs. Its top-five rate was 11.81% against 11.31% for a control retaining physical and graph structure. The one positive route, f113v.49 and f82v.9 through f78r, used both preceding lines and depended on support from the 43 and the 198. Opposite-parity support made odd offsets eligible while excluding even offsets. The preceding-line coincidence remains an observation selected after inspection. Keep 37, 57 and 43 separate.\n\n**IPR-1 remains INCONCLUSIVE.** The 38 pairs form 32 groups after merging overlapping and same-line evidence. Merging shared sheets joins them all. Up to 12 pairs can instead be selected without reusing a block or sheet. These counts answer different dependence questions. The failed precision and independence gates preclude reliable positive or negative claims about transfer.\n\n## How to use this release\n\nThe register traces 58,615 selected source records on 3,593 of 3,986 retained lines. Its inclusion of controls, exclusions and failed predictions makes those totals measures of documentation. The record of the same exact match can be recovered from Quire M, Study 16 and IPR-1. Search for edge 901 or either f75v.47 group 5 or f84r.22 group 4 to inspect the reuse.\n\nOf 398 questions, 24 receive bounded updates, 117 receive methodological context and 257 remain outside these investigations. Of 56 claim treatments, the counts are five, 25 and 26. The five concern T03, T04, T06, T09 and T11. All historical dispositions remain intact. These classifications are review judgments. They do not identify independent trials or silently resolve older questions.\n\nThe strongest conclusion is local. Physical gaps vary within recognisably recurring material, and movement beyond the immediate comparison is sensitive to boundaries and overlapping evidence. The cause, intended identity and function remain open. Study 17, reconstruction and the proposed successive-line inquiry remain on hold. The separate olchedy census, wider spacing design, Option A, Experiment 01 and the 25,140-pair design remain held. Physical Boundary stays closed. Junior remains independent.\n",
+    "held": [
+      "Study 17",
+      "Another reconstruction investigation",
+      "Successive-line investigation",
+      "Separate olchedy census",
+      "Wider spacing design",
+      "Option A",
+      "Experiment 01",
+      "25,140-pair design"
+    ],
+    "closed": [
+      "Physical Boundary"
+    ],
+    "scientific_vote": false
+  },
+  "archived_flags": "Authority v2.3 and the v9.3 receipt govern approval, installation, retrieval and programme status. The archive keeps its exact ZIP bytes and _CANDIDATE.json member. Earlier authority, validation, pause, pending and proposed next steps inside frozen material describe their original context only. No further work is authorized.",
+  "activation_review": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.3_Independent_Activation_Review_2026-12-21.md",
+  "scientific_navigation": {
+    "current_view": "senior_v9_3_scientific_supplement_v0_1",
+    "november_corrections": "senior_november_reconciliation_evidence_v0_1",
+    "october_evidence": "senior_postfreeze_october_evidence_v0_1",
+    "later_research": "senior_late_november_december_research_v0_1",
+    "external_evidence_reconciliation": "senior_external_evidence_reconciliation_eer1_v0_1",
+    "active_state": "active_research_state_v1_80",
+    "root_registry": "root_object_registry_v1_56",
+    "dependency_graph": "evidence_dependency_graph_v0_21",
+    "december_08_research_evidence": "senior_december_08_research_evidence_v0_1",
+    "question_register": "scientific_question_reconciliation_v1_3",
+    "recovery": "scientific_question_reconciliation_v1_3.recovery",
+    "downstream": "scientific_question_reconciliation_v1_3.dependency_review",
+    "recovery_evidence": "senior_scientific_recovery_batch2_evidence_v0_1",
+    "recovery_batch1": "senior_scientific_recovery_batch1_evidence_v0_1",
+    "recovery_batch2": "senior_scientific_recovery_batch2_evidence_v0_1",
+    "recovery_batches": [
+      "senior_scientific_recovery_batch1_evidence_v0_1",
+      "senior_scientific_recovery_batch2_evidence_v0_1"
+    ],
+    "graphical_navigation": "active_research_state_v1_80.graphical_navigation",
+    "claims": "senior_open_scientific_reconnaissance_v1_0",
+    "independent_review": "senior_v9_3_independent_reassessment_v0_1",
+    "equivalence": "senior_historical_equivalence_by_task_v0_1",
+    "integrity": "integrity_v9_3_v0_1",
+    "release": "v9_3_release_manifest_v0_1",
+    "validation": "v9_3_validation_v0_1",
+    "baseline_view": "senior_postfreeze_current_scientific_view_v0_5",
+    "scientific_supplement": "senior_v9_3_scientific_supplement_v0_1",
+    "baseline_independent_review": "senior_independent_reassessment_before_v9_0_v1_0",
+    "study_reconciliation": "senior_post_v9_2_reconciliation_v0_1",
+    "shared_evidence": "senior_v9_3_shared_evidence_v0_1",
+    "read_together": [
+      "senior_postfreeze_current_scientific_view_v0_5",
+      "senior_v9_1_scientific_supplement_v0_1",
+      "senior_v9_2_scientific_supplement_v0_1",
+      "senior_v9_3_scientific_supplement_v0_1"
+    ],
+    "v9_1_scientific_supplement": "senior_v9_1_scientific_supplement_v0_1",
+    "v9_1_study_reconciliation": "senior_post_v9_0_reconciliation_v0_1",
+    "v9_1_independent_review": "senior_v9_1_independent_review_v0_1",
+    "v9_1_shared_evidence": "senior_v9_1_shared_evidence_v0_1",
+    "reading_register": "senior_v9_2_reading_register_v0_1",
+    "physical_bifolios": "senior_v9_2_physical_bifolios_v0_1",
+    "v9_2_scientific_supplement": "senior_v9_2_scientific_supplement_v0_1",
+    "v9_2_study_reconciliation": "senior_post_v9_1_reconciliation_v0_1",
+    "v9_2_independent_review": "senior_v9_2_independent_review_v0_1",
+    "v9_2_shared_evidence": "senior_v9_2_shared_evidence_v0_1",
+    "question_claim_crosswalk": "senior_v9_3_question_claim_crosswalk_v0_1",
+    "photographic_observations": "senior_v9_3_photographic_observations_v0_1",
+    "negative_results": "senior_v9_3_negative_results_v0_1"
+  },
+  "held": [
+    "Study 17",
+    "Another reconstruction investigation",
+    "Successive-line investigation",
+    "Separate olchedy census",
+    "Wider spacing design",
+    "Option A",
+    "Experiment 01",
+    "25,140-pair design"
+  ],
+  "project_status": {
+    "senior": "ACTIVE",
+    "programme": "Open Scientific Reconnaissance",
+    "programme_owner": "SENIOR",
+    "author_confirmation_date": "2026-12-21",
+    "scope": "Senior v9.3 is active. Read the v9.0 baseline through Continuation 10, then the v9.1, v9.2 and v9.3 supplements in order. The latest supplement covers Quire M, Studies 12–16, f108, The Missing Fourth, Local Placement, M-1–f108 and IPR-1. Junior remains independent. Research is paused for discussion.",
+    "junior": "INDEPENDENT_UNCHANGED",
+    "graphical_research": "UNIFIED_CUSTODY_LINEAGE_PRESERVED",
+    "new_experiment_started": false,
+    "held": [
+      "Study 17",
+      "Another reconstruction investigation",
+      "Successive-line investigation",
+      "Separate olchedy census",
+      "Wider spacing design",
+      "Option A",
+      "Experiment 01",
+      "25,140-pair design"
+    ],
+    "closed": [
+      "Physical Boundary"
+    ],
+    "experiment_flag_scope": "This activation only.",
+    "completed_in_release": [
+      "passage-quire-m",
+      "passage-networks-12",
+      "passage-networks-13",
+      "passage-networks-14",
+      "passage-networks-15",
+      "passage-networks-16",
+      "passage-f108",
+      "passage-missing-fourth",
+      "passage-local-placement",
+      "passage-m1-f108",
+      "passage-ipr-1"
+    ],
+    "superseded_queue": "Study 06, the return-window follow-up, the character search and Quire M are complete. Their earlier holds and queues are historical. All eleven post-v9.2 investigations are consolidated.",
+    "completed_after_release": [],
+    "latest_research_status": "21 December 2026. Senior v9.3 incorporates Quire M, Studies 12–16, f108, The Missing Fourth, Local Placement, M-1–f108 and IPR-1. IPR-1 remains inconclusive. Research is paused for discussion. Study 17, another reconstruction investigation, the successive-line investigation, the separate olchedy census, the wider spacing design, Option A, Experiment 01 and the 25,140-pair design remain on hold. Physical Boundary stays closed.",
+    "research_activity": "PAUSED_FOR_DISCUSSION"
+  }
+}

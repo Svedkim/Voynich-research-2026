@@ -1,0 +1,16 @@
+start 22:05:16
+clean class splits 207
+(59, 99, ('ch', 'sh'))
+(59, 99, ('hd', 'he'))
+(1, 173, ('aa', 'dc'))
+(1, 173, ('ac', 'dc'))
+(1, 173, ('ad', 'dc'))
+(1, 173, ('ae', 'dc'))
+(1, 173, ('ag', 'dc'))
+(1, 173, ('ah', 'dc'))
+(1, 173, ('ai', 'dc'))
+(1, 173, ('aj', 'dc'))
+(1, 173, ('ak', 'dc'))
+(1, 173, ('am', 'dc'))
+best smaller-piece value 59 classes attaining it: [('ch', 'sh'), ('hd', 'he')]
+exit 0 22:09:20

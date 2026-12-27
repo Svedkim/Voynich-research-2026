@@ -1,0 +1,20 @@
+ZL tous les scribes R 1.0497 P 0.0408
+ZL scribe 1 R 1.076 P 0.0699
+ZL scribe 2 R 1.0052 P 0.0072
+ZL scribe 3 R 1.04 P 0.0175
+ZL tous les scribes, pages en regard R 1.027 P 0.0338
+ZL reconstructed 95% interval (1.021086, 1.079116) reported (1.0211, 1.0791)
+IT tous les scribes R 1.0495 P 0.0403
+IT scribe 1 R 1.0748 P 0.0692
+IT scribe 2 R 1.0055 P 0.0061
+IT scribe 3 R 1.0411 P 0.0179
+IT tous les scribes, pages en regard R 1.0313 P 0.034
+IT reconstructed 95% interval (1.021529, 1.078237) reported (1.0215, 1.0783)
+tous les scribes feuille par feuille
+scribe 1 feuille par feuille
+scribe 2 indécis
+scribe 3 indécis
+tous les scribes, pages en regard indécis
+shared targets 15 A2 A3 B1 B2 B3 C1 C2 C3 D3 E1 E2 E3 G3 M3 M4
+Study 180 only 9 A1 M1 M2 T1 T2 T3 T4 T5 T6
+ours only 10 A4 C4 D1 D4 E4 F2 F4 G1 G4 M5

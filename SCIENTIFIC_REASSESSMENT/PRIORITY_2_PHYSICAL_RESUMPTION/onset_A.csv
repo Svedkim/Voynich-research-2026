@@ -1,0 +1,9 @@
+view,call,note
+V01,filled,Looped body starts after a clear gap within the marked line
+V02,empty,No writing visible in the entrance
+V03,filled,Lower loop of the tall glyph starts before orange and centers on the line
+V04,empty,No writing visible beyond the stem
+V05,empty,Thin diagonal near the upper edge has no written body on this line
+V06,filled,Distinct curved glyph begins just beyond the stem and leads into another body
+V07,filled,Looped body begins before orange with its center inside the lower half of the band
+V08,empty,No writing visible in the entrance

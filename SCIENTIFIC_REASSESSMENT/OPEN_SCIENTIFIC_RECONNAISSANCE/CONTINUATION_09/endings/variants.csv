@@ -1,0 +1,41 @@
+source,comma_split,verso_offset,paired_rows,eligible_both,same_penultimate_and_suffix
+ZL3b-n.txt,0,-2,1390,1024,
+ZL3b-n.txt,0,-1,1431,1049,f79r.18
+ZL3b-n.txt,0,0,1463,1073,f23r.7
+ZL3b-n.txt,0,1,1415,1045,f84r.19
+ZL3b-n.txt,0,2,1361,1004,f38r.5 f81r.13
+ZL3b-n.txt,1,-2,1390,1166,
+ZL3b-n.txt,1,-1,1431,1196,
+ZL3b-n.txt,1,0,1463,1218,f23r.7 f84r.19 f103r.7
+ZL3b-n.txt,1,1,1415,1184,f84r.19
+ZL3b-n.txt,1,2,1361,1145,f38r.5 f81r.13
+RF1b-e.txt,0,-2,1390,874,
+RF1b-e.txt,0,-1,1431,898,
+RF1b-e.txt,0,0,1463,908,f23r.7 f103r.7
+RF1b-e.txt,0,1,1415,877,
+RF1b-e.txt,0,2,1361,850,
+RF1b-e.txt,1,-2,1390,902,
+RF1b-e.txt,1,-1,1431,927,
+RF1b-e.txt,1,0,1463,939,f23r.7 f103r.7
+RF1b-e.txt,1,1,1415,904,
+RF1b-e.txt,1,2,1361,881,
+RF1b-er.txt,0,-2,1390,1287,
+RF1b-er.txt,0,-1,1431,1330,
+RF1b-er.txt,0,0,1463,1360,f23r.7 f103r.7
+RF1b-er.txt,0,1,1415,1318,f84r.19
+RF1b-er.txt,0,2,1361,1269,f81r.13
+RF1b-er.txt,1,-2,1390,1329,
+RF1b-er.txt,1,-1,1431,1370,
+RF1b-er.txt,1,0,1463,1403,f23r.7 f103r.7
+RF1b-er.txt,1,1,1415,1359,f84r.19
+RF1b-er.txt,1,2,1361,1308,f81r.13
+IT2a-n.txt,0,-2,1389,1310,
+IT2a-n.txt,0,-1,1430,1347,
+IT2a-n.txt,0,0,1462,1378,f23r.7 f84r.19
+IT2a-n.txt,0,1,1414,1338,f84r.19
+IT2a-n.txt,0,2,1360,1286,
+IT2a-n.txt,1,-2,1389,1310,
+IT2a-n.txt,1,-1,1430,1347,
+IT2a-n.txt,1,0,1462,1378,f23r.7 f84r.19
+IT2a-n.txt,1,1,1414,1338,f84r.19
+IT2a-n.txt,1,2,1360,1286,

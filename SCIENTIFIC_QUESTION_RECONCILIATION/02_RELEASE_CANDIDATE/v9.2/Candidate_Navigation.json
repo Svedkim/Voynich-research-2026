@@ -1,0 +1,69 @@
+{
+  "held": [
+    "Character-sequence search across presumed group boundaries",
+    "Dedicated Quire M follow-up",
+    "Option A",
+    "Experiment 01",
+    "25,140-pair design"
+  ],
+  "closed": [
+    "Physical Boundary"
+  ],
+  "junior_independent": true,
+  "investigations": [
+    "passage-networks-06",
+    "passage-networks-07",
+    "passage-networks-08",
+    "passage-networks-09",
+    "passage-midpoints",
+    "passage-t6-bifolios",
+    "passage-networks-10",
+    "passage-networks-11"
+  ],
+  "linked_observation": "passage-networks-06-return-windows",
+  "active_receipt": {
+    "path": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.1_ACTIVATION_RECEIPT_2026-12-20.json",
+    "blob": "afd87c53abc13033c9109e7b524acf2df99d2383"
+  },
+  "parent": {
+    "path": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.1.json.zip",
+    "blob": "c20f1cc2ba288493b35daac85667f73f8a42de09"
+  },
+  "scope": "The v9.1 activation receipt governs the frozen parent despite its original candidate labels. Later author instructions released 37/57/43 for 06. This candidate has no activation authority.",
+  "read_order": [
+    "senior_postfreeze_current_scientific_view_v0_5",
+    "senior_v9_1_scientific_supplement_v0_1",
+    "senior_v9_2_scientific_supplement_v0_1"
+  ],
+  "version": "v9.2",
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "active": "v9.1",
+  "corpus": "voynich_project_compendium_v9.2_CANDIDATE.json",
+  "candidate_only": true,
+  "author_approval": false,
+  "installed": false,
+  "roots": {
+    "view": "senior_v9_2_scientific_supplement_v0_1",
+    "studies": "senior_post_v9_1_reconciliation_v0_1",
+    "review": "senior_v9_2_independent_review_v0_1",
+    "dependencies": "senior_v9_2_shared_evidence_v0_1",
+    "readings": "senior_v9_2_reading_register_v0_1",
+    "sheets": "senior_v9_2_physical_bifolios_v0_1",
+    "integrity": "integrity_v9_2_v0_1",
+    "manifest": "v9_2_release_manifest_v0_1",
+    "validation": "v9_2_validation_v0_1",
+    "registry": "root_object_registry_v1_55"
+  },
+  "baseline": {
+    "supplement": "senior_v9_1_scientific_supplement_v0_1",
+    "questions": "scientific_question_reconciliation_v1_3",
+    "claims": "senior_open_scientific_reconnaissance_v1_0",
+    "view": "senior_postfreeze_current_scientific_view_v0_5",
+    "state": "active_research_state_v1_80"
+  },
+  "source_commit": "0e14905264aab000aaf72d5f087cb6120fdf00ac",
+  "authority": {
+    "path": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.1_2026-12-20.json",
+    "blob": "35740b7002648e8c0fe5530f2a8d6f7bc36c0e3d"
+  }
+}

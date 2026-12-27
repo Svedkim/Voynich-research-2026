@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-11",
+  "repository": "Svedkim/Voynich-Research",
+  "branch": "pilot/dropbox-mirror-2026-12-11",
+  "base_commit": "afdb328516b4680ad4f53147739f9c41c3d553d6",
+  "role": "NONCANONICAL_PILOT_MIRROR",
+  "authoritative_location": "/Voynich Manuscript/",
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "junior": "INDEPENDENT",
+  "source_corpus": {
+    "path": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.47.json",
+    "version": "v8.8.47",
+    "bytes": 39866235,
+    "sha256": "3c909ce43627ad6b12161b5f9ae5e6ec1e9d3eff6956320e36eba474ff60c1bd",
+    "status": "MIRRORED_BLOB_MATCH_VERIFIED",
+    "git_blob_sha1": "edb4c4f056ef0e0b2fd12233a9e73008bbbe30e7",
+    "lines": 856767,
+    "transfer_method": "User copied original corpus with GitHub Desktop, committed and pushed to the pilot branch.",
+    "verification": {
+      "date": "2026-12-11",
+      "local_attachment_sha256": "3c909ce43627ad6b12161b5f9ae5e6ec1e9d3eff6956320e36eba474ff60c1bd",
+      "local_attachment_bytes": 39866235,
+      "local_attachment_git_blob_sha1": "edb4c4f056ef0e0b2fd12233a9e73008bbbe30e7",
+      "remote_git_blob_sha1": "edb4c4f056ef0e0b2fd12233a9e73008bbbe30e7",
+      "method": "Computed SHA-256 and Git blob SHA-1 from the exact local attachment bytes; matched recorded Dropbox authoritative SHA-256 and GitHub file blob identifier. Read first five remote lines. No independent full remote byte download or remote SHA-256 calculation.",
+      "result": "PASS_SOURCE_IDENTITY_AND_GIT_BLOB_MATCH",
+      "authority_transfer": false
+    }
+  },
+  "copy_method": "Nineteen Dropbox extracted-text snapshots matched GitHub readbacks. Corpus copied separately as an original file by the user; its Git blob identifier matches the locally verified authoritative source. Live authority and activation records refer to Dropbox only.",
+  "files": [
+    {
+      "path": "00_AI_NAVIGATION/README_FIRST.md",
+      "source": "/Voynich Manuscript/00_AI_NAVIGATION/README_FIRST.md"
+    },
+    {
+      "path": "00_AI_NAVIGATION/START_HERE.json",
+      "source": "/Voynich Manuscript/00_AI_NAVIGATION/START_HERE.json"
+    },
+    {
+      "path": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.5_2026-12-08.json",
+      "source": "/Voynich Manuscript/00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.5_2026-12-08.json"
+    },
+    {
+      "path": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47_validation.json",
+      "source": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47_validation.json"
+    },
+    {
+      "path": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47.json.sha256",
+      "source": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47.json.sha256"
+    },
+    {
+      "path": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v8.8.47_ACTIVATION_READBACK_2026-12-08.json",
+      "source": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v8.8.47_ACTIVATION_READBACK_2026-12-08.json"
+    },
+    {
+      "path": "03_MANUSCRIPT_SOURCE_DATA/TRANSLITERATIONS/parse_ivtff.py",
+      "source": "/Voynich Manuscript/03_MANUSCRIPT_SOURCE_DATA/TRANSLITERATIONS/parse_ivtff.py"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/README.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/README.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/2026-12-10_Initial_Review.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/2026-12-10_Initial_Review.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/SUNKENCITY999_SWARM_AND_ATLAS_2026-12-11/READ_FIRST_SUNKENCITY999_VOYNICH_2026-12-11.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/SUNKENCITY999_SWARM_AND_ATLAS_2026-12-11/READ_FIRST_SUNKENCITY999_VOYNICH_2026-12-11.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/THEVOYNICH_ORG_2026-12-11/READ_FIRST_THEVOYNICH_ORG_2026-12-11.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/THEVOYNICH_ORG_2026-12-11/READ_FIRST_THEVOYNICH_ORG_2026-12-11.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/EPILECTRIK_VOYNICH_2026-12-11/READ_FIRST_EPILECTRIK_VOYNICH_2026-12-11.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/EPILECTRIK_VOYNICH_2026-12-11/READ_FIRST_EPILECTRIK_VOYNICH_2026-12-11.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/FRANK_MASCIOPINTO_VOYNICH_2026-12-11/READ_FIRST_FRANK_MASCIOPINTO_VOYNICH_2026-12-11.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/FRANK_MASCIOPINTO_VOYNICH_2026-12-11/READ_FIRST_FRANK_MASCIOPINTO_VOYNICH_2026-12-11.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/SEETON_VOYNICH_2026-12-11/READ_FIRST_SEETON_VOYNICH_2026-12-11.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/SEETON_VOYNICH_2026-12-11/READ_FIRST_SEETON_VOYNICH_2026-12-11.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/TATZIO_VOYNICH_2026-12-11/READ_FIRST_TATZIO_VOYNICH_2026-12-11.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/TATZIO_VOYNICH_2026-12-11/READ_FIRST_TATZIO_VOYNICH_2026-12-11.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/JIMMY_CARVALHO_VOYNICH_2026-12-11/READ_FIRST_JIMMY_CARVALHO_VOYNICH_2026-12-11.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/JIMMY_CARVALHO_VOYNICH_2026-12-11/READ_FIRST_JIMMY_CARVALHO_VOYNICH_2026-12-11.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/JOHN_PIPPETT_VOYNICH_2026-12-11/READ_FIRST_JOHN_PIPPETT_VOYNICH_2026-12-11.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/JOHN_PIPPETT_VOYNICH_2026-12-11/READ_FIRST_JOHN_PIPPETT_VOYNICH_2026-12-11.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/DANIEL_BOURDEAU_VOYNICH_2026-12-11/READ_FIRST_DANIEL_BOURDEAU_VOYNICH_2026-12-11.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/DANIEL_BOURDEAU_VOYNICH_2026-12-11/READ_FIRST_DANIEL_BOURDEAU_VOYNICH_2026-12-11.md"
+    },
+    {
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/THE_VOYNICH_PROJECT_2026-12-11/READ_FIRST_THE_VOYNICH_PROJECT_2026-12-11.md",
+      "source": "/Voynich Manuscript/06_EXTERNAL_LITERATURE/VOYNICH_SWARM/THE_VOYNICH_PROJECT_2026-12-11/READ_FIRST_THE_VOYNICH_PROJECT_2026-12-11.md"
+    },
+    {
+      "path": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.47.json",
+      "source": "/Voynich Manuscript/01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.47.json",
+      "transfer": "GitHub Desktop original-file copy",
+      "git_blob_sha1": "edb4c4f056ef0e0b2fd12233a9e73008bbbe30e7",
+      "sha256": "3c909ce43627ad6b12161b5f9ae5e6ec1e9d3eff6956320e36eba474ff60c1bd",
+      "verification": "Local source SHA-256 and remote Git blob match; see source_corpus.verification."
+    }
+  ],
+  "deferred": [
+    "Transcription packs and derived tables pending source-rights review and verified byte transfer",
+    "Official Yale images and large external ZIPs stay in Dropbox",
+    "Other native evidence packages and historical releases remain in Dropbox"
+  ],
+  "scientific_execution": false,
+  "authority_transfer": false
+}

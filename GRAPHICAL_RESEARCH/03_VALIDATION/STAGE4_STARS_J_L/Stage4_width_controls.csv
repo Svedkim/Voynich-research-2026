@@ -1,0 +1,10 @@
+﻿page,test,targets,references,ambiguous_targets,pairs,unmatched,unique_references,wider,equal,shorter,wider_fraction,min_excess,median_excess,max_excess,median_pair_ratio,benchmark
+J,P1,19,139,4,11,8,11,11,0,0,1,14,26,45,1.64102564,met
+J,W1,1,139,2,0,1,0,0,0,0,,,,,,ineligible
+J,W2,216,0,46,0,216,0,0,0,0,,,,,,ineligible
+K,P1,15,179,3,10,5,10,10,0,0,1,12,30.5,40,1.62352941,met
+K,W1,3,179,2,3,0,3,3,0,0,1,10,19,34,1.41304348,ineligible
+K,W2,168,0,31,0,168,0,0,0,0,,,,,,ineligible
+L,P1,3,214,1,2,1,2,2,0,0,1,22,25,28,1.51111111,ineligible
+L,W1,2,214,0,2,0,2,2,0,0,1,2,7.5,13,1.15325581,ineligible
+L,W2,157,0,35,0,157,0,0,0,0,,,,,,ineligible

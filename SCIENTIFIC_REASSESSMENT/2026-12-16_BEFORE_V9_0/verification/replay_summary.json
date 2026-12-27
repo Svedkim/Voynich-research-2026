@@ -1,0 +1,47 @@
+{
+  "completed_audits": [
+    "bounded_audit.py",
+    "audit_prediction.py",
+    "audit_herbal.py",
+    "verify_zodiac.py"
+  ],
+  "published_output_checks": [
+    {
+      "output": "physical/bounded_audit_results.json",
+      "matches_published_content": true
+    },
+    {
+      "output": "zodiac/verification_summary.json",
+      "matches_published_content": true
+    },
+    {
+      "output": "zodiac/c09_or_ar_summary.csv",
+      "matches_published_content": true
+    },
+    {
+      "output": "zodiac/z07_recomputed_metrics.csv",
+      "matches_published_content": true
+    },
+    {
+      "output": "zodiac/z07_recomputed_rows.csv",
+      "matches_published_content": true
+    },
+    {
+      "output": "sequences/herbal_audit.json",
+      "matches_published_content": true
+    },
+    {
+      "output": "sequences/herbal_count_verified.csv",
+      "matches_published_content": true
+    },
+    {
+      "output": "sequences/prediction_audit.json",
+      "matches_published_content": true
+    },
+    {
+      "output": "sequences/prediction_verified_decisions.csv",
+      "matches_published_content": true
+    }
+  ],
+  "all_published_outputs_match": true
+}

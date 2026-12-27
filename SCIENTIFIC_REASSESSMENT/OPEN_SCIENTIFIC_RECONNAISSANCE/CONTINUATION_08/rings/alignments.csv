@@ -1,0 +1,41 @@
+reading,comma,block_brackets,wrap,pair_triple_comparisons,same_start,hits,adjacent_to_separated
+ZL3b-n,join,0,0,29919,83,0,
+ZL3b-n,join,0,1,34266,101,0,
+ZL3b-n,split,0,0,39222,154,0,
+ZL3b-n,split,0,1,44189,177,0,
+ZL3b-n,join,1,0,26619,69,0,
+ZL3b-n,join,1,1,30132,83,0,
+ZL3b-n,split,1,0,35181,133,0,
+ZL3b-n,split,1,1,39209,152,0,
+RF1b-e,join,0,0,19733,71,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-e,join,0,1,22386,83,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-e,split,0,0,20819,73,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-e,split,0,1,23537,86,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-e,join,1,0,19733,71,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-e,join,1,1,22386,83,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-e,split,1,0,20819,73,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-e,split,1,1,23537,86,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-er,join,0,0,37478,124,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-er,join,0,1,42527,141,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-er,split,0,0,38963,132,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-er,split,0,1,44097,149,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-er,join,1,0,37478,124,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-er,join,1,1,42527,141,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-er,split,1,0,38963,132,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+RF1b-er,split,1,1,44097,149,1,f72r3.1>f72r3.34 okeos.aiin.olaiin
+GC2a-n,join,0,0,31103,80,1,f72r3.1>f72r3.34 ohcos.am.oeam
+GC2a-n,join,0,1,34951,90,1,f72r3.1>f72r3.34 ohcos.am.oeam
+GC2a-n,split,0,0,39041,178,1,f72r3.1>f72r3.34 ohcos.am.oeam
+GC2a-n,split,0,1,43587,198,1,f72r3.1>f72r3.34 ohcos.am.oeam
+GC2a-n,join,1,0,31103,80,1,f72r3.1>f72r3.34 ohcos.am.oeam
+GC2a-n,join,1,1,34951,90,1,f72r3.1>f72r3.34 ohcos.am.oeam
+GC2a-n,split,1,0,39041,178,1,f72r3.1>f72r3.34 ohcos.am.oeam
+GC2a-n,split,1,1,43587,198,1,f72r3.1>f72r3.34 ohcos.am.oeam
+IT2a-n,join,0,0,37361,191,2,f72r1.12>f72r1.18 aiin.chal.otaiin | f72r3.1>f72r3.34 okeos.aiin.olaiin
+IT2a-n,join,0,1,42016,208,2,f72r1.12>f72r1.18 aiin.chal.otaiin | f72r3.1>f72r3.34 okeos.aiin.olaiin
+IT2a-n,split,0,0,37361,191,2,f72r1.12>f72r1.18 aiin.chal.otaiin | f72r3.1>f72r3.34 okeos.aiin.olaiin
+IT2a-n,split,0,1,42016,208,2,f72r1.12>f72r1.18 aiin.chal.otaiin | f72r3.1>f72r3.34 okeos.aiin.olaiin
+IT2a-n,join,1,0,37361,191,2,f72r1.12>f72r1.18 aiin.chal.otaiin | f72r3.1>f72r3.34 okeos.aiin.olaiin
+IT2a-n,join,1,1,42016,208,2,f72r1.12>f72r1.18 aiin.chal.otaiin | f72r3.1>f72r3.34 okeos.aiin.olaiin
+IT2a-n,split,1,0,37361,191,2,f72r1.12>f72r1.18 aiin.chal.otaiin | f72r3.1>f72r3.34 okeos.aiin.olaiin
+IT2a-n,split,1,1,42016,208,2,f72r1.12>f72r1.18 aiin.chal.otaiin | f72r3.1>f72r3.34 okeos.aiin.olaiin

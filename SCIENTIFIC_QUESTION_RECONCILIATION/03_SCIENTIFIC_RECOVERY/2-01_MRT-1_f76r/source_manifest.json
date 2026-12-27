@@ -1,0 +1,183 @@
+{
+  "authority": "Svedkim/Voynich-Research",
+  "basis_commit": "7fdc38bdcf16c8fe2b8b7d0de7cbb4e80e27bf87",
+  "corpus": "v8.8.48",
+  "source_root": "senior_december_08_research_evidence_v0_1",
+  "scope": "2-01, r7, D10. Author review only.",
+  "date": "2026-12-13",
+  "inputs": {
+    "/Voynich Manuscript/07_EXECUTION_AND_AUDIT/MRT1_MARGINAL_REPETITION_2026-12-08/MRT-1_Marginal_Repetition_and_Text_Association_2026-12-08.md": {
+      "bytes": 8325,
+      "sha256": "52a4cf7395456957d452526b94d2233cb2ef9ee19ce811bb7a7b5d6c0101b55e"
+    },
+    "ZIP member of part08/MS408_f76r_Yale_1006210.tif": {
+      "bytes": 31614024,
+      "sha256": "f8d7578469431eb6bcb2b4e398213b9871d469d85ca0a666b631b9d43f0f9cbd"
+    },
+    "/Voynich 2/30_SOURCE_MATERIAL/YALE_MS408_HIGHRES/00_MANIFEST/YALE_MS408_EXTRACTED_IMAGE_ACCESS_MANIFEST_v1.1_2026-09-26.json": {
+      "bytes": 174150,
+      "sha256": "d8b5114064de6e3e48f1ca64802bc127775c67350794d6dd8bdf15f900042d01"
+    },
+    "/Voynich Manuscript/07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Variable_Positions_Evidence_2026-12-08.zip": {
+      "bytes": 22229793,
+      "sha256": "305eea9824453eea044a52dfe2066633799a25a678fb9790370e5d7ce9358d1c"
+    },
+    "/Voynich Manuscript/03_MANUSCRIPT_SOURCE_DATA/YALE_HIGHRES/01_CANONICAL_13_PART_ZIP_SET/MS408_Yale_HighRes_part08.zip": {
+      "bytes": 425353207,
+      "sha256": "ce3dfaa07f3fe5a638af55b4e2169d984aac3dc46c922711a2a5d3976cd3128a"
+    },
+    "/Voynich Manuscript/03_MANUSCRIPT_SOURCE_DATA/IMAGE_MANIFESTS/MS408_Yale_HighRes_manifest_v3.csv": {
+      "bytes": 48086,
+      "sha256": "4ad93b8e4aaef42ebd01202c1ee8ff94a2bac8e5ecb207ed8afcf674a587262b"
+    },
+    "/Voynich Manuscript/07_EXECUTION_AND_AUDIT/MRT1_MARGINAL_REPETITION_2026-12-08/MRT-1_Evidence_2026-12-08.zip": {
+      "bytes": 24818691,
+      "sha256": "c2f3e5700cc27a6c8624601d7371c3afb9a8a420ef5bccf455f67a7037b837b3"
+    },
+    "voynich_step4a_line_records_v0.6.jsonl": {
+      "bytes": 3177722,
+      "sha256": "1232410bef6548f78408f19b5068621be9eb970683b810be2299f6deb739de9b"
+    },
+    "voynich_transliteration_corpus_pack_v1.txt": {
+      "bytes": 1838689,
+      "sha256": "8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52"
+    },
+    "Pasted text(20261208-104107).txt (recovered UTF-8 commission)": {
+      "bytes": 10267,
+      "sha256": "f15d9150e2fc98db10ddeb718097ef1c1283cd5c275d71024e918fd67e997627"
+    }
+  },
+  "manifest_v3_row": {
+    "manifest_order": "137",
+    "part_number": "8",
+    "canonical_sequence_in_part": "11",
+    "archive_filename": "MS408_Yale_HighRes_part08(2).zip",
+    "archive_sha256": "ce3dfaa07f3fe5a638af55b4e2169d984aac3dc46c922711a2a5d3976cd3128a",
+    "yale_image_id": "1006210",
+    "image_filename": "MS408_f76r_Yale_1006210.tif",
+    "normalized_reference": "f76r",
+    "object_class": "single_folio_view",
+    "zip_crc32": "2d9aff83",
+    "compressed_bytes": "25085250",
+    "uncompressed_bytes": "31614024",
+    "metadata_origin": "preserved_from_uploaded_v2"
+  },
+  "original_TIFF_size": [
+    2793,
+    3769
+  ],
+  "native_verification": "Yale part 08 SHA-256, ZIP filename of TIFF, member sizes, CRC and extracted image SHA-256 match. MRT and Variable Positions manifests matched 42/42 and 112/112 respectively.",
+  "masks": {
+    "margin.png": {
+      "bytes": 620647,
+      "sha256": "89069b818745c412426a4e175acb0b9a59304167a8728238170d68333122b70e"
+    },
+    "prose.png": {
+      "bytes": 8449365,
+      "sha256": "3790408d3f8720c943087603867a541daef53da65c81e99d6ef753631319a76e"
+    }
+  },
+  "prejoin_rules_sha256": "4e292beac1bf2d31639459b880713090a41df6e5378be2bd734a848c6b45f132",
+  "deliverables_excluding_manifest_and_container": {
+    "README.md": {
+      "bytes": 7465,
+      "sha256": "705eef4271729f9a6c8d9694150f16431cef06f77faac74b49f97cff702b172c"
+    },
+    "REPRODUCE.md": {
+      "bytes": 4617,
+      "sha256": "c82010d6f4fe0e1bef20e84b85fa122bf04f6ef932bb3c0efea93f36bf8d9402"
+    },
+    "commission.md": {
+      "bytes": 5257,
+      "sha256": "88ad9d3bd3bf47c887e7dd98a03ac712974202b39fbd02f4d47f248d4c07dc3e"
+    },
+    "comparison.csv": {
+      "bytes": 7282,
+      "sha256": "7a4a4a1b3743822755ab51501866dfed92fb7c233d8e9de5f8bb24c0135cbfef"
+    },
+    "crosswalk.csv": {
+      "bytes": 3706,
+      "sha256": "4aca6d64c528e89ff92a489ccdb87b73b579a7de013ade2d202da9f3c3d7af71"
+    },
+    "edge_forms.csv": {
+      "bytes": 3045,
+      "sha256": "1bce73838d8c9bd63eb2db9ad62c905bd90951983fd0b86cee9ccab280ca03d2"
+    },
+    "extract_sources.py": {
+      "bytes": 1440,
+      "sha256": "7ce9953ca5b83a48a9120a589c2069e71b142664486888ce4cd8be3ddc6dbf3a"
+    },
+    "f76r_plate.jpg": {
+      "bytes": 2256794,
+      "sha256": "1c95d1bafe5611e83d4672e9b404f78f5a14f201e8143a969a1cb8186c17ac36"
+    },
+    "lines.csv": {
+      "bytes": 22221,
+      "sha256": "c7e2c6b2c4243df1b526b30b25c6debff042d39468b8f853077b0d60613e11ba"
+    },
+    "local.csv": {
+      "bytes": 16382,
+      "sha256": "9e46bb342fb442c938179b3f961a142d771dd8972e1992b00ea9028e806a90ae"
+    },
+    "make_masks.py": {
+      "bytes": 891,
+      "sha256": "5e6993207f880d162e06ba243d040a9c08e5c15168c4e3ae42205d18ff5ed5dd"
+    },
+    "measurement_rules.md": {
+      "bytes": 5386,
+      "sha256": "4e292beac1bf2d31639459b880713090a41df6e5378be2bd734a848c6b45f132"
+    },
+    "observations/marginal_readings.csv": {
+      "bytes": 2330,
+      "sha256": "ae189bb6023c29eda8b81461dbf41f31086936fb09fc7825d6700835872ef393"
+    },
+    "observations/markread.csv": {
+      "bytes": 4011,
+      "sha256": "e1aa89bce4f49a72423e7fe7da3e842ec597a93b669cd8cb3a4dbd80eec25846"
+    },
+    "observations/prior.csv": {
+      "bytes": 990,
+      "sha256": "b87c5c55f1c1b42cc635ade967358ac302bae1e19bbb65ae65ede24eb3be25f2"
+    },
+    "observations/proseread.csv": {
+      "bytes": 10218,
+      "sha256": "643083d802d02adae1c940febbc6b9d608c23bc2204a4504c285d9100c741294"
+    },
+    "observations/secondlines.csv": {
+      "bytes": 2316,
+      "sha256": "33150d0d20273e4ab3604b57b17f01143ec1b916eb3aba5a0c3fee74bcaffb18"
+    },
+    "observations/secondmarks.csv": {
+      "bytes": 2440,
+      "sha256": "96025ce4ad5d9c79a3008a2ef31c6912a3a7642f893bc009b9b8853972c27ec0"
+    },
+    "observations/zl.json": {
+      "bytes": 8175,
+      "sha256": "196f2fcda367a293c1579a02656d76c2e314e1cd2be93be755e9c77f7d593354"
+    },
+    "plate.py": {
+      "bytes": 3531,
+      "sha256": "78caf9e70c996eadcb7c923f151b87973c0a8d0cbb9d55b3023241749248a444"
+    },
+    "prior.md": {
+      "bytes": 4317,
+      "sha256": "3f75d97e223c070c0849b26514131b9f52fcd258f1c11738a7fa5c6e0a8ba267"
+    },
+    "replay.py": {
+      "bytes": 9448,
+      "sha256": "152cef862e47838e6e8fdaec970b5f1b8735df56b4394655f19ce78afd151883"
+    },
+    "shifts.csv": {
+      "bytes": 2719,
+      "sha256": "f1ad3733f54c96885648ba0346060f939a8500856adbce7b5554d77605a20eae"
+    },
+    "spacing_check.jpg": {
+      "bytes": 509698,
+      "sha256": "3328c3ef60c3b4b7177123289797dfb3c517863e3e4f93348fe4c2e41bf9bdcd"
+    },
+    "vocabulary.csv": {
+      "bytes": 187,
+      "sha256": "0d12784ee08f0bc50310c71b3a9009c5838d24b764722f12cd9f207204c1e670"
+    }
+  }
+}

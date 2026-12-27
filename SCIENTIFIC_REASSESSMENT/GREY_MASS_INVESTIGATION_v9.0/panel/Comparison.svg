@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="582" viewBox="0 0 980 582" role="img"><title>Which order fits better? Percent correct on each sample, ties get half credit.</title><rect width="980" height="582" fill="#fffdf8"/>
+<text x="24" y="36" font-family="Arial, sans-serif" font-size="27" text-anchor="start" font-weight="700" fill="#152c41">Which order fits better?</text>
+<text x="24" y="65" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400" fill="#152c41">Recorded order versus one equal-length swap within a line. Higher scores favor the recorded order.</text>
+<circle cx="34" cy="96" r="7" fill="#006992"/>
+<text x="51" y="102" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="600" fill="#006992">Last character to next first character</text>
+<path d="M433 87l9 9 -9 9 -9 -9z" fill="#af431c"/>
+<text x="450" y="102" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="600" fill="#af431c">Whole group to next whole group</text>
+<rect x="12" y="151" width="952" height="43" rx="8" fill="#dceef0"/>
+<line x1="228" y1="149" x2="228" y2="514" stroke="#bac6cb" stroke-width="1"/>
+<text x="228" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="400" fill="#152c41">50%</text>
+<line x1="348" y1="149" x2="348" y2="514" stroke="#bac6cb" stroke-width="1"/>
+<text x="348" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="400" fill="#152c41">60%</text>
+<line x1="468" y1="149" x2="468" y2="514" stroke="#bac6cb" stroke-width="1"/>
+<text x="468" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="400" fill="#152c41">70%</text>
+<line x1="588" y1="149" x2="588" y2="514" stroke="#bac6cb" stroke-width="1"/>
+<text x="588" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="400" fill="#152c41">80%</text>
+<line x1="708" y1="149" x2="708" y2="514" stroke="#bac6cb" stroke-width="1"/>
+<text x="708" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="400" fill="#152c41">90%</text>
+<text x="866" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="700" fill="#006992">Letters</text>
+<text x="931" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="700" fill="#af431c">Groups</text>
+<text x="24" y="179" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="700" fill="#152c41">Star pages</text>
+<line x1="490.6" y1="173" x2="287.26" y2="173" stroke="#9caeb6" stroke-width="3"/>
+<circle cx="490.6" cy="173" r="7" fill="#006992"/>
+<text x="866" y="179" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#006992">71.9</text>
+<path d="M287.26 164l9 9 -9 9 -9 -9z" fill="#af431c"/>
+<text x="931" y="179" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#af431c">54.9</text>
+<text x="24" y="224" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400" fill="#152c41">Gallic War</text>
+<line x1="351.24" y1="218" x2="393.13" y2="218" stroke="#9caeb6" stroke-width="3"/>
+<circle cx="351.24" cy="218" r="7" fill="#006992"/>
+<text x="866" y="224" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#006992">60.3</text>
+<path d="M393.13 209l9 9 -9 9 -9 -9z" fill="#af431c"/>
+<text x="931" y="224" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#af431c">63.8</text>
+<text x="24" y="269" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400" fill="#152c41">Kalevala</text>
+<line x1="263.28" y1="263" x2="331.43" y2="263" stroke="#9caeb6" stroke-width="3"/>
+<circle cx="263.28" cy="263" r="7" fill="#006992"/>
+<text x="866" y="269" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#006992">52.9</text>
+<path d="M331.43 254l9 9 -9 9 -9 -9z" fill="#af431c"/>
+<text x="931" y="269" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#af431c">58.6</text>
+<text x="24" y="314" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400" fill="#152c41">Emma</text>
+<line x1="396.71" y1="308" x2="629.24" y2="308" stroke="#9caeb6" stroke-width="3"/>
+<circle cx="396.71" cy="308" r="7" fill="#006992"/>
+<text x="866" y="314" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#006992">64.1</text>
+<path d="M629.24 299l9 9 -9 9 -9 -9z" fill="#af431c"/>
+<text x="931" y="314" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#af431c">83.4</text>
+<text x="24" y="359" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400" fill="#152c41">Moby-Dick</text>
+<line x1="368.24" y1="353" x2="511.1" y2="353" stroke="#9caeb6" stroke-width="3"/>
+<circle cx="368.24" cy="353" r="7" fill="#006992"/>
+<text x="866" y="359" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#006992">61.7</text>
+<path d="M511.1 344l9 9 -9 9 -9 -9z" fill="#af431c"/>
+<text x="931" y="359" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#af431c">73.6</text>
+<text x="24" y="404" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400" fill="#152c41">The Forme of Cury</text>
+<line x1="538.61" y1="398" x2="715.86" y2="398" stroke="#9caeb6" stroke-width="3"/>
+<circle cx="538.61" cy="398" r="7" fill="#006992"/>
+<text x="866" y="404" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#006992">75.9</text>
+<path d="M715.86 389l9 9 -9 9 -9 -9z" fill="#af431c"/>
+<text x="931" y="404" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#af431c">90.7</text>
+<text x="24" y="449" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400" fill="#152c41">Le Viandier</text>
+<line x1="417.06" y1="443" x2="671.4" y2="443" stroke="#9caeb6" stroke-width="3"/>
+<circle cx="417.06" cy="443" r="7" fill="#006992"/>
+<text x="866" y="449" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#006992">65.8</text>
+<path d="M671.4 434l9 9 -9 9 -9 -9z" fill="#af431c"/>
+<text x="931" y="449" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#af431c">87.0</text>
+<text x="24" y="494" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400" fill="#152c41">The Accomplisht Cook</text>
+<line x1="481.03" y1="488" x2="722.35" y2="488" stroke="#9caeb6" stroke-width="3"/>
+<circle cx="481.03" cy="488" r="7" fill="#006992"/>
+<text x="866" y="494" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#006992">71.1</text>
+<path d="M722.35 479l9 9 -9 9 -9 -9z" fill="#af431c"/>
+<text x="931" y="494" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700" fill="#af431c">91.2</text>
+<text x="24" y="545" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#152c41">Each text has 10,093 positions. Both rules use the same swaps within a text. Ties earn half credit.</text>
+<text x="24" y="568" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#152c41">Reference texts follow the star pages’ line lengths. Seven of fourteen comparison texts are shown.</text>
+</svg>

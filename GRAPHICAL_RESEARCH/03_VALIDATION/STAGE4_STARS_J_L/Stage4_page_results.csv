@@ -1,0 +1,4 @@
+﻿page,plain,two,unmatched,pairs,wider,shorter,equal,wider_share,P1,direct,no_span,open_return,D_step,N_step,O_step,D_rise,O_rise,N_over_D,P2,O_over_D,rise_ratio,horizontal,height,P3
+J,139,19,8,11,11,0,0,1,met,5,58,1,28,30,36,5,24,1.07142857,met,,,ineligible,ineligible,ineligible
+K,179,15,5,10,10,0,0,1,met,12,59,6,31.5,33,39.5,9,22,1.04761905,met,1.25396825,2.44444444,missed,met,missed
+L,214,3,1,2,2,0,0,1,ineligible,7,45,9,30,32,39,9,21,1.06666667,met,1.3,2.33333333,missed,met,missed

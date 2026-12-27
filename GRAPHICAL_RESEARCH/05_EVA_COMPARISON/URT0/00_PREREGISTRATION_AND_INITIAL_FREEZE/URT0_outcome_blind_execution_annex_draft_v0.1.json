@@ -1,0 +1,1213 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "study_id": "URT-0",
+    "artifact_id": "URT0_OUTCOME_BLIND_EXECUTION_ANNEX",
+    "title": "URT-0 — Outcome-Blind Execution Annex",
+    "version": "0.1-review-draft",
+    "created": "2026-08-30",
+    "status": "PROPOSED_OUTCOME_BLIND_EXECUTION_ANNEX_FOR_COORDINATOR_REVIEW_NOT_IMPLEMENTATION_FROZEN_NOT_EXECUTED",
+    "scope": "Deterministic U1/U2/U3 implementation, source binding, random schedules, resampling, validation, environment/code freeze, sealed outputs, failure isolation, and atomic joint reveal.",
+    "scientific_execution_performed": false,
+    "decision_bearing_metrics_computed": false,
+    "outcome_exposure": "NONE",
+    "normative_language": "MUST, MUST_NOT, SHOULD, and MAY are used normatively. This annex is subordinate to the frozen URT-0 v0.1 preregistration and cannot alter a scientific invariant.",
+    "execution_authorized_by_this_draft": false,
+    "coordinator_review_required": true
+  },
+  "binding": {
+    "frozen_preregistration": {
+      "logical_filename": "URT0_unit_representation_transfer_audit_frozen_prereg_v0.1.json",
+      "bytes": 17036,
+      "sha256": "f24e8d8a001b3a5e16c5e4b4b839bc28bb8124fa4565eaaccfe0397a4437a17d"
+    },
+    "precedence": [
+      "Frozen URT-0 v0.1 scientific invariants, populations, representations, estimators, thresholds, and verdict rule",
+      "Coordinator-approved outcome-blind execution annex",
+      "Frozen implementation and schemas"
+    ],
+    "conflict_rule": "If this annex can be read as changing a frozen scientific invariant, the preregistration controls and execution MUST stop for coordinator review. The implementation MUST NOT silently choose a different scientific rule.",
+    "prohibited_during_annex_and_freeze": [
+      "Computing or inspecting U1 mutual information or any decision-bearing transformation of it",
+      "Computing or inspecting U2 D_k curves or their gate components on real URT-0 data",
+      "Computing or inspecting U3 separator-crossing outcomes or null comparisons on real URT-0 data",
+      "Using any real-data scientific result to revise code, fixtures, schemas, random schedules, or gates"
+    ],
+    "explicit_non_changes": [
+      "U1 remains Step4A-bound, primary, capped at exactly 1,999 identities plus <OTHER>, normalized by its frozen share convention, clustered by physical bifolio, and gated by edge share >=2.0 rather than Delta>=2.0.",
+      "U2 remains raw/decomposed exact-ZL-P0 within-token BPE scored by the literal D_k estimator at the eight frozen checkpoints; its descriptive half overlap gains no vote.",
+      "U3 remains the exact 2,954-locus conservative ZL population with period/comma erased, drawings/lines hard, k=64 fixed, two 50-repetition nulls, and a 1,500-quire bootstrap.",
+      "The arm thresholds, PASS logic, overall verdict mapping, claim ceiling, no-rescue rule, no automatic PAT activation, and zero psalmody/notation vote remain unchanged."
+    ]
+  },
+  "source_and_input_manifest": {
+    "hash_algorithm": "SHA-256 over exact file bytes",
+    "required_files": [
+      {
+        "logical_id": "step4a",
+        "logical_filename": "voynich_step4a_line_records_v0.6.jsonl",
+        "bytes": 3177722,
+        "sha256": "1232410bef6548f78408f19b5068621be9eb970683b810be2299f6deb739de9b",
+        "roles": [
+          "U1 scientific input and physical-bifolio metadata",
+          "exact locus join plus quire/Currier metadata for U2",
+          "exact locus join plus quire metadata for U3"
+        ]
+      },
+      {
+        "logical_id": "transliteration_pack",
+        "logical_filename": "voynich_transliteration_corpus_pack_v1.txt",
+        "bytes": 1838689,
+        "sha256": "8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52",
+        "roles": [
+          "Container for frozen raw ZL and predeclared RF source snapshots"
+        ]
+      },
+      {
+        "logical_id": "ivtff_parser",
+        "logical_filename": "parse_ivtff(1).py",
+        "bytes": 4812,
+        "sha256": "c06aa81fa1a41c8d716e5da0653013b568a00ca9ae17a4be4e7f1bfac612fe85",
+        "roles": [
+          "Frozen parsing dependency/reference; any adapter remains separately code-hashed"
+        ]
+      }
+    ],
+    "registered_but_not_scientific_inputs": [
+      {
+        "logical_id": "step4b",
+        "logical_filename": "voynich_step4b_token_types_v0.7 (1).csv",
+        "bytes": 672021,
+        "sha256": "d36b27bfe4536775a4550c5db71899573ee484148c28cf943c5ba3a1ebddee9a",
+        "execution_rule": "Integrity may be verified, but its contents MUST NOT define an arm population, token cap, BPE inventory, or result."
+      },
+      {
+        "logical_id": "step5b_coordinates",
+        "logical_filename": "voynich_step5b_line_coordinates_v1.3.csv",
+        "bytes": 306626,
+        "sha256": "9e184f032edf25fad8d1c2d7e1a31cdf3c7bfb890e6cff5a9414857d1ebd7125",
+        "execution_rule": "Integrity may be verified, but the file MUST NOT be read by arm code or used as separator geometry."
+      }
+    ],
+    "lineage_only_not_execution_input": {
+      "logical_filename": "voynich_project_compendium_v8.8.40.json",
+      "sha256": "cbbedf4c7a8541f8a86569abf822bb94741d1ecbab034525a7b94433c91e27dd",
+      "rule": "This hash binds lineage. The compendium is not parsed by scientific execution."
+    },
+    "method_reference_only_not_runtime_input": {
+      "logical_filename": "2608.17096.pdf",
+      "bytes": 1411566,
+      "sha256": "8743a90036a624787117d3d97654c2d6730e273902bc5033a402127644378d4d",
+      "rule": "This attached paper informed the already-frozen design and this outcome-blind interpretation audit. It is not read by scientific execution. Any external repository code is reference-only and MUST be vendored, reviewed, fixture-tested, and code-hashed before use; no live network dependency is permitted."
+    },
+    "explicitly_excluded": [
+      "Yale image files and image ZIP archives",
+      "Yale image manifests and repair audits",
+      "Step5B coordinate geometry",
+      "Network-retrieved or silently substituted source files"
+    ],
+    "embedded_source_extraction": {
+      "container": "transliteration_pack",
+      "algorithm": [
+        "Read the verified pack as bytes; do not normalize newlines or Unicode.",
+        "Locate exactly one ASCII line '===== BEGIN SOURCE: <name> =====\\n'.",
+        "Parse the immediately following ASCII SHA256 and BYTES header lines, followed by one empty line.",
+        "Take exactly BYTES bytes beginning immediately after that empty line.",
+        "Verify the extracted bytes against the declared SHA256 before decoding or parsing.",
+        "Require the following bytes to begin with '\\n\\n===== END SOURCE: <name> =====\\n'; otherwise abort."
+      ],
+      "decision_source": {
+        "name": "ZL3b-n.txt",
+        "bytes": 411671,
+        "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+      },
+      "predeclared_nondecision_sensitivities": [
+        {
+          "name": "RF1b-e.txt",
+          "bytes": 362373,
+          "sha256": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782"
+        },
+        {
+          "name": "RF1b-er.txt",
+          "bytes": 343891,
+          "sha256": "eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2"
+        }
+      ]
+    },
+    "physical_path_binding": "Before freeze, a physical-path map MUST bind each logical ID to one local read-only path. Paths are not scientific identities; hashes and byte counts are. Symlinks, FIFOs, devices, and mutable network mounts are forbidden.",
+    "startup_behavior": "Every required hash and byte count MUST pass before any arm-specific transformation begins. A mismatch is a pre-execution integrity failure, not a scientific result. No fallback source is permitted.",
+    "read_allowlist": "At scientific execution, arm processes may read only the frozen code/environment files, the required source files for that arm, the random-schedule artifact, schemas, and fixtures needed for startup self-test. An unlisted data-file read aborts the run.",
+    "freeze_artifact": "Before implementation freeze, serialize the logical source identities, byte counts, hashes, embedded-source contracts, and excluded-source rules from this section into JCS input_manifest.json. Physical local paths are recorded in a separate runtime mount map and are not part of scientific identity. Record the input-manifest SHA-256 only in execution_freeze_manifest.json."
+  },
+  "canonicalization_and_numeric_transport": {
+    "manifest_encoding": "UTF-8 without BOM, LF line endings",
+    "canonical_json": "RFC 8785 JSON Canonicalization Scheme (JCS)",
+    "json_restrictions": [
+      "No NaN, positive infinity, or negative infinity",
+      "No duplicate object keys",
+      "No insignificant or volatile fields in deterministic result payloads"
+    ],
+    "decision_scalar_transport": "Every decision-bearing binary64 value MUST be transported in the sealed result as Python-compatible hexadecimal binary64 text (equivalent to float.hex), and parsed by the frozen adjudicator with the inverse operation. Integer counts remain JSON integers. Optional human-readable decimals are non-authoritative.",
+    "comparison_rule": "The frozen adjudicator uses exact comparisons between finite IEEE-754 binary64 values and the binary64 values of the preregistered decimal thresholds, except where an arm specification declares a mathematically equivalent exact integer-count comparison authoritative. U3's ratio>=2 clause is authoritatively evaluated by its frozen integer cross multiplication. No epsilon, rounding-to-display, or post-hoc tolerance is permitted.",
+    "deterministic_reduction": "Implementation MUST use canonical record/key order, serial scalar accumulation, and math.fsum or an equivalently frozen compensated/exact summation path wherever order-dependent floating summation occurs. Hash-table iteration order MUST NOT define a scientific result.",
+    "hash_encoding_rules": {
+      "general": "Unless one of the explicit exceptions below applies, every generated JSON manifest/artifact is first canonicalized to exact RFC 8785 JCS UTF-8 bytes and SHA-256 is calculated over those bytes. Hashes are lowercase 64-character hexadecimal with no prefix.",
+      "source_files": "Hash exact file bytes without decoding, newline normalization, or JCS.",
+      "governance_document_exception": "The frozen preregistration SHA-256 and the coordinator-approved annex SHA-256 are hashes of their exact committed raw file bytes, even though the files contain JSON. The preregistration value is f24e8d8a001b3a5e16c5e4b4b839bc28bb8124fa4565eaaccfe0397a4437a17d. After annex approval, calculate its raw-byte SHA-256 once, record it externally, and never reformat or rewrite that approved file.",
+      "seal_recipient_public_key_fingerprint": "SHA-256 over the exact raw 32-byte Curve25519 public key, encoded as lowercase hexadecimal.",
+      "schema_manifest": "JCS object listing each schema's logical ID, POSIX path, exact byte count, and raw-file SHA-256; hash the manifest's JCS bytes.",
+      "fixture_manifest": "JCS object listing each fixture/expected artifact logical ID, POSIX path, exact byte count, and raw-file SHA-256; hash the manifest's JCS bytes.",
+      "input_environment_code_schedule_manifests": "Hash each final manifest's exact JCS bytes under the general rule.",
+      "plaintext_and_ciphertext": "Plaintext scientific hash is SHA-256 over exact JCS payload bytes before framing/padding. Ciphertext-container hash is SHA-256 over exact final JCS container bytes."
+    }
+  },
+  "deterministic_randomness": {
+    "base_seed": 20260830,
+    "algorithm_id": "URT0_HMAC_SHA256_COUNTER_RNG_V1",
+    "standard_library_prng_forbidden": true,
+    "root_key": {
+      "formula": "SHA256(UTF8('URT-0\\u0000v0.1\\u0000base_seed=20260830'))",
+      "hex": "89c9e98d67fb4a36a926d52d392c2436252640f470f277aafc266429552c1f61"
+    },
+    "stream_derivation": {
+      "scope_encoding": "JCS array whose elements are UTF-8 strings or non-negative integers",
+      "formula": "stream_key = HMAC-SHA256(root_key, UTF8(JCS(scope_array)))",
+      "independence_rule": "Each arm, operation, replicate, fold, and segment/object receives a distinct scope array. No mutable generator state is shared across arms or replicates."
+    },
+    "byte_stream": {
+      "block_formula": "HMAC-SHA256(stream_key, ASCII('URT0-RNG-BLOCK') || 0x00 || uint64_be(counter))",
+      "counter_start": 0,
+      "consumption": "Concatenate blocks and consume bytes from left to right without replacement within a stream."
+    },
+    "randbelow": {
+      "domain": "integer n > 0",
+      "algorithm": "Let k=ceil(bit_length(n)/8), M=256^k, L=M-(M mod n). Read k bytes as an unsigned big-endian integer x until x<L; return x mod n.",
+      "sampling_with_replacement": "Call randbelow(N) once per draw.",
+      "fisher_yates": "For an array of length N, for i from N-1 down to 1, draw j=randbelow(i+1) and swap entries i and j."
+    },
+    "known_answer_test": {
+      "scope": [
+        "SELFTEST",
+        0,
+        "fixture"
+      ],
+      "stream_key_hex": "04d5b21b003c766dfde4839aa6ae532e3901160c29ed23da70db8bc042f473fa",
+      "block_0_hex": "3f7e6a729ddd0e93325cb6cb2be5f74d3811664b34f84f4ea2a438ee654caa86",
+      "continuous_randbelow_inputs": [
+        2,
+        3,
+        5,
+        17,
+        256,
+        257
+      ],
+      "continuous_randbelow_outputs": [
+        1,
+        0,
+        1,
+        12,
+        221,
+        133
+      ],
+      "fresh_stream_fisher_yates_range_6": [
+        5,
+        4,
+        0,
+        2,
+        1,
+        3
+      ],
+      "production_scope_vector": {
+        "scope": [
+          "U1",
+          "PRIMARY",
+          "SHUFFLE",
+          0,
+          "synthetic.1#segment=0"
+        ],
+        "jcs_utf8": "[\"U1\",\"PRIMARY\",\"SHUFFLE\",0,\"synthetic.1#segment=0\"]",
+        "stream_key_hex": "f37fa93cac0db9b270515ca94e303638ff44a7a2a25a61c0deecfb62a036f911",
+        "block_0_hex": "cdfff672017a932e7df5e94bfe7c983bcc27000a6e5daea4407802222c64c8fd"
+      }
+    },
+    "mandatory_scope_grammars": {
+      "RNG-U1-PRIMARY-SHUFFLE": "JCS([\"U1\",\"PRIMARY\",\"SHUFFLE\",r,segment_id]), where r is a JSON integer 0..99 and segment_id is the canonical JSON string.",
+      "RNG-U1-CURRIER-SHUFFLE": "JCS([\"U1\",\"CURRIER\",stratum,\"SHUFFLE\",r,segment_id]), where stratum is \"A\" or \"B\", r is a JSON integer 0..99, and segment_id is the canonical JSON string.",
+      "RNG-U1-BIFOLIO-DRAW": "JCS([\"U1\",\"BIFOLIO_BOOTSTRAP\",b,\"CLUSTER_DRAW\"]), where b is a JSON integer 0..1499.",
+      "RNG-U1-BOOTSTRAP-SHUFFLE": "JCS([\"U1\",\"BIFOLIO_BOOTSTRAP\",b,\"SHUFFLE\",r,segment_instance_id]), where b is 0..1499, r is 0..99, both JSON integers, and segment_instance_id is a draw-slot-qualified JSON string.",
+      "RNG-U2-QUIRE-HALF": "JCS([\"U2\",\"QUIRE_HALF_PARTITION\",r]), where r is a JSON integer 0..99.",
+      "RNG-U3-NULL1": "JCS([\"U3\",\"NULL_1\",r,segment_id]), where r is a JSON integer 0..49 and segment_id is the canonical JSON string.",
+      "RNG-U3-NULL2": "JCS([\"U3\",\"NULL_2\",r,segment_id]), where r is a JSON integer 0..49 and segment_id is the canonical JSON string.",
+      "RNG-U3-QUIRE-DRAW": "JCS([\"U3\",\"QUIRE_BOOTSTRAP\",b,\"CLUSTER_DRAW\"]), where b is a JSON integer 0..1499."
+    },
+    "segment_identifier": "<exact locus_id>#segment=<zero-based segment index after the arm's frozen hard-break rule>",
+    "resampled_instance_identifier": "When a resampled cluster copy requires its own randomized object stream, append #draw=<zero-based bootstrap draw position>. The arm specification must say whether such a nested stream is used; the coder may not choose at run time.",
+    "cryptographic_sealing_randomness": "Encryption keys, nonces, and ephemeral key material MUST come from the operating-system CSPRNG and MUST NOT use this scientific RNG or base seed."
+  },
+  "partition_and_resample_schedule": {
+    "artifact": "random_schedule.json",
+    "creation_phase": "Generated and hash-committed after coordinator approval of the annex but before scientific execution, using only frozen cluster identifiers and the RNG specification.",
+    "canonical_cluster_order": {
+      "quire_codes": "Distinct project quire_code strings in ascending UTF-8 byte order; expected frozen cardinality 16.",
+      "physical_bifolios": "Distinct non-null Step4A physical_bifolio strings among P0 loci in ascending UTF-8 byte order; expected frozen cardinality 50."
+    },
+    "U1_physical_bifolio_bootstrap": {
+      "replicates": 1500,
+      "draws_per_replicate": 50,
+      "scope_grammar_id": "RNG-U1-BIFOLIO-DRAW",
+      "rule": "For replicate b, initialize the exact scoped stream and make exactly 50 randbelow(50) calls. Store the resulting zero-based cluster indices in draw order. Repeated clusters are retained as distinct bootstrap copies."
+    },
+    "U2_random_disjoint_quire_halves": {
+      "replicates": 100,
+      "scope_grammar_id": "RNG-U2-QUIRE-HALF",
+      "rule": "For each replicate r, Fisher-Yates shuffle a fresh copy of the canonical 16-quire array using its scoped stream. half_0 is the first eight and half_1 is the final eight; sort codes within each stored half for canonical serialization. Do not reject, deduplicate, or resample repeated/complement-equivalent partitions.",
+      "folds": "The 16 LOQO and held-out crossfit folds are deterministic, one omitted quire per canonical quire code, and consume no random stream."
+    },
+    "U3_quire_bootstrap": {
+      "replicates": 1500,
+      "draws_per_replicate": 16,
+      "scope_grammar_id": "RNG-U3-QUIRE-DRAW",
+      "rule": "For replicate b, initialize the exact scoped stream and make exactly 16 randbelow(16) calls. Store the resulting zero-based quire indices in draw order. Repeated quires are retained as distinct bootstrap copies."
+    },
+    "on_the_fly_randomizations": "U1 segment shuffles and U3 null randomizations need not be materialized because their per-object scopes completely determine them. The schedule MUST store their exact scope-grammar IDs and replicate counts and the execution MUST record replay digests inside the sealed payload.",
+    "replay_digest_contract": {
+      "entry": "Each randomized object is represented as JCS object {scope:<the exact typed scope array>,input_length:<JSON integer>,permutation_or_draws:<JSON integer array>}.",
+      "operation_array": "Order entries by the arm's canonical record/segment-instance order and replicate number specified in its scope. Serialize the complete entry array with JCS.",
+      "digest": "SHA-256 over exact JCS operation-array bytes, lowercase hexadecimal. U1 primary, each U1 bootstrap replicate, U2 partition schedule, each U3 null family, and the U3 bootstrap schedule receive separate named digests.",
+      "verification": "The joint adjudicator regenerates every schedule/on-the-fly choice from the frozen scope and compares the exact digest before opening scientific values for publication."
+    },
+    "schedule_manifest_fields": [
+      "algorithm_id and root_key_hex",
+      "canonical quire and bifolio arrays",
+      "all bootstrap draw-index arrays",
+      "all 100 U2 half partitions",
+      "scope grammar and replicate counts for on-the-fly randomizations"
+    ],
+    "freeze_rule": "The JCS SHA-256 of random_schedule.json is part of the composite execution-freeze ID. The schedule cannot be regenerated, filtered, or replaced after any scientific arm begins."
+  },
+  "quantiles_and_intervals": {
+    "ordering": "Ascending finite binary64 numerical order; equal values retain arbitrary stable order because selection is value-only.",
+    "percentile_level_rationals": {
+      "0.025": [
+        1,
+        40
+      ],
+      "0.50": [
+        1,
+        2
+      ],
+      "0.95": [
+        19,
+        20
+      ],
+      "0.975": [
+        39,
+        40
+      ]
+    },
+    "empirical_quantile": "Hyndman-Fan type 7 linear quantile with the registered percentile level represented by its exact rational [a,b] above. For sorted zero-based binary64 values x[0]..x[N-1], calculate the rational h=(N-1)*a/b exactly with integer arithmetic, j=floor(h), and exact rational gamma=h-j. If j=N-1 return x[j]. Otherwise calculate delta=x[j+1]-x[j] in binary64, gamma64=float(gamma_numerator)/float(gamma_denominator), term=gamma64*delta in binary64, and q=math.fsum([x[j],term]). Do not first convert p to binary64 or call a library percentile default. This is the sole percentile convention.",
+    "bootstrap_95_percent_interval": {
+      "form": "Unstudentized two-sided percentile interval [q_0.025, q_0.975]",
+      "replicates": 1500,
+      "lower_interpolation": "between zero-based order statistics 37 and 38 with gamma=0.475",
+      "upper_interpolation": "between zero-based order statistics 1461 and 1462 with gamma=0.525",
+      "no_BCa_or_continuity_correction": true
+    },
+    "U3_null_95th_percentile": {
+      "replicates": 50,
+      "interpolation": "between zero-based order statistics 46 and 47 with gamma=0.55",
+      "gate_comparison": "Observed value MUST be strictly greater than q_0.95 because the preregistration says exceeds. Equality fails that clause."
+    },
+    "missing_or_nonfinite": "Any missing or non-finite decision-bearing replicate invalidates that arm execution. Replicates are never silently discarded or replaced."
+  },
+  "arm_execution_specifications": {
+    "U1": {
+      "name": "EDGE_VS_WHOLE_TOKEN_ORDERING",
+      "status": "OUTCOME_BLIND_DETERMINISTIC_IMPLEMENTATION_SPECIFICATION",
+      "non_amendment": "This section operationalizes the frozen U1 population, representations, estimator, resampling counts, thresholds, and role. It adds no scientific gate and does not replace the physical-bifolio bootstrap with a quire bootstrap.",
+      "authoritative_input_and_population": {
+        "input": "step4a only",
+        "record_selection": "Parse UTF-8 JSONL in file order and retain exact locus_type == 'P0'. Use tokens exactly as stored; perform no trimming, case conversion, Unicode normalization, punctuation removal, composite collapsing, alternative resolution, or return to raw IVTFF.",
+        "edge_character_binding": "For U1 only, raw EVA edge character means the first or last Unicode code point of the authoritative uncollapsed Step4A token string.",
+        "hard_segment_rule": "Sort drawing_boundaries by token_index_after_boundary after validating uniqueness. For tokens T of length n and boundary indices b1..bm, emit T[0:b1], T[b1:b2], ..., T[bm:n]. Each index MUST be an integer in 1..n-1; duplicates, count mismatches, empty source tokens, or invalid indices are technical invalidity and MUST NOT be repaired.",
+        "pair_population": "A pair-bearing hard segment has at least two tokens. Emit every consecutive ordered pair inside it and no pair across a locus or drawing boundary.",
+        "cap_and_entropy_token_universe": "Every token occurrence in every pair-bearing hard segment, counted once per occurrence. Singleton hard segments are excluded because they contribute no observation to the frozen adjacent-pair population; internal tokens are not double-counted merely because they enter two pairs.",
+        "canonical_segment_id": "<exact locus_id>#segment=<zero-based ordinal>",
+        "canonical_order": "Step4A source-file order, then segment ordinal.",
+        "all_currier_rule": "Currier-null records remain in the full primary analysis.",
+        "outcome_blind_structural_assertions_for_implementation_validation": {
+          "P0_records": 3885,
+          "drawing_boundaries": 752,
+          "hard_segments": 4637,
+          "all_step4a_tokens": 31585,
+          "pair_bearing_segment_tokens": 31361,
+          "eligible_adjacent_pairs": 26948,
+          "physical_bifolio_clusters": 50
+        }
+      },
+      "whole_token_cap": {
+        "size": 2000,
+        "ranking": "Count exact token-string occurrences in the applicable cap universe; sort by descending count and then ascending Unicode-code-point lexicographic token identity.",
+        "mapping": "Retain the first 1,999 identities and map every other identity to the reserved literal <OTHER>. The source MUST NOT already contain <OTHER>.",
+        "primary_and_shuffle_fit": "Fit once on the full primary cap universe and hold fixed through the 100 primary shuffles.",
+        "bootstrap_fit": "Refit the 1,999-plus-<OTHER> cap on each physical-bifolio bootstrap pseudo-sample, counting replicated token occurrences. Hold that replicate-specific map fixed through its 100 nested shuffles.",
+        "currier_fit": "Fit a separate cap within each descriptive Currier A or B subset.",
+        "small_fixture_behavior": "If an applicable population has at most 1,999 identities, retain all and leave <OTHER> unused; do not create a synthetic occurrence."
+      },
+      "representations": {
+        "edge_pair": "For source-token pair (t_i,t_j), X=last code point of t_i and Y=first code point of t_j.",
+        "whole_token_pair": "For source-token pair (t_i,t_j), X=C(t_i) and Y=C(t_j), where C is the applicable cap map.",
+        "sentinels": "No start, end, separator, locus, line, or drawing sentinel is inserted."
+      },
+      "estimator": {
+        "observed_MI": "For N adjacent pairs with counts n_xy, n_x and n_y, I=sum over n_xy>0 of (n_xy/N)*log2((n_xy*N)/(n_x*n_y)). This MI uses the adjacent-pair marginals.",
+        "target_entropy": "Mirror the method source's H(T) normalization. For each representation, calculate H_target from the predicted feature over every token occurrence in the applicable pair-bearing-segment token universe, not only right-hand pair positions: first code point for edge, capped identity for whole token.",
+        "target_entropy_formula": "H_target=-sum_z (c_z/M)*log2(c_z/M), with M equal to cap-and-entropy-universe token occurrences.",
+        "shuffle_correction": "I_corrected = I_observed - arithmetic mean of exactly 100 shuffled MI values.",
+        "share_percent": "S = 100 * I_corrected / H_target.",
+        "contrast_percentage_points": "Delta = S_edge - S_whole.",
+        "numeric_rules": [
+          "Use unsmoothed plug-in counts and base-2 logarithms.",
+          "Retain negative corrected MI, shares, and contrasts; never truncate at zero.",
+          "Use the observed sample's H_target; do not normalize each shuffle separately and do not average normalized shares.",
+          "Accumulate nonzero entropy/MI terms in ascending canonical state order with math.fsum under the frozen binary64 environment.",
+          "Do not round before resampling, quantiles, or adjudication.",
+          "N=0, M=0, H_target=0, a missing value, or non-finite arithmetic is technical invalidity."
+        ]
+      },
+      "within_segment_shuffles": {
+        "replicates": 100,
+        "rule": "For every replicate and pair-bearing segment instance, apply one uniform Fisher-Yates permutation of its source-token indices. Segment length and token multiset remain fixed; identity permutations are valid and retained.",
+        "paired_rule": "Apply the identical realized token permutation to the edge and whole-token representations. Derive both pair tables from that one shuffled source-token order.",
+        "scope_grammar_ids": {
+          "primary": "RNG-U1-PRIMARY-SHUFFLE",
+          "currier": "RNG-U1-CURRIER-SHUFFLE",
+          "bootstrap": "RNG-U1-BOOTSTRAP-SHUFFLE"
+        },
+        "prohibitions": "No plus-one correction, shuffle p-value, rejection of identity permutations, independent edge/token shuffle, or crossing of hard boundaries."
+      },
+      "physical_bifolio_bootstrap": {
+        "replicates": 1500,
+        "cluster_universe": "The 50 distinct non-null physical_bifolio strings represented in the primary eligible pair stream, sorted by UTF-8 bytes. Missing cluster metadata is technical invalidity.",
+        "schedule": "Use the precommitted 50-index-with-replacement vector for each replicate from random_schedule.json. Preserve draw-slot order. A selected cluster contributes all of its records, hard segments, cap/entropy tokens, and adjacent pairs; repeated selections create distinct exact copies.",
+        "replicate_estimator": "Refit the cap, recompute observed edge and token MI, recompute both target entropies, perform 100 fresh paired within-segment shuffles, subtract each shuffle mean in bits, normalize, and calculate Delta_b.",
+        "duplicate_randomization": "Duplicate cluster instances carry draw-slot-qualified segment IDs and therefore receive distinct but deterministic permutations.",
+        "invalid_replicate": "Never discard, redraw, winsorize, or replace a non-finite or degenerate replicate. Such a replicate makes U1 technically invalid while all outcomes remain sealed.",
+        "interval": "Unstudentized equal-tail percentile interval [type-7 Q_0.025, type-7 Q_0.975] over exactly 1,500 Delta_b values. No BCa, basic, normal, studentized, or one-sided substitution."
+      },
+      "descriptive_strata_and_sensitivities": {
+        "Currier_A_B": "Subset by exact currier_language A or B, fit the stratum-specific cap, and run the same 100-shuffle point estimator. These are descriptive and have no vote.",
+        "Currier_null": "Excluded only from A/B descriptions and retained in the full primary analysis.",
+        "RF1b_e_and_RF1b_er": "Record NOT_RUN_CONDITIONAL_EXTRACTION_CONTRACT_NOT_FROZEN. The preregistration makes these nondecision sensitivities conditional on a source-normalized extraction requiring no scientific choice; no such equivalence contract is frozen. Omission is not technical invalidity and cannot affect U1 or the overall verdict."
+      },
+      "sealed_payload_minimum": [
+        "all freeze and source bindings",
+        "structural assertion results and cluster list",
+        "primary and descriptive cap identity/frequency tables and mapping hashes",
+        "observed and shuffled contingency replay hashes",
+        "observed MI, 100 shuffle MI values, shuffle means, corrected bits, target entropies, and shares for both representations",
+        "primary Delta",
+        "all 1,500 bifolio draw vectors, replicate cap hashes, replay digests, component values, and Delta_b values",
+        "type-7 interval endpoints",
+        "Currier descriptive payloads and RF conditional-omission status",
+        "technical-validity state"
+      ],
+      "joint_reveal_gate": {
+        "clause_1": "S_edge > S_whole",
+        "clause_2": "lower endpoint of the physical-bifolio 95% interval for Delta > 0",
+        "clause_3": "S_edge >= 2.0 percentage points",
+        "decision": "U1 PASS iff all three clauses are true.",
+        "boundary_semantics": "Equality fails clauses 1 and 2 and satisfies clause 3. No Delta>=2 requirement may be added."
+      },
+      "synthetic_fixtures": [
+        {
+          "id": "U1-FIX-HARD-SEGMENTS",
+          "input": "tokens [ab,cd,ef,gh,ij], boundary indices [2,4]",
+          "expected": "segments [ab,cd], [ef,gh], [ij]; exactly two pairs; no cd->ef or gh->ij; ij excluded from the cap/entropy universe"
+        },
+        {
+          "id": "U1-FIX-CAP",
+          "input": "test cap size 4 and counts aa:3, ab:2, ac:2, ad:1, ae:1",
+          "expected": "retain aa,ab,ac; map ad,ae to <OTHER>"
+        },
+        {
+          "id": "U1-FIX-MI",
+          "expected": "pairs (a,a),(a,a),(b,b),(b,b) give I=1; balanced Cartesian pairs give I=0; a balanced target-token universe gives H_target=1"
+        },
+        {
+          "id": "U1-FIX-PAIRED-PERMUTATION",
+          "input": "forced order [2,0,1] on [ab,ca,bd]",
+          "expected": "whole pairs bd->ab and ab->ca; edge pairs d->a and b->c from the same permutation"
+        },
+        {
+          "id": "U1-FIX-SIGNED-CORRECTION",
+          "input": "I_observed=0, shuffle mean=0.25, H_target=1",
+          "expected": "corrected bits -0.25 and share -25, not zero"
+        },
+        {
+          "id": "U1-FIX-CLUSTER-REFIT",
+          "expected": "a forced duplicate bifolio draw duplicates the full cluster, uses draw-slot-qualified shuffle streams, and refits a cap whose cutoff responds to replicated occurrence counts"
+        },
+        {
+          "id": "U1-FIX-GATE-BOUNDARIES",
+          "expected": "equal shares fail clause 1; interval lower=0 fails clause 2; edge share exactly 2.0 satisfies clause 3; no Delta>=2 clause exists"
+        },
+        {
+          "id": "U1-FIX-DEGENERACY",
+          "expected": "a constant target feature returns technical invalidity rather than a zero normalized share"
+        }
+      ],
+      "coordinator_ratification_bindings": [
+        "STEP4A_EDGE_BINDING",
+        "PAIR_BEARING_CAP_AND_ENTROPY_UNIVERSE",
+        "METHOD_SOURCE_ALL_TOKEN_TARGET_ENTROPY",
+        "BOOTSTRAP_REFITS_CAP_AND_FULL_SHUFFLE_CORRECTION"
+      ]
+    },
+    "U2": {
+      "name": "RECURRENT_INTERMEDIATE_MULTI_SYMBOL_SCALE",
+      "status": "OUTCOME_BLIND_DETERMINISTIC_IMPLEMENTATION_SPECIFICATION",
+      "non_amendment": "This section operationalizes the frozen strict-ZL-P0 analytical BPE representation, D_k estimator, checkpoints, stability tests, thresholds, and secondary role. It does not substitute Step4A tokens, the U3 conservative universe, ordinary mutual information, or a new stability checkpoint grid.",
+      "authoritative_source_and_alignment": {
+        "raw_source": "Extract ZL3b-n.txt byte-exactly from the verified transliteration pack under embedded_source_extraction. Require 411671 bytes and SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc before decoding.",
+        "parser": "Use the logical-line and locus-ID semantics of the frozen parser. Retain exact locus_type == 'P0' in ZL source order.",
+        "metadata_join": "Join every raw ZL P0 locus_id one-to-one to Step4A P0. Require identical 3,885-ID sets. Step4A supplies only quire_code and currier_language; its tokens and derived token fields MUST NOT enter U2.",
+        "canonical_quire_codes": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "M",
+          "N",
+          "O",
+          "Q",
+          "S",
+          "T"
+        ],
+        "quire_validation": "Any missing, null, additional, or unmatched quire assignment is technical invalidity. Currier-null loci remain in the full and quire populations."
+      },
+      "raw_EVA_token_extraction": {
+        "binding": "The released method-source raw/decomposed-EVA cleaner is adopted as the prospective binding interpretation of strict ZL P0 tokens, with drawing interruption split performed first to preserve URT-0's frozen hard boundary.",
+        "ordered_steps_per_locus": [
+          "Split the raw payload on every literal <-> or <~> before any other transformation. Preserve the boundary even when one side later emits no tokens.",
+          "Within each hard piece, delete every complete angle tag matching <[^>]*>.",
+          "Replace every complete [left:right] construct matching \\[([^:\\]]*):[^\\]]*\\] with left.",
+          "Delete every complete brace group matching \\{[^}]*\\}.",
+          "Delete ASCII apostrophes and lowercase with Python str.lower().",
+          "Split on one or more period, comma, or whitespace characters.",
+          "Retain a candidate only if nonempty, containing none of ?*<>{}[]()|@, and fully matching ASCII [a-z]+. Rejection is tokenwise, not locuswise."
+        ],
+        "prohibitions": "Do not collapse EVA composites, substitute x, apply U3 whole-locus exclusion, use coordinates/images, or fuse across an empty drawing-delimited piece.",
+        "hard_segment_identity": "<exact locus_id>#segment=<zero-based ordinal after raw drawing split>"
+      },
+      "BPE_engine": {
+        "atomic_units": "At k=0 each retained lowercase ASCII code point is one analytical unit represented by its surface string.",
+        "training_scope": "Construct exact token-type occurrence frequencies. Learn merges only inside current token segmentations. Period, comma, whitespace, locus, and drawing boundaries are never merge candidates.",
+        "pair_frequency": "For every token type w with occurrence frequency f(w), count every adjacent occurrence of current pair (a,b), including overlapping candidate positions, and add f(w) for each occurrence.",
+        "merge_selection": "Choose the pair with greatest positive frequency. Interpret the frozen global 'lexicographic order after frequency/count ties' as the lexicographically smallest tied (left,right) tuple under Unicode code-point/Python tuple order.",
+        "continuation_rule": "No minimum-frequency-two stopping condition was frozen. Continue while any positive-frequency adjacent pair remains until the required checkpoint. If no pair remains before a required checkpoint, the fit is technical invalidity; never carry the preceding segmentation forward.",
+        "replacement": "Create merged identity left+right. In every token type, replace all nonoverlapping occurrences with one simultaneous deterministic left-to-right scan. Thus aaaa under (a,a) becomes (aa,aa).",
+        "fit_isolation": "Fit from scratch for full, Currier, each 15-quire training corpus, and each random half. A learned rule list transfers only from a crossfit training fold to its own omitted quire.",
+        "frozen_decision_checkpoint_grid": [
+          0,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "checkpoint_use": "Use all eight frozen checkpoints in the full-corpus, Currier, leave-one-quire-out, and held-out-crossfit curves and in every decision-bearing argmin. Random-half fits need only reach k=64.",
+        "minimum_tie_rule": "An exact binary64 equality among D_k minima is resolved toward the numerically smallest checkpoint. No epsilon is used."
+      },
+      "D_k_estimator": {
+        "scoring_stream": "At checkpoint k, segment every token occurrence and concatenate successive token unit sequences within each hard segment. Therefore scoring transitions cross ordinary period/comma token separators but never a drawing or locus/line boundary.",
+        "counts": "Let c(u) count all unit occurrences, N=sum c(u), c(u,v) count within-hard-segment transitions, M=sum c(u,v), and c_prev(u)=sum_v c(u,v).",
+        "H_U": "H(U_k)=-sum_u [c(u)/N]*log2[c(u)/N], over all unit occurrences including units in one-unit hard streams.",
+        "H_conditional": "H(U_{k,t+1}|U_{k,t})=-sum_{u,v} [c(u,v)/M]*log2[c(u,v)/c_prev(u)], using the transition-table predecessor marginal.",
+        "D": "D_k=H(U_k)-H(U_{k,t+1}|U_{k,t}). Do not replace this literal estimator with a generic MI function whose marginals come only from pair positions.",
+        "reported": {
+          "normalized": "D_k/H(U_k)",
+          "inventory_size": "number of active observed unit strings with positive occurrence count",
+          "unit_occurrences": "N",
+          "glyph_count": "G=sum over emitted token occurrences of raw lowercase ASCII token length",
+          "mean_raw_EVA_span": "G/N"
+        },
+        "numeric_rules": "Use unsmoothed counts, base-2 logs, sorted canonical states, math.fsum, and unrounded binary64. Retain negative values. N=0, M=0, H(U_k)=0, missing checkpoints, or non-finite arithmetic is technical invalidity."
+      },
+      "full_and_descriptive_curves": {
+        "full": "Fit and score all emitted U2 tokens from all exact P0 loci at all eight checkpoints.",
+        "Currier_A_B": "Fit and score independently within exact Currier A and B records at all eight checkpoints. Currier-null records are excluded only from these descriptions. Currier curves have no vote."
+      },
+      "leave_one_quire_out": {
+        "folds": 16,
+        "procedure": "For each canonical omitted quire, fit from scratch on the other 15 and score that same retained 15-quire corpus at all eight checkpoints. Select the smallest-k exact argmin.",
+        "qualifying_fold": "Selected checkpoint is 32 or 64.",
+        "gate_component": "At least 12 of 16 folds qualify.",
+        "randomness": "None."
+      },
+      "disjoint_quire_halves": {
+        "replicates": 100,
+        "partition_rule": "For each precommitted replicate, Fisher-Yates shuffle a fresh copy of the canonical 16-quire array under scope grammar RNG-U2-QUIRE-HALF. First eight form half_0 and final eight half_1. Store each half sorted for canonical serialization. Retain duplicate and complement-equivalent partitions.",
+        "fits": "Fit each half independently through k=64.",
+        "compound_unit_set": "Active observed k=64 unit strings with raw span greater than one. Historical learned rules absent from the active segmentation are excluded.",
+        "overlap": "O=|C_0 intersection C_1|/min(|C_0|,|C_1|). An empty set is undefined and flagged, never assigned 0 or 1.",
+        "reporting": "Store all 100 O values and type-7 Q_0.025, Q_0.50, Q_0.975. This analysis is descriptive and has no PASS threshold. Jaccard may be reported only as explicitly supplemental descriptive output."
+      },
+      "heldout_quire_crossfit": {
+        "folds": 16,
+        "training": "For omitted quire q, learn an ordered BPE rule list through k=256 on the other 15 quires.",
+        "application": "Initialize each held-out token as raw characters and sequentially apply the first k training rules without refitting. A rule with no occurrence in the held-out vocabulary is a no-op; unseen token types receive every applicable rule.",
+        "scoring": "Score only the omitted quire at all eight frozen checkpoints.",
+        "fold_weight": "G_q, the emitted raw lowercase ASCII glyph count in omitted quire q before BPE; invariant across checkpoints.",
+        "aggregation": "For each k, D_XF(k)=sum_q G_q*D_q(k)/sum_q G_q. This is the glyph-weighted arithmetic mean of fold-level D values, not entropy recomputed from pooled count tables.",
+        "selection": "Select the smallest-k exact argmin over all eight checkpoints."
+      },
+      "joint_reveal_gate": {
+        "clause_1": "The full-corpus argmin over [0,4,8,16,32,64,128,256] is 32 or 64.",
+        "clause_2": "Let m=min(D_32,D_64); require D_0-m >= 0.10 and D_128-m >= 0.10.",
+        "clause_3": "At least 12 of 16 leave-one-quire-out argmins are 32 or 64.",
+        "clause_4": "The held-out-crossfit argmin over all eight checkpoints is in {16,32,64}, and D_XF(0)-D_XF(selected) >= 0.10.",
+        "decision": "U2 PASS iff all four clauses are true.",
+        "boundary_semantics": "The 0.10 inequalities are inclusive. All values are unrounded; no tolerance, multiplicity correction, confidence interval, or discretionary near-threshold ruling is introduced."
+      },
+      "sealed_payload_minimum": [
+        "all freeze/source bindings, cleaner version/hash, structural counts, quire/Currier membership hashes",
+        "ordered merge-rule lists and active segmentation hashes for every fit",
+        "full and Currier sufficient counts and all reported checkpoint fields",
+        "all LOQO curves, exact argmins, and qualifying-fold primitives",
+        "all 100 partition vectors, half unit-set hashes, overlaps, and descriptive quantiles",
+        "all crossfit training-rule hashes, fold weights, fold curves, aggregate curve, and selected checkpoint",
+        "technical-validity state"
+      ],
+      "synthetic_fixtures": [
+        {
+          "id": "U2-FIX-CLEANER",
+          "input": "<%>ab.[cd:xy],{zz}e'f<->gh,ij<!note>.<$>",
+          "expected": "hard token segments [ab,cd,ef] and [gh,ij]"
+        },
+        {
+          "id": "U2-FIX-BAD-TOKENS",
+          "input": "aa.@192;bb.cc?dd.ee*ff",
+          "expected": "only aa is emitted"
+        },
+        {
+          "id": "U2-FIX-TIE",
+          "input": "two occurrences each of ab and ac",
+          "expected": "the tied first pair is (a,b), the lexicographically smallest"
+        },
+        {
+          "id": "U2-FIX-OVERLAP-REPLACEMENT",
+          "input": "two occurrences of aaaa",
+          "expected": "candidate (a,a) counts overlapping positions; replacement yields (aa,aa), and a later (aa,aa) merge yields (aaaa)"
+        },
+        {
+          "id": "U2-FIX-D",
+          "input": "unit streams [a,a,b] and [a,b,b]",
+          "expected": "H(U)=1 = 0x1.0000000000000p+0; transitions aa:1, ab:2, bb:1; H(next|prev)=0.6887218755408673 = 0x1.60a02756f9c1ep-1; D=0.3112781244591327 = 0x1.3ebfb1520c7c4p-2 under the frozen sorted-state math.fsum path"
+        },
+        {
+          "id": "U2-FIX-BOUNDARIES",
+          "expected": "tokens [ab,c] in one hard segment and [d,e] in another include a->b, b->c, d->e transitions and exclude c->d; no BPE merge may span b->c"
+        },
+        {
+          "id": "U2-FIX-CROSSFIT",
+          "expected": "training on repeated abab learns (a,b); applying that rule to unseen held-out abac yields (ab,a,c) with no refit"
+        },
+        {
+          "id": "U2-FIX-FOLD-WEIGHT",
+          "input": "fold (G,D) pairs (2,1) and (6,3)",
+          "expected": "weighted aggregate D=2.5"
+        },
+        {
+          "id": "U2-FIX-CHECKPOINTS",
+          "expected": "all eight checkpoints enter decision argmins; an exact D tie chooses the smallest k; an exact 0.10 gap satisfies the inclusive threshold"
+        }
+      ],
+      "coordinator_ratification_bindings": [
+        "PAPER_COMPATIBLE_TOKENWISE_RAW_EVA_CLEANER_WITH_DRAWING_SPLIT_FIRST",
+        "GLOBAL_LEXICOGRAPHIC_TIE_MEANS_SMALLEST_PAIR",
+        "NO_UNFROZEN_MINIMUM_PAIR_FREQUENCY_STOP",
+        "ALL_EIGHT_FROZEN_CHECKPOINTS_ENTER_EVERY_DECISION_ARGMIN",
+        "LOQO_SCORES_RETAINED_15_QUIRE_TRAINING_CORPUS",
+        "GLYPH_WEIGHTED_MEAN_OF_CROSSFIT_FOLD_D_VALUES",
+        "ACTIVE_COMPOUND_UNIT_OVERLAP_COEFFICIENT"
+      ],
+      "method_reference_difference": "The released public method code selects the lexicographically greatest tied pair, stops when the maximum pair frequency is below two, and uses a six-checkpoint stability subset. This annex instead follows the frozen v0.1 wording: ascending lexicographic tie resolution, no unregistered frequency stop, and all eight frozen checkpoints. The implementation MUST NOT silently import the public-code differences."
+    },
+    "U3": {
+      "name": "SPACE_ERASURE_AND_GRADED_SEPARATOR_PERMEABILITY",
+      "status": "OUTCOME_BLIND_DETERMINISTIC_IMPLEMENTATION_SPECIFICATION",
+      "non_amendment": "This section operationalizes only the frozen ZL3b-n exact-P0 conservative population, certain period and uncertain comma classes, line/drawing hard boundaries, erased-space 64-merge BPE, four outcomes, two 50-repetition nulls, 1,500-quire bootstrap, and four-clause gate. It adds no geometry, source, population filter, checkpoint, pseudocount, p-value, or vote.",
+      "authoritative_source_and_cleaner": {
+        "raw_source": "Use only the byte-verified embedded ZL3b-n.txt. Parse logical lines and retain exact locus_type == 'P0' in source order. Join exact locus_id to Step4A only for quire metadata; Step4A tokens and all coordinates/images are forbidden U3 inputs.",
+        "ordered_steps_per_locus": [
+          "Remove each nonoverlapping inline free-comment substring beginning <! and ending at the leftmost following >.",
+          "Remove every literal paragraph marker <%> and <$>.",
+          "Replace every literal <-> or <~> with an internal non-EVA hard-break sentinel.",
+          "If any [, ], {, }, @, ?, or ASCII apostrophe remains, exclude the entire locus under the frozen conservative eligibility rule.",
+          "Require every remaining non-sentinel character to be an ASCII letter, period, comma, or ASCII whitespace; otherwise exclude the entire locus under the same frozen rule.",
+          "Delete ASCII whitespace as layout, split on hard-break sentinels, and preserve source and segment ordinals. Whitespace is not a glyph or separator class and never cancels a hard break."
+        ],
+        "no_normalization": "Do not resolve alternatives, choose a reading, retain brace material, case-fold, collapse composites, substitute x, or otherwise normalize EVA. ASCII letters are emitted as the exact source code points.",
+        "separator_coordinate": "Scan each nonempty hard segment left-to-right. An ASCII letter appends one glyph. A period or comma emits no glyph and records an event at p equal to the number of glyphs already emitted, class C or U respectively. The erased string is the concatenated letter sequence.",
+        "topology_validation": "For erased length L, every event coordinate MUST be a unique integer in 1..L-1. A leading, trailing, or consecutive separator after cleaning is technical invalidity; it MUST NOT cause additional locus exclusion or silent repair.",
+        "canonical_segment_id": "<exact locus_id>#segment=<zero-based ordinal after raw drawing split>",
+        "quire_rule": "Every eligible locus MUST carry one of the 16 canonical quire codes; missing or unmatched metadata is technical invalidity.",
+        "frozen_structural_census": {
+          "P0_loci": 3885,
+          "eligible_loci": 2954,
+          "excluded_loci": 931,
+          "certain_period_events": 20100,
+          "uncertain_comma_events": 1812,
+          "drawing_hard_breaks": 503
+        },
+        "preimplementation_structural_check": "The exact ordered cleaner reproduced the frozen census with zero leading, trailing, consecutive-separator, internal-whitespace, or uppercase cases. This was a structural integrity check only; no BPE, crossing, null, bootstrap, interval, or gate metric was computed."
+      },
+      "erased_space_BPE": {
+        "training_items": "Each nonempty erased hard segment is one BPE sequence. Identical erased segment strings may be grouped with occurrence multiplicity. Former period/comma positions are absent, so merges may span them; no merge spans a drawing or locus/line boundary.",
+        "atomic_units": "At k=0 each exact ASCII source-letter code point is one unit represented by its surface string.",
+        "pair_frequency": "At each step count every adjacent current-unit pair across the erased sequences, weighted by identical-segment multiplicity and including overlapping candidate positions.",
+        "merge_selection": "Choose the greatest positive pair frequency; on a frequency tie choose the lexicographically smallest (left,right) tuple under the same global frozen tie interpretation as U2.",
+        "continuation_rule": "No minimum-frequency-two stop was frozen. Continue while any positive-frequency pair exists and require exactly 64 successful merges. Failure to reach 64 is technical invalidity; never carry a lower-k segmentation forward.",
+        "replacement": "Create merged identity left+right and replace all nonoverlapping occurrences in every sequence with one deterministic left-to-right scan.",
+        "model_isolation": "Fit U3 independently. Never reuse U2 rules or choose k after seeing the U2 curve.",
+        "observed_and_null_model": "The full-corpus observed result and both nulls use one full-corpus k=64 erased-space fit. Both nulls keep every erased glyph string unchanged, so pseudo-separators remain observational overlays and never become BPE barriers."
+      },
+      "crossing_estimator": {
+        "learned_boundaries": "For a k=64 segmentation with unit raw lengths l_1..l_r, internal learned boundaries are cumulative sums l_1, l_1+l_2, ..., l_1+...+l_(r-1).",
+        "event_crossed": "A recorded separator event at coordinate p is crossed iff p is absent from the learned internal-boundary set. A learned unit spanning several events crosses and counts each event separately.",
+        "pooled_counts": "Pool integer crossed and total event counts corpus-wide separately for C and U. Do not average segment, locus, page, or quire rates.",
+        "definitions": "r_C=x_C/n_C; r_U=x_U/n_U; Delta=r_U-r_C; ratio=r_U/r_C.",
+        "ratio_transport_and_zero_case": "A zero class denominator n_C=0 or n_U=0 is technical invalidity. With positive denominators: if x_C=0<x_U, encode ratio as {status:'POSITIVE_INFINITY',hex:null} and clause 3 is true; if x_C=x_U=0, encode {status:'ZERO_ZERO',hex:null}, clause 3 is false, and the arm remains technically valid; otherwise transport the finite binary64 ratio for reporting. The adjudicator MUST evaluate clause 3 by exact integer comparison x_U*n_C >= 2*x_C*n_U whenever x_C>0. No pseudocount is allowed.",
+        "numeric_rules": "Use pooled unsmoothed counts, unrounded binary64 rates, sorted deterministic reductions, and no display rounding before gates."
+      },
+      "null_1_uniform_positions": {
+        "replicates": 50,
+        "scope_grammar_id": "RNG-U3-NULL1",
+        "per_segment_rule": "Let erased length be L and the observed left-to-right separator-class sequence be s_1..s_m. If m>0, create the ascending integer array [1,...,L-1], perform the annex-global full Fisher-Yates algorithm under the segment's RNG-U3-NULL1 stream, take the first m values, sort them ascending, and attach s_j to the j-th sampled position. This is the sole sampling-without-replacement algorithm. Preserve the exact C/U counts and class order. A segment with m=0 consumes no variates and does not initialize a stream.",
+        "statistic": "Score the pseudo-events against the fixed full-corpus k=64 learned boundaries, pool class counts corpus-wide, and store the signed micro-rate difference Delta_null1_rep = r_U-r_C.",
+        "prohibitions": "Do not randomize or permute C/U labels, move events between hard segments, refit BPE, calculate a p-value, or reject unchanged random outcomes. m>L-1 is technical invalidity."
+      },
+      "null_2_token_length_permutation": {
+        "replicates": 50,
+        "scope_grammar_id": "RNG-U3-NULL2",
+        "per_segment_rule": "Recover the positive observed token-length vector t_1..t_n and left-to-right class sequence s_1..s_(n-1). Fisher-Yates permute the indexed length vector uniformly; repeated lengths retain occurrence multiplicity. Keep the erased glyph string fixed. New positions are cumulative sums of the first n-1 permuted lengths, and s_j remains attached to boundary ordinal j.",
+        "statistic": "Score the pseudo-events against the same fixed full-corpus k=64 boundaries, pool class counts corpus-wide, and store Delta_null2_rep = r_U-r_C.",
+        "prohibitions": "Do not shuffle the C/U sequence, attach class labels to moving length items, cross a drawing boundary, refit BPE, or reject an unchanged length permutation."
+      },
+      "quire_bootstrap": {
+        "replicates": 1500,
+        "schedule": "For replicate b use its precommitted vector of 16 quire indices sampled independently with replacement from the canonical 16-quire list. Expand in draw-slot order; duplicate selections duplicate all eligible loci and hard segments with draw-slot-qualified instance IDs.",
+        "refit_rule": "Fit a fresh erased-space BPE model through exactly 64 merges on the expanded bootstrap corpus, with cluster multiplicity entering pair frequencies. Score the same expanded corpus and calculate pooled Delta_b.",
+        "reason_for_refit": "The sampled training population changes in a quire bootstrap; recomputing the complete estimator includes learner instability. The fixed full-data model is reserved for the observed/null calculations whose glyph corpus does not change.",
+        "null_nesting": "Do not rerun either null inside bootstrap replicates.",
+        "invalid_replicate": "Never discard, redraw, replace, winsorize, or add pseudocounts. A missing class denominator, non-finite Delta_b, or failure to reach 64 merges makes U3 technically invalid while all outcomes remain sealed.",
+        "interval": "Unstudentized equal-tail percentile interval [type-7 Q_0.025, type-7 Q_0.975] over exactly 1,500 Delta_b values."
+      },
+      "null_quantiles_and_gate": {
+        "quantile": "For each separate 50-value null distribution compute type-7 Q_0.95 under the annex-global convention.",
+        "comparison": "Observed Delta must be strictly greater than each null Q_0.95. Equality fails. No plus-one p-value or absolute difference may replace this literal percentile comparison."
+      },
+      "joint_reveal_gate": {
+        "clause_1": "r_U > r_C",
+        "clause_2": "the type-7 95% quire-bootstrap interval lower endpoint for Delta is > 0",
+        "clause_3": "r_U/r_C >= 2.0 under the frozen zero-case rule",
+        "clause_4": "observed Delta is strictly greater than the type-7 Q_0.95 of each of the two frozen null distributions",
+        "decision": "U3 PASS iff all four clauses are true.",
+        "boundary_semantics": "Clauses 1, 2, and 4 are strict; clause 3 is inclusive. Use unrounded values and no tolerance."
+      },
+      "sealed_payload_minimum": [
+        "all freeze/source bindings, cleaner hash/version, exact exclusion-reason and structural census manifest",
+        "canonical full-corpus 64-rule list, active segmentation hashes, and unit-boundary replay hashes",
+        "observed class crossed/total integer counts, finite rate hex values or frozen ratio status, Delta, and ratio",
+        "all 50 null-1 and 50 null-2 randomized position replay digests, class counts, Deltas, and type-7 Q_0.95 values",
+        "all 1,500 quire draw vectors, refit merge hashes, class sufficient counts, Delta_b values, and interval endpoints",
+        "technical-validity state"
+      ],
+      "synthetic_fixtures": [
+        {
+          "id": "U3-FIX-CLEANER",
+          "input": "<!note><%>ab.cd,ef<->gh.ij<$>",
+          "expected": "erased segments abcdef with C@2,U@4 and ghij with C@2; comment/paragraph markers vanish and drawing remains hard"
+        },
+        {
+          "id": "U3-FIX-EXCLUSIONS",
+          "expected": "separate loci containing [a:b], {ab}, @123;, ?, or apostrophe are excluded whole; leading/trailing/consecutive separators are technical-invalid rather than extra exclusions"
+        },
+        {
+          "id": "U3-FIX-BPE-TIE-BOUNDARY",
+          "expected": "equal pair counts select the lexicographically smallest pair; a pair on opposite sides of a drawing break is never counted; aaaa under (a,a) becomes (aa,aa)"
+        },
+        {
+          "id": "U3-FIX-CROSSING",
+          "input": "erased abcdef segmented [ab,cde,f] with C@2 and U@4",
+          "expected": "learned boundaries {2,5}; C is not crossed and U is crossed"
+        },
+        {
+          "id": "U3-FIX-POOLED-RATES",
+          "expected": "an unequal-denominator multi-segment fixture equals sum crossed/sum total and differs from an unweighted mean of segment rates"
+        },
+        {
+          "id": "U3-FIX-NULL1",
+          "input": "L=5 with fixed class sequence [C,U,U]",
+          "expected": "support contains choose(4,3)=4 equiprobable sorted position subsets; every outcome attaches C,U,U in that order and preserves unique in-range positions. Under exact scope [U3,NULL_1,0,synthetic.1#segment=0], stream key 371d5f0a68b419687f0350fb9fbf09f80a8de37d3bcea58999c77f919e9b5ec1, full Fisher-Yates of [1,2,3,4] yields [2,3,4,1], so m=3 selects sorted positions [2,3,4]."
+        },
+        {
+          "id": "U3-FIX-NULL2",
+          "input": "glyph string abcdef, lengths [1,2,3], labels [C,U], forced indexed permutation [3,1,2]",
+          "expected": "new boundaries [3,4] and labels [C,U] in ordinal order"
+        },
+        {
+          "id": "U3-FIX-BOOTSTRAP",
+          "expected": "forced draw [Q2,Q2,Q1] duplicates every Q2 observation and BPE training weight exactly twice, refits k=64 once on the expanded sample, and pools expanded-sample counts"
+        },
+        {
+          "id": "U3-FIX-RATIO",
+          "expected": "C crossed count zero and positive U crossed count produces POSITIVE_INFINITY and satisfies clause 3; both crossed counts zero produces ZERO_ZERO, fails clause 3, and remains technically valid; a zero class denominator is technical invalidity"
+        },
+        {
+          "id": "U3-FIX-GATE-BOUNDARIES",
+          "expected": "equality r_U=r_C fails clause 1; bootstrap lower endpoint exactly 0 fails clause 2; exact integer ratio equality 2 satisfies clause 3; observed Delta equal to either null Q_0.95 fails clause 4"
+        }
+      ],
+      "coordinator_ratification_bindings": [
+        "EXACT_ORDERED_CONSERVATIVE_U3_CLEANER",
+        "GLOBAL_LEXICOGRAPHIC_TIE_MEANS_SMALLEST_PAIR",
+        "NO_UNFROZEN_MINIMUM_PAIR_FREQUENCY_STOP",
+        "NULL1_RANDOMIZES_POSITIONS_BUT_PRESERVES_CLASS_SEQUENCE",
+        "NULL2_PERMUTES_ONLY_INDEXED_TOKEN_LENGTHS_AND_PRESERVES_CLASS_SEQUENCE",
+        "NULLS_USE_FIXED_FULL_CORPUS_ERASED_BPE",
+        "QUIRE_BOOTSTRAP_REFITS_ERASED_BPE",
+        "RATIO_GATE_USES_EXACT_COUNT_CROSS_MULTIPLICATION_AND_FROZEN_ZERO_CASE"
+      ],
+      "method_reference_difference": "The paper's randomized tokenization analyses test dependence curves rather than class-difference crossing nulls. URT-0 v0.1 prospectively froze the two class-difference null gates as a project extension. This annex only makes those frozen nulls executable and MUST NOT describe them as a verbatim reproduction of the paper."
+    }
+  },
+  "coordinator_review_bindings": {
+    "status": "PROPOSED_BINDING_INTERPRETATIONS_NOT_YET_IMPLEMENTATION_FROZEN",
+    "approval_effect": "Approval accepts every resolution below as the sole prospective implementation contract for URT-0 v0.1. Rejection of any item returns the annex for revision before code freeze; it does not authorize a coder to select another rule. No item may be changed after scientific outcome exposure.",
+    "items": [
+      {
+        "id": "CRB-U1-01",
+        "ambiguity": "Binding of raw EVA edge to the authoritative U1 source",
+        "resolution": "Use exact uncollapsed first/last Step4A token code points; do not re-extract U1 tokens from raw ZL.",
+        "preservation_reason": "The frozen U1 population and whole-token unit are Step4A-bound."
+      },
+      {
+        "id": "CRB-U1-02",
+        "ambiguity": "Token cap and entropy universe",
+        "resolution": "Use token occurrences in pair-bearing hard segments only; exclude singleton segments.",
+        "preservation_reason": "This is the exact token universe capable of entering the frozen adjacent-pair estimator."
+      },
+      {
+        "id": "CRB-U1-03",
+        "ambiguity": "U1 share denominator",
+        "resolution": "Use method-source H(T): predicted-feature entropy over every token in the pair-bearing segment universe, while MI marginals remain adjacent-pair marginals.",
+        "preservation_reason": "This mirrors the referenced shuffle-corrected share rather than inventing a pair-target normalization."
+      },
+      {
+        "id": "CRB-U1-04",
+        "ambiguity": "Whether cap selection and shuffle bias correction are bootstrapped",
+        "resolution": "Refit the cap and recompute the complete paired 100-shuffle estimator in each of 1,500 physical-bifolio pseudo-samples.",
+        "preservation_reason": "Both are data-adaptive components of the frozen estimator; conditioning on their full-data values would produce a different interval."
+      },
+      {
+        "id": "CRB-U2-01",
+        "ambiguity": "Strict raw-ZL-P0 token cleaner",
+        "resolution": "Split drawing markers first, then apply the paper-compatible tokenwise cleaner with left alternatives, deleted brace groups/apostrophes, dot/comma/whitespace splitting, and ASCII-valid-token retention.",
+        "preservation_reason": "This uses the method-source raw/decomposed EVA path while retaining URT-0's stronger drawing hard boundary."
+      },
+      {
+        "id": "CRB-BPE-01",
+        "ambiguity": "Direction of lexicographic pair tie break",
+        "resolution": "For both U2 and U3 choose the lexicographically smallest tied pair; token-cap cutoff ties are also ascending after frequency rank.",
+        "preservation_reason": "This is the literal ascending interpretation of the preregistration-wide 'lexicographic order after frequency/count ties.' The public implementation's greatest-pair behavior is disclosed but not imported."
+      },
+      {
+        "id": "CRB-BPE-02",
+        "ambiguity": "Unstated minimum pair-frequency stopping rule",
+        "resolution": "Continue through the required merge count while any positive-frequency adjacent pair exists; technical invalidity only if no pair remains before a required checkpoint.",
+        "preservation_reason": "The frozen definition says choose the most frequent adjacent pair and freezes required checkpoints; it does not authorize a frequency-two stop."
+      },
+      {
+        "id": "CRB-U2-02",
+        "ambiguity": "Checkpoint set for LOQO and held-out crossfit argmins",
+        "resolution": "Use all eight frozen checkpoints in every decision-bearing curve and argmin.",
+        "preservation_reason": "Omitting k=4 or k=8 could change a frozen minimum and would silently narrow the registered checkpoint set."
+      },
+      {
+        "id": "CRB-U2-03",
+        "ambiguity": "LOQO scoring population",
+        "resolution": "Fit and score each LOQO curve in-sample on the retained 15 quires; held-out scoring remains the separately frozen crossfit analysis.",
+        "preservation_reason": "This distinguishes refit stability from predictive held-out stability without creating a second omitted-quire vote."
+      },
+      {
+        "id": "CRB-U2-04",
+        "ambiguity": "Held-out fold aggregation",
+        "resolution": "Calculate the raw-glyph-weighted arithmetic mean of fold-level D_k values, not pooled-count entropy.",
+        "preservation_reason": "This gives deterministic meaning to the frozen phrase glyph-weight fold aggregation."
+      },
+      {
+        "id": "CRB-U3-01",
+        "ambiguity": "Null 1 C/U label assignment",
+        "resolution": "Uniformly resample only the m separator positions within each hard segment, sort them, and retain the segment's original C/U sequence by boundary rank.",
+        "preservation_reason": "The frozen null names position randomization, not an additional class-label permutation."
+      },
+      {
+        "id": "CRB-U3-02",
+        "ambiguity": "Null 2 C/U label assignment",
+        "resolution": "Uniformly permute the indexed token-length vector within each hard segment while retaining the original C/U sequence by boundary rank.",
+        "preservation_reason": "The frozen null names token-length permutation only."
+      },
+      {
+        "id": "CRB-U3-03",
+        "ambiguity": "BPE treatment in nulls versus bootstrap",
+        "resolution": "Hold the full-corpus erased-space k=64 BPE fixed for both nulls because their glyph strings do not change; refit k=64 BPE in every quire-bootstrap draw because its sampled training corpus does change.",
+        "preservation_reason": "This recomputes the same estimator when the population changes without turning pseudo-separators into BPE barriers."
+      },
+      {
+        "id": "CRB-U3-04",
+        "ambiguity": "Ratio adjudication at a zero certain-crossing rate and near the 2.0 boundary",
+        "resolution": "With positive class denominators, evaluate r_U/r_C>=2 by exact integer cross multiplication x_U*n_C>=2*x_C*n_U. If x_C=0<x_U the ratio is positive infinity and the clause is true; if x_C=x_U=0 use status ZERO_ZERO, make clause 3 false, and keep the arm valid. A zero class denominator is technical invalidity. No pseudocount is permitted.",
+        "preservation_reason": "This is the exact count-algebra interpretation of the frozen ratio threshold, avoids binary64 disagreement, and lets the already-frozen U>C clause produce an ordinary failure when neither class is ever crossed."
+      },
+      {
+        "id": "CRB-COMMON-01",
+        "ambiguity": "Percentile convention",
+        "resolution": "Use Hyndman-Fan type-7 linear quantiles everywhere the preregistration requests a percentile or interval.",
+        "preservation_reason": "One named convention eliminates library-default ambiguity without altering any percentile level."
+      },
+      {
+        "id": "CRB-COMMON-02",
+        "ambiguity": "Base-seed expansion and parallel scheduling",
+        "resolution": "Use the annex's domain-separated HMAC-SHA256 counter RNG with one scoped stream per randomized object/replicate and precommit cluster schedules.",
+        "preservation_reason": "This gives deterministic meaning to seed 20260830 and makes results independent of process scheduling."
+      }
+    ]
+  },
+  "validation_protocol": {
+    "separation": {
+      "synthetic_tests": "May exercise every transformation, statistic, gate, serializer, RNG, sealer, and adjudicator, but only on literal synthetic fixtures committed with the code.",
+      "real_data_integrity_checks": "May verify hashes, byte counts, parse success, source joins, and exact preflight counts already frozen in the preregistration. They MUST NOT calculate an arm statistic, a close proxy, a partial curve, or a gate component."
+    },
+    "fixture_numeric_comparison": "Hand-derived nondecision synthetic floating expectations may use absolute tolerance 1e-12 unless a fixture states an exact byte/hash comparison. Scientific gate comparisons use no tolerance.",
+    "mandatory_synthetic_fixtures": [
+      {
+        "id": "FIX-CANONICAL-JSON-01",
+        "test": "Canonicalize an object presented in noncanonical key order.",
+        "expected_utf8_hex": "7b2261223a22c3a9222c2262223a317d",
+        "expected_sha256": "aa58fba8483623bed37c1b02edfccbdd9a53123837c20bfa4cb4049993a2872e"
+      },
+      {
+        "id": "FIX-RNG-KAT-01",
+        "test": "Run the complete RNG known-answer vector in deterministic_randomness.",
+        "expected": "All keys, bytes, draws, and permutation match exactly."
+      },
+      {
+        "id": "FIX-QUANTILE-01",
+        "test": "Apply the quantile function to integer arrays 0..49 and 0..1499.",
+        "expected": "q0.95(0..49)=46.55 = 0x1.7466666666666p+5; q0.025(0..1499)=37.475 = 0x1.2bccccccccccdp+5; q0.975(0..1499)=1461.525 = 0x1.6d6199999999ap+10."
+      },
+      {
+        "id": "FIX-PACK-EXTRACT-01",
+        "test": "Extract two literal byte payloads from a miniature corpus pack; reject a bad byte count, hash, duplicate marker, wrong end marker, and newline normalization.",
+        "expected": "Only the exact valid pack succeeds."
+      },
+      {
+        "id": "FIX-BOUNDARY-01",
+        "test": "A synthetic locus with line and drawing breaks is converted to stable zero-based segment IDs; no arm operation crosses hard breaks.",
+        "expected": "Arm-specific expected segments and no cross-boundary transition are committed in the fixture."
+      },
+      {
+        "id": "FIX-SEAL-01",
+        "test": "Seal and open all three synthetic arm payloads through their fixed-length frames; separately test exact-fit padding, one-byte overflow, and one-bit flips in ciphertext, associated data, wrapped key, and nonce.",
+        "expected": "Valid payloads round-trip JCS bytes exactly and produce their frozen arm-specific container length; overflow is rejected before encryption; every tampered container is rejected without partial output."
+      },
+      {
+        "id": "FIX-ATOMIC-REVEAL-01",
+        "test": "Supply two valid synthetic arm containers and one corrupt or schema-invalid container.",
+        "expected": "No reveal bundle, arm disposition, scientific value, or partial stdout is produced."
+      },
+      {
+        "id": "FIX-TECH-FAIL-01",
+        "test": "Force one synthetic arm worker to raise before sealing while the other workers succeed.",
+        "expected": "Only a coarse sanitized operational receipt is public; every successful ciphertext remains unopened, the entire attempt is abandoned, attempt_id increments, and all three synthetic arms rerun."
+      },
+      {
+        "id": "FIX-SEALED-TECHNICAL-01",
+        "test": "Supply two VALID_RESULT synthetic containers and one schema-valid SEALED_TECHNICAL_INVALIDITY container from the same attempt.",
+        "expected": "Atomic reveal emits only joint_technical_bundle with UNINTERPRETABLE_TECHNICAL, the affected arm/coarse reason, freeze/container hashes, and claim ceiling; it emits no valid-arm payload or scientific value."
+      },
+      {
+        "id": "FIX-SCHEMA-01",
+        "test": "Try missing fields, extra fields, duplicate keys, NaN/infinity, a malformed binary64 hex scalar, and mismatched freeze bindings.",
+        "expected": "All malformed results are rejected before adjudication."
+      }
+    ],
+    "arm_specific_tests": "The final annex MUST include literal synthetic fixtures for U1 MI/shuffle/cap/bootstrap behavior, U2 BPE/D_k/fold/application behavior, and U3 erasure/crossing/null/bootstrap behavior. Their expected outputs are hand-derived or independently cross-checked and committed before real execution.",
+    "source_isolation_test": "The complete synthetic test suite MUST pass in an environment where real project_sources are not mounted or readable.",
+    "hash_seed_test": "The deterministic synthetic payloads MUST be byte-identical when tests are run with at least two distinct PYTHONHASHSEED values; production remains fixed at PYTHONHASHSEED=0.",
+    "freeze_gate": "Any failed mandatory test prevents code freeze and scientific execution."
+  },
+  "environment_and_code_freeze": {
+    "runtime_policy": [
+      "No network access",
+      "Read-only frozen inputs and code",
+      "Temporary/output directory on a separate writable mount",
+      "TZ=UTC and LC_ALL=C.UTF-8",
+      "PYTHONHASHSEED=0",
+      "OMP_NUM_THREADS=1, OPENBLAS_NUM_THREADS=1, MKL_NUM_THREADS=1, NUMEXPR_NUM_THREADS=1",
+      "No GPU and no parallel numerical reduction",
+      "Python implementation/version and every dependency pinned at freeze"
+    ],
+    "environment_manifest": {
+      "required_fields": [
+        "operating-system and container image digest if containerized",
+        "CPU architecture",
+        "Python implementation, full version, executable hash",
+        "libc and libm identification",
+        "exact dependency lock including artifact hashes",
+        "locale, timezone, hash seed, and thread-control variables"
+      ],
+      "artifact": "environment_manifest.json",
+      "hash_location": "Calculate SHA-256 over final JCS environment_manifest.json and record it only in execution_freeze_manifest.json; do not write the value back into this annex."
+    },
+    "code_tree_manifest": {
+      "included": [
+        "All executable source and configuration",
+        "Schemas",
+        "Synthetic fixtures and expected results",
+        "Dependency lock and build/container recipe",
+        "Adjudicator and sealing/reveal code"
+      ],
+      "excluded": [
+        ".git metadata",
+        "bytecode/cache files",
+        "logs",
+        "temporary files",
+        "scientific outputs",
+        "the approved annex, whose SHA-256 is bound separately",
+        "code_tree_manifest.json itself",
+        "input_manifest.json, random_schedule.json, environment_manifest.json, schema_manifest.json, fixture_manifest.json, and execution_freeze_manifest.json, each bound separately"
+      ],
+      "entry_fields": [
+        "POSIX relative path",
+        "byte count",
+        "SHA-256",
+        "POSIX executable bit"
+      ],
+      "path_rules": "Paths use forward slashes, are UTF-8, are sorted by UTF-8 byte order, contain no '..', and are regular files only. Symlinks are rejected.",
+      "tree_hash": "SHA256(JCS(the ordered entry array))",
+      "artifact": "code_tree_manifest.json",
+      "hash_location": "Calculate SHA-256 over final JCS code_tree_manifest.json and record it only in execution_freeze_manifest.json. The manifest is excluded from its own entry array."
+    },
+    "composite_execution_freeze_id": {
+      "formula": "SHA256(JCS({study_id, prereg_sha256, annex_sha256, input_manifest_sha256, random_schedule_sha256, environment_manifest_sha256, code_tree_sha256, schema_manifest_sha256, fixture_manifest_sha256, seal_recipient_public_key_fingerprint}))",
+      "component_hash_basis": "prereg_sha256 and annex_sha256 are the exact committed raw-file-byte hashes under governance_document_exception. Every generated manifest component hash uses its final JCS bytes. The public-key fingerprint uses the raw 32-byte key rule.",
+      "value_location": "Store the calculated value and every named component hash in execution_freeze_manifest.json. The approved annex remains immutable and receives no later-inserted freeze value.",
+      "execution_freeze_manifest_rule": "execution_freeze_manifest.json is not an input to its own composite formula and is excluded from code_tree_manifest. Its JCS SHA-256 is recorded externally by the coordinator as the final implementation-freeze commitment."
+    },
+    "freeze_sequence": [
+      "Coordinator approves the annex without scientific outcome exposure.",
+      "Implement all arms, sealer, schemas, and adjudicator.",
+      "Generate and commit the random schedule from the approved algorithm.",
+      "Run synthetic tests and real-data integrity/preflight checks only.",
+      "Build environment, source, code-tree, schema, fixture, and schedule manifests.",
+      "Freeze the recipient public key and compute the composite execution-freeze ID.",
+      "Copy the frozen bundle to a read-only execution location.",
+      "Coordinator records explicit final-implementation-freeze approval.",
+      "Only then may scientific execution begin."
+    ],
+    "self_refusal": "The runner MUST refuse to start if any manifest, file hash, environment field, source hash, schedule hash, schema hash, public-key fingerprint, or freeze ID differs from the approved freeze."
+  },
+  "sealed_output_protocol": {
+    "threat_model": "Procedural outcome blindness with cryptographic prevention of casual or accidental arm-by-arm inspection. The execution workspace receives only a reveal public key; the corresponding private key remains under coordinator/reveal-custodian control outside that workspace.",
+    "algorithms": {
+      "payload_encryption": "XChaCha20-Poly1305-IETF via a version-pinned audited implementation",
+      "data_key": "Fresh 32 bytes from OS CSPRNG per arm and attempt",
+      "nonce": "Fresh 24 bytes from OS CSPRNG per arm and attempt",
+      "key_wrapping": "Curve25519 sealed box (crypto_box_seal) to the frozen coordinator public key",
+      "encoding": "RFC 4648 base64 with padding inside JCS JSON"
+    },
+    "length_hiding": {
+      "frame": "Before authenticated encryption, encode uint64_be(actual_JCS_payload_bytes), then the exact JCS payload bytes, then zero bytes to the arm's frozen padded_plaintext_bytes. Encrypt the entire fixed-length frame; padding is authenticated. Compression is forbidden.",
+      "size_freeze": "For each arm, derive one padded_plaintext_bytes value before scientific execution from the frozen schema's structural maximum and synthetic maximum-size payload, add at least 25 percent headroom, round upward to a MiB boundary, and record the final integer in execution_freeze_manifest.json. The value is fixed across payload kinds and all attempts under that freeze and cannot be increased after any arm begins.",
+      "overflow": "A payload exceeding its frozen padded size is an operational implementation-freeze failure. Reveal nothing, abandon the all-arm attempt, revise implementation capacity without inspecting plaintext values, obtain a new final implementation freeze, and rerun all three.",
+      "receipt_rule": "The public receipt MUST omit observed container byte count. Any filesystem holding sealed containers is accessible only to the sealer and joint-reveal process before reveal; the receipt exposes only the container SHA-256, whose preimage is protected by fresh encryption material."
+    },
+    "key_custody": [
+      "The private reveal key MUST NOT appear in the repository, environment variables, command-line arguments, logs, shell history, or execution filesystem.",
+      "The public key and SHA-256 public-key fingerprint are frozen before execution.",
+      "The private key may enter the reveal process only through an anonymous file descriptor or equivalent non-logged secret channel after all three valid completion receipts exist."
+    ],
+    "arm_plaintext_schema": {
+      "schema_id": "urn:urt0:sealed-arm-result:v1",
+      "common_envelope_validation": {
+        "purpose": "This minimal envelope is the only kind-independent structure validated before payload_kind branching. It contains no scientific result.",
+        "required_fields": [
+          "schema_id",
+          "study_id",
+          "arm_id",
+          "attempt_id",
+          "payload_kind",
+          "freeze_bindings",
+          "kind_payload_sha256",
+          "kind_payload"
+        ],
+        "payload_kind_enum": [
+          "VALID_RESULT",
+          "SEALED_TECHNICAL_INVALIDITY"
+        ],
+        "hash_rule": "kind_payload_sha256 MUST equal SHA-256 of the exact JCS bytes of kind_payload. The common envelope is then validated against the kind-specific schema selected by payload_kind."
+      },
+      "required_public_bindings_inside_plaintext": [
+        "study_id=URT-0",
+        "arm_id in U1/U2/U3",
+        "attempt_id",
+        "preregistration hash",
+        "approved annex hash",
+        "composite execution-freeze ID",
+        "input-manifest hash",
+        "random-schedule hash",
+        "environment hash",
+        "code-tree hash",
+        "arm schema hash"
+      ],
+      "payload_kinds": {
+        "VALID_RESULT": "Contains every completed scientific value, replicate result, replay digest, sufficient count, and diagnostic required for later adjudication. It contains no worker-derived PASS/FAIL; the frozen joint adjudicator derives dispositions.",
+        "SEALED_TECHNICAL_INVALIDITY": "Used only when a frozen, data-dependent technical condition named by this annex occurs, such as a required zero denominator, non-finite replicate, or unreachable required checkpoint. Contains only the arm ID, a code from the frozen technical-reason enumeration, the phase ID, freeze bindings, and an encrypted diagnostic hash; it MUST NOT contain or expose partial scientific values."
+      },
+      "payload_kind_publicity": "payload_kind is encrypted and is not copied to the public receipt. A successfully sealed container receives public status SEALED_COMPLETE regardless of which payload kind it contains.",
+      "plaintext_hash": "SHA-256 of the canonical scientific payload is stored inside the encrypted plaintext and is not public before joint reveal.",
+      "determinism": "No timestamp, wall time, PID, hostname, random encryption material, or other volatile value appears in the scientific plaintext. Under an identical scientific freeze it is byte-identical."
+    },
+    "public_header": [
+      "schema_id",
+      "study_id",
+      "arm_id",
+      "attempt_id",
+      "composite execution-freeze ID",
+      "recipient public-key fingerprint",
+      "frozen padded_plaintext_bytes for this arm",
+      "encryption/key-wrap algorithm IDs"
+    ],
+    "associated_data": "Exact JCS bytes of the public header.",
+    "container_fields": [
+      "public_header",
+      "nonce_base64",
+      "wrapped_data_key_base64",
+      "ciphertext_and_tag_base64"
+    ],
+    "worker_io": [
+      "An arm worker sends its canonical plaintext only through a private pipe to the frozen sealer; it never writes unencrypted scientific output to disk or stdout.",
+      "The sealer validates schema and freeze bindings, encrypts immediately, fsyncs a temporary sealed container, and atomically renames it to the final arm container path.",
+      "Intermediate checkpoints containing scientific values are either disabled or encrypted immediately under the same arm data key.",
+      "Logs MUST contain no counts, metric values, curves, crossing rates, bootstrap summaries, gate booleans, or serialized scientific objects."
+    ],
+    "public_completion_receipt": {
+      "allowed_fields": [
+        "study_id and arm_id",
+        "attempt_id",
+        "status=SEALED_COMPLETE or SANITIZED_TECHNICAL_FAILURE",
+        "composite execution-freeze ID and public-key fingerprint",
+        "sealed-container SHA-256 when complete",
+        "sanitized phase/error code when failed"
+      ],
+      "forbidden_fields": "All scientific or gate-bearing values, even if described as diagnostics."
+    },
+    "attempt_rule": "Each attempt has a monotonically increasing immutable attempt_id and fresh encryption material. Containers from different attempts may never be mixed. After any arm process in an attempt begins, any unsealed operational/resource/seal failure abandons the entire attempt: every existing container remains unopened, its hash enters the abandonment ledger, attempt_id increments, and all three arms rerun from the frozen inputs under the same freeze or a newly approved freeze as applicable. Same-attempt partial restart and affected-arm-only retry are forbidden."
+  },
+  "technical_failure_isolation": {
+    "classes": {
+      "PRESTART_INTEGRITY_OR_TEST_FAILURE": "No arm begins. Repair is permitted only before a new implementation freeze and approval.",
+      "RESOURCE_INTERRUPTION_WITHOUT_CODE_OR_DATA_CHANGE": "No output is revealed. Abandon the entire attempt, retain existing ciphertext hashes unopened in the abandonment ledger, increment attempt_id, and rerun all three arms under the identical freeze with fresh encryption material.",
+      "MECHANICAL_IMPLEMENTATION_BUG": "No output is revealed or inspected. Diagnose only with synthetic fixtures or value-redacted traces. Any code change creates a new code-tree hash, new composite freeze ID, new coordinator approval, and a new all-arm attempt. Old ciphertext hashes are retained in an abandonment ledger and old ciphertexts remain unopened.",
+      "DATA_DERIVED_FROZEN_TECHNICAL_INVALIDITY": "The worker seals a SEALED_TECHNICAL_INVALIDITY payload and emits SEALED_COMPLETE. Other arms complete normally. The encrypted state is handled only by the atomic joint technical-adjudication path.",
+      "SCIENTIFIC_DEFINITION_CHANGE_REQUIRED": "Stop. This annex cannot authorize a change. If detected before arm execution, record the frozen UNINTERPRETABLE_TECHNICAL disposition with its non-scientific rationale and run no arm. If detected only under a named sealed technical path, use atomic joint technical adjudication; never expose otherwise valid arm metrics.",
+      "SEAL_OR_CONTAINER_CORRUPTION": "No output is revealed. Abandon the entire attempt, retain all existing ciphertext hashes unopened, increment attempt_id, and rerun all three arms under the unchanged freeze only if no code/data change is needed; otherwise obtain a new implementation freeze."
+    },
+    "sanitized_failure_record": [
+      "attempt_id, arm_id, freeze ID",
+      "public phase code from the frozen finite enumeration",
+      "generic process exit status SUCCESS_OR_FAILURE only",
+      "hash of an encrypted detailed diagnostic blob"
+    ],
+    "public_phase_code_enumeration": [
+      "PRESTART_INTEGRITY",
+      "PRESTART_SYNTHETIC_TEST",
+      "EXECUTION_OPERATIONAL",
+      "SEAL_OPERATIONAL",
+      "REVEAL_CONTAINER_VALIDATION"
+    ],
+    "sealed_technical_reason_enumeration": [
+      "REQUIRED_CHECKPOINT_UNREACHABLE",
+      "ZERO_REQUIRED_CLASS_DENOMINATOR",
+      "ZERO_REQUIRED_NORMALIZATION_ENTROPY",
+      "NONFINITE_REQUIRED_VALUE_OR_REPLICATE",
+      "MISSING_REQUIRED_CLUSTER_METADATA",
+      "INVALID_FROZEN_TOPOLOGY",
+      "INCOMPLETE_REQUIRED_REPLICATE_SET"
+    ],
+    "enumeration_firewall": "Data-derived frozen technical reasons are encrypted inside SEALED_TECHNICAL_INVALIDITY and produce public SEALED_COMPLETE. Public receipts MUST NOT expose exception class, exact assertion, data record, scientific reason code, partial count, or which data-dependent condition occurred.",
+    "failure_record_prohibitions": "No exception message, assertion representation, stack local, sample record, partial metric, or data-derived numeric value is public before joint reveal.",
+    "repair_boundary": "A correction is mechanical only if the approved annex already determines the intended behavior uniquely and the correction makes code conform to it without changing an input, population, representation, estimator, threshold, replicate count, quantile, or verdict rule.",
+    "irreparable_rule": "If one decision-bearing arm cannot be executed without a scientific change, publish only the frozen UNINTERPRETABLE_TECHNICAL disposition and its non-scientific rationale. If sealed containers already exist, the reveal process may authenticate/decrypt all three only in memory to validate a same-attempt joint technical disposition, but MUST NOT publish any valid arm metric or payload."
+  },
+  "joint_reveal_and_adjudication": {
+    "preconditions": [
+      "Exactly one SEALED_COMPLETE receipt for each of U1, U2, and U3 from the same attempt_id",
+      "All three receipts bind the same preregistration, annex, input manifest, random schedule, environment, code tree, schemas, public key, and composite execution-freeze ID",
+      "All sealed-container hashes and byte counts verify",
+      "The frozen adjudicator executable and schema manifests verify",
+      "No unsealed operational failure, implementation-freeze conflict, or coordinator-declared scientific-definition change remains unresolved; an encrypted SEALED_TECHNICAL_INVALIDITY payload is permitted because its existence is not known until atomic decryption"
+    ],
+    "atomic_reveal_algorithm": [
+      "Start the frozen reveal/adjudicator process with stdout and report files unopened for publication.",
+      "Receive the private reveal key through the approved secret file descriptor; never persist it.",
+      "Authenticate and decrypt all three containers into memory. Do not emit or write any arm plaintext during this phase.",
+      "Validate the minimal common envelope of all three plaintexts: schema ID, study and arm identities, attempt ID, payload_kind enum, complete freeze bindings, kind-payload hash, and arm uniqueness. Do not yet require or inspect any result-only scientific field or replay digest.",
+      "For each envelope, select and validate the kind-specific schema in memory. For VALID_RESULT, validate every required scientific field, sufficient count, internal hash, and replay digest. For SEALED_TECHNICAL_INVALIDITY, validate the allowed frozen technical-reason code, phase ID, encrypted diagnostic hash, and the required absence of scientific values, replicate results, sufficient counts, replay digests, and worker-derived dispositions.",
+      "If any authentication, common-envelope validation, kind-specific validation, or cross-arm binding check fails, destroy in-memory plaintext best-effort, emit one sanitized technical receipt, create no reveal artifact, abandon the entire attempt, and follow the all-arm retry rule.",
+      "Only after all three kind-specific validations succeed, branch on their encrypted payload_kind fields in memory. If any is SEALED_TECHNICAL_INVALIDITY, do not adjudicate or serialize any valid arm metric. Construct one canonical joint_technical_bundle.json containing overall disposition UNINTERPRETABLE_TECHNICAL, the affected arm IDs and frozen coarse technical-reason codes, all freeze/container hashes, and the unchanged claim ceiling; exclude all scientific values and all valid arm payloads.",
+      "If and only if all three payload kinds are VALID_RESULT, run the already-frozen arm gates and overall verdict mapping in one adjudicator invocation and construct one canonical joint_reveal_bundle.json containing all three complete arm payloads, arm dispositions, overall disposition, plaintext/ciphertext hashes, and unchanged claim ceiling.",
+      "Write exactly the applicable joint bundle to a mode-0600 temporary file, flush and fsync, atomically rename it, compute its SHA-256, and only then publish that bundle/hash together. No arm-level file, metric, payload kind, or disposition is published first."
+    ],
+    "overall_mapping": {
+      "UNIT_SENSITIVE_REPRESENTATION_REQUIRED_FOR_PAT": "U1 PASS and (U2 PASS or U3 PASS)",
+      "MIXED_UNIT_SENSITIVITY": "At least one arm PASS but the preceding condition is false",
+      "NO_COMPELLING_UNIT_SENSITIVITY_DEMONSTRATED_UNDER_URT0": "All three arms validly FAIL",
+      "UNINTERPRETABLE_TECHNICAL": "A decision-bearing arm cannot be validly executed under the frozen path without a scientific change"
+    },
+    "arm_disposition_rule": "For a technically valid arm, PASS means every frozen arm clause is true and FAIL means at least one frozen arm clause is false. There is no discretionary, borderline, rescue, or arm-level NOT_TESTED category. A technically invalid arm invokes the frozen study-level technical path rather than being counted as FAIL.",
+    "adjudicator_constraints": [
+      "No interactive option, analyst override, configurable threshold, or arm-specific rescue path",
+      "Strict frozen comparisons and tie rules only",
+      "Nondecision RF/Currier sensitivity outputs cannot change an arm disposition",
+      "No automatic PAT activation, corpus merge, notation vote, or true-unit claim"
+    ],
+    "publication_firewall": "The reveal bundle and report MUST state that URT-0 is a bounded same-manuscript representation-transfer gate, not discovery of a true Voynich unit, independent manuscript-data replication, decipherment, or evidence for language/cipher/notation/music/psalmody."
+  },
+  "coordinator_review_gate": {
+    "current_decision": "COMPLETE_OUTCOME_BLIND_ANNEX_READY_FOR_COORDINATOR_REVIEW_ONLY",
+    "required_before_implementation_freeze": [
+      "Coordinator explicitly accepts or returns every item in coordinator_review_bindings without opening a scientific outcome",
+      "Implement the approved deterministic U1, U2, and U3 specifications, schemas, fixtures, sealer, and adjudicator",
+      "Generate and hash-commit the random schedule under the approved common scope grammar",
+      "Validate every logical source role, source hash, and excluded-source rule",
+      "Select and pin the exact cryptographic and JCS implementations",
+      "Create every required manifest, calculate its hash, and bind those hashes in separate execution_freeze_manifest.json only after implementation and tests",
+      "Record explicit coordinator approval of the completed implementation freeze"
+    ],
+    "scientific_execution_authorized_by_this_draft": false,
+    "outcome_status": "NO_DECISION_BEARING_SCIENTIFIC_METRIC_COMPUTED_OR_EXPOSED",
+    "next_permitted_action_if_approved": "Outcome-blind implementation and synthetic/integrity validation only; a separate final implementation-freeze review remains required before scientific execution."
+  }
+}

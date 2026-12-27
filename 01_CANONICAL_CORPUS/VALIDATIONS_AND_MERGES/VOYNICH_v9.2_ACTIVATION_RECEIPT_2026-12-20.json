@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-20",
+  "status": "AUTHOR_APPROVED_ACTIVE",
+  "repository": "Svedkim/Voynich-Research",
+  "branch": "main",
+  "authority_record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.2_2026-12-20.json",
+  "bootstrap": "00_AI_NAVIGATION/START_HERE.json",
+  "activation_commit_locator": "First commit adding this receipt on main",
+  "previous_version": "v9.1",
+  "previous_authority": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.1_2026-12-20.json",
+  "release": {
+    "version": "v9.2",
+    "title": "Recurring passages across readings and physical sheets",
+    "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.2.json.zip",
+    "member": "voynich_project_compendium_v9.2_CANDIDATE.json",
+    "repository": "Svedkim/Voynich-Research",
+    "branch": "main",
+    "root_count": 693,
+    "bytes": 48568762,
+    "sha256": "ac9a194331fba24a95d0d48c6a21b279e01954d68cf8ff47155f7185e395d52e",
+    "git_blob_sha1": "13accffa3654e4e9b0f144eb122bd520b1d9cbf5",
+    "identity_basis": "Member fields describe the uncompressed JSON. The approved ZIP keeps its original Git object and member name.",
+    "container": {
+      "format": "ZIP",
+      "bytes": 7504315,
+      "sha256": "020a8b642b90a1975e4f04da21942fe2575549664a0fc39538fa90e407d1e891",
+      "git_blob_sha1": "99f984488c0a7db7a107a1749f5c65f6b4b4ca6d"
+    },
+    "root_line_index": "01_CANONICAL_CORPUS/CURRENT/v9.2-parts/INDEX.json",
+    "validation": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.2_validation.json",
+    "checksum": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.2.json.sha256",
+    "activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.2_ACTIVATION_RECEIPT_2026-12-20.json",
+    "source_provenance": {
+      "pinned_candidate_commit": "494cfeaff23e53c06f8dd3d94c658dbf6ea7993e",
+      "candidate_directory_tree": "7ea929c2f0e3eb74b0185a4e417285082db5d6c4",
+      "archived_corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/voynich_project_compendium_v9.2_CANDIDATE.json.zip",
+      "archive_git_blob_sha1": "99f984488c0a7db7a107a1749f5c65f6b4b4ca6d",
+      "uncompressed_member": "voynich_project_compendium_v9.2_CANDIDATE.json",
+      "scientific_source_commit": "0e14905264aab000aaf72d5f087cb6120fdf00ac"
+    },
+    "activation_rule": "Authority v2.2 and the v9.2 receipt govern installation, approval, programme status and retrieval. Use the ZIP path and actual _CANDIDATE.json member in the release record. The loose filename in the original metadata is historical. The v8.8.50 navigation and pause, v8.8.48 validation profile, previous live versions, build labels, pending flags and next-operation fields inside the unchanged archive have no current authority. The registered v9.2 installation checks govern this release."
+  },
+  "approval": {
+    "author_approval": true,
+    "installed": true,
+    "status": "AUTHOR_APPROVED_ACTIVE",
+    "approval_date": "2026-12-20",
+    "scope": "Senior v9.2 is active. Read the v9.0 baseline through Continuation 10, the v9.1 supplement through Passage Networks 05 and the v9.2 supplement covering 06–11, Exact Midpoints and T-6. Junior remains independent.",
+    "candidate_archive_unchanged": true,
+    "candidate_internal_flags": "Authority v2.2 and the v9.2 receipt govern installation, approval, programme status and retrieval. Use the ZIP path and actual _CANDIDATE.json member in the release record. The loose filename in the original metadata is historical. The v8.8.50 navigation and pause, v8.8.48 validation profile, previous live versions, build labels, pending flags and next-operation fields inside the unchanged archive have no current authority. The registered v9.2 installation checks govern this release."
+  },
+  "project_status": {
+    "senior": "ACTIVE",
+    "programme": "Open Scientific Reconnaissance",
+    "programme_owner": "SENIOR",
+    "author_confirmation_date": "2026-12-20",
+    "scope": "Senior v9.2 is active. Read the v9.0 baseline through Continuation 10, the v9.1 supplement through Passage Networks 05 and the v9.2 supplement covering 06–11, Exact Midpoints and T-6. Junior remains independent.",
+    "junior": "INDEPENDENT_UNCHANGED",
+    "graphical_research": "UNIFIED_CUSTODY_LINEAGE_PRESERVED",
+    "new_experiment_started": false,
+    "held": [
+      "Character-sequence search across presumed group boundaries",
+      "Dedicated Quire M follow-up",
+      "Option A",
+      "Experiment 01",
+      "25,140-pair design"
+    ],
+    "closed": [
+      "Physical Boundary"
+    ],
+    "experiment_flag_scope": "This activation only.",
+    "completed_in_release": [
+      "passage-networks-06",
+      "passage-networks-07",
+      "passage-networks-08",
+      "passage-networks-09",
+      "passage-midpoints",
+      "passage-t6-bifolios",
+      "passage-networks-10",
+      "passage-networks-11"
+    ],
+    "superseded_queue": "Study 06 completed the 37/57/43 investigation. Study 09 completed the return-window investigation queued in 06. The later studies are consolidated through 11, Exact Midpoints and T-6. The queue and earlier hold in dated sources are historical."
+  },
+  "verification": {
+    "candidate_manifest": "20/20 SHA-256 checks passed. All 21 files match the reviewed Git tree. Independent clean rebuild identical.",
+    "corpus": "One JSON member. SHA-256, Git blob ID, byte count, parent reconstruction and 693 registry rows checked.",
+    "indexed_slices": "Seven parts reconstruct the approved bytes. Each of the 693 indexed root ranges parses to its original record.",
+    "scope": "Installation and navigation. No new scientific vote, simulation, whole-corpus semantic lint or new manuscript study."
+  },
+  "integration": {
+    "reconnaissance_through": 10,
+    "new_roots": [
+      "senior_v9_2_scientific_supplement_v0_1",
+      "senior_post_v9_1_reconciliation_v0_1",
+      "senior_v9_2_independent_review_v0_1",
+      "senior_v9_2_shared_evidence_v0_1",
+      "senior_v9_2_reading_register_v0_1",
+      "senior_v9_2_physical_bifolios_v0_1",
+      "integrity_v9_2_v0_1",
+      "v9_2_release_manifest_v0_1",
+      "v9_2_validation_v0_1",
+      "root_object_registry_v1_55"
+    ],
+    "questions": 398,
+    "claims": 56,
+    "followups": 6,
+    "topical_links": 85,
+    "proposals": 5,
+    "proposals_status": "UNCOMMISSIONED",
+    "evidence_rule": "Retain original failures, limited scope, unresolved cases and dependencies. Count shared evidence once.",
+    "source_records": 9,
+    "independent_review_scopes": 4,
+    "unchanged_parent_roots": 682,
+    "changed_parent_root": "project_metadata",
+    "post_v9_0_evidence_through": "Passage Networks 11, Exact Midpoints and T-6",
+    "question_reclassifications": 0,
+    "held": [
+      "Character-sequence search across presumed group boundaries",
+      "Dedicated Quire M follow-up",
+      "Option A",
+      "Experiment 01",
+      "25,140-pair design"
+    ],
+    "scientific_vote": "NONE",
+    "investigations": [
+      "passage-networks-06",
+      "passage-networks-07",
+      "passage-networks-08",
+      "passage-networks-09",
+      "passage-midpoints",
+      "passage-t6-bifolios",
+      "passage-networks-10",
+      "passage-networks-11"
+    ],
+    "linked_observation": "passage-networks-06-return-windows",
+    "activation_review_scopes": 5,
+    "reading_links": 1279,
+    "sheet_profiles": 50
+  },
+  "review": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.2_Independent_Activation_Review_2026-12-20.md",
+  "read_together": [
+    "senior_postfreeze_current_scientific_view_v0_5",
+    "senior_v9_1_scientific_supplement_v0_1",
+    "senior_v9_2_scientific_supplement_v0_1"
+  ],
+  "access": [
+    "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.2.md",
+    "01_CANONICAL_CORPUS/CURRENT/Scientific_View_v9.2.json",
+    "01_CANONICAL_CORPUS/CURRENT/v9.2-parts/INDEX.json",
+    "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.2.html",
+    "00_AI_NAVIGATION/RESEARCH_REGISTER.json",
+    "00_AI_NAVIGATION/RESEARCH_INDEX.md"
+  ]
+}

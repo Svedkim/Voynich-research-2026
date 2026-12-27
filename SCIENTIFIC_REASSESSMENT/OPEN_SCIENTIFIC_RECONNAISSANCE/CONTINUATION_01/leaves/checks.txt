@@ -1,0 +1,50 @@
+Pack 8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52
+789 ZL3b-n.txt <f18v.2,+P0>      qoeees.or.oaiin.shy@140;.okshy.qokchy.qokchy.s.g
+790 ZL3b-n.txt <f18v.3,+P0>      orshy.qoky.qoky.chkchy.qokshy.qokam
+792 ZL3b-n.txt <f18v.5,+P0>      ychoees.ykchy.qol.kchy.qotchol.daiir,om
+793 ZL3b-n.txt <f18v.6,+P0>      qotor,chor.otchy.qokeees.chy.s.ar.ykar
+978 ZL3b-n.txt <f23r.4,+P0>      <%>qokoldy.okaiir.ykaiil,g.qokeey.ofchol.dain.yfchor.olfchor.otchald
+983 ZL3b-n.txt <f23r.8,+P0>      qokshy.char.daiir.qokaiin.olol.qoaiin.ykchy.s<->dal.okchy
+984 ZL3b-n.txt <f23r.9,+P0>      okol,ok,shy.qokol,dy<->dal.[d:j]she.qokeees.y.oly<->daiin.dal
+8994 RF1b-e.txt <f18v.2,+P0>      qoeees.or.oaiin.shy@140;.okshy.qokchy.qokchy.s.g
+8995 RF1b-e.txt <f18v.3,+P0>      orshy.qoky.qoky.chkchy.qok{ch'}y.qokam
+8997 RF1b-e.txt <f18v.5,+P0>      ychoees.ykchy.qol.kchy.qotchol.daiir.om
+8998 RF1b-e.txt <f18v.6,+P0>      qotor.chor.otchy.qokeees.chy.s.ar.ykar
+9115 RF1b-e.txt <f23r.4,+P0>      qokoldy.okaiir.ykaiilg.qokeey.ofchol.dain.yfchor.olfchor.otchald
+9119 RF1b-e.txt <f23r.8,+P0>      qokshy.char.daiir.qokaiin.olol.qoaiin.ykchy.s<->dal.okchy
+9120 RF1b-e.txt <f23r.9,+P0>      okol.okshy.qokoldy<->d@221;l.@152;,she.qokeees.y.oly<->daiin.dal
+14616 RF1b-er.txt <f18v.2,+P0>      qoeees.or.oaiin.shy?.okshy.qokchy.qokchy.s.g
+14617 RF1b-er.txt <f18v.3,+P0>      orshy.qoky.qoky.chkchy.qokshy.qokam
+14619 RF1b-er.txt <f18v.5,+P0>      ychoees.ykchy.qol.kchy.qotchol.daiir.om
+14620 RF1b-er.txt <f18v.6,+P0>      qotor.chor.otchy.qokeees.chy.s.ar.ykar
+14737 RF1b-er.txt <f23r.4,+P0>      qokoldy.okaiir.ykaiilg.qokeey.ofchol.dain.yfchor.olfchor.otchald
+14741 RF1b-er.txt <f23r.8,+P0>      qokshy.char.daiir.qokaiin.olol.qoaiin.ykchy.s<->dal.okchy
+14742 RF1b-er.txt <f23r.9,+P0>      okol.okshy.qokoldy<->dal.d,she.qokeees.y.oly<->daiin.dal
+20270 GC2a-n.txt <f18v.2,+P0>      4ods.oy.oam.29@166;.oh29.4oh19.4oh19.s,*
+20271 GC2a-n.txt <f18v.3,+P0>      oy29.4oh9.4oh9.1h19.4oh59.4ohap
+20273 GC2a-n.txt <f18v.5,+P0>      91oCs.9h19.4oe.h19.4ok1oe.8aZ.op
+20274 GC2a-n.txt <f18v.6,+P0>      4okoy.1oy.ok19.4ohds.19.s.ay.9hay
+20400 GC2a-n.txt <f23r.4,+P0>      <%>4ohoe89.ohaZ.9haIe*.4ohcc9.of1oe.8an.9f1oy.oef1oy.ok1ae8
+20404 GC2a-n.txt <f23r.8,+P0>      4oh29.1ay.8aZ.4oham.oeoe.4oam.9h19.s.8ae.oh19
+20405 GC2a-n.txt <f23r.9,+P0>      ohoe.oh29.4ohoe,89.8Ae.7.3c.4ohds,9.oe9.8am.8ae
+26068 IT2a-n.txt <f18v.2,+P0>      qoeees.or.oaiin.shy.okshy.qokchy.qokchy.s.g
+26069 IT2a-n.txt <f18v.3,+P0>      or.shy.qoky.qoky.chkchy.qokshy.qokam
+26071 IT2a-n.txt <f18v.5,+P0>      r.ychoees.ykchy.qol.kchy.qotchol.daiir.om
+26072 IT2a-n.txt <f18v.6,+P0>      qotor.chor.otchy.qokeees.chy.s.ar.ykar
+26189 IT2a-n.txt <f23r.4,+P0>      <%>qokoldy.okaiir.ykaiil.g.qokeey.ofchol.dain.yfchor.olfchor.otchald
+26193 IT2a-n.txt <f23r.8,+P0>      qokshy.char.daiir.qokaiin.olol.qoaiin.ykchy.s<->diil.okchy
+26194 IT2a-n.txt <f23r.9,+P0>      okol.ok.shy.qokol.dy<->dal.dshe.qokeees.y.oly<->daiin.dal
+Yale 1006109 85738916db2410ee1a6f5c9c41cd9ff1bf39d19115de8d081c29aca192abc251
+Yale 1006118 026a7d4c704c23696a9ad9b75900be5e29184bcda4bfeed1d3abe8dc8774c50e
+Selected nearest distances at 115,125,135. X and closest coordinates at 125.
+18v.6 otchy.qokeees         32.0  32.0  32.0 32 [1927, 912] [1959, 912]
+18v.6 qokeees.chy           36.7  36.2  35.8 29 [2153, 882] [2185, 899]
+23r.9 she.qokeees           34.0  34.0  33.0 34 [1225, 1024] [1259, 1024]
+23r.9 qokeees.y full        13.6  13.3  13.2 13 [1445, 1026] [1458, 1029]
+23r.9 qokeees.y omit tip    22.0  22.0  21.0 19 [1436, 1030] [1458, 1030]
+23r.9 y.oly                 28.0  28.0  27.3 28 [1481, 1032] [1509, 1032]
+18v.5 ychoees.ykchy         46.0  46.0  46.0 34 [1664, 818] [1710, 818]
+18v.3 sh-y in qokshy        13.3  12.5  12.5 9 [2406, 661] [2417, 667]
+23r.8 sh-y in qokshy        11.7  11.0  10.0 9 [469, 947] [480, 947]
+18v.2 k-sh in okshy         12.0  12.0  11.7 11 [2046, 586] [2058, 586]
+23r.9 k-sh in ok,shy        22.0  22.0  21.0 17 [521, 999] [543, 999]

@@ -1,0 +1,37 @@
+panel,N,F,R,H,dy,T,pitch,kind,geometry,approach,note
+U01,17,45,,23,-9,-150,72,plant,reject,short,Leaf blocks row and lateral shoots flank stalk
+U02,19,97,627,21,13,-32,78,edge,good,clear,Wide paired outlines with green stripe inside
+U03,22,43,,20,1,-338,66,unclear,uncertain,short,Leaf above right may hide corridor and left leaf intervenes
+U04,21,64,,20,3,0,77,plant,uncertain,cut,Diagonal shoot below and lower contour extent unknown
+U05,21,43,,,,,,plant,reject,none,Flower branches from left
+U06,22,,,20,-4,-325,73,plant,reject,short,Fork on right and leaf across approach
+U07,15,59,1470,24,12,-44,92,edge,good,clear,Thin brown lines frame green stripe
+U08,24,70,,21,1,-337,,plant,reject,short,Converging branches occupy row
+U09,,,,,,,,plant,reject,none,Several converging stems without separable pair
+U10,-79,-13,965,19,6,-124,65,edge,good,short,Stalk fully visible before curtain with faint left outline
+U11,36,70,,21,13,-116,79,plant,reject,short,Red ornament crosses approach and branches flank stalk
+U12,17,54,,23,-10,-11,72,plant,uncertain,clear,Lower near line faint and flower extent unresolved
+U13,28,78,117,24,34,-16,86,plant,good,none,Two close stalks and nearest body below tolerance
+U14,,,,,,,,plant,reject,none,Branch union above mask and no approaching body
+U15,27,,,23,41,-94,74,plant,reject,none,Obliques converge and nearest body low
+U16,22,55,,21,-2,-165,80,plant,reject,short,Leaf touches writing and lateral shoots bracket mask
+U17,17,57,,20,4,-356,57,plant,reject,short,Branch enters from left and multiple leaves flank stalk
+U18,30,53,458,21,18,0,66,plant,uncertain,cut,Small thorn projections along right of stalk
+U19,14,47,1354,21,-1,-2,94,edge,good,uncertain,Faint descending terminal extremely close to mask edge
+U20,10,36,214,21,8,-35,82,plant,good,clear,Second oblique stem has continuous thin near contour
+U21,25,77,228,,,,,plant,uncertain,none,Irregular red leaf lobe and faint stalk
+U22,5,44,398,20,4,-18,78,plant,uncertain,clear,Stalk narrows sharply above and oblique leaf contours multiply
+U23,18,41,,22,-23,-183,75,plant,reject,short,Leaf intervenes and far contour changes
+U24,,,,20,21,-211,78,plant,reject,short,Red branch junction and intervening ornament
+U25,24,45,226,,,,,plant,good,none,Thin outlined stem and second shoot bends slightly
+U26,10,47,220,22,2,-36,65,plant,uncertain,clear,Green upper stem has weak near outline and leaf changes slope
+U27,22,135,135,,,,,plant,reject,none,Broad overlapping green blades
+U28,14,48,,23,-5,-158,83,plant,reject,short,Intervening green leaf and lower contours very faint
+U29,19,42,,20,49,0,,unclear,reject,none,Upper largely pigment and nearest row below tolerance
+U30,7,45,104,22,15,-4,81,plant,uncertain,clear,Multiple faint stem lines above may not correspond below
+U31,22,49,70,23,-18,-223,80,plant,reject,short,Adjacent blade abuts stalk below and leaf blocks approach
+U32,20,54,,21,7,-1,57,plant,reject,uncertain,Fragment after red ornament and adjacent shoots joining
+U33,25,42,,,-23,0,,plant,uncertain,none,Dark specks lack ordinary body and flower boundary unclear
+U34,18,76,150,,,,,plant,uncertain,none,Tip above may differ from diagonal stem below
+U35,19,58,1481,25,9,-27,81,edge,good,clear,Paired ink lines enclosing green
+U36,39,89,127,21,22,0,79,plant,good,cut,Second parallel stem and right end crosses mask

@@ -1,0 +1,129 @@
+rank_by,k,joins,mode,unit,n,pp_credit,only_pct,only_ties,without_pct,without_ties,untouched_n,untouched_pct
+credit,1,yq,transfer,T,1017,2.85176,58.4071,780,69.1249,228,780,64.2308
+credit,1,yq,transfer,rest,7078,2.05535,56.9935,5470,67.0528,1644,5470,62.5777
+credit,1,yq,transfer,H,2280,0.57832,52.0833,1969,62.1272,559,1969,61.4271
+credit,1,yq,transfer,S,282,0.61212,53.3688,229,66.4894,47,229,65.7205
+credit,1,yq,transfer,A,44,-0.80628,47.7273,36,55.6818,17,36,59.7222
+credit,1,yq,transfer,C,79,4.19002,60.7595,58,71.519,13,58,66.3793
+credit,1,yq,transfer,B,2054,3.59366,63.1938,1352,72.517,591,1352,62.6849
+credit,1,yq,transfer,P,1322,1.87554,55.5976,1046,65.6959,189,1046,62.5717
+credit,1,yq,Q20,Q20,4901,2.56909,59.0594,3567,72.0465,1016,3567,67.1993
+credit,1,yq,Q20,T-1,757,2.38614,58.9828,567,71.2682,181,567,65.5203
+credit,1,yq,transfer,Q20,4901,2.72776,59.0594,3567,71.3936,1018,3567,67.0872
+credit,1,yq,Q20,T-2,744,2.96547,59.6102,495,70.1613,124,495,65.8586
+credit,1,yq,Q20,T-3,671,1.884,56.3338,522,70.6408,136,522,66.8582
+credit,1,yq,Q20,T-4,869,3.15983,59.2635,654,73.7629,164,654,69.8777
+credit,1,yq,Q20,T-5,717,2.29603,59.2748,514,71.9665,150,514,67.3152
+credit,1,yq,Q20,T-6,1143,2.55661,60.0612,815,73.3596,261,815,67.1779
+credit,5,yq ya nc yc ra,transfer,T,1017,8.11303,62.9302,486,65.1917,228,486,61.1111
+credit,5,yq ya nc yc ra,transfer,rest,7078,4.69263,60.0028,3580,65.8519,1644,3580,59.6648
+credit,5,yq ya nc yc ra,transfer,H,2280,3.04762,55.5702,1246,60.7237,559,1246,58.9486
+credit,5,yq ya nc yc ra,transfer,S,282,6.57168,61.3475,146,63.2979,47,146,59.9315
+credit,5,yq ya nc yc ra,transfer,A,44,-4.42776,47.7273,26,60.2273,17,26,55.7692
+credit,5,yq ya nc yc ra,transfer,C,79,10.14542,64.557,28,65.1899,13,28,58.9286
+credit,5,yq ya nc yc ra,transfer,B,2054,5.79833,65.2142,1019,72.7605,591,1019,59.3229
+credit,5,yq ya nc yc ra,transfer,P,1322,2.75741,57.1483,629,65.2421,189,629,60.6518
+credit,5,yq ya nc yc ra,Q20,Q20,4901,7.78543,64.5174,2154,69.19,1016,2154,61.2813
+credit,5,yq ya nc yc ra,Q20,T-1,757,8.53141,64.1347,359,67.3052,181,359,60.0279
+credit,5,yq ya nc yc ra,transfer,Q20,4901,8.00399,64.5787,2154,68.6186,1018,2154,61.5599
+credit,5,yq ya nc yc ra,Q20,T-2,744,8.23613,65.5242,269,67.8763,124,269,57.9926
+credit,5,yq ya nc yc ra,Q20,T-3,671,5.26373,61.0283,335,69.0015,136,335,62.0896
+credit,5,yq ya nc yc ra,Q20,T-4,869,9.65402,65.42,389,69.6203,164,389,64.0103
+credit,5,yq ya nc yc ra,Q20,T-5,717,5.81673,63.1102,307,70.5718,150,307,62.8664
+credit,5,yq ya nc yc ra,Q20,T-6,1143,8.29266,66.3605,495,70.21,261,495,60.303
+credit,10,yq ya nc yc ra ys nq rq nl sa,transfer,T,1017,14.08637,67.6991,377,59.882,246,377,55.1724
+credit,10,yq ya nc yc ra ys nq rq nl sa,transfer,rest,7078,8.90909,63.0545,2854,61.7406,1746,2854,56.3069
+credit,10,yq ya nc yc ra ys nq rq nl sa,transfer,H,2280,4.97,57.3465,1023,58.114,578,1023,56.7449
+credit,10,yq ya nc yc ra ys nq rq nl sa,transfer,S,282,10.12264,64.3617,107,59.7518,49,107,56.5421
+credit,10,yq ya nc yc ra ys nq rq nl sa,transfer,A,44,-2.16721,51.1364,21,57.9545,17,21,54.7619
+credit,10,yq ya nc yc ra ys nq rq nl sa,transfer,C,79,14.48162,67.7215,25,60.1266,13,25,58.0
+credit,10,yq ya nc yc ra ys nq rq nl sa,transfer,B,2054,12.26535,68.9143,817,66.7965,648,817,55.0184
+credit,10,yq ya nc yc ra ys nq rq nl sa,transfer,P,1322,6.28197,60.0605,484,62.2163,195,484,58.3678
+credit,10,yq ya nc yc ra ys nq rq nl sa,Q20,Q20,4901,12.42409,67.5372,1664,64.5889,1141,1664,57.3918
+credit,10,yq ya nc yc ra ys nq rq nl sa,Q20,T-1,757,13.93423,67.9657,253,62.0872,198,253,55.5336
+credit,10,yq ya nc yc ra ys nq rq nl sa,transfer,Q20,4901,12.91806,67.2516,1664,63.4054,1143,1664,57.6322
+credit,10,yq ya nc yc ra ys nq rq nl sa,Q20,T-2,744,11.70899,66.8011,206,62.7016,151,206,54.8544
+credit,10,yq ya nc yc ra ys nq rq nl sa,Q20,T-3,671,8.91748,64.2325,276,65.2757,148,276,60.1449
+credit,10,yq ya nc yc ra ys nq rq nl sa,Q20,T-4,869,15.27584,69.8504,296,64.6145,189,296,59.4595
+credit,10,yq ya nc yc ra ys nq rq nl sa,Q20,T-5,717,10.4595,65.272,242,65.272,170,242,59.0909
+credit,10,yq ya nc yc ra ys nq rq nl sa,Q20,T-6,1143,13.01223,69.3351,391,66.6229,285,391,55.3708
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,transfer,T,1017,17.61238,69.3215,274,56.1455,314,274,53.2847
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,transfer,rest,7078,12.07989,64.5521,2200,58.5052,2156,2200,53.8636
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,transfer,H,2280,6.92797,59.1228,796,57.2588,653,796,54.5854
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,transfer,S,282,8.16299,62.766,82,60.461,59,82,59.1463
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,transfer,A,44,-0.28139,50.0,20,56.8182,18,20,57.5
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,transfer,C,79,20.05124,72.1519,18,60.1266,17,18,52.7778
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,transfer,B,2054,18.43236,71.0808,666,58.7634,870,666,51.5766
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,transfer,P,1322,7.60982,60.5144,344,61.6112,225,344,55.6686
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,Q20,Q20,4901,17.07675,70.4958,1154,59.3144,1618,1154,50.8666
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,Q20,T-1,757,17.97548,70.9379,198,56.539,320,198,49.7475
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,transfer,Q20,4901,17.28407,70.1489,1154,59.1716,1620,1154,52.253
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,Q20,T-2,744,14.47469,68.5484,150,60.6855,211,150,50.0
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,Q20,T-3,671,13.96681,68.4054,178,60.3577,180,178,56.1798
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,Q20,T-4,869,19.83629,72.2094,187,60.817,251,187,49.7326
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,Q20,T-5,717,16.82415,70.2929,164,58.4379,252,164,50.6098
+credit,20,yq ya nc yc ra ys nq rq nl sa lk ns no ol lq yl yo nk nr rl,Q20,T-6,1143,18.06139,71.5223,277,59.0551,404,277,49.639
+exposure,1,yo,transfer,T,1017,-0.10635,51.5241,734,70.2065,228,734,68.2561
+exposure,1,yo,transfer,rest,7078,0.34938,52.1546,5411,67.2224,1644,5411,65.718
+exposure,1,yo,transfer,H,2280,0.3968,52.0833,1819,62.3465,559,1819,61.5998
+exposure,1,yo,transfer,S,282,-0.22395,49.6454,200,66.4894,47,200,65.25
+exposure,1,yo,transfer,A,44,0.52624,52.2727,34,55.6818,17,34,60.2941
+exposure,1,yo,transfer,C,79,-1.58605,43.6709,65,71.519,13,65,70.0
+exposure,1,yo,transfer,B,2054,0.82562,54.1139,1551,72.0302,591,1551,69.3424
+exposure,1,yo,transfer,P,1322,0.11031,50.7564,1008,66.1498,189,1008,65.7242
+exposure,1,yo,Q20,Q20,4901,0.4074,52.2546,3520,71.7405,1016,3520,69.8011
+exposure,1,yo,Q20,T-1,757,-0.52636,49.8679,521,71.5324,181,521,67.0825
+exposure,1,yo,transfer,Q20,4901,0.26243,52.2546,3520,72.1689,1018,3520,70.3409
+exposure,1,yo,Q20,T-2,744,0.0752,50.5376,602,69.7581,124,602,70.7641
+exposure,1,yo,Q20,T-3,671,0.88399,54.2474,474,69.5976,136,474,66.6667
+exposure,1,yo,Q20,T-4,869,0.85196,52.9344,618,74.2232,164,618,70.8738
+exposure,1,yo,Q20,T-5,717,1.15611,54.742,481,71.2692,150,481,70.0624
+exposure,1,yo,Q20,T-6,1143,0.15462,51.706,824,72.8346,261,824,71.6626
+exposure,5,yo yq yc no nc,transfer,T,1017,5.86769,61.3569,396,67.7483,244,396,61.8687
+exposure,5,yo yq yc no nc,transfer,rest,7078,4.46184,59.3953,2948,66.5866,1728,2948,58.9891
+exposure,5,yo yq yc no nc,transfer,H,2280,2.38087,54.7807,1058,61.7982,586,1058,57.9868
+exposure,5,yo yq yc no nc,transfer,S,282,4.0206,56.9149,125,64.0071,51,125,64.4
+exposure,5,yo yq yc no nc,transfer,A,44,-3.82576,40.9091,26,59.0909,18,26,59.6154
+exposure,5,yo yq yc no nc,transfer,C,79,5.18234,60.1266,29,70.8861,14,29,60.3448
+exposure,5,yo yq yc no nc,transfer,B,2054,6.84434,65.409,821,72.6874,616,821,57.1864
+exposure,5,yo yq yc no nc,transfer,P,1322,3.59448,57.6021,493,65.0151,199,493,60.3448
+exposure,5,yo yq yc no nc,Q20,Q20,4901,6.00685,62.5995,1722,71.5058,1113,1722,60.3368
+exposure,5,yo yq yc no nc,Q20,T-1,757,6.12789,63.6063,273,70.0793,207,273,56.5934
+exposure,5,yo yq yc no nc,transfer,Q20,4901,5.79844,62.5587,1722,71.1589,1115,1722,61.324
+exposure,5,yo yq yc no nc,Q20,T-2,744,6.10719,62.7016,259,70.0941,133,259,64.0927
+exposure,5,yo yq yc no nc,Q20,T-3,671,3.84252,59.1654,260,70.7899,142,260,61.1538
+exposure,5,yo yq yc no nc,Q20,T-4,869,7.475,63.3487,313,72.7848,179,313,60.3834
+exposure,5,yo yq yc no nc,Q20,T-5,717,6.18126,61.855,235,71.1297,174,235,60.8511
+exposure,5,yo yq yc no nc,Q20,T-6,1143,5.90635,63.7795,382,73.0534,278,382,59.555
+exposure,10,yo yq yc no nc nq ro lo ys yl,transfer,T,1017,9.38211,64.1101,310,65.4867,270,310,58.0645
+exposure,10,yo yq yc no nc nq ro lo ys yl,transfer,rest,7078,7.43017,61.0978,2309,64.2908,1905,2309,56.1282
+exposure,10,yo yq yc no nc nq ro lo ys yl,transfer,H,2280,3.33592,54.6272,851,61.4912,612,851,56.933
+exposure,10,yo yq yc no nc nq ro lo ys yl,transfer,S,282,5.00549,57.0922,82,62.766,56,82,57.9268
+exposure,10,yo yq yc no nc nq ro lo ys yl,transfer,A,44,-3.23864,45.4545,18,61.3636,18,18,52.7778
+exposure,10,yo yq yc no nc nq ro lo ys yl,transfer,C,79,8.11407,62.6582,23,70.8861,14,23,58.6957
+exposure,10,yo yq yc no nc nq ro lo ys yl,transfer,B,2054,12.92588,69.2064,683,67.4294,724,683,52.7818
+exposure,10,yo yq yc no nc nq ro lo ys yl,transfer,P,1322,5.28249,58.6233,342,63.351,211,342,58.6257
+exposure,10,yo yq yc no nc nq ro lo ys yl,Q20,Q20,4901,8.9863,63.5891,1311,68.384,1341,1311,55.6064
+exposure,10,yo yq yc no nc nq ro lo ys yl,Q20,T-1,757,10.06118,65.1255,202,67.8336,245,202,51.7327
+exposure,10,yo yq yc no nc nq ro lo ys yl,transfer,Q20,4901,8.67596,62.9565,1311,68.18,1343,1311,56.2929
+exposure,10,yo yq yc no nc nq ro lo ys yl,Q20,T-2,744,6.96061,62.0296,191,67.6075,174,191,57.5916
+exposure,10,yo yq yc no nc nq ro lo ys yl,Q20,T-3,671,5.78224,59.3145,194,68.5544,168,194,58.2474
+exposure,10,yo yq yc no nc nq ro lo ys yl,Q20,T-4,869,10.32365,65.0173,234,69.1024,211,234,58.9744
+exposure,10,yo yq yc no nc nq ro lo ys yl,Q20,T-5,717,9.74846,63.5983,184,66.0391,223,184,56.5217
+exposure,10,yo yq yc no nc nq ro lo ys yl,Q20,T-6,1143,9.97907,65.0044,306,70.0787,320,306,52.1242
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,transfer,T,1017,16.1258,67.65,254,56.0964,507,254,52.3622
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,transfer,rest,7078,11.64107,63.7256,1825,57.8059,3547,1825,52.0
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,transfer,H,2280,6.19925,58.0263,648,57.8947,994,648,53.0093
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,transfer,S,282,10.24633,64.1844,52,59.5745,112,52,54.8077
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,transfer,A,44,1.06331,55.6818,17,52.2727,24,17,50.0
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,transfer,C,79,17.55199,68.3544,14,60.1266,29,14,53.5714
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,transfer,B,2054,18.73319,70.8374,624,56.1831,1362,624,49.9199
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,transfer,P,1322,6.85357,59.3797,216,61.1573,519,216,53.9352
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,Q20,Q20,4901,15.08923,68.1188,1091,60.7223,2490,1091,50.9624
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,Q20,T-1,757,16.62413,68.8904,187,57.5958,486,187,49.4652
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,transfer,Q20,4901,15.61393,68.2208,1091,58.8451,2492,1091,51.604
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,Q20,T-2,744,11.78787,65.457,138,61.6935,332,138,50.0
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,Q20,T-3,671,11.33729,64.158,161,62.6677,261,161,53.4161
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,Q20,T-4,869,16.94031,70.3682,175,62.1979,401,175,52.5714
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,Q20,T-5,717,14.39497,67.7127,155,61.3668,376,155,50.9677
+exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq rq ns ra rs ya nl ls,Q20,T-6,1143,17.45235,70.21,275,59.4926,634,275,50.0

@@ -1,0 +1,509 @@
+[
+ {
+  "locus_id": "f76r.1,@P0",
+  "tokens": [
+   "potchokor",
+   "chcfhdy",
+   "opshdy",
+   "qolp",
+   "chcphy",
+   "chcphdy",
+   "opshey",
+   "qofshy",
+   "opchdy",
+   "sain",
+   "asy"
+  ],
+  "raw": "<%>potchokor.chcfhdy.opshdy.qolp.chcphy.chcphdy.opshey.qofshy.opchdy.sain.as,y"
+ },
+ {
+  "locus_id": "f76r.2,+P0",
+  "tokens": [
+   "dshedy",
+   "qotddyar",
+   "cthar",
+   "chep",
+   "dain",
+   "okain",
+   "qokeor",
+   "shedy",
+   "qol",
+   "ain",
+   "shealsqokeey"
+  ],
+  "raw": "dshedy.qotddyar.cthar.chep.dain.okain.qokeor.shedy.qol.ain.sheals,qokeey"
+ },
+ {
+  "locus_id": "f76r.3,+P0",
+  "tokens": [
+   "yshey",
+   "qokeey",
+   "qokey",
+   "qokeed",
+   "okedy",
+   "shky",
+   "qotedy",
+   "otedy",
+   "sholqoty",
+   "olchedy",
+   "aiiny"
+  ],
+  "raw": "yshey.qokeey.qokey.qokeed.okedy.shky.qotedy.otedy.shol,qoty.ol,chedy.aiiny"
+ },
+ {
+  "locus_id": "f76r.5,=P0",
+  "tokens": [
+   "qokedy",
+   "qokeey",
+   "oror",
+   "or",
+   "chkorol",
+   "otey",
+   "qokedy",
+   "lkedy",
+   "chdy",
+   "qokchdy",
+   "qokal",
+   "chdam"
+  ],
+  "raw": "qokedy.qokeey.or,or.or.chkorol.otey.qokedy.lkedy.chdy.qokchdy.qokal.chdam"
+ },
+ {
+  "locus_id": "f76r.6,+P0",
+  "tokens": [
+   "solchedy",
+   "qokeedy",
+   "qopchedy",
+   "qokeeo",
+   "rol",
+   "shedy",
+   "qokedy",
+   "sheey",
+   "okees",
+   "al",
+   "al",
+   "chedain",
+   "dar"
+  ],
+  "raw": "solchedy.qokeedy.qopchedy.qokeeo.rol.shedy.qokedy.sheey.okees.al.al.chedain.dar"
+ },
+ {
+  "locus_id": "f76r.8,=P0",
+  "tokens": [
+   "qoaiin",
+   "ches",
+   "okeedal",
+   "qoked",
+   "qokeey",
+   "shedy",
+   "chey",
+   "lkeedy",
+   "okey",
+   "dar",
+   "aiin",
+   "chekain",
+   "oldy"
+  ],
+  "raw": "qoaiin.ches.okeedal.qoked.qokeey.shedy.chey.lkeedy.okey.dar.aiin.chekain.oldy"
+ },
+ {
+  "locus_id": "f76r.9,+P0",
+  "tokens": [
+   "shed",
+   "alshckhy",
+   "rain",
+   "chcphedy",
+   "ain",
+   "olkeey",
+   "lkar",
+   "ain",
+   "otchy",
+   "lkain",
+   "chedy",
+   "dar",
+   "daly"
+  ],
+  "raw": "shed.al,shckhy.[r:s],ain.chcphedy.ain.olkeey.lkar.ain.otchy.lkain.chedy.dar.daly"
+ },
+ {
+  "locus_id": "f76r.11,=P0",
+  "tokens": [
+   "qotedshedy",
+   "qorain",
+   "oteedy",
+   "chedy",
+   "ol",
+   "chdy",
+   "raiiin",
+   "chekain",
+   "dain",
+   "chckhysal",
+   "oty"
+  ],
+  "raw": "qotedshedy.qorain.oteedy.chedy.ol.chdy.raiiin.chekain.dain.chckhy,sal.oty"
+ },
+ {
+  "locus_id": "f76r.12,+P0",
+  "tokens": [
+   "solshedy",
+   "qool",
+   "qctheed",
+   "shdy",
+   "qa",
+   "ol",
+   "keey",
+   "dain",
+   "saiin",
+   "s",
+   "ar",
+   "shedy",
+   "qokeorokeedy"
+  ],
+  "raw": "solshedy.qool.qctheed.shdy.qa.ol.keey.dain.saiin.s.ar.shedy.qokeor,okeedy"
+ },
+ {
+  "locus_id": "f76r.13,+P0",
+  "tokens": [
+   "qokeedy",
+   "checthy",
+   "chckhey",
+   "okal",
+   "okaiin",
+   "sheckhey",
+   "okeedy",
+   "otey",
+   "dal",
+   "ykal",
+   "chedysar"
+  ],
+  "raw": "qokeedy.checthy.chckhey.okal.okaiin.sheckhey.okeedy.otey.dal.y,kal.chedy,sar"
+ },
+ {
+  "locus_id": "f76r.15,=P0",
+  "tokens": [
+   "chorshedy",
+   "qoked",
+   "okeesal",
+   "ar",
+   "aiin",
+   "arain",
+   "chckheedlchedy",
+   "shedy",
+   "qolair",
+   "chedy"
+  ],
+  "raw": "chorshedy.qoked.okees,al.ar.aiin.ar,ain.chckheed,lchedy.shedy.qolair.chedy"
+ },
+ {
+  "locus_id": "f76r.16,+P0",
+  "tokens": [
+   "qotes",
+   "chedy",
+   "shckhy",
+   "qokeey",
+   "okeey",
+   "kain",
+   "checkhy",
+   "qokeedy",
+   "qotey",
+   "qotain",
+   "chekair"
+  ],
+  "raw": "qotes.chedy.shckhy.qokeey.okeey.kain.checkhy.qokeedy.qotey.qotain.chekair"
+ },
+ {
+  "locus_id": "f76r.17,+P0",
+  "tokens": [
+   "chey",
+   "chckh",
+   "shey",
+   "qeeey",
+   "chol",
+   "lkain",
+   "shedy",
+   "qokeedy",
+   "okain",
+   "chedy",
+   "okeed",
+   "qokaloro"
+  ],
+  "raw": "chey.chckh.shey.qeeey.chol.lkain.shedy.qokeedy.okain.chedy.okeed.qokaloro"
+ },
+ {
+  "locus_id": "f76r.19,=P0",
+  "tokens": [
+   "dcheedy",
+   "qolchey",
+   "qokeey",
+   "qokeey",
+   "chedy",
+   "qokar",
+   "shedy",
+   "shedy",
+   "lshedy",
+   "qolchedy",
+   "otedyl"
+  ],
+  "raw": "dcheedy.qolchey.qokeey.qokeey.chedy.qokar.shedy.shedy.lshedy.qolchedy.otedyl"
+ },
+ {
+  "locus_id": "f76r.20,+P0",
+  "tokens": [
+   "dshedy",
+   "qo",
+   "chedy",
+   "lchedy",
+   "qokey",
+   "qolchey",
+   "qotain",
+   "chckhy",
+   "shckhy",
+   "lchar",
+   "okar",
+   "alchdy"
+  ],
+  "raw": "dshedy.qo.chedy.lchedy.qokey.qolchey.qotain.chckhy.shckhy.lchar.okar.alchdy"
+ },
+ {
+  "locus_id": "f76r.21,+P0",
+  "tokens": [
+   "qokchsdy",
+   "okeeylchedy",
+   "qo",
+   "olain",
+   "ot",
+   "shedy",
+   "qotaly",
+   "dar",
+   "sain",
+   "shedy",
+   "oleeed"
+  ],
+  "raw": "qokch[s:?]dy.okeey,lchedy.qo.olain.ot.shedy.qotaly.dar.sain.shedy.oleeed"
+ },
+ {
+  "locus_id": "f76r.23,=P0",
+  "tokens": [
+   "sheedy",
+   "qokedy",
+   "chedy",
+   "chedy",
+   "qokain",
+   "chckhy",
+   "olchy",
+   "lain",
+   "shedy",
+   "olaiin",
+   "chedyqokey"
+  ],
+  "raw": "sheedy.qokedy.chedy.chedy.qokain.chckhy.olchy.l,ain.shedy.olaiin.chedy,qokey"
+ },
+ {
+  "locus_id": "f76r.24,+P0",
+  "tokens": [
+   "dalshedy",
+   "qolsheedy",
+   "qokaldy",
+   "chepy",
+   "dain",
+   "alolor",
+   "olain",
+   "chedy",
+   "shecthy",
+   "qokey",
+   "lor"
+  ],
+  "raw": "dalshedy.qol,sheedy.qokaldy.chepy.dain.alolor.olain.chedy.shecthy.qokey.lor"
+ },
+ {
+  "locus_id": "f76r.25,+P0",
+  "tokens": [
+   "qoloin",
+   "chey",
+   "qokeey",
+   "lchedy",
+   "chckhy",
+   "cheyky",
+   "chey",
+   "qolal",
+   "lklchey",
+   "lchedy",
+   "chey",
+   "llaiiry"
+  ],
+  "raw": "qoloin.chey.qokeey.lchedy.chckhy.chey,ky.chey.qolal.lklchey.lchedy.chey.llaiir,y"
+ },
+ {
+  "locus_id": "f76r.26,+P0",
+  "tokens": [
+   "shedal",
+   "shey",
+   "qokey",
+   "qolchedy",
+   "qolain",
+   "ain",
+   "chey",
+   "qokaiin",
+   "okain",
+   "cheedy",
+   "lcheyloly",
+   "dy"
+  ],
+  "raw": "shedal.shey.qokey.qolchedy.qolain.ain.chey.qokaiin.okain.cheedy.lchey,l,oly.dy"
+ },
+ {
+  "locus_id": "f76r.28,=P0",
+  "tokens": [
+   "soin",
+   "sheey",
+   "chear",
+   "olaiin",
+   "chodaiin",
+   "qokaiin",
+   "chey",
+   "qokalchey",
+   "dalchdy",
+   "dal",
+   "ytal"
+  ],
+  "raw": "soin.sheey.chear.ol,aiin.chodaiin.qokaiin.chey.qokalchey.dal,chdy.dal.ytal"
+ },
+ {
+  "locus_id": "f76r.29,+P0",
+  "tokens": [
+   "qokar",
+   "shedy",
+   "shedy",
+   "qokar",
+   "shedy",
+   "qokain",
+   "dar",
+   "shey",
+   "lshcthy",
+   "okar",
+   "okain",
+   "ylaiiny"
+  ],
+  "raw": "qokar.shedy.shedy.qokar.shedy.qokain.dar.shey.lshcthy.okar.okain.y,laiin,y"
+ },
+ {
+  "locus_id": "f76r.30,+P0",
+  "tokens": [
+   "darchey",
+   "cheolchey",
+   "shcthy",
+   "chedy",
+   "qo",
+   "qokey",
+   "dalaiin",
+   "sheeky",
+   "qokain",
+   "olky",
+   "sain",
+   "chy"
+  ],
+  "raw": "darchey.cheolchey.shcthy.chedy.qo.qokey.dalaiin.sheeky.qokain.olky.sain.chy"
+ },
+ {
+  "locus_id": "f76r.32,=P0",
+  "tokens": [
+   "cheor",
+   "ain",
+   "okaiin",
+   "dain",
+   "chey",
+   "dalshedy",
+   "qokaiin",
+   "cheol",
+   "shy",
+   "chedy",
+   "rain",
+   "chedy",
+   "shy"
+  ],
+  "raw": "che[o:a],r.ain.okaiin.dain.chey.dalshedy.qokaiin.che[o:a]l.shy.chedy.rain.chedy.shy"
+ },
+ {
+  "locus_id": "f76r.33,+P0",
+  "tokens": [
+   "qokedy",
+   "lkey",
+   "kal",
+   "shedy",
+   "qopchey",
+   "qolpchedy",
+   "okchy",
+   "chckhy",
+   "shey",
+   "lol",
+   "rol",
+   "sheey",
+   "dar"
+  ],
+  "raw": "qokedy.lkey.kal.shedy.qopchey.qo,l,pchedy.okchy.chckhy.shey.lol.r,ol.sheey.dar"
+ },
+ {
+  "locus_id": "f76r.34,+P0",
+  "tokens": [
+   "cheor",
+   "shey",
+   "qoolkalshedy",
+   "shedy",
+   "shey",
+   "shedy",
+   "ollchy",
+   "shlches",
+   "shcthy",
+   "sain",
+   "oly"
+  ],
+  "raw": "cheor.shey.qoolkal,shedy.shedy.shey.shedy.ollchy.shlches.shcthy.sain.oly"
+ },
+ {
+  "locus_id": "f76r.35,+P0",
+  "tokens": [
+   "sain",
+   "shedy",
+   "lshey",
+   "qokal",
+   "chcthy",
+   "okeolor",
+   "cheol",
+   "otar",
+   "chedy",
+   "qol",
+   "chcthy",
+   "chckhy"
+  ],
+  "raw": "sain.shedy.lshey.qokal.chcthy.okeolor.cheol.otar.chedy.qol.chcthy.chckhy"
+ },
+ {
+  "locus_id": "f76r.36,+P0",
+  "tokens": [
+   "qokal",
+   "shedy",
+   "sheol",
+   "cheol",
+   "alshy",
+   "cholchdy",
+   "talor",
+   "olalor",
+   "chol",
+   "okeoraro",
+   "oly"
+  ],
+  "raw": "qok[a:o]l.shedy.sheol.cheol.alshy.chol,chdy.talor.ol,alor.chol.okeor,ar,o.oly"
+ },
+ {
+  "locus_id": "f76r.38,=P0",
+  "tokens": [
+   "oteey",
+   "lchey",
+   "chey",
+   "olsheol",
+   "qokal",
+   "chal"
+  ],
+  "raw": "oteey.lchey.chey.olsheol.qokal.chal<$>"
+ }
+]

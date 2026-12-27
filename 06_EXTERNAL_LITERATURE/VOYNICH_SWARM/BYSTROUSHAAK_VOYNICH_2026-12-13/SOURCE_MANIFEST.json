@@ -1,0 +1,154 @@
+{
+  "source_repository": "https://github.com/Bystroushaak/lets_crack_voynich",
+  "source_commit": "ff89720e94f0ff67c9a0e892654843b65585467e",
+  "source_tree_entries": 12566,
+  "acquisition_date": "2026-12-13",
+  "scope": "Acquisition record for 13 original source files, with the public disposition of each file noted separately.",
+  "verified_file_count": 13,
+  "verified_bytes": 942483,
+  "source_files": [
+    {
+      "source_path": "README.md",
+      "bytes": 1573,
+      "git_blob_sha": "87b10f64f53ec1bab5c2d8086b5e33c030b98cd5",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/README.md",
+      "acquisition_path": "SOURCE_SNAPSHOT/README.md",
+      "local_path": null,
+      "public_status": "original_version_link_only"
+    },
+    {
+      "source_path": "ZMENY.md",
+      "bytes": 313206,
+      "git_blob_sha": "53e96a64401734caf1c0d24b31c1e9f5cff3a486",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/ZMENY.md",
+      "acquisition_path": "SOURCE_SNAPSHOT/ZMENY.md",
+      "local_path": null,
+      "public_status": "original_version_link_only"
+    },
+    {
+      "source_path": "docs/FAKTA.md",
+      "local_path": "SOURCE_SNAPSHOT/docs/FAKTA.md",
+      "bytes": 55845,
+      "git_blob_sha": "2007f0338c89bda591a744531caa30ee44782cc2",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/docs/FAKTA.md",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/docs/FAKTA.md",
+      "public_status": "retained_identical_at_mit_revision"
+    },
+    {
+      "source_path": "docs/distributed/system.md",
+      "local_path": "SOURCE_SNAPSHOT/docs/distributed/system.md",
+      "bytes": 45562,
+      "git_blob_sha": "8f0d1a9386e62f2e2b48224bf1748a801db53ea1",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/docs/distributed/system.md",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/docs/distributed/system.md",
+      "public_status": "retained_identical_at_mit_revision"
+    },
+    {
+      "source_path": "docs/distributed/bruteforcer.md",
+      "local_path": "SOURCE_SNAPSHOT/docs/distributed/bruteforcer.md",
+      "bytes": 105488,
+      "git_blob_sha": "b66c8ddcd9ef63b80fa92602a61496f59890dbd7",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/docs/distributed/bruteforcer.md",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/docs/distributed/bruteforcer.md",
+      "public_status": "retained_identical_at_mit_revision"
+    },
+    {
+      "source_path": "remotefox/remotefox_abeceda.md",
+      "local_path": "SOURCE_SNAPSHOT/remotefox/remotefox_abeceda.md",
+      "bytes": 48112,
+      "git_blob_sha": "942ea0ffb132c15fc562c1f44fcdff1ade5c8698",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/remotefox/remotefox_abeceda.md",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/remotefox/remotefox_abeceda.md",
+      "public_status": "retained_identical_at_mit_revision"
+    },
+    {
+      "source_path": "remotefox/remotefox_teorie.md",
+      "local_path": "SOURCE_SNAPSHOT/remotefox/remotefox_teorie.md",
+      "bytes": 33442,
+      "git_blob_sha": "b69b2cf5103e9cadb19b053ec013f537f718871d",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/remotefox/remotefox_teorie.md",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/remotefox/remotefox_teorie.md",
+      "public_status": "retained_identical_at_mit_revision"
+    },
+    {
+      "source_path": "remotefox/remotefox_analyza_kola.md",
+      "local_path": "SOURCE_SNAPSHOT/remotefox/remotefox_analyza_kola.md",
+      "bytes": 295520,
+      "git_blob_sha": "521f97f3ad20ca6deef1b822118d45befed48d2c",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/remotefox/remotefox_analyza_kola.md",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/remotefox/remotefox_analyza_kola.md",
+      "public_status": "retained_identical_at_mit_revision"
+    },
+    {
+      "source_path": "scripts/canon_alphabet.py",
+      "local_path": "SOURCE_SNAPSHOT/scripts/canon_alphabet.py",
+      "bytes": 10470,
+      "git_blob_sha": "3053025970c5d75092b41240744589da07037c15",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/scripts/canon_alphabet.py",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/scripts/canon_alphabet.py",
+      "public_status": "retained_identical_at_mit_revision"
+    },
+    {
+      "source_path": "tests/test_canon_alphabet.py",
+      "local_path": "SOURCE_SNAPSHOT/tests/test_canon_alphabet.py",
+      "bytes": 4583,
+      "git_blob_sha": "d73f72b9eaa2e85ed60d3c93cce0aeb840d3b79e",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/tests/test_canon_alphabet.py",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/tests/test_canon_alphabet.py",
+      "public_status": "retained_identical_at_mit_revision"
+    },
+    {
+      "source_path": "scripts/archive/gen_d.py",
+      "local_path": "SOURCE_SNAPSHOT/scripts/archive/gen_d.py",
+      "bytes": 6132,
+      "git_blob_sha": "8b03b52bb7a3e24240a353b066f700de9a106138",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/scripts/archive/gen_d.py",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/scripts/archive/gen_d.py",
+      "public_status": "retained_identical_at_mit_revision"
+    },
+    {
+      "source_path": "scripts/archive/analysis/small_texts.py",
+      "local_path": "SOURCE_SNAPSHOT/scripts/archive/analysis/small_texts.py",
+      "bytes": 4195,
+      "git_blob_sha": "0e54a806e19073cefc20101cf39b34701c2cdf40",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/scripts/archive/analysis/small_texts.py",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/scripts/archive/analysis/small_texts.py",
+      "public_status": "retained_identical_at_mit_revision"
+    },
+    {
+      "source_path": "data/controls/magic/MANIFEST_magic.md",
+      "local_path": "SOURCE_SNAPSHOT/data/controls/magic/MANIFEST_magic.md",
+      "bytes": 18355,
+      "git_blob_sha": "f0839edc5dcf0b302463e914a4446432bc8c06d5",
+      "status": "verified_identical_blob",
+      "source_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/data/controls/magic/MANIFEST_magic.md",
+      "licensed_revision_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/data/controls/magic/MANIFEST_magic.md",
+      "public_status": "retained_identical_at_mit_revision"
+    }
+  ],
+  "verification": "Pinned source tree and fetched source blob SHA match; base64 copy into private destination returned same Git blob SHA for all 13 files. No source code executed, no scientific replication.",
+  "rights": "The original December 13 acquisition predated the upstream MIT licence. Only exact matches at the later MIT revision are reproduced in this public edition. Original scans and transcriptions retain separate terms.",
+  "acquisition_status_on_13_december": "NOT_ACQUIRED: codeload DNS unavailable in working container; Dropbox upload connector does not accept arbitrary remote archive URLs",
+  "full_archive_status": "Separate Dropbox archive located by metadata on 26 December. Its contents were not verified or published here.",
+  "public_edition": {
+    "retained_files": 11,
+    "retained_bytes": 627704,
+    "link_only_files": 2,
+    "upstream_license_commit": "031fdf382c576094ff5491646459ba461256d9ca",
+    "license_path": "SOURCE_SNAPSHOT/LICENSE",
+    "license_git_blob_sha": "eec2a2be4ba3d1f34c4f432a1d2fb90bd4c71b59",
+    "license_url": "https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/LICENSE"
+  }
+}

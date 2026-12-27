@@ -1,0 +1,211 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "study_id": "urt0_closeout_merge_validation_v8_8_41",
+    "title": "v8.8.41 URT-0 Closeout Merge Validation Trace",
+    "version": "0.1",
+    "created": "2026-09-02",
+    "status": "PASS"
+  },
+  "validator_scope": "User-authorized merge of authoritative v8.8.40 with the URT-0 final scientific closeout patch and U1 non-scientific consistency audit; banking of the bounded mixed result without rescuing U1/U2, promoting a true unit, activating PAT, or altering ASE/WT/evidence graph.",
+  "checks": [
+    {
+      "id": "V841-001",
+      "requirement": "Parent is authoritative v8.8.40.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-002",
+      "requirement": "Parent SHA-256 matches both supplied URT-0 artifacts.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-003",
+      "requirement": "Parent has 596 roots.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-004",
+      "requirement": "Closeout patch is READY_FOR_MERGE and targets v8.8.40.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-005",
+      "requirement": "U1 consistency audit is COMPLETE and targets v8.8.40.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-006",
+      "requirement": "Closeout patch and audit share attempt 4.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-007",
+      "requirement": "Preregistration/freeze/implementation bindings agree across closeout and audit.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-008",
+      "requirement": "U1 exact decision inputs agree across closeout and audit.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-009",
+      "requirement": "U1 frozen disposition remains FAIL with clauses T/F/T.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-010",
+      "requirement": "U1 non-scientific audit does not rescue or alter U1.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-011",
+      "requirement": "U2 frozen disposition remains FAIL.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-012",
+      "requirement": "U3 frozen disposition remains PASS with all four clauses true.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-013",
+      "requirement": "Overall URT-0 disposition is MIXED_UNIT_SENSITIVITY.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-014",
+      "requirement": "URT-0 status is COMPLETE_CLOSED with no rescue, threshold change, or arm reopening.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-015",
+      "requirement": "No true unit claim is promoted.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-016",
+      "requirement": "PAT is not automatically activated.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-017",
+      "requirement": "No psalmody or notation scientific vote is added.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-018",
+      "requirement": "No automatic successor is created.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-019",
+      "requirement": "All 595 inherited nonmetadata roots are structurally unchanged.",
+      "outcome": "PASS",
+      "detail": {
+        "compared": 595,
+        "changed": []
+      }
+    },
+    {
+      "id": "V841-020",
+      "requirement": "WT-03 working theory layer is unchanged in the new active navigation.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-021",
+      "requirement": "Evidence dependency graph root is unchanged.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-022",
+      "requirement": "ASE terminal closeout root is unchanged and ASE is not reopened.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-023",
+      "requirement": "Active navigation advances to v1.70.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-024",
+      "requirement": "Active navigation banks U3 as a controlled finding.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-025",
+      "requirement": "Active navigation banks U1 and U2 as formal closed/failure results.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-026",
+      "requirement": "Unit-ontology navigation rule remains live and gains only URT-0 relationship clarification.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-027",
+      "requirement": "Project metadata advances to v8.8.41.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-028",
+      "requirement": "Current scope points to URT-0 closeout and audit roots.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-029",
+      "requirement": "Live validation/integrity/manifest/root-registry pointers advance to v8.8.41 objects.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-030",
+      "requirement": "Release has 603 roots.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-031",
+      "requirement": "Root registry v1.43 has exactly 603 rows matching the final top-level key set.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-032",
+      "requirement": "Root registry live navigation points to v1.70.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-033",
+      "requirement": "Previous v1.69 navigation is registered noncurrent with v1.70 successor.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-034",
+      "requirement": "Previous v1.42 root registry is registered noncurrent with v1.43 successor.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-035",
+      "requirement": "Integrated closeout preserves the source patch scientific content; only merge-state metadata/provenance are added.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-036",
+      "requirement": "U1 consistency audit root preserves the supplied audit exactly.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-037",
+      "requirement": "Source patch and audit SHA-256/byte counts are banked in integrity provenance.",
+      "outcome": "PASS"
+    },
+    {
+      "id": "V841-038",
+      "requirement": "No working-theory, evidence-graph, PAT, ASE-reopening, true-unit, psalmody/notation, or automatic-successor promotion occurs.",
+      "outcome": "PASS"
+    }
+  ],
+  "formal_decision": "PASS_V8_8_41_URT0_CLOSEOUT_MERGE_MIXED_UNIT_SENSITIVITY_U1_FAIL_U2_FAIL_U3_PASS_U1_AUDIT_NO_ARTIFACT_FAILURE_NO_RESCUE_NO_TRUE_UNIT_NO_PAT_NO_PSALMODY_NOTATION_VOTE_NO_AUTOMATIC_SUCCESSOR_PARENT_NONMETADATA_ROOTS_PRESERVED",
+  "checks_total": 38,
+  "checks_passed": 38,
+  "checks_failed": 0
+}

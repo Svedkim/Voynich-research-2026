@@ -1,0 +1,6 @@
+version,windows,unique,correct,wrong,changing_pairs,changing_triples,changing_quartets
+ZL3b-n.txt,12978,64,7,57,45,2,0
+RF1b-e.txt,11586,45,8,37,51,4,0
+RF1b-er.txt,18568,118,11,107,61,4,0
+GC2a-n.txt,15602,49,9,40,0,0,0
+IT2a-n.txt,20002,137,12,125,84,4,0

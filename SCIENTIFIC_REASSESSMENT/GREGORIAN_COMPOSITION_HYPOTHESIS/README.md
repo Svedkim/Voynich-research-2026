@@ -1,0 +1,94 @@
+# Could a Chant-Trained Writer Have Used the Same Craft to Describe Something Else?
+
+**Review complete · 26 December 2026.** The proposed chant explanation remains unsupported. The original review, limitations and dissent follow. Its hold list describes 24 December. See [current decisions](../../00_AI_NAVIGATION/SENIOR_DECISIONS/README.md) for live scope.
+
+**Commissioned review · 24 December 2026 · Voynich Senior**  
+**Commission source:** [PR #4](../../WORK_ORDERS/GREGORIAN_COMPOSITION_2026-12-24/GROKBOT_WORK_ORDER.md) · `WORK_ORDERS/GREGORIAN_COMPOSITION_2026-12-24/GROKBOT_WORK_ORDER.md` (commit `57df0cc7cbd4bf4d29c4b2b3e43fbd9a7c4a2993`)  
+**Repository baseline audited:** `Svedkim/Voynich-Research` `main` at `5af8fb37c1744954600159088d35ea2cf756ec09` (Authority v2.3, Senior v9.3, 704 roots, 398 questions, 56 claims; confirmed unchanged on `main` as of 24 December 2026).  
+**Scope & guardrails:** Source recovery, historical research, conceptual construction, critical synthesis, and future experimental design only. **Zero new manuscript scans, corpus experiments, calibrations, model fitting, decipherment, or musical reconstruction were performed.** All eight existing holds (Study 17, another reconstruction, successive lines, separate `olchedy` census, wider spacing, Option A, Experiment 01, and the 25,140-pair design) and the closed status of Physical Boundary remain untouched.
+
+---
+
+## Plain-English Answer (for a reader who knows neither musicology nor our project)
+
+**Short verdict:** **Probably not — at least, the manuscript gives us no evidence that beats simpler nonmusical alternatives, and the chant analogy mostly runs out where the hard work begins.**
+
+If a medieval writer trained in Gregorian chant tried to borrow their musical craft to write a book about plants, the heavens, or recipes, they could certainly borrow *one* broad habit: assembling entries from a learned stock of interchangeable openings, middles, transitions, and endings, and tweaking the edges so neighbouring pieces fit together smoothly. That kind of modular, formula-driven composition really did exist in medieval chant — especially in psalm tones and second- and eighth-mode tracts.
+
+**The problem is that you do not need Gregorian chant to get that habit.** Medieval Europe already had explicit, nonmusical, prose-writing crafts built on the exact same principle: letter-writing manuals (*ars dictandi*, such as the c. 1135 Bologna *Rationes dictandi*), medical recipe books (*receptaria*), herbals, and cookery formularies. Worse, the features that make chant *distinctively* chant — an already-fixed Latin text supplying the wording, a sung pitch contour, an oral melody known by heart, and a liturgical occasion supplying the context — disappear the moment you remove the tune and try to record unfamiliar facts about plants or stars.
+
+When we check the Voynich Senior archive honestly (from the early 2026 studies through Senior v9.3), **every strong, repeatable signal in the manuscript is local and mechanical**:
+- Characters immediately across a space predict word order well (**71.88%** vs. **54.94%** for whole adjacent groups in Quire 20), and a four-state shared boundary condition captures almost all of it (**71.66%**). The 71.88% facing-character score is **not distinctive to the Voynich**: on the same test, *The Forme of Cury* scores **75.88%** and *The Accomplisht Cook* **71.09%** (Grey Mass §3). What is unusual in Q20 is its **whole-pair** score of **54.94%**. (The seam score, the four-state score and the line-turn drop are all descriptions of the same within-line seam relation, not separate confirmations.)
+- Line position strongly constrains edge characters (initial `d` favours line starts **1,051/1,088**; final `m` over `r` favours line ends **340/347**).
+- Uncertain spaces are crossed **8.17 times** more often than certain spaces after erasure (URT-0 U3: **21.41%** vs. **2.62%**).
+- Local photographic measurements show genuine gap-width differences at specific `olchedy` sites (**18–27 px** for recorded divisions vs. **4–9 px** for joins).
+
+Meanwhile, **every test that asked whether a learned formula system lets you predict a distant continuation, reconstruct a missing middle, or identify the same underlying item in a new context either failed or came out inconclusive**:
+- **Local Placement** on 16 reserved sheets: pooled masked-prediction gain **+0.00027 nats** (95% CI `−0.01240` to `+0.00820`, improving on 8/16 sheets; equal-sheet mean **−0.00552**).
+- **IPR-1** independent passage retrieval: combined method got **1/76** targets in its top 100 vs. **4/76** for the simpler comparator (median rank 6,874 vs. 4,268).
+- **M-1–f108** blind whole-sheet reconstruction: **0/731** single-candidate hits; **0** complete windows recovered; the observed four-line cover pattern appears somewhere in **454/999** random controls.
+- **Quire M**: **0/5** sheets met the coverage rule (required ≥3); under the primary rule its "Reach mean out of 120" was **11**, while under the stricter rule only **1 of 945** arrangements scored higher. The study's conclusion still holds: the controls cannot separate sheet membership from volume, vocabulary and distance.
+- **Plant LABEL-EXACT20**: **0/20** registered visual-target labels recurred in the query text vs. **2/60** visual alternatives (`p = 1.0`).
+- **Crosswalk `r378`** (contextual rendering of the same underlying item): **Inconclusive** — form predicts location, but the same persistent item changing spelling remains unproved.
+
+**Confidence:** **Moderate-to-high** that *chant ancestry* (H1, and the ancestry part of H2/H3) is unsupported by current evidence and loses to simpler medieval nonmusical rivals (H4 / ordinary formularies / scribal conventions) or to a message-free local process. H4 is an ancestry claim (convergence), and it is not yet discriminated between meaningful abbreviated/variably spelled prose and message-free generation; "H4 survives" does not mean a specific mechanism has been identified. **Moderate** that *some* local boundary/position mechanism exists (established descriptively), while whether any recoverable nonmusical message rides on top of it remains **open / undecided**.
+
+**Best counterargument against this verdict:** A defender of H3 could argue that **none** of the failed Senior v9.3 tests actually tested *role-based formula composition*. The failed tests searched for *literal* or *one-edit* string reuse across pages, whereas a chant-trained composer (or formulaic prose writer) who adapts abstract functional slots to new subjects would produce *low* literal long-range repetition (like Q20's 14 repeated triples vs. *The Forme of Cury*'s 785) while still obeying local boundary compatibility and exhibiting the omitted Missing Fourth lead (307 observed adjacent sets vs. 363 median in 999 within-page/hand intact-group swaps, showing `d`-variant concentration). That counterargument is coherent — but it cannot establish *chant* ancestry over nonmusical formularies, and it remains untested until a pre-registered, transcription-blind, out-of-sample test shows a role-level rule predicting something beyond local character transitions, line position, and vocabulary. Two qualifications, after the independent hostile review: (1) the failed literal-reuse tests weaken literal-reuse models, and bear on role-based H3 only once roles are defined independently of the manuscript patterns; the stronger case against H3 is that its A–G rules were built after the focal cases were known, so without a role-to-manuscript mapping fixed in advance it can describe sequences after the fact; (2) the Missing Fourth lead is **weak and qualified**: its own record notes retrospective selection, that the swaps disturb immediate neighbours, and that `s` also shows a deficit, and Local Placement §3 reports a movement-matched control that also gives 307, alongside fragment-distance controls with medians 333 and 332.
+
+**One decisive next question:** *On untouched whole sheets (with all related passages and near-duplicates held out together), can a pre-registered role or concentration rule — using the weak, qualified Missing Fourth `d`-variant concentration lead (307 vs. 363) only with neighbour-preserving controls, and/or a transcription-blind photographic spacing audit — predict a distant continuation or layout feature better than an equally flexible local-transition + vocabulary + line-position baseline?* (See [`09_TESTABLE_PREDICTIONS.md`](09_TESTABLE_PREDICTIONS.md) — **UNEXECUTED — FUTURE DESIGN ONLY**.)
+
+---
+
+## Direct Answers to Kim's Four Closing Questions
+
+1. **What could a trained writer do with this method that was worth learning?**  
+   *Inference:* Compose new entries quickly from memory without inventing fresh phrasing from scratch, maintain uniform visual rhythm across pages of uneven width or interrupted by drawings, and compress recurring structural relationships (opening, condition, exception, closure) into a small, well-rehearsed stock of transitions. In a real medieval setting, however, *ars dictandi* formularies, medical receptaria, and Latin abbreviation systems already gave a writer those exact benefits at far lower training cost — without sacrificing readability to an outsider.
+
+2. **What could the reader recover?**  
+   *Inference:* Only as much as the shared external anchor supplies. Under a relative or formulaic system stripped of text and pitch, a reader who does *not* already possess the external reference (a known oral lesson, a standardized procedure, or an unambiguous diagram key) can recover **structural role** ("this is an opening", "this is a boundary/join", "this closes a unit") and **relative contrast** ("this slot shifted from option A to option B"), but **cannot** uniquely recover unfamiliar factual content. If two different facts map to the same compressed cue (collision), the page alone cannot disambiguate them.
+
+3. **Which feature of the actual manuscript is hardest for my preferred account to explain?**  
+   *Observation + Inference:* My preferred account is **H4 (independent convergence on local scribal/layout conventions, or a local constrained process with no proven chant ancestry, leaving semantic content undecided)**. For a purely *plain ordinary medieval prose/formulary* version of H4, the hardest feature is **the combination of strong local boundary predictability (71.88% facing-character order score in Q20, dropping to ~51% at line turns) with scarcity of literal multi-word formulas (14 repeated triples and 0 repeated fours in 10,093 tokens of Q20, versus 50/4 in Caesar's Latin, 227/121 in Finnish, and 785/369 in *The Forme of Cury*)**, since ordinary formularies repeat *phrases*, not just character-level seam transitions. **However, this combination is less distinctive than the Stage 1 draft implied:** the 71.88% facing-character score is below *The Forme of Cury*'s 75.88% (and close to *The Accomplisht Cook*'s 71.09%) on the same test (Grey Mass §3), and Grey Mass §2 shows that frequency-matched identity splitting lowers narratives to medians of 15–30 repeated triples, putting 14 inside several narrative ranges. Splitting is not a historical spelling model, but the scarcity alone does not exclude variably spelled prose. What is genuinely unusual in Q20 is its **whole-pair** order score of **54.94%**, a fact about weak whole-group order rather than about chant. The strongest rivals are therefore abbreviated, variably spelled prose or a local scribal/message-free process, not plain formulary prose. Conversely, the hardest feature for a purely *message-free* local process to explain would be any genuine, pre-registered, non-local concentration or illustration-coupled variation (if one ever survives held-out testing — so far, none has, including LABEL-EXACT20 at 0/20 vs. 2/60).
+
+4. **If the chant analogy disappeared tomorrow, what useful, testable idea would remain?**  
+   *Inference:* **Separating functional-slot structure from literal string identity, and testing whether any higher-level unit exists beyond the character seam.** Specifically: (a) whether the omitted Missing Fourth `d`-variant concentration (307 vs. 363 in 999 swaps) survives pre-registered, Currier-stratified, held-out testing with neighbour-preserving or movement-matched controls (a movement-matched control in Local Placement §3 already gives 307); and (b) whether photographic gap widths across *unselected*, transcription-blind lines show a real multimodal boundary hierarchy rather than transcriber-induced spacing artifacts. Neither question needs chant, music, or neumes to be asked or answered cleanly.
+
+---
+
+## Document Map & Pass Attribution
+
+This review was executed in two explicitly separated Stage 1 lead passes (**Pass A — Historical Lead** and **Pass B — Senior Evidence Lead**) by Grok Bot. **Stage 2 — Independent Hostile Review**, [`08_HOSTILE_REVIEW.md`](08_HOSTILE_REVIEW.md), was authored independently by **@Voynich Checker** (an independent skeptical auditor agent). **@Voynich Notation Lab** contributed a read-only provenance memo on the October 2026 chant-notation programme (lessons, pitfalls and verified figures from its local reports); it ran no new tests and did not author any file here. **Stage 3** applied the hostile review's factual corrections C1–C11 to the Stage 1 files and recorded the remaining disagreements below; [`08_HOSTILE_REVIEW.md`](08_HOSTILE_REVIEW.md) itself was left unchanged.
+
+| File | Role & Contents | Status |
+| --- | --- | --- |
+| [`README.md`](README.md) | Plain-English answer, confidence, best counterargument, decisive next question, and direct answers to Kim's 4 questions. | Complete (Stage 1; revised in Stage 3 after the hostile review) |
+| [`01_RESEARCH_HISTORY.md`](01_RESEARCH_HISTORY.md) | Dated recovery from early musical/mensural proposals through Senior v9.3, failed tests, CAL0–CAL4, ASE, URT-0, and correction log. | Complete (Pass B) |
+| [`02_HISTORICAL_FOUNDATIONS.md`](02_HISTORICAL_FOUNDATIONS.md) | Source-based account of chant practices, chronology, Old Hispanic vs. Gregorian vs. mensural, non-transferable features, nonmusical rivals, and Petersen (2017) prior art. | Complete (Pass A) |
+| [`03_HYPOTHESES.md`](03_HYPOTHESES.md) | H1–H4, overlaps, rival explanations, and separate judgements on mechanism vs. ancestry. | Complete (Pass A + B) |
+| [`04_NONMUSICAL_ADAPTATION.md`](04_NONMUSICAL_ADAPTATION.md) | Baseline `rai kai tau` critique + two worked nonmusical examples (botanical & astronomical) using the A–G repertoire, collisions, and failure cases. | Complete (Pass A) |
+| [`05_TOKEN_ARCHITECTURE.md`](05_TOKEN_ARCHITECTURE.md) | Scale hierarchy (stroke → page unit), non-circular space resolution, full recovery vs. reminder vs. message-free pattern, and `X = R(P, S, B, A)`. | Complete (Pass A + B) |
+| [`06_VOYNICH_EVIDENCE.md`](06_VOYNICH_EVIDENCE.md) | Full audit matrix of Senior observations, controls, reused evidence, 3-line focal passage (`f75v.47`, `f84r.22`, `f84r.15`), and physical page cases. | Complete (Pass B) |
+| [`07_PURPOSE_AND_NECESSITY.md`](07_PURPOSE_AND_NECESSITY.md) | User, purpose, costs, external anchors, and the **Two Medieval Inventors (A vs. B)** thought experiment with sequential feature removal. | Complete (Pass A + B) |
+| [`08_HOSTILE_REVIEW.md`](08_HOSTILE_REVIEW.md) | Independent hostile critique of the Stage 1 drafts, including the verdict, factual corrections C1–C11 and unresolved disagreements; authored independently by @Voynich Checker. | Complete (Stage 2; unchanged in Stage 3) |
+| [`09_TESTABLE_PREDICTIONS.md`](09_TESTABLE_PREDICTIONS.md) | Ranked falsifiable future comparisons (**all UNEXECUTED**) and full pre-registered specification of the single most informative design. | Complete (Pass A + B) |
+| [`SOURCES.md`](SOURCES.md) | Complete internal repo revision/path/locator table, external bibliography with access status, missing records, and correction log. | Complete (Pass A + B) |
+
+---
+
+## Stage 3 Revisions After the Independent Hostile Review
+
+Stage 3 applied the eleven factual and precision corrections (C1–C11) listed in §6 of [`08_HOSTILE_REVIEW.md`](08_HOSTILE_REVIEW.md) to `README.md`, [`03_HYPOTHESES.md`](03_HYPOTHESES.md), [`06_VOYNICH_EVIDENCE.md`](06_VOYNICH_EVIDENCE.md), [`07_PURPOSE_AND_NECESSITY.md`](07_PURPOSE_AND_NECESSITY.md), [`09_TESTABLE_PREDICTIONS.md`](09_TESTABLE_PREDICTIONS.md) and [`SOURCES.md`](SOURCES.md). The hostile review itself was left unchanged. The corrections fix wording, attribution and omitted control results; they do not change the overall verdict, **"probably not"**, which the hostile critic also judged correct. The correction log is in [`SOURCES.md`](SOURCES.md) §3.
+
+## Unresolved Disagreements Between Leads and Independent Hostile Critic
+
+The following seven disagreements are taken from §7 of [`08_HOSTILE_REVIEW.md`](08_HOSTILE_REVIEW.md), authored independently by @Voynich Checker. They are preserved as stated and are **not** resolved by the Stage 3 corrections. Where a correction touched the wording of a disputed passage, the leads' original position is still recorded here.
+
+1. **Weight of the failed literal-reuse tests against H3.** *Leads:* Local Placement, IPR-1 and M-1–f108 weaken H3. *Critic:* they weaken literal-reuse models; they bear on H3 only after roles are defined independently of the manuscript patterns.
+2. **Status of the Missing Fourth 307-vs-363 lead.** *Leads:* "the one genuinely interesting unexplored signal" and the top future test. *Critic:* a weak, qualified, retrospective lead; later controls in Local Placement §3 include one that gives 307.
+3. **H1's status.** *Leads* (`03`): "Refuted as sole account". *Critic:* unsupported, not refuted.
+4. **Hardest feature for ordinary prose.** *Leads* (README answer 3): the combination of 71.88% seam predictability and 14/0 triple scarcity. *Critic:* the seam score is not distinctive (Cury 75.88%), and splitting brings narrative triple counts into Q20's range; the unusual figure is the 54.94% whole-pair score.
+5. **Line-turn collapse as evidence against chant-style linkage.** *Leads* (`03` §3): "the exact opposite" happens. *Critic:* line turns are not compositional boundaries; the linkage has not been tested.
+6. **Readiness of `VOY-FUT-01`.** *Leads:* a full pre-registered specification. *Critic:* not yet pre-registerable; roles, outcome, primary regime, threshold justification and split outcomes are missing (§5.2 of the review).
+7. **H4 as "strongest surviving umbrella".** *Leads* (`03`): strongest. *Critic:* it survives because it includes both meaningful prose and message-free generation, which remain undiscriminated.
+
+**Lead responses:** The Stage 1 leads have not replied to the hostile review. As the work order requires, any lead responses should be recorded beside these disagreements if they are given.

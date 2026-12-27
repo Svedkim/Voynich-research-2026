@@ -1,0 +1,44 @@
+{
+  "title": "Independent scientific reassessment before corpus v9.0",
+  "date": "2026-12-16",
+  "status": "Published separately for author review; not a corpus activation",
+  "repository": "Svedkim/Voynich-Research",
+  "source_revision": "da36ea1733c8feff3648964f757c43af9b47c6c5",
+  "destination": "SCIENTIFIC_REASSESSMENT/2026-12-16_BEFORE_V9_0",
+  "active_corpus": "v8.8.50",
+  "canonical_corpus_sha256": "9ad1c31c2a4c1bcc567c865dfb2b78fb8b3da3d8e3517cd33f0c13783d773ce6",
+  "canonical_corpus_git_blob_sha1": "530b42f3a2e6f5f0e28cfdfdfd94d6c4b9766563",
+  "preservation": {
+    "senior_pause": "unchanged",
+    "graphical_research_independence": "unchanged",
+    "original_reports_and_measurements": "unchanged",
+    "v9_constructed": false,
+    "v9_installed": false,
+    "v9_activated": false
+  },
+  "reviewers": "Three AI specialist investigators and an integrating AI reviewer; no new human palaeographic validation",
+  "inventory_rows": {
+    "Reconciliation_56.csv": 56,
+    "Continuation_10_Review.csv": 6,
+    "Strongest_Findings.csv": 8,
+    "Relationships.csv": 16,
+    "Source_Manifest.csv": 400,
+    "Original_Image_Manifest.csv": 24
+  },
+  "replay": {
+    "standard_library_audits": 4,
+    "published_outputs_checked": 9,
+    "all_match": true
+  },
+  "deliverables": {
+    "independent_assessment": "README.md",
+    "ranked_discoveries": "Strongest_Findings.csv",
+    "relationships": "Relationships.csv",
+    "adversarial_assessment": "reviews/Adversarial_Synthesis.md",
+    "correction_register": "Reconciliation_56.csv",
+    "six_subsequent_studies": "Continuation_10_Review.csv",
+    "unresolved_opportunities": "Unresolved_Opportunities.md",
+    "readiness_recommendation": "README.md#6-readiness-for-v90",
+    "methods_and_verification": "Methods_and_Verification.md"
+  }
+}

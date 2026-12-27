@@ -1,0 +1,212 @@
+source,scope,policy,page_A,page_B,groups_A,groups_B,shared_types,LCS,min_global_count,min_global_start3_count,rarest_starts3,overlap_A,overlap_B,one_LCS
+ZL3b-n.txt,Q3,strict,f17r,f18r,36,33,4,4,70,190,chor,chor cthy chor shor dair,chor chor shor dair cthy,chor chor shor dair
+ZL3b-n.txt,Q3,strict,f17r,f18v,36,38,4,2,19,,,chy qokol qokchy ykchy,qokchy ykchy chy qokol qokol,chy qokol
+ZL3b-n.txt,Q3,strict,f17r,f19r,36,31,3,4,190,315,chol,chol or chor chor,chol or chor chor,chol or chor chor
+ZL3b-n.txt,Q3,strict,f17r,f19v,36,26,0,0,,,,,,
+ZL3b-n.txt,Q3,strict,f17r,f20r,36,32,3,2,111,,,chol chy shol,chy chol shol,chol shol
+ZL3b-n.txt,Q3,strict,f17r,f20v,36,42,5,3,83,111,chy,or chy shol cthy shor,shol chy or shol shol shor cthy chy,or shol cthy
+ZL3b-n.txt,Q3,strict,f17r,f21r,36,37,2,1,111,,,chol chy,chy chol chol,chol
+ZL3b-n.txt,Q3,strict,f17r,f21v,36,38,3,2,5,,,chol chor chor tsho,chor chol tsho chol,chol tsho
+ZL3b-n.txt,Q3,strict,f17r,f22r,36,42,4,2,60,,,chor shol qokol chor qokchy,qokol qokchy chor shol,chor shol
+ZL3b-n.txt,Q3,strict,f17r,f22v,36,26,3,2,86,,,chor qokol cthy chor,cthy chor cthy qokol,chor qokol
+ZL3b-n.txt,Q3,strict,f17r,f23r,36,53,2,2,19,,,chol ykchy,chol chol ykchy,chol ykchy
+ZL3b-n.txt,Q3,strict,f17r,f23v,36,37,5,3,70,160,shol,chor shol qokol chor shor dair,dair shor shor shol qokol chor,shol qokol chor
+ZL3b-n.txt,Q3,strict,f17v,f18r,33,33,3,2,17,,,kchor dar dy,dy kchor dar dar,kchor dar
+ZL3b-n.txt,Q3,strict,f17v,f18v,33,38,4,3,9,9,ychol,ychol dar s dy,dar s ychol dar dy,ychol dar dy
+ZL3b-n.txt,Q3,strict,f17v,f19r,33,31,3,3,238,315,chol,chol dar or or,chol dar or,chol dar or
+ZL3b-n.txt,Q3,strict,f17v,f19v,33,26,2,2,17,,,kchor s,kchor s,kchor s
+ZL3b-n.txt,Q3,strict,f17v,f20r,33,32,2,1,315,,,chol ol,ol chol,chol
+ZL3b-n.txt,Q3,strict,f17v,f20v,33,42,4,3,154,238,or,or or s aiin dy,or aiin dy s s,or aiin dy
+ZL3b-n.txt,Q3,strict,f17v,f21r,33,37,3,2,71,,,chol cheor dy,cheor dy chol chol cheor,chol cheor
+ZL3b-n.txt,Q3,strict,f17v,f21v,33,38,2,2,167,,,chol s,chol chol s,chol s
+ZL3b-n.txt,Q3,strict,f17v,f22r,33,42,3,2,28,,,dar ol sy,dar sy ol dar ol,dar ol
+ZL3b-n.txt,Q3,strict,f17v,f22v,33,26,1,1,53,,,odaiin,odaiin,odaiin
+ZL3b-n.txt,Q3,strict,f17v,f23r,33,53,6,3,12,315,chol,olol chol dar s qokeey ol,qokeey chol chol ol ol dar dar ol olol s,chol dar s
+ZL3b-n.txt,Q3,strict,f17v,f23v,33,37,2,1,12,,,olol okaiin,okaiin olol,olol
+ZL3b-n.txt,Q3,strict,f18r,f19r,33,31,3,2,161,,,chor chor dar dar dal,dar chor dal chor,chor chor
+ZL3b-n.txt,Q3,strict,f18r,f19v,33,26,4,2,12,,,cthol kchor ytol chcthy,ytol chcthy kchor cthol,ytol chcthy
+ZL3b-n.txt,Q3,strict,f18r,f20r,33,32,0,0,,,,,,
+ZL3b-n.txt,Q3,strict,f18r,f20v,33,42,4,2,71,,,dy shor chcthy cthy,chcthy shor dy cthy,dy cthy
+ZL3b-n.txt,Q3,strict,f18r,f21r,33,37,1,1,154,,,dy,dy,dy
+ZL3b-n.txt,Q3,strict,f18r,f21v,33,38,2,2,161,,,chor chor dal,chor dal,chor dal
+ZL3b-n.txt,Q3,strict,f18r,f22r,33,42,3,3,50,,,chor chor cthol dar dar,cthol dar dar chor,cthol dar dar
+ZL3b-n.txt,Q3,strict,f18r,f22v,33,26,3,3,15,190,chor,chor qokchol chor cthy,cthy chor qokchol cthy,chor qokchol cthy
+ZL3b-n.txt,Q3,strict,f18r,f24r,33,34,2,1,50,,,cthol cthy,cthy cthol,cthol
+ZL3b-n.txt,Q3,strict,f18r,f24v,33,23,3,2,71,,,chor chor chcthy dar dar,chor dar chcthy,chor chcthy
+ZL3b-n.txt,Q3,strict,f18v,f19r,38,31,5,3,39,39,otchy,qoky qoky dar otchy dor daiin dar,dor daiin otchy qoky daiin daiin daiin dor dar,qoky dor dar
+ZL3b-n.txt,Q3,strict,f18v,f19v,38,26,4,2,39,,,qotchy otchy s daiin,otchy daiin daiin qotchy daiin s,qotchy s
+ZL3b-n.txt,Q3,strict,f18v,f20r,38,32,2,2,111,,,chy daiin,daiin chy daiin daiin,chy daiin
+ZL3b-n.txt,Q3,strict,f18v,f20v,38,42,7,5,39,39,otchy,qotchy otchy chy s ar daiin dy,chy qotchy daiin otchy dy daiin s ar chy daiin s,qotchy otchy s ar daiin
+ZL3b-n.txt,Q3,strict,f18v,f21r,38,37,3,2,111,,,chy daiin dy,chy dy daiin daiin,chy daiin
+ZL3b-n.txt,Q3,strict,f18v,f21v,38,38,4,3,3,3,ykcho,ykcho otchy s daiin,daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+ZL3b-n.txt,Q3,strict,f18v,f22r,38,42,6,4,39,60,qokchy,qoky qoky qokchy dar otchy qokol daiin qokol dar,qokol daiin dar daiin daiin daiin qokchy dar daiin otchy daiin qoky,qokchy dar otchy daiin
+ZL3b-n.txt,Q3,strict,f18v,f22v,38,26,6,5,39,39,otchy,qoky qoky qotchy otchy dor qokol daiin qokol,qoky otchy qoky dor daiin qotchy qokol daiin,qoky qoky qotchy qokol daiin
+ZL3b-n.txt,Q3,strict,f18v,f24r,38,34,3,3,127,127,qoky,qoky qoky s daiin,qoky s s daiin,qoky s daiin
+ZL3b-n.txt,Q3,strict,f18v,f24v,38,23,2,1,8,,,dar dar sh,sh dar,dar
+ZL3b-n.txt,Q3,strict,f19r,f20r,31,32,2,3,315,,,chol daiin daiin daiin daiin,daiin daiin daiin chol,daiin daiin daiin
+ZL3b-n.txt,Q3,strict,f19r,f20v,31,42,3,4,39,,,daiin otchy daiin daiin daiin or,or daiin otchy daiin daiin,daiin otchy daiin daiin
+ZL3b-n.txt,Q3,strict,f19r,f21r,31,37,3,3,74,,,shy chol daiin daiin shy daiin daiin shy,daiin daiin chol chol shy,daiin daiin shy
+ZL3b-n.txt,Q3,strict,f19r,f21v,31,38,6,6,39,315,chol,chol daiin otchy daiin daiin daiin cho chor dal chor,chor daiin dal chol daiin daiin daiin chol daiin otchy cho,chol daiin daiin daiin daiin cho
+ZL3b-n.txt,Q3,strict,f19r,f23r,31,53,5,4,10,10,yky,chol yky daiin daiin daiin daiin dar dal,daiin chol chol yky dar dar daiin dal,chol yky daiin dal
+ZL3b-n.txt,Q3,strict,f19r,f23v,31,37,2,5,190,,,daiin daiin daiin daiin chor chor,daiin daiin daiin daiin daiin chor,daiin daiin daiin daiin chor
+ZL3b-n.txt,Q3,strict,f19r,f24r,31,34,5,2,13,,,daiin qoky daiin daiin daiin cho cthar or,or cthar cho qoky daiin,qoky daiin
+ZL3b-n.txt,Q3,strict,f19r,f24v,31,23,2,1,190,,,dar chor chor,chor dar,dar
+ZL3b-n.txt,Q3,strict,f19v,f20r,26,32,3,4,38,,,qotol qotol daiin daiin qoteey daiin,qoteey qotol daiin daiin daiin,qotol daiin daiin daiin
+ZL3b-n.txt,Q3,strict,f19v,f20v,26,42,5,5,39,39,otchy,otchy chcthy daiin daiin qotchy daiin s,chcthy qotchy daiin otchy daiin s daiin s,chcthy daiin daiin daiin s
+ZL3b-n.txt,Q3,strict,f19v,f21r,26,37,1,2,733,,,daiin daiin daiin,daiin daiin,daiin daiin
+ZL3b-n.txt,Q3,strict,f19v,f21v,26,38,4,6,39,39,qotol,otchy qotol qotol daiin daiin daiin s,qotol qotol daiin daiin daiin daiin daiin otchy s,qotol qotol daiin daiin daiin s
+ZL3b-n.txt,Q3,strict,f19v,f23r,26,53,2,3,167,,,daiin daiin daiin s,daiin daiin s,daiin daiin s
+ZL3b-n.txt,Q3,strict,f19v,f23v,26,37,2,3,3,,,daiin daiin daiin ycho,ycho daiin daiin daiin daiin daiin,daiin daiin daiin
+ZL3b-n.txt,Q3,strict,f19v,f24r,26,34,4,2,39,,,daiin daiin daiin cthol s cthor,cthor s cthol s daiin,cthol s
+ZL3b-n.txt,Q3,strict,f19v,f24v,26,23,1,1,71,,,chcthy,chcthy,chcthy
+ZL3b-n.txt,Q3,strict,f20r,f22r,32,42,3,4,160,342,ol,ol daiin daiin daiin shol,daiin daiin daiin ol daiin daiin shol ol daiin,ol daiin daiin daiin
+ZL3b-n.txt,Q3,strict,f20r,f22v,32,26,2,2,133,,,daiin daiin daiin otaiin,daiin otaiin daiin,daiin daiin
+ZL3b-n.txt,Q3,strict,f20r,f23r,32,53,5,4,64,315,chol,ol daiin daiin daiin chol dol r,daiin chol chol ol ol dol r ol daiin,daiin chol dol r
+ZL3b-n.txt,Q3,strict,f20r,f23v,32,37,4,4,84,733,daiin,sho daiin daiin daiin dol shol,daiin daiin dol daiin sho shol daiin daiin,daiin daiin daiin shol
+ZL3b-n.txt,Q3,strict,f20r,f24r,32,34,3,2,64,,,chey daiin daiin daiin r,r chey daiin,chey daiin
+ZL3b-n.txt,Q3,strict,f20r,f24v,32,23,1,1,160,,,shol,shol,shol
+ZL3b-n.txt,Q3,strict,f20v,f22r,42,42,4,4,9,160,shol,shol shol daiin shol otchy daiin shain daiin,daiin shain daiin daiin daiin daiin shol otchy daiin,daiin shol otchy daiin
+ZL3b-n.txt,Q3,strict,f20v,f22v,42,26,4,4,39,39,otchy,qotchy daiin otchy cthy daiin daiin,otchy cthy daiin qotchy cthy daiin,otchy cthy daiin daiin
+ZL3b-n.txt,Q3,strict,f20v,f23r,42,53,6,4,6,6,tshol,okchy daiin tshol char daiin s ar daiin s,daiin ar tshol daiin char s okchy,daiin tshol char s
+ZL3b-n.txt,Q3,strict,f20v,f23v,42,37,6,6,6,6,tshol,shol sho shol daiin tshol otor shol shor sho daiin sho daiin,daiin daiin shor tshol shor daiin otor sho shol daiin daiin,daiin tshol otor shol daiin daiin
+ZL3b-n.txt,Q3,strict,f20v,f24r,42,34,4,4,97,97,cthy,or daiin cthy daiin s daiin s,or cthy s s daiin,or cthy s daiin
+ZL3b-n.txt,Q3,strict,f20v,f24v,42,23,2,2,71,,,shol chcthy shol shol,chcthy shol,chcthy shol
+ZL3b-n.txt,Q3,strict,f21r,f22r,37,42,4,4,24,733,daiin,daiin daiin dchor y oty,daiin daiin daiin daiin daiin y dchor oty daiin dchor,daiin daiin dchor oty
+ZL3b-n.txt,Q3,strict,f21r,f22v,37,26,1,2,733,,,daiin daiin,daiin daiin,daiin daiin
+ZL3b-n.txt,Q3,strict,f21r,f23r,37,53,2,3,315,,,daiin daiin chol chol,daiin chol chol daiin,daiin chol chol
+ZL3b-n.txt,Q3,strict,f21r,f23v,37,37,2,3,31,,,daiin daiin otor,daiin daiin daiin otor daiin daiin,daiin daiin otor
+ZL3b-n.txt,Q3,strict,f21r,f24r,37,34,4,3,47,71,cheor,cheor chey daiin daiin qokeol cheor,chey cheor daiin qokeol,cheor daiin qokeol
+ZL3b-n.txt,Q3,strict,f21r,f24v,37,23,0,0,,,,,,
+ZL3b-n.txt,Q3,strict,f21v,f22r,38,42,4,6,39,190,chor,chor daiin daiin daiin daiin oky daiin otchy,daiin daiin daiin daiin daiin chor oky otchy daiin,daiin daiin daiin daiin oky daiin
+ZL3b-n.txt,Q3,strict,f21v,f22v,38,26,3,2,39,,,chor daiin daiin daiin daiin daiin otchy,otchy daiin chor daiin,chor daiin
+ZL3b-n.txt,Q3,strict,f21v,f23r,38,53,4,5,161,315,chol,daiin dal chol daiin daiin daiin chol daiin s,daiin chol chol daiin s dal,daiin chol chol daiin s
+ZL3b-n.txt,Q3,strict,f21v,f23v,38,37,3,5,98,,,chor daiin sho daiin daiin daiin sho daiin,daiin daiin daiin sho daiin daiin chor,daiin daiin daiin daiin daiin
+ZL3b-n.txt,Q3,strict,f21v,f24r,38,34,3,1,41,,,daiin daiin daiin daiin daiin s cho,cho s s daiin,daiin
+ZL3b-n.txt,Q3,strict,f21v,f24v,38,23,1,1,190,,,chor,chor,chor
+ZL3b-n.txt,Q3,strict,f22r,f23r,42,53,3,5,239,239,dar,daiin dar daiin daiin ol daiin dar daiin ol daiin,daiin ol ol dar dar ol daiin,daiin dar dar ol daiin
+ZL3b-n.txt,Q3,strict,f22r,f23v,42,37,4,6,86,86,qokol,qokol daiin daiin daiin daiin daiin chor shol daiin,daiin daiin daiin shol qokol daiin daiin chor,daiin daiin daiin daiin daiin chor
+ZL3b-n.txt,Q3,strict,f22r,f24r,42,34,3,2,50,,,daiin cthol daiin daiin daiin daiin daiin qoky,qoky cthol daiin,cthol daiin
+ZL3b-n.txt,Q3,strict,f22r,f24v,42,23,3,2,160,,,dar dar chor shol,chor dar shol,dar shol
+ZL3b-n.txt,Q3,strict,f22v,f23r,26,53,4,4,15,15,ychor,daiin ychor qokchol daiin dam,daiin ychor qokchol dam qokchol qokchol daiin,daiin ychor qokchol daiin
+ZL3b-n.txt,Q3,strict,f22v,f23v,26,37,4,4,63,86,qokol,daiin chor qokol daiin dam,daiin daiin daiin qokol daiin daiin dam chor dam,daiin qokol daiin dam
+ZL3b-n.txt,Q3,strict,f22v,f24r,26,34,4,4,15,97,cthy,qoky cthy qoky daiin ychor cthy daiin,cthy qoky ychor daiin,cthy qoky ychor daiin
+ZL3b-n.txt,Q3,strict,f22v,f24v,26,23,2,2,53,,,odaiin chor,odaiin chor,odaiin chor
+ZL3b-n.txt,Q3,strict,f23r,f24r,53,34,5,3,15,53,okol,daiin ychor okol r daiin s,okol r s ychor s daiin,okol r daiin
+ZL3b-n.txt,Q3,strict,f23r,f24v,53,23,2,2,53,,,dar okol dar,okol dar,okol dar
+ZL3b-n.txt,Q3,strict,f23v,f24r,37,34,2,2,53,,,daiin daiin okol daiin daiin daiin,okol daiin,okol daiin
+ZL3b-n.txt,Q3,strict,f23v,f24v,37,23,4,2,53,,,okaiin okol shol chor,okol okaiin chor shol,okaiin shol
+ZL3b-n.txt,Q3,multi,f18v,f21v,37,35,3,2,3,,,ykcho otchy daiin,daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+ZL3b-n.txt,Q3_full,strict,f18v,f21v,47,38,4,3,3,3,ykcho,ykcho otchy s daiin,daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+ZL3b-n.txt,Q3_full,strict,f19v,f20r,52,61,9,7,3,3,toy,otchy qotol qotol daiin daiin qoteey daiin toy chor chol daiin chor daiin qotol okchor daiin daiin otaiin,qoteey okchor qotol daiin daiin daiin chol otaiin chor toy otchy qoteey daiin chor,qotol daiin daiin daiin toy daiin chor
+ZL3b-n.txt,Q3_full,strict,f19v,f23v,52,59,5,6,3,3,ycho,daiin daiin daiin ycho chor chol daiin chor daiin daiin daiin or,ycho daiin daiin daiin daiin daiin chor or chol,daiin daiin daiin daiin chor or
+ZL3b-n.txt,Q3_full,multi,f18v,f21v,46,35,3,2,3,,,ykcho otchy daiin,daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+ZL3b-n.txt,Herbal_A,strict,f16v,f20r,32,32,3,3,3,3,pchocthy,chol chol pchocthy daiin chol daiin,pchocthy daiin daiin daiin chol,pchocthy daiin chol
+ZL3b-n.txt,Herbal_A,strict,f16v,f87r,32,37,3,3,3,3,chcthody,chcthody chor daiin daiin chor,chcthody daiin chor chor chor,chcthody chor chor
+ZL3b-n.txt,Herbal_A,strict,f18v,f21v,38,38,4,3,3,3,ykcho,ykcho otchy s daiin,daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+ZL3b-n.txt,Herbal_A,strict,f22r,f32r,42,21,5,7,3,3,schor,daiin cthol daiin schor daiin daiin qokchy daiin chor daiin,chor cthol daiin schor daiin qokchy daiin daiin,cthol daiin schor daiin qokchy daiin daiin
+ZL3b-n.txt,Herbal_A,strict,f29v,f45v,48,31,6,3,3,3,cthod,sho shy cthod dar dy dain,cthod dain shy dar dy dy sho dy,shy dar dy
+ZL3b-n.txt,Herbal_A,strict,f45r,f51v,41,34,5,4,3,3,ytchody,cthy y ytchody y dar cthy qodaiin cthy,cthy ytchody dar y qodaiin,cthy ytchody y qodaiin
+ZL3b-n.txt,Herbal_A,multi,f18v,f21v,37,35,3,2,3,,,ykcho otchy daiin,daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+RF1b-e.txt,Q3,strict,f18v,f21v,40,40,5,3,4,4,ykcho,ykcho chor otchy s daiin,chor daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+RF1b-e.txt,Q3,multi,f18v,f21v,39,37,4,2,4,,,ykcho chor otchy daiin,chor daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+RF1b-e.txt,Q3_full,strict,f18v,f21v,51,40,5,3,4,4,ykcho,ykcho chor otchy s daiin,chor daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+RF1b-e.txt,Q3_full,strict,f19v,f20r,54,68,9,5,3,3,toy,qotol qotol r toy tchey chor chol daiin chor daiin qotol okchor daiin daiin otaiin,okchor qotol daiin daiin daiin chol otaiin r chor toy daiin chor tchey,qotol r toy daiin chor
+RF1b-e.txt,Q3_full,strict,f19v,f23v,54,69,8,6,3,3,ycho,cthol ycho chor chol daiin chor daiin qokor daiin daiin or dair,ycho daiin daiin dair daiin daiin daiin qokor chor or chol cthol,ycho daiin daiin daiin daiin or
+RF1b-e.txt,Q3_full,multi,f18v,f21v,50,37,4,2,4,,,ykcho chor otchy daiin,chor daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+RF1b-e.txt,Herbal_A,strict,f9r,f29v,51,44,9,4,4,4,cthod,cthy cthod shaiin daiin cthy dy sy chol qotcho s,chol chol s sy cthy chol shaiin cthod qotcho daiin dy,cthy cthod daiin dy
+RF1b-e.txt,Herbal_A,strict,f9r,f45v,51,45,6,3,4,4,cthod,cthod dy or qotol aiin qokchy,qokchy or qotol qotol cthod qotol aiin dy dy dy,cthod qotol aiin
+RF1b-e.txt,Herbal_A,strict,f15v,f30v,36,30,6,4,2,2,qotchod,daiin doiin qotchod chor choty sho chor,doiin daiin daiin chor qotchod daiin choty sho,daiin qotchod choty sho
+RF1b-e.txt,Herbal_A,strict,f16v,f20r,33,36,3,3,3,3,pchocthy,chol chol pchocthy daiin chol daiin,pchocthy daiin daiin daiin chol,pchocthy daiin chol
+RF1b-e.txt,Herbal_A,strict,f16v,f35v,33,25,4,4,4,4,chyty,ytchy chyty ytchy qotchy daiin daiin,chyty daiin ytchy qotchy daiin,chyty ytchy qotchy daiin
+RF1b-e.txt,Herbal_A,strict,f16v,f87r,33,37,3,3,3,3,chcthody,chcthody chor daiin daiin chor,chcthody daiin chor chor chor,chcthody chor chor
+RF1b-e.txt,Herbal_A,strict,f18v,f21v,40,40,5,3,4,4,ykcho,ykcho chor otchy s daiin,chor daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+RF1b-e.txt,Herbal_A,strict,f21v,f28r,40,42,8,7,4,4,chtol,chotchy choty daiin sho chodaiin choty daiin daiin chtol shocthy daiin sho daiin cho,chotchy choty chtol chotchy chodaiin sho daiin cho sho shocthy daiin daiin,chotchy choty daiin sho shocthy daiin daiin
+RF1b-e.txt,Herbal_A,strict,f22r,f32r,43,26,6,8,3,3,schor,daiin cthol daiin schor daiin ol daiin qokchy daiin chor ol daiin,chor cthol daiin schor daiin qokchy daiin ol daiin,cthol daiin schor daiin qokchy daiin ol daiin
+RF1b-e.txt,Herbal_A,strict,f28r,f30r,42,39,4,3,2,2,qotchaiin,qotchaiin chodaiin sho cho sho,chodaiin cho qotchaiin sho cho,qotchaiin sho cho
+RF1b-e.txt,Herbal_A,strict,f29v,f45r,44,43,6,4,4,4,otshy,otshy cthy sho chaiin dar daiin,daiin cthy chaiin sho otshy daiin dar cthy cthy daiin,cthy sho dar daiin
+RF1b-e.txt,Herbal_A,strict,f29v,f45v,44,45,8,3,4,4,cthod,sho shy cthod dar dy dain chy dol,chy cthod dain shy dar dol dy dy sho dy,shy dar dy
+RF1b-e.txt,Herbal_A,strict,f45r,f51v,43,42,6,4,3,3,ytchody,daiin cthy y daiin ytchody y dar cthy qodaiin cthy daiin,cthy ytchody daiin dar y qodaiin,cthy daiin y qodaiin
+RF1b-e.txt,Herbal_A,multi,f18v,f21v,39,37,4,2,4,,,ykcho chor otchy daiin,chor daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+RF1b-er.txt,Q3,strict,f18v,f21v,42,40,5,3,4,4,ykcho,ykcho chor otchy s daiin,chor daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+RF1b-er.txt,Q3,multi,f18v,f21v,41,37,4,2,4,,,ykcho chor otchy daiin,chor daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+RF1b-er.txt,Q3_full,strict,f18v,f21v,53,40,5,3,4,4,ykcho,ykcho chor otchy s daiin,chor daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+RF1b-er.txt,Q3_full,strict,f19v,f20r,61,70,10,8,3,3,toy,qotol qotol daiin daiin daiin r toy tchey chor chol daiin chor daiin qotol dar okchor daiin daiin otaiin,r okchor qotol daiin daiin daiin chol otaiin r chor toy daiin dar chor tchey,qotol daiin daiin daiin r toy daiin chor
+RF1b-er.txt,Q3_full,strict,f19v,f23v,61,71,9,8,3,3,ycho,daiin daiin daiin cthol ycho chor chol daiin chor daiin qokor dar daiin daiin or dair,ycho daiin daiin dair dar daiin daiin daiin qokor chor dar or chol cthol,daiin daiin daiin daiin daiin qokor dar or
+RF1b-er.txt,Q3_full,multi,f18v,f21v,52,37,4,2,4,,,ykcho chor otchy daiin,chor daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+RF1b-er.txt,Herbal_A,strict,f9r,f29v,54,50,9,4,4,4,cthod,cthy cthod shaiin daiin cthy dy sy chol qotcho s,chol chol s sy cthy chol shaiin cthod qotcho daiin dy,cthy cthod daiin dy
+RF1b-er.txt,Herbal_A,strict,f9r,f45v,54,46,6,3,4,4,cthod,cthod dy or qotol aiin qokchy,qokchy or qotol qotol cthod qotol aiin dy dy dy,cthod qotol aiin
+RF1b-er.txt,Herbal_A,strict,f15v,f30v,38,33,6,5,2,2,qotchod,daiin doiin qotchod chor choty sho chor daiin,daiin doiin daiin daiin chor qotchod daiin choty sho,daiin doiin qotchod choty sho
+RF1b-er.txt,Herbal_A,strict,f16v,f20r,36,38,3,3,3,3,pchocthy,chol chol pchocthy daiin chol daiin,pchocthy daiin daiin daiin chol,pchocthy daiin chol
+RF1b-er.txt,Herbal_A,strict,f16v,f35v,36,26,4,4,4,4,chyty,ytchy chyty ytchy qotchy daiin daiin,chyty daiin ytchy qotchy daiin,chyty ytchy qotchy daiin
+RF1b-er.txt,Herbal_A,strict,f16v,f87r,36,39,3,3,3,3,chcthody,chcthody chor daiin daiin chor,chcthody daiin chor chor chor,chcthody chor chor
+RF1b-er.txt,Herbal_A,strict,f18v,f21v,42,40,5,3,4,4,ykcho,ykcho chor otchy s daiin,chor daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+RF1b-er.txt,Herbal_A,strict,f21v,f28r,40,44,8,7,4,4,chtol,chotchy choty daiin sho chodaiin choty daiin daiin chtol shocthy daiin sho daiin cho,chotchy choty chtol chotchy chodaiin sho daiin cho sho shocthy daiin daiin,chotchy choty daiin sho shocthy daiin daiin
+RF1b-er.txt,Herbal_A,strict,f22r,f32r,48,26,6,8,3,3,schor,daiin cthol daiin schor daiin ol daiin qokchy daiin chor ol daiin,chor cthol daiin schor daiin qokchy daiin ol daiin,cthol daiin schor daiin qokchy daiin ol daiin
+RF1b-er.txt,Herbal_A,strict,f28r,f30r,44,39,4,3,2,2,qotchaiin,qotchaiin chodaiin sho cho sho,chodaiin cho qotchaiin sho cho,qotchaiin sho cho
+RF1b-er.txt,Herbal_A,strict,f29v,f45r,50,46,7,4,4,4,otshy,otshy cthy sho chaiin dar daiin dain,daiin cthy chaiin sho otshy daiin dar cthy cthy dain daiin,cthy sho dar daiin
+RF1b-er.txt,Herbal_A,strict,f29v,f45v,50,46,8,3,4,4,cthod,sho shy cthod dar dy dain chy dol,chy cthod dain shy dar dol dy dy sho dy,shy dar dy
+RF1b-er.txt,Herbal_A,strict,f45r,f51v,46,47,6,4,4,4,ytchody,daiin cthy y daiin ytchody y dar cthy qodaiin cthy daiin,cthy ytchody daiin dar y qodaiin,cthy daiin y qodaiin
+RF1b-er.txt,Herbal_A,multi,f18v,f21v,41,37,4,2,4,,,ykcho chor otchy daiin,chor daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+GC2a-n.txt,Q3,strict,f18v,f21v,41,38,5,3,4,4,9h1o,9h1o 1oy ok19 s 8am,1oy 8am 8am 8am 8am 8am 9h1o ok19 s,9h1o ok19 s
+GC2a-n.txt,Q3,multi,f18v,f21v,39,35,4,2,4,,,9h1o 1oy ok19 8am,1oy 8am 8am 8am 8am 8am 9h1o ok19,9h1o ok19
+GC2a-n.txt,Q3_full,strict,f18v,f21v,52,38,5,3,4,4,9h1o,9h1o 1oy ok19 s 8am,1oy 8am 8am 8am 8am 8am 9h1o ok19 s,9h1o ok19 s
+GC2a-n.txt,Q3_full,strict,f19v,f20r,55,58,8,5,3,3,ko9,4okoe 4okoe y ko9 k1c9 1oy 8am 1oy 8am 4okoe oh1oy 8am 8am okam,oh1oy 4okoe 8am 8am 8am okam y 1oy ko9 8am 1oy k1c9,4okoe y ko9 8am 1oy
+GC2a-n.txt,Q3_full,strict,f19v,f23v,55,61,5,5,3,3,91o,Koe 91o 1oy 8am 1oy 8am 8am 8am oy,91o 8am 8am 8am 1oy oy Koe,91o 8am 8am 8am oy
+GC2a-n.txt,Q3_full,multi,f18v,f21v,50,35,4,2,4,,,9h1o 1oy ok19 8am,1oy 8am 8am 8am 8am 8am 9h1o ok19,9h1o ok19
+GC2a-n.txt,Herbal_A,strict,f9r,f23r,48,55,6,4,4,4,ohaZ,2am 8am ohaZ 1oe 8ae s,8am ohaZ 1oe 1oe 2am 8am s 8ae,8am ohaZ 1oe 8ae
+GC2a-n.txt,Herbal_A,strict,f16v,f20r,32,33,3,3,3,3,g1oK9,1oe 1oe g1oK9 8am 1oe,g1oK9 8am 8am 8am 1oe,g1oK9 8am 1oe
+GC2a-n.txt,Herbal_A,strict,f16v,f35v,32,23,3,3,4,4,19k9,9k19 19k9 9k19 8am,19k9 8am 9k19 8am,19k9 9k19 8am
+GC2a-n.txt,Herbal_A,strict,f16v,f87r,32,34,3,3,3,3,1Ko89,1Ko89 1oy 8am 1oy,1Ko89 8am 1oy 1oy 1oy,1Ko89 1oy 1oy
+GC2a-n.txt,Herbal_A,strict,f18v,f21v,41,38,5,3,4,4,9h1o,9h1o 1oy ok19 s 8am,1oy 8am 8am 8am 8am 8am 9h1o ok19 s,9h1o ok19 s
+GC2a-n.txt,Herbal_A,strict,f18v,f52r,41,47,7,5,3,3,4oh59,4oh59 4ok19 8ay 1oy s 8am 8ay 89,4ok19 8ay 1oy 8am 89 4oh59 s 8am,4ok19 8ay 1oy s 8am
+GC2a-n.txt,Herbal_A,strict,f20v,f29r,40,34,5,3,3,3,3os,4ok9 8am 3os 2oK9 K9 8am,3os 2oK9 8am 4ok9 8am K9,4ok9 8am K9
+GC2a-n.txt,Herbal_A,strict,f21v,f28r,38,42,8,7,4,4,1koe,1ok19 1ok9 8am 2o 1o8am 1ok9 8am 8am 1koe 2oK9 8am 2o 8am 1o,1ok19 1ok9 1koe 1ok19 1o8am 2o 8am 1o 2o 2oK9 8am 8am,1ok19 1ok9 8am 2o 2oK9 8am 8am
+GC2a-n.txt,Herbal_A,strict,f22r,f32r,42,26,6,8,3,3,s1oy,8am Koe 8am s1oy 8am oe 8am 4oh19 8am 1oy oe 8am,1oy Koe 8am s1oy 8am 4oh19 8am oe 8am,Koe 8am s1oy 8am 4oh19 8am oe 8am
+GC2a-n.txt,Herbal_A,strict,f29v,f45r,44,43,5,4,4,4,ok29,ok29 K9 1am 8ay 8am,8am K9 1am ok29 8am 8ay K9 K9 8am,K9 1am 8ay 8am
+GC2a-n.txt,Herbal_A,multi,f18v,f21v,39,35,4,2,4,,,9h1o 1oy ok19 8am,1oy 8am 8am 8am 8am 8am 9h1o ok19,9h1o ok19
+IT2a-n.txt,Q3,strict,f18v,f21v,44,41,5,3,6,6,ykcho,ykcho chor otchy s daiin,chor daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+IT2a-n.txt,Q3,strict,f20v,f23r,48,59,7,5,6,6,tshol,okchy daiin tshol dar char daiin s ar daiin s,daiin ar tshol dar dar daiin char s okchy,daiin tshol dar char s
+IT2a-n.txt,Q3,strict,f20v,f23v,48,44,5,6,6,6,tshol,sho shol sho shol daiin tshol otor shol sho daiin sho daiin,daiin tshol daiin otor sho shol daiin daiin,daiin tshol otor shol daiin daiin
+IT2a-n.txt,Q3,multi,f18v,f21v,42,38,4,2,6,,,ykcho chor otchy daiin,chor daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+IT2a-n.txt,Q3_full,strict,f18v,f21v,55,41,5,3,6,6,ykcho,ykcho chor otchy s daiin,chor daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+IT2a-n.txt,Q3_full,strict,f19v,f20r,63,71,12,8,5,5,toy,otchy chol daiin qotol daiin qotol daiin daiin qoteey daiin r toy tchey chor chol daiin chor daiin qotol dar okchor daiin daiin otaiin,qoteey r okchor qotol daiin daiin daiin chol otaiin r chor toy otchy qoteey daiin dar chor chor tchey,qotol daiin daiin daiin qoteey daiin chor chor
+IT2a-n.txt,Q3_full,strict,f19v,f23v,63,72,9,7,5,5,ycho,chol daiin daiin daiin daiin daiin cthol ycho chor chol daiin chor daiin qokor y dar daiin daiin or,ycho daiin daiin daiin daiin qokor chor dar or chol cthol y,daiin daiin daiin daiin chor chol y
+IT2a-n.txt,Q3_full,strict,f20v,f22r,69,84,15,10,3,3,doiiin,okchy kchol shol or shol daiin shol otchy dy doiiin dar cthy daiin shain daiin cthy chocthy daiin chor chey chor y,okchy daiin dar shain daiin daiin daiin dar daiin chor y y kchol shol otchy daiin chocthy doiiin cthy kchol chor daiin chey dy or daiin cthy okchy daiin,okchy kchol shol daiin doiiin cthy daiin daiin cthy daiin
+IT2a-n.txt,Q3_full,strict,f20v,f23r,69,83,12,7,6,6,tshol,okchy shy daiin tshol dy dar char daiin s ar daiin s ykchy chol s chol daiin y,daiin chol chol ar tshol dar dar daiin char ykchy s okchy shy dy y daiin s dy dar,daiin tshol dar char s daiin s
+IT2a-n.txt,Q3_full,strict,f20v,f23v,69,72,12,9,6,6,tshol,sho shol chy sho or shol daiin tshol otor shol dar sho daiin sho ar chy daiin chol chol daiin chy chor chor y,daiin tshol daiin otor sho shol daiin daiin chor dar ar or chy chol y,daiin tshol otor shol dar ar chy chol y
+IT2a-n.txt,Q3_full,multi,f18v,f21v,53,38,4,2,6,,,ykcho chor otchy daiin,chor daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy
+IT2a-n.txt,Herbal_A,strict,f2r,f52r,43,49,6,4,4,5,ytoldy,chor dy dals ytoldy shor s,ytoldy chor shor dy dals s,chor dy dals s
+IT2a-n.txt,Herbal_A,strict,f2r,f53v,43,38,5,3,6,6,ydy,ydy d shodaiin chol dchy chol,chol d ydy chol chol shodaiin dchy,ydy shodaiin dchy
+IT2a-n.txt,Herbal_A,strict,f3r,f27r,31,48,6,5,5,5,schey,chol daiin schey chor cham cham cham chor dam chor chol,chol chol daiin dam chor daiin chor chol schey cham chol,chol daiin schey cham chol
+IT2a-n.txt,Herbal_A,strict,f3v,f24r,36,35,7,4,3,3,eeor,qodar r eeor ckhy or cheor s,ckhy or eeor qodar r s cheor s,qodar r cheor s
+IT2a-n.txt,Herbal_A,strict,f3v,f29r,36,40,5,3,5,5,kcheol,chol kcheol do cheor chor chor,kcheol cheor do chol chor,kcheol do chor
+IT2a-n.txt,Herbal_A,strict,f4r,f15r,30,35,7,6,2,2,tydy,chol daiin daiin cthy qotchy dy tydy dy daiin shor cthy,qotchy tydy daiin chol cthy qotchy shor cthy daiin cthy dy daiin cthy,chol daiin cthy dy daiin cthy
+IT2a-n.txt,Herbal_A,strict,f8v,f45r,45,44,7,5,5,5,otchar,chaiin daiin dar otchar dar daiin kaiin dain kchol dar dain,kchol daiin chaiin kaiin otchar daiin dar dain daiin,chaiin otchar daiin dar dain
+IT2a-n.txt,Herbal_A,strict,f9r,f23r,55,59,5,4,6,6,okaiir,shaiin daiin okaiir chol s,daiin okaiir chol chol shaiin daiin s,daiin okaiir chol s
+IT2a-n.txt,Herbal_A,strict,f9r,f29v,55,52,9,5,4,4,cthod,cthy cthod shaiin daiin cthy dy sy chol qotcho s cthy,chol chol s sy cthy chol shaiin cthod qotcho daiin dy cthy,cthy cthod daiin dy cthy
+IT2a-n.txt,Herbal_A,strict,f9v,f13r,45,48,5,4,6,6,oeees,chor daiin oeees daiin chol daiin dor daiin,oeees chor dor daiin chol daiin,chor daiin chol daiin
+IT2a-n.txt,Herbal_A,strict,f10r,f96v,50,29,5,4,5,5,cth,daiin sor cthy cthy chor daiin cth chor daiin,sor cth daiin cthy chor daiin,daiin cthy chor daiin
+IT2a-n.txt,Herbal_A,strict,f13r,f37r,48,38,6,5,6,6,cfhol,dar cfhol dy daiin chol dy qokchy daiin,dy dy daiin cfhol dar chol daiin qokchy qokchy daiin daiin dar,dy daiin chol qokchy daiin
+IT2a-n.txt,Herbal_A,strict,f13r,f93r,48,40,3,3,6,6,cfhol,s cfhol chol s,cfhol s s chol s,s chol s
+IT2a-n.txt,Herbal_A,strict,f13v,f23r,39,59,4,4,3,3,dairo,daiin dairo dain daiin daiin dain okchy,daiin dain dain dairo daiin okchy,daiin dairo daiin okchy
+IT2a-n.txt,Herbal_A,strict,f14r,f17v,28,36,7,4,3,3,fchol,kchor olol dar ychol fchol cheor s,olol kchor fchol ychol dar cheor s,kchor dar cheor s
+IT2a-n.txt,Herbal_A,strict,f14v,f18r,47,38,7,3,4,4,ychy,ychy dy chcthy dy cthor cthy chckhy dair,chckhy dy cthor ychy dair chcthy cthy,ychy chcthy cthy
+IT2a-n.txt,Herbal_A,strict,f16v,f20r,37,38,4,3,3,3,pchocthy,chy chol chol pchocthy daiin chol daiin,pchocthy daiin chy daiin daiin chol,chy daiin chol
+IT2a-n.txt,Herbal_A,strict,f16v,f35v,37,27,5,4,4,4,chyty,dchol ytchy chyty ytchy qotchy daiin daiin,chyty daiin ytchy qotchy daiin dchol,chyty ytchy qotchy daiin
+IT2a-n.txt,Herbal_A,strict,f16v,f42v,37,37,7,5,5,5,chotol,ykchy dy chotol chol chol qotchy sy chol chcthy,chotol chol chol chcthy qotchy dy ykchy sy,chotol chol chol qotchy sy
+IT2a-n.txt,Herbal_A,strict,f16v,f87r,37,43,3,3,3,3,chcthody,chcthody chor daiin daiin chor,chcthody daiin chor chor chor,chcthody chor chor
+IT2a-n.txt,Herbal_A,strict,f18v,f21v,44,41,5,3,6,6,ykcho,ykcho chor otchy s daiin,chor daiin daiin daiin daiin daiin ykcho otchy s,ykcho otchy s
+IT2a-n.txt,Herbal_A,strict,f18v,f42v,44,37,5,3,6,6,chkchy,chkchy qotchy ykchy s dy,qotchy chkchy dy ykchy s,chkchy ykchy s
+IT2a-n.txt,Herbal_A,strict,f18v,f47v,44,33,5,3,6,6,chkchy,shy chkchy chor dor daiin,dor chkchy daiin chor shy daiin,chkchy chor daiin
+IT2a-n.txt,Herbal_A,strict,f20v,f23r,48,59,7,5,6,6,tshol,okchy daiin tshol dar char daiin s ar daiin s,daiin ar tshol dar dar daiin char s okchy,daiin tshol dar char s
+IT2a-n.txt,Herbal_A,strict,f20v,f23v,48,44,5,6,6,6,tshol,sho shol sho shol daiin tshol otor shol sho daiin sho daiin,daiin tshol daiin otor sho shol daiin daiin,daiin tshol otor shol daiin daiin
+IT2a-n.txt,Herbal_A,strict,f21r,f44v,45,49,7,4,4,4,cthain,ol dy daiin cthain daiin otol y cheol,otol daiin cthain y dy dy cheol ol,daiin cthain y cheol
+IT2a-n.txt,Herbal_A,strict,f21v,f28r,41,46,7,7,5,5,chtol,chotchy choty daiin sho chodaiin choty daiin daiin chtol sho daiin sho daiin cho,chotchy choty chtol chotchy chodaiin sho daiin cho sho daiin daiin,chotchy choty sho daiin sho daiin daiin
+IT2a-n.txt,Herbal_A,strict,f22r,f32r,48,26,6,8,3,3,schor,daiin cthol daiin schor daiin ol daiin qokchy daiin chor ol daiin,chor cthol daiin schor daiin qokchy daiin ol daiin,cthol daiin schor daiin qokchy daiin ol daiin
+IT2a-n.txt,Herbal_A,strict,f22r,f53r,48,42,4,3,6,6,cfhy,dar cfhy qokchy dar oty,cfhy oty qokchy dar,cfhy qokchy dar
+IT2a-n.txt,Herbal_A,strict,f22v,f44r,29,42,8,4,5,5,ytchol,otchy ytchol daiin shy ychor chor qotchy daiin dam,daiin ychor dam chor daiin ytchol shy qotchy otchy,daiin ychor chor qotchy
+IT2a-n.txt,Herbal_A,strict,f28r,f30r,46,40,4,3,2,2,qotchaiin,qotchaiin chodaiin sho cho sho,chodaiin qotchaiin sho cho,qotchaiin sho cho
+IT2a-n.txt,Herbal_A,strict,f29v,f45r,52,44,6,5,4,4,otshy,otshy cthy chaiin dar daiin cthy dain,daiin cthy chaiin otshy daiin dar cthy cthy dain daiin,cthy chaiin dar cthy dain
+IT2a-n.txt,Herbal_A,strict,f37r,f93r,38,40,4,4,6,6,cfhol,cfhol chol shor shol shor,cfhol chol shor shol,cfhol chol shor shol
+IT2a-n.txt,Herbal_A,strict,f45r,f51v,44,47,6,4,4,4,ytchody,daiin cthy daiin ytchody y dar cthy qodaiin cthy daiin,cthy ytchody daiin dar y daiin qodaiin,cthy daiin y qodaiin
+IT2a-n.txt,Herbal_A,multi,f18v,f21v,42,38,4,2,6,,,ykcho chor otchy daiin,chor daiin daiin daiin daiin daiin ykcho otchy,ykcho otchy

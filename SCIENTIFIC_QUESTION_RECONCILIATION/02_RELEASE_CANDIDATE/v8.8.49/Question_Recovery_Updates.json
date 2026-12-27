@@ -1,0 +1,259 @@
+{
+  "historical_register": "scientific_question_reconciliation_v1_0",
+  "current_register": "scientific_question_reconciliation_v1_1",
+  "original_audit_counts": {
+    "Untested here": 54,
+    "Answered at scope": 249,
+    "Partly answered": 51,
+    "Inconclusive": 44
+  },
+  "current_question_updates": {
+    "r122": {
+      "date": "2026-12-13",
+      "study_id": "1-01",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "PARTLY_ANSWERED_DESCRIPTIVE_CO_OCCURRENCE",
+      "answer_and_limit": "Joint wins observed on 14/22 targets (36/68 mappings); no excess coupling or validated individual regime classification. Original precedence failure stands.",
+      "historical_audit_verdict_preserved": "Partly answered"
+    },
+    "r242": {
+      "date": "2026-12-13",
+      "study_id": "1-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "ANSWERED_AT_FROZEN_SCOPE",
+      "answer_and_limit": "STRONG in both primary alternate readings, 71/76 and 72/76 agreement, full coverage and positive but attenuated raw A–B difference. No boundary or mechanism inference.",
+      "historical_audit_verdict_preserved": "Untested here"
+    },
+    "r7": {
+      "date": "2026-12-13",
+      "study_id": "2-01",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "OMITTED_COMPARISON_COMPLETED_SCOPED_NO_RELIABLE_DISTINCTION",
+      "answer_and_limit": "New 29-line inventory and all marked/unmarked comparisons complete; last pairing uncertain and width reverses; local repetition descriptive only. Function unresolved.",
+      "historical_audit_verdict_preserved": "Untested here"
+    },
+    "r147": {
+      "date": "2026-12-13",
+      "study_id": "3-01",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "NEW_BOUNDED_PILOT_UNRESOLVED",
+      "answer_and_limit": "Both criteria unmet; seven usable pairs favor left contact but coverage insufficient and generic exit-stroke alternative viable. OPEN04-B0/CR1 remain closed.",
+      "historical_audit_verdict_preserved": "Untested here"
+    },
+    "r269": {
+      "date": "2026-12-13",
+      "study_id": "3-01",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "UNTESTED_CROSS_HAND_FUNCTION",
+      "answer_and_limit": "New image pilot tested local contours and contact, not cross-hand functional transfer.",
+      "historical_audit_verdict_preserved": "Untested here"
+    },
+    "r378": {
+      "date": "2026-12-13",
+      "study_id": "3-01",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "INCONCLUSIVE_HISTORICAL_IDENTITY",
+      "answer_and_limit": "No independently identified persistent item; local contact cannot establish contextual rendering of the same item.",
+      "historical_audit_verdict_preserved": "Inconclusive"
+    },
+    "r29": {
+      "date": "2026-12-13",
+      "study_id": "3-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "PRIOR_PARTIAL_ANSWER_UNCHANGED_NEW_CONTRAST_NOT_RUN",
+      "answer_and_limit": "Final-token shortening versus remaining room not tested in this resumed-writing pilot.",
+      "historical_audit_verdict_preserved": "Partly answered"
+    },
+    "r142": {
+      "date": "2026-12-13",
+      "study_id": "3-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "PRIOR_PARTIAL_ANSWER_UNCHANGED_NEW_CONTRAST_NOT_RUN",
+      "answer_and_limit": "No new margin-reaching versus early-ending comparison.",
+      "historical_audit_verdict_preserved": "Partly answered"
+    },
+    "r145": {
+      "date": "2026-12-13",
+      "study_id": "3-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "UNTESTED_AT_LC3_SCOPE",
+      "answer_and_limit": "Internal chord widths do not test physical prefix endpoints at similar character counts or incremental stopping prediction.",
+      "historical_audit_verdict_preserved": "Untested here"
+    },
+    "r174": {
+      "date": "2026-12-13",
+      "study_id": "3-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "NEW_RELATED_COMPARISON_UNRESOLVED",
+      "answer_and_limit": "Two disjoint corridor/first-spelling-length pairs positive, insufficient support; first-versus-later opening affinity at comparable capacity remains unresolved.",
+      "historical_audit_verdict_preserved": "Inconclusive"
+    },
+    "r193": {
+      "date": "2026-12-13",
+      "study_id": "3-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "PARTLY_ANSWERED_BOUNDED_MEASUREMENT",
+      "answer_and_limit": "New direct chord measurement on 23/62 occupied intervals; not a validated general writable corridor, no prewriting chronology, masking leak. Historical Phase C C3 did not run.",
+      "historical_audit_verdict_preserved": "Untested here"
+    },
+    "r309": {
+      "date": "2026-12-13",
+      "study_id": "3-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "UNTESTED_AT_VMP1_SCOPE",
+      "answer_and_limit": "No comparison of spacing at drawings versus ordinary endings; chord-width pilot does not supply missing VMP1 pairs.",
+      "historical_audit_verdict_preserved": "Untested here"
+    },
+    "r312": {
+      "date": "2026-12-13",
+      "study_id": "3-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "UNTESTED_AT_VIGA_SCOPE",
+      "answer_and_limit": "No physical-clearance/form contrast or VIGA qualification performed.",
+      "historical_audit_verdict_preserved": "Untested here"
+    },
+    "r377": {
+      "date": "2026-12-13",
+      "study_id": "3-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "INCONCLUSIVE_REAL_FRAGMENT_REJOINING",
+      "answer_and_limit": "No new matched real-fragment puzzles or continuation test.",
+      "historical_audit_verdict_preserved": "Inconclusive"
+    },
+    "r396": {
+      "date": "2026-12-13",
+      "study_id": "3-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "INCONCLUSIVE_BENCH_UNCHANGED",
+      "answer_and_limit": "Bench presence not tested.",
+      "historical_audit_verdict_preserved": "Inconclusive"
+    },
+    "r398": {
+      "date": "2026-12-13",
+      "study_id": "3-02",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "disposition": "INCONCLUSIVE_GALLOWS_UNCHANGED",
+      "answer_and_limit": "Gallows selection/overhead clearance not tested; no resolution of opening versus room.",
+      "historical_audit_verdict_preserved": "Inconclusive"
+    }
+  },
+  "downstream_treatments": {
+    "L01": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "1-01 now establishes descriptive co-wins on the same controls; group-level averages alone are no longer the only available evidence. Joint count 36 is almost fixed by margins (36–37). Original precedence failure and limits on causal hierarchy remain."
+    },
+    "B07": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "1-02 completes XTR1: STRONG for the fixed L06 line classification in RF1b-er and IT2a-n, full coverage, attenuated raw contrast. Preserve MC1/POS1 as one controlled lineage; no new position-controlled replication or other-family generalization."
+    },
+    "D10": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "2-01 completes the omitted f76r comparison; nine/29 with last mark ambiguous; width contrast reverses, local neighbor-sharing modest and exploratory. No reliable measured discriminator; f49v findings and prior f76r nulls stand."
+    },
+    "L02": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "3-01 supplies a new limited rival-partition photographic pilot, not OPEN04 rescue. Both criteria unmet; no language/notation discriminator or historical grouping established."
+    },
+    "M03": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "3-01 does not reactivate B0/CR1 or A2. Historical coordinate and star results unchanged; local left-link evidence insufficient to identify a unit."
+    },
+    "M04": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "3-01 does not test P17 cross-hand functional equivalence, and no dormant notation proposal becomes active."
+    },
+    "M06": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "3-01 does not identify a persistent item independently of appearance; WT-03 remains hypothetical and conditioned whole-form selection remains viable."
+    },
+    "D06": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "3-01 and 3-02 do not provide independent item equivalence or new real-fragment joining tests. Historical restoration and class-transfer limits remain."
+    },
+    "L03": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "3-02 measures chords between plant edges, not prefix extent or stop prediction at matched character counts. LC3 historical untested scope and LC2 text-length interpretation stand."
+    },
+    "L05": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "3-02 measures 23 accepted chord widths in a separate pilot. Two disjoint pairs versus required eight, two sheets versus four, and cross-panel exposure prevent promotion. General token endpoint/corridor capability, first/later role, ending, and gallows tests remain unresolved. Phase C historic stops unchanged."
+    },
+    "D07": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "3-02 selected resumed text only. Gallows leg/loop/bench historical findings and unresolved bench comparison unchanged."
+    },
+    "D08": {
+      "date": "2026-12-13",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "current_treatment": "3-02 does not measure gallows clearance or compare opening/later sites with matching headroom. Prior physical accommodation remains plausible, not causal."
+    }
+  },
+  "recovery_status": {
+    "1-01": {
+      "procedure": "COMPLETE",
+      "disposition": "DESCRIPTIVE_ANSWER_RECOVERED_PRECEDENCE_UNCHANGED",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "remaining_question": "How much, if any, joint historical regime expression or coupling exists beyond the descriptive scores?",
+      "automatic_successor_authorized": false
+    },
+    "1-02": {
+      "procedure": "COMPLETE",
+      "disposition": "STRONG",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "remaining_question": "The frozen question is answered at scope; other families, physical grouping and the mechanism remain open; do not repeat XTR1.",
+      "automatic_successor_authorized": false
+    },
+    "2-01": {
+      "procedure": "COMPLETE",
+      "disposition": "COMMISSIONED_COMPARISON_COMPLETED_NO_RELIABLE_MEASURED_SEPARATOR",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "remaining_question": "The omitted comparison is complete. The role and historical purpose of the marginal signs, and association with unmeasured content, remain open.",
+      "automatic_successor_authorized": false
+    },
+    "3-01": {
+      "procedure": "COMPLETE",
+      "disposition": "BOTH_FROZEN_CRITERIA_UNMET",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "remaining_question": "Rival grouping unresolved; cross-hand functional equivalence and underlying item identity remain untested. No automatic successor.",
+      "automatic_successor_authorized": false
+    },
+    "3-02": {
+      "procedure": "COMPLETE",
+      "disposition": "UNRESOLVED_INSUFFICIENT_MATCHED_SUPPORT",
+      "evidence_root": "senior_scientific_recovery_batch1_evidence_v0_1",
+      "remaining_question": "Resumed-writing capacity association unresolved; separate ending, stopping, compression, gallows selection, corridor reliability and real-fragment rejoining questions remain open at their original scopes.",
+      "automatic_successor_authorized": false
+    }
+  },
+  "other_routes_not_reassessed": [
+    "1-03",
+    "1-04",
+    "1-05",
+    "1-06",
+    "1-07",
+    "1-08",
+    "1-09",
+    "1-10",
+    "1-11",
+    "3-03",
+    "3-04",
+    "3-05",
+    "3-06",
+    "3-07",
+    "3-08",
+    "3-09",
+    "3-10",
+    "3-11"
+  ]
+}

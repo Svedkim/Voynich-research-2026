@@ -1,0 +1,310 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "study_id": "URT-0",
+    "title": "URT-0 — Unit Representation Transfer Audit",
+    "version": "0.1",
+    "created": "2026-08-30",
+    "status": "FROZEN_PREREGISTRATION_AUTHORIZED_NOT_EXECUTED",
+    "authoritative_parent": "voynich_project_compendium_v8.8.40",
+    "parent_sha256": "cbbedf4c7a8541f8a86569abf822bb94741d1ecbab034525a7b94433c91e27dd",
+    "authorization": {
+      "source": "explicit_user_coordinator_instruction_in_current_conversation",
+      "instruction": "Please carry on. Please sign this new experiment.",
+      "interpretation": "Explicit prospective authorization to activate, freeze, and subsequently execute URT-0. No additional activation permission is required for the frozen URT-0 execution.",
+      "authorized": true
+    },
+    "relationship_to_ASE": "SEPARATE_NEW_STUDY_ASE_REMAINS_TERMINALLY_CLOSED",
+    "relationship_to_PAT": "BRIDGE_GATE_ONLY. URT-0 determines whether later Psalmody Architecture Transfer work must carry unit-sensitive representations. It supplies no psalmody/notation vote.",
+    "automatic_successor": "NONE"
+  },
+  "scientific_question": "Under the project's authoritative transliteration and ordinary-text infrastructure, do donor-independent unit-sensitive signatures reproduce robustly enough that a later historical-architecture transfer study would be scientifically inadequate if restricted to blank-delimited surface tokens?",
+  "study_role": "Bounded project-pipeline reproduction/transfer gate for unit-sensitive representation. It is not an independent manuscript replication because the same MS 408 and overlapping ZL evidence underlie the external paper.",
+  "claim_ceiling": {
+    "allowed_final_dispositions": [
+      "UNIT_SENSITIVE_REPRESENTATION_REQUIRED_FOR_PAT",
+      "MIXED_UNIT_SENSITIVITY",
+      "NO_COMPELLING_UNIT_SENSITIVITY_DEMONSTRATED_UNDER_URT0",
+      "UNINTERPRETABLE_TECHNICAL"
+    ],
+    "forbidden_claims": [
+      "Any BPE/edge/token/separator object is the true Voynich functional unit.",
+      "Voynichese is language, cipher, notation, music, psalmody, chant, or gibberish.",
+      "Any semantic, plaintext, historical-lineage, ancestry, or practitioner-ontology claim.",
+      "Any revision, rescue, reopening, rescoring, or promotion of a frozen prior result.",
+      "Any reopening of ASE or change to its 68 NOT_TESTED traces.",
+      "Any positive evidential vote for PAT, psalmody, mensural notation, or Old Hispanic notation.",
+      "Independent replication of Rozanova–Temerev at the manuscript-data level."
+    ]
+  },
+  "authoritative_navigation_rules_adopted": [
+    "UNIT_CORRESPONDENCE_MUST_BE_EARNED",
+    "Name the exact observational unit measured.",
+    "Do not transport claims across unit scales without explicit correspondence.",
+    "Boundary-sensitive studies name the separator class.",
+    "No candidate analytical unit is promoted as ontologically true."
+  ],
+  "source_registry": {
+    "authoritative_parent": {
+      "filename": "voynich_project_compendium_v8.8.40(1).json",
+      "bytes": 35086362,
+      "sha256": "cbbedf4c7a8541f8a86569abf822bb94741d1ecbab034525a7b94433c91e27dd"
+    },
+    "step4a": {
+      "filename": "voynich_step4a_line_records_v0.6.jsonl",
+      "bytes": 3177722,
+      "sha256": "1232410bef6548f78408f19b5068621be9eb970683b810be2299f6deb739de9b"
+    },
+    "step4b": {
+      "filename": "voynich_step4b_token_types_v0.7 (1).csv",
+      "bytes": 672021,
+      "sha256": "d36b27bfe4536775a4550c5db71899573ee484148c28cf943c5ba3a1ebddee9a"
+    },
+    "step5b_coordinates": {
+      "filename": "voynich_step5b_line_coordinates_v1.3.csv",
+      "bytes": 306626,
+      "sha256": "9e184f032edf25fad8d1c2d7e1a31cdf3c7bfb890e6cff5a9414857d1ebd7125"
+    },
+    "transliteration_pack": {
+      "filename": "voynich_transliteration_corpus_pack_v1.txt",
+      "bytes": 1838689,
+      "sha256": "8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52"
+    },
+    "parser": {
+      "filename": "parse_ivtff(1).py",
+      "bytes": 4812,
+      "sha256": "c06aa81fa1a41c8d716e5da0653013b568a00ca9ae17a4be4e7f1bfac612fe85"
+    }
+  },
+  "actual_path_preflight": {
+    "status": "PASS_NO_SCIENTIFIC_OUTCOME_EXPOSED",
+    "step4a": {
+      "line_records_total": 3986,
+      "ordinary_P0_lines": 3885,
+      "ordinary_P0_lines_with_at_least_2_tokens": 3881,
+      "page_ids": 203,
+      "physical_bifolio_groups": 50,
+      "quire_codes": 16,
+      "currier_counts": {
+        "A": 1521,
+        "B": 2325,
+        "None": 35
+      },
+      "adjacent_token_pairs_before_drawing_boundary_exclusion": 27700,
+      "P0_lines_with_drawing_interruption": 616,
+      "drawing_boundaries_total": 752,
+      "bifolio_line_count_min": 4,
+      "bifolio_line_count_median": 55.5,
+      "bifolio_line_count_max": 207
+    },
+    "raw_transliteration_sources": {
+      "ZL3b-n.txt": {
+        "packed_declared_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+        "packed_declared_bytes": 411671,
+        "pages": 227,
+        "loci_total": 5385,
+        "P0_loci": 3885,
+        "period_separators_in_P0_raw": 26948,
+        "comma_separators_in_P0_raw": 2392,
+        "drawing_interruptions_in_P0_raw": 752
+      },
+      "RF1b-e.txt": {
+        "packed_declared_sha256": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+        "packed_declared_bytes": 362373,
+        "pages": 227,
+        "loci_total": 5385,
+        "P0_loci": 3885,
+        "period_separators_in_P0_raw": 28365,
+        "comma_separators_in_P0_raw": 573,
+        "drawing_interruptions_in_P0_raw": 752
+      },
+      "RF1b-er.txt": {
+        "packed_declared_sha256": "eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2",
+        "packed_declared_bytes": 343891,
+        "pages": 227,
+        "loci_total": 5385,
+        "P0_loci": 3885,
+        "period_separators_in_P0_raw": 28365,
+        "comma_separators_in_P0_raw": 573,
+        "drawing_interruptions_in_P0_raw": 752
+      }
+    },
+    "U3_conservative_clean_line_universe": {
+      "eligibility_rule": "ZL P0 locus after removing inline free comments and paragraph markers; drawing interruptions are hard segment breaks; exclude any locus with unresolved alternative/ligature/rare/unreadable/apostrophe constructs ([ ] { } @ ? or apostrophe); remaining content must contain only ASCII letters, period/comma separators, or whitespace.",
+      "eligible_lines": 2954,
+      "excluded_lines": 931,
+      "certain_period_separators": 20100,
+      "uncertain_comma_separators": 1812,
+      "drawing_hard_breaks": 503,
+      "minimum_preflight_requirements": {
+        "eligible_lines": 2500,
+        "certain_period_separators": 10000,
+        "uncertain_comma_separators": 1000
+      },
+      "requirements_pass": true
+    },
+    "scientific_metrics_opened": false,
+    "preflight_conclusion": "Authoritative files open, parse, and support the frozen populations, quire/bifolio cluster structures, separator classes, and BPE inputs required for URT-0."
+  },
+  "population_and_boundaries": {
+    "primary_text_population": "Step4A ordinary running-text loci with locus_type == P0.",
+    "U1_pair_population": "Adjacent tokens inside uninterrupted Step4A P0 segments; drawing interruptions split a line into hard segments and no U1 pair may cross one.",
+    "U2_population": "Raw/decomposed EVA character sequences of strict ZL P0 tokens. BPE merges are learned within transcribed tokens and cannot cross a period/comma separator in U2.",
+    "U3_population": "Conservative exactly recoverable ZL P0 raw loci defined by the frozen U3 eligibility rule; period and comma separators are erased before BPE; drawing interruptions remain hard breaks.",
+    "separator_classes": {
+      "certain": "ZL period separator '.'",
+      "uncertain": "ZL comma separator ','",
+      "drawing": "IVTFF <-> or <~>, treated as a hard structural break and never as an ordinary space"
+    },
+    "transcription_status": "EVA and its separators are observational coding units only. No glyph=letter, token=word, or separator=word-boundary identification is assumed."
+  },
+  "randomization_and_resampling_freeze": {
+    "base_seed": 20260830,
+    "U1_within_segment_shuffles": 100,
+    "U1_physical_bifolio_bootstrap_draws": 1500,
+    "U2_random_quire_partitions": 100,
+    "U3_randomization_repetitions_per_null": 50,
+    "U3_quire_bootstrap_draws": 1500,
+    "tie_break_rule": "Lexicographic order after frequency/count ties.",
+    "outcome_exposure_rule": "All decision-bearing U1/U2/U3 metrics are computed under the frozen implementation and revealed together. No arm outcome may alter another arm's representation, thresholds, or code."
+  },
+  "arms": {
+    "U1": {
+      "name": "EDGE_VS_WHOLE_TOKEN_ORDERING",
+      "role": "PRIMARY",
+      "observational_units": {
+        "edge_unit": "raw EVA last character of token t and raw EVA first character of token t+1",
+        "whole_token_unit": "Step4A strict blank-delimited token identity"
+      },
+      "token_identity_cap": {
+        "size": 2000,
+        "rule": "Keep the 1,999 most frequent token identities in the eligible U1 population; ties are lexicographic; map every remaining identity to one <OTHER> category."
+      },
+      "estimator": {
+        "observed_statistic": "plug-in adjacent mutual information",
+        "shuffle_correction": "Subtract mean MI over 100 independent within-segment token-order shuffles. Each uninterrupted segment is shuffled separately.",
+        "reported": [
+          "shuffle-corrected bits",
+          "share of marginal entropy of the predicted variable",
+          "physical-bifolio clustered 95% bootstrap interval"
+        ],
+        "primary_contrast": "edge_order_share minus capped whole-token-order_share, both expressed as percentage of the relevant predicted-variable marginal entropy"
+      },
+      "decision_gate": {
+        "PASS_if_all": [
+          "ZL primary edge_order_share > whole_token_order_share.",
+          "Physical-bifolio bootstrap 95% interval for the share difference has lower bound > 0.",
+          "ZL edge_order_share >= 2.0 percentage points, preventing a trivially tiny significant difference."
+        ],
+        "Currier_A_B": "Predeclared descriptive stability strata; not independent votes.",
+        "RF_status": "RF1b-e and RF1b-er are predeclared non-decision sensitivities if deterministic source-normalized token extraction can be completed without scientific choices. They cannot rescue a failed ZL primary."
+      }
+    },
+    "U2": {
+      "name": "RECURRENT_INTERMEDIATE_MULTI_SYMBOL_SCALE",
+      "role": "SECONDARY_INDEPENDENT_SIGNATURE",
+      "observational_unit": "BPE-derived units over decomposed/raw EVA symbols; analytical only.",
+      "BPE_freeze": {
+        "merge_checkpoints": [
+          0,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "training_scope": "within strict ZL P0 tokens; no merge crosses a transcribed token separator",
+        "merge_choice": "most frequent adjacent pair; lexicographic tie break",
+        "dependence_metric": "D_k = H(U_k) - H(U_{k,t+1} | U_{k,t}), in bits, where U_k is the unit stream after k merges. Transitions are accumulated within uninterrupted P0 line segments; line/drawing breaks are excluded.",
+        "reported": [
+          "D_k",
+          "D_k / H(U_k)",
+          "unit inventory size",
+          "unit occurrence count",
+          "mean raw-EVA span"
+        ]
+      },
+      "stability": {
+        "Currier_A_B": "fit separately, descriptive",
+        "leave_one_quire_out": "16 refits over the project's 16 quire codes",
+        "disjoint_halves": "100 fixed-seed random quire partitions; compare k=64 compound-unit overlap",
+        "heldout_quire_crossfit": "Learn ordered merges on 15 quires and apply without refitting to the omitted quire; score only the omitted quire; glyph-weight fold aggregation."
+      },
+      "decision_gate": {
+        "PASS_if_all": [
+          "Full-corpus minimum over the frozen checkpoints is at k=32 or k=64.",
+          "min(D32,D64) is at least 0.10 bits below both D0 and D128.",
+          "At least 12 of 16 leave-one-quire-out refits select k=32 or k=64.",
+          "Held-out-quire crossfit has its minimum among k=16,32,64 and that minimum is at least 0.10 bits below crossfit D0."
+        ],
+        "interpretation": "PASS establishes a robust early multi-symbol analytical scale under URT-0 only; it does not establish a unit inventory or functional ontology."
+      }
+    },
+    "U3": {
+      "name": "SPACE_ERASURE_AND_GRADED_SEPARATOR_PERMEABILITY",
+      "role": "SECONDARY_INDEPENDENT_SIGNATURE",
+      "primary_source": "ZL3b-n only",
+      "why_RF_not_gate": "RF generation-mode separator conventions differ materially from ZL; RF commas are much sparser in preflight. RF therefore cannot serve as a hard replication gate for the ZL certain/uncertain separator distinction.",
+      "procedure": {
+        "BPE_merge_count": 64,
+        "space_erasure": "Erase all eligible period and comma separator positions before BPE learning.",
+        "hard_breaks": "Line and drawing interruption boundaries remain uncrossable.",
+        "outcomes": [
+          "proportion of original certain separators crossed by a learned unit",
+          "proportion of original uncertain separators crossed by a learned unit",
+          "uncertain-minus-certain crossing-rate difference",
+          "uncertain/certain crossing-rate ratio"
+        ],
+        "null_1": "Within each line/segment, place the same number of separator positions uniformly at random among eligible inter-symbol positions; 50 repetitions.",
+        "null_2": "Permute each line's observed token-length multiset while preserving its number of tokens and line glyph string; 50 repetitions."
+      },
+      "decision_gate": {
+        "PASS_if_all": [
+          "Uncertain crossing rate > certain crossing rate.",
+          "Quire-bootstrap 95% interval for uncertain-minus-certain difference has lower bound > 0.",
+          "Uncertain/certain crossing-rate ratio >= 2.0.",
+          "Observed uncertain-minus-certain difference exceeds the 95th percentile of each frozen randomization-null distribution."
+        ],
+        "coordinate_geometry": "Not part of URT-0. Step5B line coordinates are not token-gap ground truth; URT-0 will not mutate into a new geometry/measurement programme."
+      }
+    }
+  },
+  "overall_decision_rule": {
+    "UNIT_SENSITIVE_REPRESENTATION_REQUIRED_FOR_PAT": "U1 PASS and at least one of U2 or U3 PASS.",
+    "MIXED_UNIT_SENSITIVITY": "At least one arm PASS, but the condition for UNIT_SENSITIVE_REPRESENTATION_REQUIRED_FOR_PAT is not met.",
+    "NO_COMPELLING_UNIT_SENSITIVITY_DEMONSTRATED_UNDER_URT0": "U1, U2, and U3 all fail their frozen gates without technical invalidity.",
+    "UNINTERPRETABLE_TECHNICAL": "A decision-bearing arm cannot be executed under the frozen actual path and no purely mechanical pre-outcome engineering correction can restore it without changing a scientific invariant."
+  },
+  "post_result_governance": {
+    "no_rescue": "After scientific outcome exposure, no thresholds, unit definitions, separator classes, eligibility rules, merge checkpoints, or decision rules may be changed inside URT-0.",
+    "PAT_effect": {
+      "if_UNIT_SENSITIVE_REPRESENTATION_REQUIRED_FOR_PAT": "Any later PAT design must carry multiple explicitly declared observational scales and may not use blank-delimited surface tokens as its sole Voynich relatum.",
+      "if_MIXED_UNIT_SENSITIVITY": "PAT may proceed only with explicit representation sensitivity and must not privilege a single unit scale without a new prospective justification.",
+      "if_NO_COMPELLING_UNIT_SENSITIVITY_DEMONSTRATED_UNDER_URT0": "URT-0 does not establish a reason to require multi-scale PAT, but it still does not prove surface tokens are true functional units."
+    },
+    "automatic_PAT_activation": false,
+    "corpus_merge": "NONE_UNTIL_RESULT_AND_SEPARATE_USER_AUTHORIZATION"
+  },
+  "external_source_context": {
+    "Rozanova_Temerev_2026": {
+      "role": "design motivation and method source; known before freeze",
+      "known_external_results_are_not_URT0_results": true,
+      "method_elements_mirrored": [
+        "shuffle-corrected adjacent mutual information",
+        "2,000-type token cap concept",
+        "BPE dependence gap D_k",
+        "32–64 early-scale stability logic",
+        "space-erasure permeability",
+        "quire-level stability/crossfit"
+      ]
+    },
+    "CAL0_CAL1": {
+      "role": "later PAT methodological calibration only",
+      "frozen_target_form": "F + C -> R",
+      "URT0_scientific_vote": "NONE_FOR_PSALMODY"
+    }
+  },
+  "formal_freeze_decision": "AUTHORIZE_AND_FREEZE_URT0_UNIT_REPRESENTATION_TRANSFER_AUDIT_AFTER_PASSING_ACTUAL_PATH_PREFLIGHT_NO_SCIENTIFIC_OUTCOME_EXPOSED_NO_TRUE_UNIT_CLAIM_NO_ASE_REOPENING_NO_PAT_OR_NOTATION_VOTE_EXECUTION_AUTHORIZED_UNDER_THIS_FROZEN_V0_1"
+}

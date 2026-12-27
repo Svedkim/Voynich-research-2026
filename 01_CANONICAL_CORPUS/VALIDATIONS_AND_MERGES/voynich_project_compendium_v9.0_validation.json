@@ -1,0 +1,85 @@
+{
+  "filename": "voynich_project_compendium_v9.0.json",
+  "bytes": 45324354,
+  "sha256": "8261f56629d07811b8d8e06f9d20e85a786f345226e8d5189356b94c6d2bd979",
+  "git_blob_sha1": "1d863e2c905ddef4597d37a2ac58e473808fab3b",
+  "root_count": 675,
+  "parent": {
+    "version": "v8.8.50",
+    "repository": "Svedkim/Voynich-Research",
+    "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.50.json",
+    "sha256": "9ad1c31c2a4c1bcc567c865dfb2b78fb8b3da3d8e3517cd33f0c13783d773ce6",
+    "git_blob_sha1": "530b42f3a2e6f5f0e28cfdfdfd94d6c4b9766563",
+    "bytes": 43594351,
+    "root_count": 665
+  },
+  "source_commit": "c01a214ae051384dca4dd9fa20660fd95df9e051",
+  "new_roots": [
+    "senior_open_scientific_reconnaissance_v1_0",
+    "senior_independent_reassessment_before_v9_0_v1_0",
+    "senior_historical_equivalence_by_task_v0_1",
+    "scientific_question_reconciliation_v1_3",
+    "senior_postfreeze_current_scientific_view_v0_5",
+    "active_research_state_v1_80",
+    "integrity_v9_0_reconnaissance_v0_1",
+    "v9_0_reconnaissance_release_manifest_v0_1",
+    "reconnaissance_validation_v9_0_v0_1",
+    "root_object_registry_v1_53"
+  ],
+  "unchanged_nonmetadata_roots": 664,
+  "historical_merge_history_rows_preserved": 106,
+  "status": "PASS_SCOPED_MECHANICAL_CHECKS_ONLY",
+  "release": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "junior_independent": true,
+  "canonical_installation": false,
+  "scientific_rerun": false,
+  "full_semantic_linter_run": false,
+  "checks": [
+    {
+      "check": "Parent bytes, Git identity and authority",
+      "result": "PASS"
+    },
+    {
+      "check": "All versioned input files",
+      "result": "PASS"
+    },
+    {
+      "check": "Unchanged inherited roots and merge records",
+      "result": "PASS"
+    },
+    {
+      "check": "All 398 rows, 49 dated updates and 28 routes",
+      "result": "PASS"
+    },
+    {
+      "check": "56 case treatments and 85 topical links",
+      "result": "PASS"
+    },
+    {
+      "check": "Six C10 scope decisions and eight clusters",
+      "result": "PASS"
+    },
+    {
+      "check": "16 prior topics and 16 relationships",
+      "result": "PASS"
+    },
+    {
+      "check": "Registry coverage and navigation",
+      "result": "PASS"
+    },
+    {
+      "check": "Graph and graphical navigation unchanged",
+      "result": "PASS"
+    },
+    {
+      "check": "Pause, nonactivation and five uncommissioned proposals",
+      "result": "PASS"
+    },
+    {
+      "check": "JSON roundtrip and ZIP member",
+      "result": "PASS"
+    }
+  ],
+  "scope": "Identity, coverage, reference, preservation and serialization checks. No new manuscript scoring, historical adjudication, human palaeographic validation or full semantic linter pass."
+}

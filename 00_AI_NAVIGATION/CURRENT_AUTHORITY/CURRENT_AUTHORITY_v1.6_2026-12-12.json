@@ -1,0 +1,69 @@
+{
+  "artifact_metadata": {
+    "title": "Senior GitHub authority transfer — existing v8.8.47",
+    "created": "2026-12-12",
+    "version": "1.6",
+    "status": "AUTHOR_DIRECTED_AUTHORITY_LOCATION_CHANGE",
+    "project": "Voynich Manuscript Research Project"
+  },
+  "author_decision": "Ok both are uploaded now bro and now Github takes authority. have a look and what should we do first?",
+  "scope": "Senior canonical corpus and live scientific navigation only; not a new corpus release or scientific activation.",
+  "current_authority": {
+    "version": "v8.8.47",
+    "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.47.json",
+    "repository": "Svedkim/Voynich-Research",
+    "branch": "main",
+    "bytes": 39866235,
+    "root_count": 642,
+    "sha256": "3c909ce43627ad6b12161b5f9ae5e6ec1e9d3eff6956320e36eba474ff60c1bd",
+    "git_blob_sha1": "edb4c4f056ef0e0b2fd12233a9e73008bbbe30e7",
+    "identity_basis": "Local original attachment SHA-256 and Git blob SHA-1 calculated and matched to the repository tree on 2026-12-12; not a full independent remote download.",
+    "validation": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47_validation.json",
+    "checksum": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47.json.sha256",
+    "prior_dropbox_activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v8.8.47_ACTIVATION_READBACK_2026-12-08.json",
+    "source_provenance": {
+      "dropbox_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.47.json",
+      "dropbox_file_id": "id:qfnq8vAZa_IAAAAAAABZgQ",
+      "dropbox_content_hash": "8e8ced1f03a53723de93c049bf18587834e67d3a5a5c8584bfad5eb80efc44de"
+    },
+    "activation_rule": "GitHub is the author-designated live Senior authority for the already activated v8.8.47. Any new version requires separate explicit approval, identity verification and live navigation readback."
+  },
+  "release_candidate": {
+    "version": "v8.8.48",
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "path": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48",
+    "entry": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/START_HERE_CANDIDATE.json",
+    "corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/voynich_project_compendium_v8.8.48.json",
+    "declared_sha256": "e624db4d9a9624c4db8d133790f0bdf165b2784ff2762cf2a75cf035faf97c5a",
+    "git_blob_sha1": "140b31c48b192ab388d94a043ea4af3990fe3149",
+    "bytes": 41003704,
+    "recovery_list": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/Scientific_Recovery_List.json",
+    "release_approved": false,
+    "installed": false
+  },
+  "previous_authority": {
+    "record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.5_2026-12-08.json",
+    "snapshot_commit": "8a270742835a286b25ddc4de4e15cb30f3cee1bf",
+    "provider": "Dropbox",
+    "role": "Historical authority and native evidence/source repository; not live Senior corpus authority."
+  },
+  "retrieval_rules": [
+    "Begin at GitHub main README_FIRST and START_HERE; current authority record supersedes historical Dropbox routing for the Senior corpus.",
+    "For native materials not yet migrated use their recorded Dropbox paths. Missing GitHub evidence is not missing science. Preserve all Dropbox originals.",
+    "Do not use candidate-only pointers as current authority before explicit release approval."
+  ],
+  "project_status": {
+    "senior": "PAUSED_PENDING_NEW_EVIDENCE",
+    "junior": "INDEPENDENT_UNCHANGED",
+    "graphical_research": "SEPARATE_UNCHANGED",
+    "new_experiment": false,
+    "scientific_evidential_vote": "NONE",
+    "automatic_successor_authorized": false
+  },
+  "prior_navigation_snapshot": {
+    "commit": "8a270742835a286b25ddc4de4e15cb30f3cee1bf",
+    "readme": "00_AI_NAVIGATION/README_FIRST.md",
+    "start_here": "00_AI_NAVIGATION/START_HERE.json"
+  },
+  "limitations": "The v8.8.48 full package SHA-256 has not been independently replayed here. The original audit PDF is not yet in GitHub; its source register is present. Existing Dropbox navigation was not modified."
+}

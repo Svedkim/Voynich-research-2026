@@ -1,0 +1,507 @@
+{
+ "note": "structural smoke tests only; no Study #2 target computed",
+ "tests": [
+  {
+   "test": "pinned Step 4A and split hashes match",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "layout template currierB_primary/evaluation matches prereg counts",
+   "pass": true,
+   "detail": "{'bifolios': 6, 'pages': 25, 'lines': 568, 'tokens': 4903, 'paragraphs': 69}"
+  },
+  {
+   "test": "layout template currierB_primary/full matches prereg counts",
+   "pass": true,
+   "detail": "{'bifolios': 13, 'pages': 54, 'lines': 1150, 'tokens': 9762, 'paragraphs': 161}"
+  },
+  {
+   "test": "layout template currierB_strict_holdout/evaluation matches prereg counts",
+   "pass": true,
+   "detail": "{'bifolios': 4, 'pages': 17, 'lines': 283, 'tokens': 2669, 'paragraphs': 48}"
+  },
+  {
+   "test": "layout template currierB_strict_holdout/full matches prereg counts",
+   "pass": true,
+   "detail": "{'bifolios': 9, 'pages': 38, 'lines': 540, 'tokens': 4763, 'paragraphs': 92}"
+  },
+  {
+   "test": "layout template currierA_secondary/evaluation matches prereg counts",
+   "pass": true,
+   "detail": "{'bifolios': 13, 'pages': 54, 'lines': 709, 'tokens': 4821, 'paragraphs': 108}"
+  },
+  {
+   "test": "layout template currierA_secondary/full matches prereg counts",
+   "pass": true,
+   "detail": "{'bifolios': 27, 'pages': 111, 'lines': 1482, 'tokens': 10017, 'paragraphs': 225}"
+  },
+  {
+   "test": "evaluation scope refused for fitting",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "calibration loader returns only primary-B calibration bifolios",
+   "pass": true,
+   "detail": "582 lines"
+  },
+  {
+   "test": "F1 loader cremma emits tokens, alphabet within a-z",
+   "pass": true,
+   "detail": "54512 tokens, alphabet size 26"
+  },
+  {
+   "test": "F1 loader forme_of_cury emits tokens, alphabet within a-z",
+   "pass": true,
+   "detail": "10921 tokens, alphabet size 26"
+  },
+  {
+   "test": "F1 loader viandier emits tokens, alphabet within a-z",
+   "pass": true,
+   "detail": "12905 tokens, alphabet size 23"
+  },
+  {
+   "test": "F1 loader kalevala emits tokens, alphabet within a-z",
+   "pass": true,
+   "detail": "68287 tokens, alphabet size 19"
+  },
+  {
+   "test": "F1 loader faust emits tokens, alphabet within a-z",
+   "pass": true,
+   "detail": "30959 tokens, alphabet size 26"
+  },
+  {
+   "test": "F1 cremma laid out to primary-B full template",
+   "pass": true,
+   "detail": "{\"template_tokens\": 9762, \"stream_tokens_used\": 9762, \"cyclic_repeats\": 0, \"stream_tokens_available\": 54512}"
+  },
+  {
+   "test": "F1 forme_of_cury laid out to primary-B full template",
+   "pass": true,
+   "detail": "{\"template_tokens\": 9762, \"stream_tokens_used\": 9762, \"cyclic_repeats\": 0, \"stream_tokens_available\": 10921}"
+  },
+  {
+   "test": "F1 viandier laid out to primary-B full template",
+   "pass": true,
+   "detail": "{\"template_tokens\": 9762, \"stream_tokens_used\": 9762, \"cyclic_repeats\": 0, \"stream_tokens_available\": 12905}"
+  },
+  {
+   "test": "F1 kalevala laid out to primary-B full template",
+   "pass": true,
+   "detail": "{\"template_tokens\": 9762, \"stream_tokens_used\": 9762, \"cyclic_repeats\": 0, \"stream_tokens_available\": 68287}"
+  },
+  {
+   "test": "F1 faust laid out to primary-B full template",
+   "pass": true,
+   "detail": "{\"template_tokens\": 9762, \"stream_tokens_used\": 9762, \"cyclic_repeats\": 0, \"stream_tokens_available\": 30959}"
+  },
+  {
+   "test": "CREMMA perturbation deterministic for fixed seed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "CREMMA perturbation differs for different seed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "CREMMA perturbation p_space within [0.10, 0.25]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "CREMMA perturbation merges/splits balanced (merges - splits in {0, 1}, half rounded up)",
+   "pass": true,
+   "detail": "example {'seed': 20261224, 'p_space': 0.1171763401033967, 'spaces': 399, 'changed_spaces': 48, 'merges': 24, 'splits_requested': 24, 'splits_done': 24, 'tokens_in': 400, 'tokens_after_space_ops': 400, 'tokens_respellable_changed': 59}"
+  },
+  {
+   "test": "variant rule applicability: single e -> ee not offered inside ee",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "variant map has the 12 directed rules of prereg 11.4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "perturbed CREMMA laid out to primary-B full template",
+   "pass": true,
+   "detail": "{\"seed\": 20261224, \"p_space\": 0.1171763401033967, \"spaces\": 54511, \"changed_spaces\": 6481, \"merges\": 3241, \"splits_requested\": 3240, \"splits_done\": 3240, \"tokens_in\": 54512, \"tokens_after_space_ops\": 54511, \"tokens_respellable_changed\": 7059}"
+  },
+  {
+   "test": "rugg_cardan currierB_primary: deterministic for fixed seed",
+   "pass": true,
+   "detail": "f30cf8b17f2afc53"
+  },
+  {
+   "test": "rugg_cardan currierB_primary: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "rugg_cardan currierB_primary: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 1150, \"tokens\": 9762, \"types\": 3163, \"paragraphs\": 161, \"bifolios\": 13}"
+  },
+  {
+   "test": "rugg_cardan currierB_primary: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char2 currierB_primary: deterministic for fixed seed",
+   "pass": true,
+   "detail": "64d1b8c22dc229a5"
+  },
+  {
+   "test": "markov_char2 currierB_primary: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char2 currierB_primary: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 1150, \"tokens\": 9762, \"types\": 3978, \"paragraphs\": 161, \"bifolios\": 13}"
+  },
+  {
+   "test": "markov_char2 currierB_primary: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char3 currierB_primary: deterministic for fixed seed",
+   "pass": true,
+   "detail": "f57d80a8fc7adbfc"
+  },
+  {
+   "test": "markov_char3 currierB_primary: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char3 currierB_primary: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 1150, \"tokens\": 9762, \"types\": 4531, \"paragraphs\": 161, \"bifolios\": 13}"
+  },
+  {
+   "test": "markov_char3 currierB_primary: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_word2 currierB_primary: deterministic for fixed seed",
+   "pass": true,
+   "detail": "65d82b55d7bf8c39"
+  },
+  {
+   "test": "markov_word2 currierB_primary: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_word2 currierB_primary: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 1150, \"tokens\": 9762, \"types\": 1740, \"paragraphs\": 161, \"bifolios\": 13}"
+  },
+  {
+   "test": "markov_word2 currierB_primary: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "slot_grammar_f3 currierB_primary: deterministic for fixed seed",
+   "pass": true,
+   "detail": "6035115a8dbeccb6"
+  },
+  {
+   "test": "slot_grammar_f3 currierB_primary: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "slot_grammar_f3 currierB_primary: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 1150, \"tokens\": 9762, \"types\": 1307, \"paragraphs\": 161, \"bifolios\": 13}"
+  },
+  {
+   "test": "slot_grammar_f3 currierB_primary: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "rugg_cardan currierB_strict_holdout: deterministic for fixed seed",
+   "pass": true,
+   "detail": "578e6dbd3d7a2cb3"
+  },
+  {
+   "test": "rugg_cardan currierB_strict_holdout: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "rugg_cardan currierB_strict_holdout: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 540, \"tokens\": 4763, \"types\": 2006, \"paragraphs\": 92, \"bifolios\": 9}"
+  },
+  {
+   "test": "rugg_cardan currierB_strict_holdout: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char2 currierB_strict_holdout: deterministic for fixed seed",
+   "pass": true,
+   "detail": "d3e085c9e61a4202"
+  },
+  {
+   "test": "markov_char2 currierB_strict_holdout: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char2 currierB_strict_holdout: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 540, \"tokens\": 4763, \"types\": 2388, \"paragraphs\": 92, \"bifolios\": 9}"
+  },
+  {
+   "test": "markov_char2 currierB_strict_holdout: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char3 currierB_strict_holdout: deterministic for fixed seed",
+   "pass": true,
+   "detail": "20d3ee45c4cab9be"
+  },
+  {
+   "test": "markov_char3 currierB_strict_holdout: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char3 currierB_strict_holdout: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 540, \"tokens\": 4763, \"types\": 2985, \"paragraphs\": 92, \"bifolios\": 9}"
+  },
+  {
+   "test": "markov_char3 currierB_strict_holdout: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_word2 currierB_strict_holdout: deterministic for fixed seed",
+   "pass": true,
+   "detail": "1e3f1fac3e126762"
+  },
+  {
+   "test": "markov_word2 currierB_strict_holdout: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_word2 currierB_strict_holdout: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 540, \"tokens\": 4763, \"types\": 1011, \"paragraphs\": 92, \"bifolios\": 9}"
+  },
+  {
+   "test": "markov_word2 currierB_strict_holdout: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "slot_grammar_f3 currierB_strict_holdout: deterministic for fixed seed",
+   "pass": true,
+   "detail": "636cceb999533888"
+  },
+  {
+   "test": "slot_grammar_f3 currierB_strict_holdout: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "slot_grammar_f3 currierB_strict_holdout: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 540, \"tokens\": 4763, \"types\": 647, \"paragraphs\": 92, \"bifolios\": 9}"
+  },
+  {
+   "test": "slot_grammar_f3 currierB_strict_holdout: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "rugg_cardan currierA_secondary: deterministic for fixed seed",
+   "pass": true,
+   "detail": "52ed79ad961a325a"
+  },
+  {
+   "test": "rugg_cardan currierA_secondary: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "rugg_cardan currierA_secondary: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 1482, \"tokens\": 10017, \"types\": 3665, \"paragraphs\": 225, \"bifolios\": 27}"
+  },
+  {
+   "test": "rugg_cardan currierA_secondary: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char2 currierA_secondary: deterministic for fixed seed",
+   "pass": true,
+   "detail": "ce20e3c728fa6e93"
+  },
+  {
+   "test": "markov_char2 currierA_secondary: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char2 currierA_secondary: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 1482, \"tokens\": 10017, \"types\": 4510, \"paragraphs\": 225, \"bifolios\": 27}"
+  },
+  {
+   "test": "markov_char2 currierA_secondary: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char3 currierA_secondary: deterministic for fixed seed",
+   "pass": true,
+   "detail": "a8a018a2768b1f5d"
+  },
+  {
+   "test": "markov_char3 currierA_secondary: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_char3 currierA_secondary: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 1482, \"tokens\": 10017, \"types\": 5375, \"paragraphs\": 225, \"bifolios\": 27}"
+  },
+  {
+   "test": "markov_char3 currierA_secondary: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_word2 currierA_secondary: deterministic for fixed seed",
+   "pass": true,
+   "detail": "c0e42ad0eb8a9e3f"
+  },
+  {
+   "test": "markov_word2 currierA_secondary: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "markov_word2 currierA_secondary: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 1482, \"tokens\": 10017, \"types\": 2168, \"paragraphs\": 225, \"bifolios\": 27}"
+  },
+  {
+   "test": "markov_word2 currierA_secondary: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "slot_grammar_f3 currierA_secondary: deterministic for fixed seed",
+   "pass": true,
+   "detail": "94cecaca92b8846e"
+  },
+  {
+   "test": "slot_grammar_f3 currierA_secondary: different seed gives different corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "slot_grammar_f3 currierA_secondary: layout matches template line by line",
+   "pass": true,
+   "detail": "{\"lines\": 1482, \"tokens\": 10017, \"types\": 1953, \"paragraphs\": 225, \"bifolios\": 27}"
+  },
+  {
+   "test": "slot_grammar_f3 currierA_secondary: tokens non-empty strings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "naibbe currierB_primary: deterministic",
+   "pass": true,
+   "detail": "fbb5086363a38a93"
+  },
+  {
+   "test": "naibbe currierB_primary: different seed differs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "naibbe currierB_primary: layout matches template; no cyclic repeat",
+   "pass": true,
+   "detail": "{\"template_tokens\": 9762, \"stream_tokens_used\": 9762, \"cyclic_repeats\": 0, \"stream_tokens_available\": 34645}"
+  },
+  {
+   "test": "timm currierB_primary: deterministic",
+   "pass": true,
+   "detail": "99239d0dece7c1230b4f58491dc282300fb57c21ef4488f5286fc6e00c31c7e0"
+  },
+  {
+   "test": "timm currierB_primary: different seed differs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "timm currierB_primary: layout matches template; no cyclic repeat",
+   "pass": true,
+   "detail": "{\"template_tokens\": 9762, \"stream_tokens_used\": 9762, \"cyclic_repeats\": 0, \"stream_tokens_available\": 13233, \"raw_output_sha256\": \"99239d0dece7c1230b4f58491dc282300fb57c21ef4488f5286fc6e00c31c7e0\"}"
+  },
+  {
+   "test": "naibbe currierA_secondary: deterministic",
+   "pass": true,
+   "detail": "fc02ac9b8ae40c7e"
+  },
+  {
+   "test": "naibbe currierA_secondary: different seed differs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "naibbe currierA_secondary: layout matches template; no cyclic repeat",
+   "pass": true,
+   "detail": "{\"template_tokens\": 10017, \"stream_tokens_used\": 10017, \"cyclic_repeats\": 0, \"stream_tokens_available\": 34645}"
+  },
+  {
+   "test": "timm currierA_secondary: deterministic",
+   "pass": true,
+   "detail": "99239d0dece7c1230b4f58491dc282300fb57c21ef4488f5286fc6e00c31c7e0"
+  },
+  {
+   "test": "timm currierA_secondary: different seed differs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "timm currierA_secondary: layout matches template; no cyclic repeat",
+   "pass": true,
+   "detail": "{\"template_tokens\": 10017, \"stream_tokens_used\": 10017, \"cyclic_repeats\": 0, \"stream_tokens_available\": 13233, \"raw_output_sha256\": \"99239d0dece7c1230b4f58491dc282300fb57c21ef4488f5286fc6e00c31c7e0\"}"
+  },
+  {
+   "test": "timm jar reproduces frozen seed-19 output byte for byte",
+   "pass": true,
+   "detail": "1e954a17b157e83f04ea21353ba877f70084b828b812fab3944347ac2888dc11"
+  },
+  {
+   "test": "timm K=20 fresh seeds generated, all reproducible on rerun, all distinct",
+   "pass": true,
+   "detail": "min tokens 12693"
+  }
+ ],
+ "passed": 100,
+ "failed": 0
+}

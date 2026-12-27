@@ -1,0 +1,41 @@
+from,to,type,implication
+OPEN-FAM2,BOUND-BND2,SCORER_INHERITANCE,BND2 applies the inherited FAM2 paragraph-START scorer to post-drawing tokens.
+OPEN-FAM2,RS-RS1,SCORER_INHERITANCE,RS1 applies the inherited FAM2 scorer to STAR-only entry starts.
+OPEN-LO1,BOUND-BND3,SCORER_INHERITANCE,BND3 applies the inherited LO1 scorer after first drawing interruptions.
+OPEN-LO1,BOUND-BND4O,SCORER_INHERITANCE,BND4-O applies the same LO1 scorer after later interruptions.
+OPEN-LO1,BOUND-BND6,SCORER_INHERITANCE,BND6 compares inherited LO1 and TC1 affinities at collision targets.
+OPEN-LO1,RS-RS2,SCORER_INHERITANCE,RS2 uses the LO1 axis for STAR-only entries.
+TERM-TC1,BOUND-BND1,SCORER_INHERITANCE,BND1 applies the inherited TC1 terminal scorer at pre-drawing targets.
+TERM-TC1,BOUND-BND4S,SCORER_INHERITANCE,BND4-S applies the inherited TC1 scorer at later pre-boundary targets.
+TERM-TC1,BOUND-BND6,SCORER_INHERITANCE,BND6 compares inherited TC1 and LO1 affinities.
+TERM-TC1,BOUND-SOB1,SCORER_INHERITANCE,SOB1 inherits the TC1/BND1 scorer architecture and is not an independent TC1 replication.
+BOUND-BND1,BOUND-BND4S,TARGET_POPULATION_EXTENSION,BND4-S extends the boundary population from first to later interruptions.
+BOUND-BND1,BOUND-SOB1,PHYSICAL_GEOMETRY_DISCRIMINATOR,SOB1 holds the physical obstacle fixed while inheriting BND1 logic.
+BOUND-BND3,BOUND-BND4O,TARGET_POPULATION_EXTENSION,BND4-O tests later recurrence of the BND3 post-boundary affinity.
+BOUND-BND3,BOUND-BND6,TARGET_POPULATION_OVERLAP,BND6 uses collision targets carrying opening and closure roles from the same boundary architecture.
+PROD-01,BOUND-BND1,SOURCE_GROUNDED_CONTEXT,Outline-before-text gives temporal availability to the obstacle geometry but does not prove token selection causation.
+PROD-01,BOUND-SOB1,SOURCE_GROUNDED_CONTEXT,The same physical obstacle was generally already present during text placement; the experiment remains association evidence.
+RS-DP1,RS-DP2,ONTOLOGY_REVISION,DP2 simplified the visual ontology after DP1 failed compound state reliability.
+RS-RS0,RS-RS1,STRUCTURAL_FOLLOW_UP,RS1 tests one token-opening interpretation after the STAR/paragraph crosswalk.
+RS-RS0,RS-RS2,STRUCTURAL_FOLLOW_UP,RS2 tests ordinary line-opening affinity after the STAR/paragraph crosswalk.
+RS-RS0,RS-RS3,REUSED_DATA_FOLLOW_UP,RS3 is a broader reused-data discriminator derived from the same structural discovery.
+RS-RS0,F116R-FORENSIC,DISCOVERY_CONTEXT,The STAR-entry structure supplied the visible register segmentation used in f116r forensics.
+GOV-CORE,BOUND-BND1,GOVERNANCE_APPLIES,Later boundary tests are interpreted under the mature capability/calibration/freeze/stop constitution.
+GOV-CORE,RS-RS0,GOVERNANCE_APPLIES,"Recipe/Stars tests remain bounded by calibration, annotation and nonpromotion rules."
+BOUND-BND1,ROBUST-PHASEB,INTERNAL_ROBUSTNESS_REVALIDATION,Phase B reproduces and stress-tests BND1 under same-manuscript representation and cluster sensitivity; the result constrains portability but does not count as an independent confirmation vote.
+BOUND-BND3,ROBUST-PHASEB,INTERNAL_ROBUSTNESS_REVALIDATION,Phase B reproduces and stress-tests BND3 under same-manuscript representation and cluster sensitivity; the result constrains portability but does not count as an independent confirmation vote.
+BOUND-BND4S,ROBUST-PHASEB,INTERNAL_ROBUSTNESS_REVALIDATION,Phase B reproduces and stress-tests BND4-S under same-manuscript representation and cluster sensitivity; the result constrains portability but does not count as an independent confirmation vote.
+BOUND-SOB1,ROBUST-PHASEB,INTERNAL_ROBUSTNESS_REVALIDATION,Phase B reproduces and stress-tests SOB1 under same-manuscript representation and cluster sensitivity; the result constrains portability but does not count as an independent confirmation vote.
+BOUND-BND1,MECH0-T03,TARGET_POPULATION_OVERLAP,T03 boundary cases derive from established pictorial interruption populations; no independent boundary vote.
+BOUND-BND3,MECH1-T1,SCORER_INHERITANCE,MECH1-T1 directly reuses frozen BND3 post-boundary LO1 outcomes.
+BOUND-BND4O,MECH1-T1,SCORER_INHERITANCE,MECH1-T1 directly reuses frozen BND4-O later-boundary LO1 outcomes.
+BOUND-BND1,MECH1-T2,SCORER_INHERITANCE,MECH1-T2 obstacle outcomes inherit frozen BND1 target STOP scores.
+TERM-TC1,MECH1-T2,SCORER_INHERITANCE,MECH1-T2 outcome is the held-out TC1 surface_form STOP probability; this is not an independent TC1 confirmation.
+TERM-LC2,MECH1-T2,DESIGN_CONTEXT,"LC2 motivated the extent question, but T2 asks calibration of STOP-form affinity conditional on selected closures and does not contradict LC2 stopping-hazard evidence."
+MECH1-T1,MECH-SYN,EXPLANATORY_RANKING,Integration synthesis summarizes the frozen MECH outcome; it adds no independent manuscript evidence.
+MECH1-T2,MECH-SYN,EXPLANATORY_RANKING,Integration synthesis summarizes the frozen MECH outcome; it adds no independent manuscript evidence.
+FOUND-TOK,SVR0-L06-RECON,REPRESENTATION_INHERITANCE,"{""from"": ""FOUND-TOK"", ""note"": ""L06 uses the frozen Step4B occupied-slot family representation; reconnaissance selection itself contributes no independent evidence vote."", ""to"": ""SVR0-L06-RECON"", ""type"": ""REPRESENTATION_INHERITANCE""}"
+SVR0-L06-RECON,SVR0-L06-MC1,DISCOVERY_DERIVATION,"{""from"": ""SVR0-L06-RECON"", ""note"": ""MC1 prospectively tests the reconnaissance-selected fixed L06 family on the same manuscript under a frozen page\u00d7coarse-token-role exact-member closure; discovery-derived, not independent replication."", ""to"": ""SVR0-L06-MC1"", ""type"": ""DISCOVERY_DERIVATION""}"
+FOUND-TOK,SVR0-L06-MC1,REPRESENTATION_INHERITANCE,"{""from"": ""FOUND-TOK"", ""note"": ""The fixed 29-member family and exact surface-member identities derive from the frozen Step4B representation."", ""to"": ""SVR0-L06-MC1"", ""type"": ""REPRESENTATION_INHERITANCE""}"
+SVR0-L06-MC1,SVR0-L06-POS1,PROSPECTIVE_SAME_MANUSCRIPT_CONFOUND_STRENGTHENING,"{""from"": ""SVR0-L06-MC1"", ""note"": ""POS1 preserves the same F/C/R relation and D_echo estimand while prospectively strengthening single-occurrence positional marginals. It is not a second independent vote; MC1 and POS1 p-values must not be combined."", ""to"": ""SVR0-L06-POS1"", ""type"": ""PROSPECTIVE_SAME_MANUSCRIPT_CONFOUND_STRENGTHENING""}"
+FOUND-POS,SVR0-L06-POS1,REPRESENTATION_INHERITANCE,"{""from"": ""FOUND-POS"", ""note"": ""The POS1 capped bidirectional distance-2 coordinate is deterministic from Step4A line ordinal and line length and was frozen before the real POS1 null exposure."", ""to"": ""SVR0-L06-POS1"", ""type"": ""REPRESENTATION_INHERITANCE""}"

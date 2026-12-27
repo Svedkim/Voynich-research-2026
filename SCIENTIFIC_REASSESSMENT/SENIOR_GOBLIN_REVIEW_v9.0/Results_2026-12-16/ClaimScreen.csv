@@ -1,0 +1,57 @@
+id,witness,previous_links,literal_locus_strings,assessment
+H01,f18v.9 and f23r.9 on sheet C2 correspond to successive rows f21v.2 and f21v.3 on C4.,r37 r365,f23r.9,Established local ordinal correspondence
+H02,"The f18 openings and three additional pairs, especially f1r.20 and f68r1.1 where both following groups start with ch.",r330 r378,,Local opening resemblance; proposed general spacing consequence fails
+H03,"The second rows of f18v and f21v, also used in H02. H01 reuses f21v.2.",r365,,Established local duplication and nonmetric recurrence
+H04,"Passages on f18v and f21v containing ykcho, with a third strict ZL occurrence at f86v3.20.",r365,,Rare shared group worth retaining; longer-order inference weak
+H05,"Rows 6–7 of f23r and f23v, with a competing ending on f23v.3.",r125 r365,,Established two-row local resemblance on f23
+H06,The concealed rows f21v.4 and f21v.7 in the herbal forecast.,r366,,Three specified forecasts failed
+S01,"Sheet C2, f18 and f23, compared with C4, f20 and f21, in quire 3.",r73 r76 r117,f23r.9,Retain contrast; reject drawing-break-only explanation
+S02,"Sheet A3, f3 and f6, especially ckham on f6r.6, cthom on f6r.12 and dam on f6v.5.",r76 r128,,Immediate obstacle explanation rejected for observed f6 cases; sheet uniformity open
+S03,"Eight comparable terminal additions on C2, a curl on C4 and a paragraph-ending comparison.",r29 r142,,Reject strict rule at measured preceding ink endpoint; flexible guide open
+S04,"Seven dotted ZL occurrences of daiin.dam, including facing pages f22v.8 and f23r.2.",r117 r174 r377,,Retain recurrence across stopping situations; continuation mechanism open
+S05,The first dam at the blue petal tip on f23v.8 and five daiin shapes from that page.,r193,,Width-only feasibility ordering fails conditionally; stroke attribution open
+S06,"Raised shapes at broad qod endings on f22v.1 and f50v.8, compared with f104r.5 and f111r.29.",r378,,Reject overhang-only and obligatory final-qod rules; mark identity open
+S07,"A patch on f78v, its proposed source on f81r and a pale patch on the reverse at f78r.",r116,,Unresolved contact/transfer proposal
+S08,Approaches to y.s on f18v.2 and f21r.9 across sheets C2 and C4.,r29 r142,,Descriptive contrast survives; causal comparison remains unmatched
+P01,"The large drawings on f18v and f23r, on one face of sheet C2, and the corresponding miniatures on f102r2.",r201 r202 r203,,Real design resemblance and historical same-face relationship
+P02,"The three indexed qokeees occurrences on f18v.6, f23r.9 and f113r.35.",r201,f23r.9,Rare form recurs; fixed third rank is not robust
+P03,The lower design on f18v and miniature 212 on f102r2.,r203 r205,,Strong recurring component design
+P04,"The 1,900-pixel root bar on f23r, its proposed 965- and 935-pixel components, and miniature 213 on f102r2.",r203,,One visible attachment; unit-of-depiction unresolved
+P05,The ZL labels koldarod and odalydary near the f102r2 miniatures and the corresponding herbal prose searches.,r205 r207 r208 r209 r210,,Whole-label absence is real; semantic linkage unestablished
+P06,"One row, f18v.7, and the occurrence of qokol.daiin on f102r2.18.",r205 r206,,One real occurrence participates in several analyses
+P07,"The interval before dom in ykol.dom on f18v.10 and in pydchdom.chy on f23r.1, with two additional measured intervals.",,,Same ending letters have unequal boundary support
+T01,Two adjacent copies of olkain on f81v.2.,r195 r378,,Local repeat contracts mostly through its internal interval
+T02,Repeated openings on f20v and f22v and the placement exercise on f101v.19.,,,Universal repeat contraction and compulsory redistribution fail
+T03,"Adjacent and separated copies on f75v, including f75v.47, and the longer resemblance on f79v and f81r.",,,Spacing variation is not confined to immediate repeats
+T04,"The triple chol.daiin.chkaiin on f21r.12 and f28v.5, followed by the separate screen of 19 cross-sheet pairs.",r195 r317 r375,,Exterior rank reversal established; large internal contrast not found in bounded screen
+T05,The opening or.aiin and later return ol.kor on f33r.5 and f39v.5 in expanded RF.,r369 r371,,Rare opening/return resemblance survives; single scaling does not
+T06,The M1 quartet ol.shedy.qokedy.qokeedy on f75v.47 and f84r.22 in ZL.,r37 r89 r365 r372,f84r.22,Longer recurrence is representation-sensitive
+T07,"Thirty-two new crops on f108v and f111r, both on sheet T6, with eight earlier examples used only as a guide.",r378,,Guided C/cc recognition established locally; older contact constraint remains separate
+T08,"Five bounded olkor runs on f33r.5, f39v.5, f95r1.8, f95r2.6 and f101v.15 in that order.",r217 r246,,Five bounded runs span distinct local spacing regimes
+T09,"The 64 single-answer ZL masks among 12,978 eligible quartets, spanning 62 target rows on 21 sheets.",r11 r367 r368 r371,,Retrospective conditional reconstruction advantage over weak baselines; little extra over pooled triples
+T10,The pair daiin.chkaiin on f28v.5 and the right-aligned row f28v.6.,r374,,"Isolated rightward repeat is real, purpose unknown"
+T11,The f99v prose and label readings of doldam in IT.,r43 r323 r330,,A larger gap is not a deterministic editorial separator
+T12,The second copy in ytedy.ytedy.dar on f81v.13 and the corresponding tedy.dar on f84r.32.,r19 r378,,Visible opening variation in a recurring local context
+R01,The sequence chy.daiin.chey at f27r.3 and f32v.2.,r377,,Established
+R02,"Gemini on f72r2, with sixteen figures, fifteen apparent raised stars and fifteen labels.",r60,,Established
+R03,Ten stacks of writing beside ten curved streams on f75v.,r322,,Partially resolved
+R04,The reversed f100 motifs selected while the writing was hidden.,r205,,Rejected
+R05,"The order of inscriptions on f88r and f99v with vessel inscriptions excluded, and the masked comparison of roots A3 and B5.",r327,,Exhausted
+R06,"A stem crossing on f27r, split blocks on f99v and stream assignments on f75v, also used in R01, R08 and R03.",r59 r60 r61 r305 r306 r386 r387 r390,,Exhausted
+R07,The inscription daiisaly between the bulb and cylinder on f102v1.4.,r207,,Exhausted
+R08,"The f99v blocks also used in the f88r comparison, with the vessel inscription outside the masked crop.",r327,,Established
+Z01,Five selected outer oteos starts in ZL and a second Libra occurrence on f72v1.1.,,,Established
+Z02,"The gap on Leo, f72v3, and the step on Scorpio, f73r, relative to the selected openings.",r220,,Exhausted
+Z03,"The running pair al.oteey on the two Taurus panels, f71v.1 and f72r1.1, on sheet K1.",,,Exhausted
+Z04,"The selected outer openings and inner stars on Virgo, f72v2, and Scorpio, f73r.",,,Rejected
+Z05,"Twelve zodiac panels and 24 inner inscriptions, with an interruption on Cancer, f72r3.",,,Established
+Z06,"Inner oteos starts on Dark Taurus, f72r1.18, and Cancer, f72r3.34.",,,Partially resolved
+Z07,"Light Aries f71r, the reversed held star on Dark Aries f70v1.6 and 32 interfigure gaps on f73r and f73v.",r94 r220 r223,,Partially resolved
+Z08,"Label and running-band otaiin on the Taurus panels, f71v and f72r1.",r217,,Rejected
+Z09,"The 783 adjacent ZL positions in 36 zodiac running inscriptions, including Pisces f70v2.32, Dark Taurus f72r1.18 and Gemini f72r2.6.",,,Established
+Z10,"The divided pair in Z09 and the 4,551 nine-character windows obtained by ignoring divisions in ZL zodiac running text.",,,Established
+Z11,"ZL oteos starts in the innermost and outermost bands, including Dark Taurus f72r1.18.",,,Exhausted
+Z12,The two inner openings on Cancer f72r3.34 and their proposed counterparts farther out.,r217,,Partially resolved
+Z13,The proposed inner Libra start and the two outer occurrences on f72v1.1.,r217,,Partially resolved
+Z14,Shared labels on Dark Taurus f72r1.8 and .16 and Gemini f72r2.7 and .12.,r60,,Rejected
+Z15,"Pisces labels on f70v2 and prose on f107r, with a separate comparison between f57v and f77v.",,,Partially resolved

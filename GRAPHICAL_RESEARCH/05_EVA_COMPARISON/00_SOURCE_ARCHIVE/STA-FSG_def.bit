@@ -1,0 +1,43 @@
+##BIT  STA1 FSG-
+#=~
+<(comment)>
+#(comment) 
+A1  O
+A2  G
+A3  A
+B1  8
+B2  E
+B3  K
+B4  6
+B5  7
+C1  R
+C2  2
+D1  4
+E1  I
+E2  L
+F1  N
+F2  II
+F3  IR
+G1  M
+G2  III
+G3  IIR
+H1  IM
+H2  IIM
+H3  IIIR
+J1  C
+K1  T
+K2  CC
+L1  S
+M1  CCC
+N1  CCCC
+P1  P
+P2  F
+Q1  D
+Q2  H
+T1  PZ
+T2  FZ
+U1  DZ
+U2  HZ
+X1  Y
+X2  V
+Z1  ?

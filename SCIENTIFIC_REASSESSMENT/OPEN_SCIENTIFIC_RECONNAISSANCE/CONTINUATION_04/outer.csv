@@ -1,0 +1,69 @@
+panel,row,image,cx,cy,strip_radius,group,form,approx_deg,sector,uncertain
+Pisces,f70v2.1,1006200,2015,1740,1300,39,chokain,277.7,before,0
+Pisces,f70v2.1,1006200,2015,1740,1300,40,otalal,288.5,before,0
+Pisces,f70v2.1,1006200,2015,1740,1300,41,oteeam,297.7,focus,0
+Pisces,f70v2.1,1006200,2015,1740,1300,1,okcheo,308.7,after,0
+Pisces,f70v2.1,1006200,2015,1740,1300,2,dar,315.8,after,0
+Pisces,f70v2.1,1006200,2015,1740,1300,3,otey,321.2,after,0
+Dark Aries,f70v1.1,1006201,1670,1672,1130,29,cheokeo,271.3,margin,0
+Dark Aries,f70v1.1,1006201,1670,1672,1130,30,otaiin,283.6,before,0
+Dark Aries,f70v1.1,1006201,1670,1672,1130,31,shes,293.2,focus,0
+Dark Aries,f70v1.1,1006201,1670,1672,1130,32,toar,300.0,focus,0
+Dark Aries,f70v1.1,1006201,1670,1672,1130,33,oly,308.6,after,0
+Dark Aries,f70v1.1,1006201,1670,1672,1130,34,daly,314.8,after,0
+Dark Aries,f70v1.1,1006201,1670,1672,1130,35,sheal,322.9,margin,0
+Light Aries,f71r.1,1006202,1280,1760,1180,31,choeky,271.5,margin,1
+Light Aries,f71r.1,1006202,1280,1760,1180,32,choly,280.7,before,0
+Light Aries,f71r.1,1006202,1280,1760,1180,1,olkeeody,304.5,focus,0
+Light Aries,f71r.1,1006202,1280,1760,1180,2,okody,316.8,after,0
+Light Taurus,f71v.1,1006203,1425,1420,900,35,cheols,273.5,margin,0
+Light Taurus,f71v.1,1006203,1425,1420,900,36,okaikaly,286.0,before,0
+Light Taurus,f71v.1,1006203,1425,1420,900,1,osheo,305.8,focus,0
+Light Taurus,f71v.1,1006203,1425,1420,900,2,parar,313.6,after,0
+Dark Taurus,f72r1.1,1006203,3230,1380,900,35,dar,274.4,before,0
+Dark Taurus,f72r1.1,1006203,3230,1380,900,36,ar,280.2,before,0
+Dark Taurus,f72r1.1,1006203,3230,1380,900,37,adal,283.9,before,0
+Dark Taurus,f72r1.1,1006203,3230,1380,900,38,dar,290.9,focus,0
+Dark Taurus,f72r1.1,1006203,3230,1380,900,39,okeeas,296.3,focus,0
+Dark Taurus,f72r1.1,1006203,3230,1380,900,40,aiin,305.3,focus,0
+Dark Taurus,f72r1.1,1006203,3230,1380,900,41,oteey,310.8,after,0
+Dark Taurus,f72r1.1,1006203,3230,1380,900,42,okaiin,319.2,after,0
+Gemini,f72r2.6,1006203,5158,1400,890,36,saiin,272.4,margin,0
+Gemini,f72r2.6,1006203,5158,1400,890,37,otois,282.4,before,1
+Gemini,f72r2.6,1006203,5158,1400,890,38,otees,290.5,focus,1
+Gemini,f72r2.6,1006203,5158,1400,890,1,oteos,298.9,focus,0
+Gemini,f72r2.6,1006203,5158,1400,890,2,aiin,307.3,after,0
+Gemini,f72r2.6,1006203,5158,1400,890,3,okeodaiin,313.3,after,0
+Cancer,f72r3.1,1006203,7015,1450,1110,1,okeey,290.154,focus,0
+Cancer,f72r3.1,1006203,7015,1450,1110,2,chekoy,297.5,focus,0
+Cancer,f72r3.1,1006203,7015,1450,1110,3,oteo,305.838,focus,0
+Cancer,f72r3.1,1006203,7015,1450,1110,4,ykeey,311.7,after,0
+Cancer,f72r3.1,1006203,7015,1450,1110,5,chedaiin,317.5,after,0
+Leo,f72v3.1,1006204,2280,1770,1220,1,soeesotchs,264.2,margin,0
+Leo,f72v3.1,1006204,2280,1770,1220,2,otedar,277.5,before,0
+Leo,f72v3.1,1006204,2280,1770,1220,3,oteody,286.8,before,0
+Leo,f72v3.1,1006204,2280,1770,1220,4,oteodal,295.4,focus,0
+Leo,f72v3.1,1006204,2280,1770,1220,5,oteos,305.7,focus,0
+Leo,f72v3.1,1006204,2280,1770,1220,6,oteokchd?,312.7,after,1
+Virgo,f72v2.1,1006204,4620,1780,1120,1,otoschs,287.9,before,1
+Virgo,f72v2.1,1006204,4620,1780,1120,2,oty,296.5,focus,0
+Virgo,f72v2.1,1006204,4620,1780,1120,3,oteos,301.6,focus,0
+Virgo,f72v2.1,1006204,4620,1780,1120,4,oty,309.6,after,0
+Virgo,f72v2.1,1006204,4620,1780,1120,5,chotey,315.4,after,0
+Libra,f72v1.1,1006205,1645,1695,1170,35,ychey,269.4,margin,1
+Libra,f72v1.1,1006205,1645,1695,1170,36,otechety,279.7,before,1
+Libra,f72v1.1,1006205,1645,1695,1170,1,oteos,290.9,focus,1
+Libra,f72v1.1,1006205,1645,1695,1170,2,alar,299.1,focus,0
+Libra,f72v1.1,1006205,1645,1695,1170,3,otar,307.0,after,0
+Libra,f72v1.1,1006205,1645,1695,1170,4,air,313.4,after,0
+Libra,f72v1.1,1006205,1645,1695,1170,5,chpaly,317.9,after,0
+Scorpio,f73r.5,1006206,1264,1716,970,24,cheody,264.7,margin,0
+Scorpio,f73r.5,1006206,1264,1716,970,25,ykeydam,276.0,before,0
+Scorpio,f73r.5,1006206,1264,1716,970,26,oteos,291.6,focus,0
+Scorpio,f73r.5,1006206,1264,1716,970,27,alar,301.4,focus,0
+Scorpio,f73r.5,1006206,1264,1716,970,28,alcheky,310.4,after,0
+Sagittarius,f73v.5,1006207,1665,1680,975,30,ykaipy,268.0,margin,0
+Sagittarius,f73v.5,1006207,1665,1680,975,31,orary,278.9,before,0
+Sagittarius,f73v.5,1006207,1665,1680,975,1,otoar,289.1,before,0
+Sagittarius,f73v.5,1006207,1665,1680,975,2,ykeody,298.6,focus,0
+Sagittarius,f73v.5,1006207,1665,1680,975,3,okodeey,310.1,after,0

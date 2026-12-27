@@ -1,0 +1,143 @@
+Pack 8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52
+ZL3b-n.txt 4102 <f75v.38,@P0>     <%>tolsheor.qokal.dar.olked.orol.kchey.okain.olchey.okar.sheky.dedy.kedy
+ZL3b-n.txt 4103 <f75v.39,+P0>     qoqokeey.olkain.qol,sheedy.qokeor.sheedy.qokal.or.chey.qokar.ol.aiin
+ZL3b-n.txt 4104 <f75v.40,+P0>     dlshedy.qokain.dal.qol.qol.ol.sheedy.cheey.dol.ol,sheey.qokain.olol
+ZL3b-n.txt 4105 <f75v.41,+P0>     sal.shedy.qokain.shey.qoin.ol,shey.ol.shey.qoky.qol,cheey.chl.or,sheolo
+ZL3b-n.txt 4106 <f75v.42,+P0>     o,l.sheey.qolshey.qokain.okaiin.charor<$>
+ZL3b-n.txt 4108 <f75v.43,+P0>     <%>pokain.okeedy.or.chesy.solshey.qokeey.qotedy.olkedy.chey,tal.dy.qol
+ZL3b-n.txt 4109 <f75v.44,+P0>     olshees.ol,sheckhy.qokain.ol.chedy.qol.chedy.qol,keey.qolchedy.chealy
+ZL3b-n.txt 4110 <f75v.45,+P0>     yshey.qokar.olchedy.qor.oiin.okeedy.qokeed.qokeey.qokeey.otey.qoky.dy
+ZL3b-n.txt 4111 <f75v.46,+P0>     ychey.qotain.sheckhy.qokedy.qokedy.lsheckhy.qokain.dal.tol.olchedy
+ZL3b-n.txt 4112 <f75v.47,+P0>     qokain.olshey.qokain.dar.ol.shedy.qokedy.qokeedy.qotar.olshedy.oldy
+ZL3b-n.txt 4113 <f75v.48,+P0>     qokear.chedy.shckhy.dol.ycheedy.saino.ol.cheedy.qokar.otar.dal.daiin
+ZL3b-n.txt 4114 <f75v.49,+P0>     por.shey.okain.chedy.qolsheol.olchedy<$>
+ZL3b-n.txt 4561 <f79v.7,+P0>      qokshey.qokeedy.qol,kedy.qokeedy.qokain.solchedy
+ZL3b-n.txt 4562 <f79v.8,+P0>      ychedy.qotey.okedy.tedyol.sheedy.qokeey.qoteedy.lol
+ZL3b-n.txt 4563 <f79v.9,+P0>      sar.ol.sheey.qokeedy.qokechey.qol<$>
+ZL3b-n.txt 4747 <f81r.11,+P0>     olsheol.olkedy.sheckhedy.oltedy
+ZL3b-n.txt 4748 <f81r.12,+P0>     ychedy.tedy.ol.sheedy.qokeey.loly
+ZL3b-n.txt 4749 <f81r.13,+P0>     dchol.shedy.qotedy.qol.chedy.chetyry
+RF1b-e.txt 11153 <f75v.41,+P0>     s@221;l.she@152;y.qokain.she@222;.qoin.ol.she@222;.ol.she@222;.qoky.qol.chee@222;.chl.@221;r.sheolo
+RF1b-e.txt 11154 <f75v.42,+P0>     ol.{ch'}ee@222;.qol{ch'}ey.qokain.okaiin.charor
+RF1b-e.txt 11155 <f75v.43,+P0>     pokain.okeedy.@221;r.chesy.sol{ch'}ey.qokee@222;.qotedy.olkedy.cheytal.dy.qol
+RF1b-e.txt 11156 <f75v.44,+P0>     olshees.@221;l.sheckhy.qokain.ol.chedy.qol.chedy.qolkeey.qolche@152;y.chealy
+RF1b-e.txt 11159 <f75v.47,+P0>     qokain.olshey.qokain.dar.ol.shedy.qokedy.qokeedy.qotar.olshedy.oldy
+RF1b-e.txt 11512 <f79v.7,+P0>      qokshey.qokeedy.qol.ke@152;y.qokeedy.qokain.s,olchedy
+RF1b-e.txt 11513 <f79v.8,+P0>      ychedy.qotey.okedy.te@152;yol.shee@152;@222;.qokeey.qoteedy.lol
+RF1b-e.txt 11514 <f79v.9,+P0>      sar.ol.sheey.qokeedy.qokechey.qol
+RF1b-e.txt 11658 <f81r.11,+P0>     ol,{ch'}eol.olkedy.{ch'}eckhedy.oltedy
+RF1b-e.txt 11659 <f81r.12,+P0>     ychedy.tedy.ol.sheedy.qokeey.loly
+RF1b-e.txt 11660 <f81r.13,+P0>     dchol.{ch'}ed@222;.qoted@222;.qol.ched@222;.chetyry
+RF1b-er.txt 16775 <f75v.41,+P0>     sal.shedy.qokain.shey.qoin.ol.shey.ol.shey.qoky.qol.cheey.chl.ar.sheolo
+RF1b-er.txt 16776 <f75v.42,+P0>     ol.sheey.qolshey.qokain.okaiin.charor
+RF1b-er.txt 16777 <f75v.43,+P0>     pokain.okeedy.ar.chesy.solshey.qokeey.qotedy.olkedy.cheytal.dy.qol
+RF1b-er.txt 16778 <f75v.44,+P0>     olshees.al.sheckhy.qokain.ol.chedy.qol.chedy.qolkeey.qolchedy.chealy
+RF1b-er.txt 16781 <f75v.47,+P0>     qokain.olshey.qokain.dar.ol.shedy.qokedy.qokeedy.qotar.olshedy.oldy
+RF1b-er.txt 17134 <f79v.7,+P0>      qokshey.qokeedy.qol.kedy.qokeedy.qokain.s,olchedy
+RF1b-er.txt 17135 <f79v.8,+P0>      ychedy.qotey.okedy.tedyol.sheedy.qokeey.qoteedy.lol
+RF1b-er.txt 17136 <f79v.9,+P0>      sar.ol.sheey.qokeedy.qokechey.qol
+RF1b-er.txt 17280 <f81r.11,+P0>     ol,sheol.olkedy.sheckhedy.oltedy
+RF1b-er.txt 17281 <f81r.12,+P0>     ychedy.tedy.ol.sheedy.qokeey.loly
+RF1b-er.txt 17282 <f81r.13,+P0>     dchol.shedy.qotedy.qol.chedy.chetyry
+GC2a-n.txt 22539 <f75v.41,+P0>     sAe.2c79.4ohan.3c(.4on.oe.2c(.oe.2c(.4oh9.4oe.1cc(.1e.Ay.%coeo
+GC2a-n.txt 22540 <f75v.42,+P0>     oe.5cc(.4oe5c9.4ohan.oham.1ay,oy<$>
+GC2a-n.txt 22541 <f75v.43,+P0>     <%>gohan.ohC89.Ay.1cs9.s,oe,5c9.4ohC(.4okc89.oehc89.1c9,kae.89.4oe
+GC2a-n.txt 22542 <f75v.44,+P0>     oe,2Cs.Ae.2cH9.4ohan.oe.1c89.4oe.1c89.4oe,hC9.4oe1c79.1cae9
+GC2a-n.txt 22545 <f75v.47,+P0>     4ohan.oe2cc9.4ohan.8ay.oe.2c89.4ohc89.4ohC89.4okay.oe%c89.oe89
+GC2a-n.txt 22906 <f79v.7,+P0>      4oh2c9.4ohC89.4oe.hc79.4ohcc89.4ohan.$.oe,1c89
+GC2a-n.txt 22907 <f79v.8,+P0>      91c89.4okc9.ohc89.kc79oe.2cc7(.4ohC9.4okcc89.eoe
+GC2a-n.txt 22908 <f79v.9,+P0>      say.oe.3C9.4ohcc89.4ohc1c9.4oe<$>
+GC2a-n.txt 23055 <f81r.11,+P0>     oe.5coe.oehc89.5cHc89.oe,kc89
+GC2a-n.txt 23056 <f81r.12,+P0>     9,1c89.kc89.oe.2cc89.4ohC9.eoe9
+GC2a-n.txt 23057 <f81r.13,+P0>     81oe.5c8(.4okc8(.4oe.1c8(.1ck9,y9
+IT2a-n.txt 28225 <f75v.41,+P0>     sal.shedy.qokain.shey.qoin.ol.shey.ol.shey.qoky.qol.cheey.chl.or.sheolo
+IT2a-n.txt 28226 <f75v.42,+P0>     ol.sheey.qolshey.qokain.okaiin.charor<$>
+IT2a-n.txt 28227 <f75v.43,+P0>     <%>pokain.okeedy.or.chesy.sol.shey.qokeey.qotedy.olkedy.chey.tal.dy.qol
+IT2a-n.txt 28228 <f75v.44,+P0>     olshees.ol.sheckhy.qokain.ol.chedy.qol.chedy.qol.keey.qolchedy.chealy
+IT2a-n.txt 28231 <f75v.47,+P0>     qokain.olshey.qokain.dar.ol.shedy.qokedy.qokeedy.qokar.olshedy.oldy
+IT2a-n.txt 28584 <f79v.7,+P0>      qokshey.qokeedy.qol.kedy.qokeedy.qokain.solchedy
+IT2a-n.txt 28585 <f79v.8,+P0>      ychedy.qotey.okedy.tedyol.sheedy.qokeey.qoteedy.lol
+IT2a-n.txt 28586 <f79v.9,+P0>      sor.ol.sheey.qokeedy.qokechey.qol<$>
+IT2a-n.txt 28730 <f81r.11,+P0>     olsheol.olkedy.sheckhedy.oltedy
+IT2a-n.txt 28731 <f81r.12,+P0>     ychedy.tedy.ol.sheedy.qokeey.loly
+IT2a-n.txt 28732 <f81r.13,+P0>     dchol.shedy.qotedy.qol.chedy.chety.ry
+ZL3b-n.txt f79v.8 ol.sheedy.qokeey 14 ol.sheey.qokeey
+ZL3b-n.txt f79v.9 ol.sheey.qokeedy 14 ol.sheey.qokeey
+RF1b-er.txt f79v.8 ol.sheedy.qokeey 14 ol.sheey.qokeey
+RF1b-er.txt f79v.9 ol.sheey.qokeedy 14 ol.sheey.qokeey
+IT2a-n.txt f79v.8 ol.sheedy.qokeey 14 ol.sheey.qokeey
+IT2a-n.txt f79v.9 ol.sheey.qokeedy 14 ol.sheey.qokeey
+
+ f75v Yale 1006209 fddea36e4b932714a70d8b542a37ba7ed56a06c696fa19644e8678d6e7346ec5
+o, width x height @125 41 ol,shey 25 x 25
+o, width x height @125 41 ol.shey 26 x 26
+o, width x height @125 44 ol.chedy 28 x 24
+o, width x height @125 44 qol.chedy 23 x 21
+o, width x height @125 47 olshey 24 x 24
+o, width x height @125 47 ol.shedy 28 x 23
+o, width x height @125 47 olshedy 32 x 22
+Line and location            D<115  D<125  D<135   X<125   closest pair @125
+38 tolsheor                   16.2   16.1   15.8      12  [547, 1971] [563, 1969]
+38 olchey                     17.0   17.0   17.0      10  [1802, 2042] [1819, 2042]
+39 qol,sheedy                 23.1   22.1   22.0      16  [1098, 2041] [1120, 2043]
+40 ol.sheedy                  42.1   41.6   41.1      35  [1390, 2102] [1427, 2121]
+40 ol,sheey                   21.1   20.2   20.2      16  [2044, 2122] [2061, 2133]
+41 ol,shey                    20.2   19.2   19.1      17  [1369, 2171] [1388, 2168]
+41 ol.shey                    27.9   27.3   27.3      25  [1582, 2165] [1607, 2176]
+41 qol,cheey                  18.7   18.0   17.7      17  [2023, 2190] [2040, 2184]
+42 o,l.sheey                  22.1   21.5   21.2      19  [551, 2187] [571, 2195]
+42 qolshey                    11.7   11.4   11.2       6  [843, 2193] [852, 2200]
+43 solshey                    15.3   15.0   14.0      13  [1269, 2292] [1284, 2291]
+44 olshees                    16.0   15.0   15.0      15  [532, 2368] [547, 2367]
+44 ol,sheckhy                 19.4   19.4   18.2      19  [767, 2334] [786, 2330]
+44 ol.chedy                   26.0   26.0   26.0      23  [1319, 2349] [1345, 2349]
+44 qol.chedy                  26.0   26.0   26.0      26  [1612, 2352] [1638, 2351]
+44 qolchedy                    8.6    8.1    8.1       2  [2215, 2327] [2222, 2331]
+45 olchedy                    11.2   11.2   10.8      10  [891, 2414] [901, 2409]
+46 olchedy                     8.9    8.1    8.1       3  [2323, 2467] [2330, 2463]
+47 olshey                      9.2    9.1    9.0       9  [757, 2526] [766, 2525]
+47 ol.shedy                   30.3   29.4   29.4      28  [1301, 2543] [1330, 2538]
+47 olshedy                    10.4   10.2    9.2       5  [2234, 2531] [2244, 2529]
+48 ol.cheedy                  37.2   34.7   32.8      34  [1660, 2587] [1694, 2580]
+49 qolsheol                   16.3   16.3   16.3      13  [1233, 2650] [1249, 2647]
+49 olchedy                     8.1    7.6    7.6       2  [1464, 2652] [1471, 2649]
+44 qol.chedy | qol,keey       48.2   48.1   48.0      48  [1791, 2346] [1839, 2349]
+44 qolchedy | chealy          24.0   24.0   24.0      24  [2347, 2334] [2371, 2334]
+47 ol.shedy | qokedy          37.9   37.1   37.1      35  [1465, 2552] [1502, 2549]
+47 olshedy | oldy             32.0   32.0   32.0      32  [2372, 2516] [2404, 2516]
+
+ f79v Yale 1006217 3c6832c6f9f8a01e31dc7b9e45514be407a58a9761c4792d7df0032e6ae3fdbd
+o, width x height @125 8 okedy 25 x 21
+o, width x height @125 8 tedyol 23 x 20
+o, width x height @125 9 ol 25 x 23
+Line and location            D<115  D<125  D<135   X<125   closest pair @125
+8 qotey | okedy               52.2   52.0   52.0      52  [1396, 820] [1448, 820]
+8 tedyol before o              7.1    7.1    7.0       7  [1727, 800] [1734, 799]
+8 ol | sheedy                 27.9   27.9   27.5      24  [1784, 780] [1810, 790]
+8 sheedy | qokeey             33.2   33.1   32.6      33  [1956, 781] [1989, 784]
+9 ol | sheey                  47.1   46.8   46.5      44  [1212, 860] [1256, 876]
+9 sheey | qokeedy             58.4   58.4   58.2      58  [1393, 879] [1451, 872]
+
+ f81r Yale 1006220 faab60f25f3e81fb88e5258a94afcec3ff51a4f88edd53f9123922dfc079d042
+o, width x height @125 11 oltedy 28 x 22
+o, width x height @125 12 ol 26 x 22
+Line and location            D<115  D<125  D<135   X<125   closest pair @125
+11 sheckhedy | ol             41.4   40.4   39.6      40  [1197, 1406] [1237, 1412]
+11 oltedy before t            13.9   13.9   12.6       1  [1292, 1392] [1299, 1380]
+12 tedy | ol                  33.2   33.0   32.4      32  [817, 1470] [849, 1462]
+12 ol | sheedy                30.8   30.8   29.8      29  [905, 1452] [935, 1459]
+12 sheedy | qokeey            33.1   33.0   33.0      33  [1110, 1468] [1143, 1468]
+
+f75v l and preceding row y connected (8-neighbor) under 105 / 115 / 125 / 135
+41 ol.shey 105 False
+41 ol.shey 115 True
+41 ol.shey 125 True
+41 ol.shey 135 True
+44 qol.chedy 105 False
+44 qol.chedy 115 True
+44 qol.chedy 125 True
+44 qol.chedy 135 True
+44 qolchedy 105 False
+44 qolchedy 115 False
+44 qolchedy 125 False
+44 qolchedy 135 True

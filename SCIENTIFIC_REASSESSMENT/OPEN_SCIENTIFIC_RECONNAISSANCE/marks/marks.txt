@@ -1,0 +1,101 @@
+Source pack sha256 8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52
+
+ ZL3b-n Herbal P loci 1608 Q13 P loci 792
+f22v.1 <%>pysaiinor.ofchar.oky.tchy.otdy<->sor.shy.qo'd
+f50v.8 ykar.okair.otor.qokedy.ykchol.kar.chckhy.olkaiin.okain.qo'd<!corr?>
+f81v.13 ykeshey.dch[s:]ed<!s above e>,ytedy.ytedy.dar.ykeda{iph}y.qoty.ykedy.okal
+f84r.32 qotar.ytedy.tedy.dar.olkedy.qotedy.shckhy.chtol.tedy.dar.or,oly
+Comma split
+qod, position, length [('f22v.1', "qo'd", 8, 8), ('f24r.14', 'qod', 3, 5), ('f25r.2', 'qod', 6, 9), ('f34r.9', 'qod', 2, 10), ('f50v.8', "qo'd", 10, 10), ('f51v.3', 'qod', 4, 8)]
+qo followed by d... [('f5v.3', "q'o", 'darchor'), ('f19v.8', 'qo', 'dchol'), ('f49r.2', "q'o", 'dor')]
+...tedy dar [('f81v.13', 'ytedy', 'dar'), ('f84r.32', 'tedy', 'dar'), ('f84r.32', 'tedy', 'dar')]
+Full and shorter repeat qokedy qokedy qokeedy ['f75r.38'] qokedy okedy qokeedy ['f84v.8']
+Full and shorter repeat qokedy qokedy dal ['f78r.7'] qokedy okedy dal ['f78r.15']
+Full and shorter repeat ytedy ytedy dar ['f81v.13'] ytedy tedy dar ['f84r.32']
+Comma joined
+qod, position, length [('f22v.1', "qo'd", 8, 8), ('f24r.14', 'qod', 3, 5), ('f25r.2', 'qod', 6, 9), ('f34r.9', 'qod', 2, 10), ('f50v.8', "qo'd", 10, 10), ('f51v.3', 'qod', 4, 8)]
+qo followed by d... [('f5v.3', "q'o", 'darchor'), ('f49r.2', "q'o", 'dor')]
+...tedy dar [('f81v.13', 'ytedy', 'dar'), ('f84r.32', 'tedy', 'dar'), ('f84r.32', 'tedy', 'dar')]
+Full and shorter repeat qokedy qokedy qokeedy ['f75r.38'] qokedy okedy qokeedy ['f84v.8']
+
+ RF1b-e Herbal P loci 1608 Q13 P loci 792
+f22v.1 pysaiinor.ofchar.oky.tchy.otdy<->sor.shy.q'od
+f50v.8 ykar.okair.ot@221;r.qokedy.ykchol.kar.chckhy.olkaiin.okain.qo'd
+f81v.13 yke{ch'}ey.@152;chsed.yte@152;y.yted@222;.dar.ykedacphy.qoty.yke@152;y.okal
+f84r.32 qotar.ytedy.tedy.dar.olke@152;y.qotedy.shckhy.cht@221;l.te@152;y.dar.or.oly
+Comma split
+qod, position, length [('f17r.3', 'qod', 4, 8), ('f22v.1', "q'od", 8, 8), ('f24r.14', 'qod', 3, 5), ('f25r.2', 'qod', 6, 10), ('f34r.9', 'qod', 2, 10), ('f50v.8', "qo'd", 10, 10), ('f51v.3', 'qod', 4, 8)]
+Comma joined
+qod, position, length [('f22v.1', "q'od", 8, 8), ('f24r.14', 'qod', 3, 5), ('f25r.2', 'qod', 6, 9), ('f34r.9', 'qod', 2, 10), ('f50v.8', "qo'd", 10, 10), ('f51v.3', 'qod', 4, 8)]
+
+ RF1b-er Herbal P loci 1608 Q13 P loci 792
+f22v.1 pysaiinor.ofchar.oky.tchy.otdy<->sor.shy.qod
+f50v.8 ykar.okair.otar.qokedy.ykchol.kar.chckhy.olkaiin.okain.qod
+f81v.13 ykeshey.dchsed.ytedy.ytedy.dar.ykedacphy.qoty.ykedy.okal
+f84r.32 qotar.ytedy.tedy.dar.olkedy.qotedy.shckhy.chtal.tedy.dar.or.oly
+Comma split
+qod, position, length [('f17r.3', 'qod', 4, 8), ('f22v.1', 'qod', 8, 8), ('f24r.14', 'qod', 3, 5), ('f25r.2', 'qod', 6, 10), ('f34r.9', 'qod', 2, 10), ('f50v.8', 'qod', 10, 10), ('f51v.3', 'qod', 4, 8)]
+...tedy dar [('f81v.13', 'ytedy', 'dar'), ('f84r.32', 'tedy', 'dar'), ('f84r.32', 'tedy', 'dar')]
+Full and shorter repeat qokedy qokedy qokeedy ['f75r.38'] qokedy okedy qokeedy ['f84v.8']
+Full and shorter repeat qokedy qokedy dal ['f78r.7'] qokedy okedy dal ['f78r.15']
+Full and shorter repeat ytedy ytedy dar ['f81v.13'] ytedy tedy dar ['f84r.32']
+Comma joined
+qod, position, length [('f22v.1', 'qod', 8, 8), ('f24r.14', 'qod', 3, 5), ('f25r.2', 'qod', 6, 9), ('f34r.9', 'qod', 2, 10), ('f50v.8', 'qod', 10, 10), ('f51v.3', 'qod', 4, 8)]
+...tedy dar [('f81v.13', 'ytedy', 'dar'), ('f84r.32', 'tedy', 'dar'), ('f84r.32', 'tedy', 'dar')]
+Full and shorter repeat qokedy qokedy qokeedy ['f75r.38'] qokedy okedy qokeedy ['f84v.8']
+Full and shorter repeat qokedy qokedy dal ['f78r.7'] qokedy okedy dal ['f78r.15']
+Full and shorter repeat ytedy ytedy dar ['f81v.13'] ytedy tedy dar ['f84r.32']
+
+ GC2a-n Herbal P loci 1608 Q13 P loci 792
+f22v.1 <%>g9samoy.ou1ay.oh9.k19.ok89.soy.#9.@186;8
+f50v.8 9hay.ohaiy.okAy.4ohc89.9h1oe.hay.1H9.oeham.ohan.4@196;8
+f81v.13 9hc5c9.71t8.9kc79.9kc8(.8ay.9hc8aJ9.4ok9.9hc79.ohae
+f84r.32 4okay.9kc89.kc89.8ay.oehc79.4okc89.3H9.1kAe.kc79.8ay.oy.oe9
+
+ IT2a-n Herbal P loci 1608 Q13 P loci 792
+f22v.1 <%>pysaiinor.ofchar.oky.tchy.otdy<->sor.shy.qod
+f50v.8 ykar.okair.otor.qokedy.ykchol.kar.chckhy.olkaiin.okain.qod
+f81v.13 ykecsey.dched.ytedy.ytedy.dar.ykeda.iphy.qoty.ykedy.okal
+f84r.32 qotar.ytedy.tedy.dar.olkedy.qotedy.shckhy.chtol.tedy.dar.or.oly
+Comma split
+qod, position, length [('f22v.1', 'qod', 8, 8), ('f24r.14', 'qod', 3, 5), ('f25r.2', 'qod', 6, 10), ('f34r.9', 'qod', 2, 9), ('f50v.8', 'qod', 10, 10), ('f51v.3', 'qod', 4, 8)]
+...tedy dar [('f81v.13', 'ytedy', 'dar'), ('f84r.32', 'tedy', 'dar'), ('f84r.32', 'tedy', 'dar')]
+Full and shorter repeat qokedy qokedy qokeedy ['f75r.38'] qokedy okedy qokeedy ['f84v.8']
+Full and shorter repeat qokedy qokedy dal ['f78r.7'] qokedy okedy dal ['f78r.15']
+Full and shorter repeat ytedy ytedy dar ['f81v.13'] ytedy tedy dar ['f84r.32']
+Comma joined
+qod, position, length [('f22v.1', 'qod', 8, 8), ('f24r.14', 'qod', 3, 5), ('f25r.2', 'qod', 6, 10), ('f34r.9', 'qod', 2, 9), ('f50v.8', 'qod', 10, 10), ('f51v.3', 'qod', 4, 8)]
+...tedy dar [('f81v.13', 'ytedy', 'dar'), ('f84r.32', 'tedy', 'dar'), ('f84r.32', 'tedy', 'dar')]
+Full and shorter repeat qokedy qokedy qokeedy ['f75r.38'] qokedy okedy qokeedy ['f84v.8']
+Full and shorter repeat qokedy qokedy dal ['f78r.7'] qokedy okedy dal ['f78r.15']
+Full and shorter repeat ytedy ytedy dar ['f81v.13'] ytedy tedy dar ['f84r.32']
+
+Yale ID, source SHA256, crop name and bounds
+1006117 d40be3b8e76cf4532e1c89ffc55febbfee2140d3b64868eb30963002eb094cc7 f22v_1 [2150, 410, 2575, 650]
+1006173 8dbba56682917e3e838258a8a87512581a128d069e8cadb0932f585f13d4cf16 f50v_8 [2500, 750, 2820, 992]
+1006173 8dbba56682917e3e838258a8a87512581a128d069e8cadb0932f585f13d4cf16 f50v_9 [1190, 815, 1510, 992]
+1006120 0ea2b78e62a68c7e82666ef7c67671bba1573aa12bcd74deea1aa31485f51de8 f24r_14 [690, 1360, 1000, 1530]
+1006122 9140afae769c19566309a7f7e7e8ff2892c1762bef2365f3b24c06b91e222f0d f25r_2 [1230, 408, 1570, 572]
+1006140 0f681b62cb8be7507966e59791fc24db9d807e05fe9ac900f80a542903f0973b f34r_9 [372, 729, 852, 930]
+1006175 f2c76b69e9e84542e150a9d1ba8ba5a2906c0a8fb17eef29e26a6ff29bb807d5 f51v_3 [1410, 576, 1740, 773]
+1006106 3e3060f945dcc14b9c6f6c98798b9e664647b38cadf256246b412ed2f5c528bf f17r_3 [630, 600, 945, 792]
+1006085 360404fd0275d35cd686b2b37f62c5f80b1ed517eae62311f6bd714a6d5036b9 f5v_3 [1650, 755, 2110, 930]
+1006111 a47656c4a22187b3fdf020724b7cc9764ef856bb36f07e5f502f08735ec60342 f19v_8 [1135, 943, 1480, 1130]
+1006170 6b23c36ed54ece6bab1db81bcbe0fe0ed599da1fd0fa9d9b02556bd24209ff09 f49r_2 [1210, 351, 1865, 564]
+1006170 6b23c36ed54ece6bab1db81bcbe0fe0ed599da1fd0fa9d9b02556bd24209ff09 f49r_14_16 [460, 2280, 829, 2640]
+1006078 bede6a54da93836803235f1cf9caa7ab20b680470669117b5d31b646af01af1a f2r_10 [407, 2496, 850, 2747]
+1006110 5c4cd361c75cd6426f2f93c63988aba79497ef01e3a27d90741f994b59a50bc7 f19r_7 [334, 750, 711, 1012]
+1006221 78005ed6fa01c2794692ba2b63122c14fe3cb276326a29cffba1d0ff426c023a f81v_13 [935, 1120, 1820, 1330]
+1006226 013e6128d569ae63bd5d0f759b6b47c81f457db1a489053bb1ace57e5ca27e77 f84r_32 [250, 2280, 2220, 2445]
+1006168 6b6375bd7f0d1545ba677ed35140e7f41c2e427c1ff2f074ef4ab2e0a5f1bad8 f48r_4 [940, 480, 1580, 615]
+f22v_1 green < 130 component of (2440, 492) pixels 131 bounds (2434, 486, 2458, 510)
+f22v_1 green < 145 component of (2440, 492) pixels 157 bounds (2434, 486, 2459, 511)
+f22v_1 green < 160 component of (2440, 492) pixels 188 bounds (2433, 485, 2459, 511)
+f22v_1 green < 175 component of (2440, 492) pixels 252 bounds (2433, 485, 2459, 511)
+f50v_8 green < 130 component of (2692, 871) pixels 331 bounds (2678, 846, 2699, 875)
+f50v_8 green < 145 component of (2692, 871) pixels 353 bounds (2678, 846, 2699, 876)
+f50v_8 green < 160 component of (2692, 871) pixels 1179 bounds (2621, 846, 2699, 911)
+f50v_8 green < 175 component of (2692, 871) pixels 1723 bounds (2617, 846, 2700, 942)
+f81v_13 green < 115 gap start, stop, width [(1311, 1328, 17), (1356, 1363, 7), (1465, 1510, 45), (1537, 1541, 4)]
+f81v_13 green < 130 gap start, stop, width [(1312, 1328, 16), (1356, 1363, 7), (1465, 1510, 45), (1538, 1540, 2)]
+f81v_13 green < 145 gap start, stop, width [(1312, 1328, 16), (1356, 1363, 7), (1465, 1510, 45), (1538, 1540, 2)]

@@ -1,0 +1,3 @@
+# A return with the other group in the middle
+
+While checking IT's reverse boundary match for f31r.13, I noticed f103v.37 repeats olshey around qokain if we allow the internal split and take the first ZL bracket reading. Compare the opposite framing on f75v.47 and f80v.31. Before looking at f103v I expect a narrower internal join in the first than in the second copy in keeping with ZL and RF. IT divides both. I also expect the outer boundaries of qokain to be wider than the first internal join. The readings are known and the prediction is informed by the observed editorial decisions. Check for a second interpretation before claiming any fixed segmentation.

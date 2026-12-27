@@ -1,0 +1,13 @@
+locus,ending,pre_g_right,end_right,extension,above_right,room_before_g,residual_after_g,TIFF,crop_left,crop_top,layout
+f18r.3,ytcharg,2170,2213,43,2213,43,0,1006108.tif,1980,473,both lines resume on right of flower
+f18r.11,chor.g,1231,1272,41,1131,-100,-141,1006108.tif,1039,1049,leaf recedes above current line; poor
+f18v.1,ytdg,2629,2667,38,,,,1006109.tif,2434,356,first on page and paragraph
+f18v.2,qokchy.s.g,2613,2655,42,2667,54,12,1006109.tif,2422,433,open to gutter
+f23r.2,"dain,g",2026,2062,36,2091,65,29,1006118.tif,1829,396,open to fore-edge
+f23r.3,cth[?:o].g,1150,1200,50,2062,912,862,1006118.tif,967,454,short paragraph close; poor
+f23r.7,alg,2034,2072,38,2060,26,-12,1006118.tif,1839,721,open to fore-edge
+f23v.2,otchg,2365,2402,37,2392,27,-10,1006119.tif,2169,433,resumes right of petal; above uninterrupted
+f23v.3,qotcholg,2338,2382,44,2402,64,20,1006119.tif,2149,511,both resume right of petals
+f23v.7,ylg,2359,2404,45,2408,49,4,1006119.tif,2171,803,both resume right of petals
+f23v.9,chees.g,2353,2410,57,2430,77,20,1006119.tif,2177,947,both resume right of plant
+f21r.9,cthy.s,1877,1877,0,1903,26,26,1006114.tif,1644,1263,C4 comparison; open to fore-edge

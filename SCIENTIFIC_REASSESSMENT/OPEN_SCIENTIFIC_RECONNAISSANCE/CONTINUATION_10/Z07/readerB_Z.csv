@@ -1,0 +1,33 @@
+strip,figure,upperL,upperR,lowerL,lowerR,note
+A1,1,43,117,36,,Several faint candidates at lower right
+A1,2,422,479,398,524,Faint left leg
+A1,3,730,802,696,812,Left leg inferred near edge
+A1,4,1131,1204,1082,1268,Left leg faint
+A2,1,45,101,59,144,
+A2,2,439,544,474,606,
+A2,3,856,924,824,968,Left contour faint
+A2,4,1273,1342,1165,1307,Lower right near fork
+A3,1,222,300,200,357,
+A3,2,601,654,539,,Multiple faint marks at lower right
+A3,3,866,931,811,978,
+A3,4,1286,1340,1197,1346,
+A4,1,276,334,196,344,
+A4,2,591,630,545,697,Faint left leg
+A4,3,918,995,871,1007,
+A4,4,1201,1267,1200,1318,Lower right continues a short distance to ruler
+B1,1,,186,60,151,Extended arm obscures body on left
+B1,2,396,485,348,502,
+B1,3,717,769,617,701,Lower left angled
+B1,4,965,1026,890,1048,
+B1,5,,1359,1235,1346,Left side masked by hair
+B2,1,,248,106,261,Upper left ambiguous
+B2,2,555,629,475,594,
+B2,3,976,1048,925,,Lower right unclear
+B3,1,-29,59,-79,31,Left edges from preceding strip
+B3,2,,493,375,482,Upper left obscured
+B3,3,,955,776,928,Upper left arm or shoulder
+B3,4,1143,1218,1084,1192,Upper left faint
+B4,1,,,8,135,Only head at top edge
+B4,2,,520,451,631,Upper left arm
+B4,3,830,905,825,998,
+B4,4,1269,1360,1240,1437,Lower right close to seam

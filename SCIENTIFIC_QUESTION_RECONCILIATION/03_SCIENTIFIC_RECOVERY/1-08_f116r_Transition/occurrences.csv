@@ -1,0 +1,63 @@
+f116r_line,start_token,pair,reference,reference_line_token,corpus_count_in_L1_trace
+1,2,shey qokain,f111v.1-25,10:7 19:5,14
+2,4,okeey okeey,f103v.1-32,27:3,
+5,5,chedy lkain,f111v.1-25,24:4,
+6,3,lchedy chedy,f103v.1-32,18:5,
+6,8,otedy oteey,f111v.1-25,3:4,
+7,3,qo qokain,f111v.1-25,21:12,3
+8,4,qokeey qokain,f103v.1-32,3:11,4
+8,3,chedy qokeey,f111v.1-25,3:6 5:6,
+10,4,shedy qokeedy,f103v.1-32,2:4,
+11,7,okedy chedy,f111v.1-25,4:9,
+12,5,dain cheey,f103v.1-32,13:1,
+17,2,chey qokeey,f103v.1-32,31:3,
+17,3,qokeey okeey,f103v.1-32,4:2,
+21,2,sheey qokain,f111v.1-25,17:4,
+23,4,shedy qokal,f103v.1-32,17:6,
+23,5,qokal shedy,f103v.1-32,2:3,
+24,5,shedy qokeey,f103v.1-32,20:9,12
+25,3,shedy qokeey,f103v.1-32,20:9,12
+25,4,qokeey qokeedy,f111v.1-25,5:7,
+27,1,daiin chey,f103v.1-32,19:1,
+27,1,daiin chey,f111v.1-25,4:1,
+30,2,shey qokain,f111v.1-25,10:7 19:5,14
+32,6,ol lchedy,f116r.1-30,6:2,3
+34,8,okaiin shckhy,f111v.1-25,13:2,
+34,8,okaiin shckhy,f111v.13-36,13:2,
+34,8,okaiin shckhy,f111v.11-33,13:2,
+35,1,shedy qokeey,f103v.1-32,20:9,12
+35,2,qokeey qokain,f103v.1-32,3:11,4
+35,1,shedy qokeey,f116r.1-30,24:5 25:3,12
+35,2,qokeey qokain,f116r.1-30,8:4,4
+35,4,qokeey lchey,f116r.1-30,9:1,2
+36,7,dain chey,f116r.1-30,17:1,7
+37,4,cheey lkeey,f111v.1-25,21:7,2
+37,4,cheey lkeey,f111v.16-39,21:7,2
+37,4,cheey lkeey,f111v.13-36,21:7,2
+37,4,cheey lkeey,f111v.11-33,21:7,2
+38,6,shey okaiin,f111v.1-25,17:2,3
+38,6,shey okaiin,f111v.16-39,17:2,3
+38,6,shey okaiin,f111v.13-36,17:2,3
+38,6,shey okaiin,f111v.11-33,17:2,3
+39,5,shey qokain,f111v.1-25,10:7 19:5,14
+39,1,qokain chey,f111v.16-39,31:7,6
+39,5,shey qokain,f111v.16-39,19:5 39:8,14
+39,1,qokain chey,f111v.13-36,31:7,6
+39,5,shey qokain,f111v.13-36,19:5,14
+39,1,qokain chey,f111v.11-33,31:7,6
+39,5,shey qokain,f111v.11-33,19:5,14
+39,5,shey qokain,f116r.1-30,1:2 30:2,14
+40,4,shey qokain,f111v.1-25,10:7 19:5,14
+40,4,shey qokain,f111v.16-39,19:5 39:8,14
+40,4,shey qokain,f111v.13-36,19:5,14
+40,4,shey qokain,f111v.11-33,19:5,14
+40,4,shey qokain,f116r.1-30,1:2 30:2,14
+41,4,r ain,f116r.1-30,18:3,6
+42,1,qo qokain,f111v.1-25,21:12,3
+42,1,qo qokain,f111v.16-39,21:12,3
+42,1,qo qokain,f111v.13-36,21:12,3
+42,1,qo qokain,f111v.11-33,21:12,3
+42,1,qo qokain,f116r.1-30,7:3,3
+44,9,chey qol,f111v.16-39,32:5,6
+44,9,chey qol,f111v.13-36,32:5,6
+44,9,chey qol,f111v.11-33,32:5,6

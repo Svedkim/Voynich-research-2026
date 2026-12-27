@@ -1,0 +1,111 @@
+{
+  "status": "PASS_SCOPED_MECHANICAL_CHECKS_ONLY",
+  "release": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "filename": "voynich_project_compendium_v8.8.48.json",
+  "sha256": "e624db4d9a9624c4db8d133790f0bdf165b2784ff2762cf2a75cf035faf97c5a",
+  "bytes": 41003704,
+  "dropbox_content_hash": "ad9f0293d5cd88d3b5257c8274cdbc86dcd814d95af73d48c08b873d5a20fa4e",
+  "parent": {
+    "version": "8.8.47",
+    "sha256": "3c909ce43627ad6b12161b5f9ae5e6ec1e9d3eff6956320e36eba474ff60c1bd",
+    "bytes": 39866235,
+    "root_count": 642,
+    "dropbox_file_id": "id:qfnq8vAZa_IAAAAAAABZgQ",
+    "dropbox_content_hash": "8e8ced1f03a53723de93c049bf18587834e67d3a5a5c8584bfad5eb80efc44de"
+  },
+  "source": {
+    "filename": "Voynich_Question_Register_v8.8.47.html",
+    "sha256": "879f6006dca91245bc5c14c082d5624bd5ad708d66f10900ae4157f708862e33",
+    "bytes": 538759,
+    "native_id": "libfile_78a287f6b76c8191a8efb1fae8252670",
+    "audit_basis_accepted": true,
+    "release_approved": false,
+    "scope": "Accepted HTML register, all 398 assessments plus coverage routes and two separate context sets. Historical fields are retained verbatim. The current_reading and scope_notes fields qualify reuse. No new audit, experiment or reclassification of historical scores."
+  },
+  "root_count": 649,
+  "unchanged_nonmetadata_roots": 641,
+  "original_merge_history_rows": 103,
+  "new_roots": [
+    "scientific_question_reconciliation_v1_0",
+    "senior_postfreeze_current_scientific_view_v0_2",
+    "active_research_state_v1_77",
+    "integrity_v8_8_48_question_reconciliation_v0_1",
+    "v8_8_48_scientific_question_reconciliation_release_manifest_v0_1",
+    "scientific_question_reconciliation_validation_v8_8_48_v0_1",
+    "root_object_registry_v1_50"
+  ],
+  "unchanged_graph": {
+    "root": "evidence_dependency_graph_v0_21",
+    "nodes": 97,
+    "edges": 134
+  },
+  "checks": [
+    {
+      "id": "parent_identity",
+      "status": "PASS"
+    },
+    {
+      "id": "nonmetadata_equal",
+      "status": "PASS"
+    },
+    {
+      "id": "original_history_preserved",
+      "status": "PASS"
+    },
+    {
+      "id": "register_matches_accepted_HTML",
+      "status": "PASS"
+    },
+    {
+      "id": "question_routes_complete",
+      "status": "PASS"
+    },
+    {
+      "id": "graph_references_and_native_crosswalk",
+      "status": "PASS"
+    },
+    {
+      "id": "new_summary_and_navigation_references",
+      "status": "PASS"
+    },
+    {
+      "id": "registry_exact_and_succession",
+      "status": "PASS"
+    },
+    {
+      "id": "candidate_only_no_execution",
+      "status": "PASS"
+    },
+    {
+      "id": "JSON_round_trip",
+      "status": "PASS"
+    }
+  ],
+  "question_counts": {
+    "questions": 398,
+    "outcomes": {
+      "Untested here": 54,
+      "Answered at scope": 249,
+      "Partly answered": 51,
+      "Inconclusive": 44
+    },
+    "intent": {
+      "Recorded aim or test": 251,
+      "Reconstructed": 146,
+      "Original aim uncertain": 1
+    },
+    "counting": "Questions, tests, preparatory work and overlapping parent scopes. No prevalence estimate. A stated test is not necessarily the author’s original wording."
+  },
+  "dispositions": {
+    "1": 35,
+    "2": 1,
+    "3": 84,
+    "4A": 1,
+    "4B": 14,
+    "H": 14
+  },
+  "scientific_tests_run": 0,
+  "full_semantic_linter_run": false,
+  "installed": false,
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE"
+}

@@ -1,0 +1,116 @@
+group,size,candidate,passes_supply,observed
+full,4,chedy qokeey qokeey lchedy,0,0
+full,4,cheey chey qokeey okeey,1,0
+full,4,chey qol chedy qokeey,0,0
+full,4,chol chol chol chol,0,0
+full,4,chol chol chol daiin,1,0
+full,4,chol chol chol kor,0,0
+full,4,chol chol daiin chkaiin,0,0
+full,4,chol chol daiin chol,0,0
+full,4,chol chol daiin cthy,0,0
+full,4,chor chol daiin chkaiin,1,0
+full,4,chor chol daiin chol,1,0
+full,4,chor chol daiin cthy,1,0
+full,4,chy daiin chey lchedy,0,0
+full,4,daiin cthor chol chor,1,0
+full,4,dar okal dal olchedy,0,0
+full,4,dar shedy qokain dar,1,0
+full,4,dar shedy qokain shey,1,0
+full,4,dor chol chy chaiin,1,0
+full,4,l s aiin shee,0,0
+full,4,ol chedy qokain checthy,1,0
+full,4,ol cheey daiin shey,1,0
+full,4,ol s aiin shee,1,0
+full,4,ol shedy qokedy qokain,1,0
+full,4,ol shedy qokedy qokeedy,1,1
+full,4,ol shedy qokedy shedy,1,0
+full,4,otedy qokedy qokedy qokedy,0,0
+full,4,otedy shedy qokeedy qokedy,1,0
+full,4,otedy shedy qokeedy qotedy,1,0
+full,4,qokain ol chedy qokain,1,0
+full,4,qokain ol chedy qol,1,0
+full,4,qokal shedy qokedy qokain,1,0
+full,4,qokal shedy qokedy qokeedy,1,0
+full,4,qokal shedy qokedy shedy,1,0
+full,4,qokar shedy qokain dar,1,0
+full,4,qokar shedy qokain shey,1,0
+full,4,qokedy qokedy qokedy qokedy,1,0
+full,4,qokedy qokeedy qokeedy chedy,1,0
+full,4,qoky shedy qokaiin chedy,0,0
+full,4,qol chedy qokeey qokeey,0,0
+full,4,qol cheey chey qokeey,0,0
+full,4,qotor chol daiin chkaiin,1,0
+full,4,qotor chol daiin chol,1,0
+full,4,qotor chol daiin cthy,1,0
+full,4,sheckhy qokedy qokedy qokedy,1,0
+full,4,shedy qokaiin chedy qokeedy,0,0
+full,4,shedy qokedy qokeedy qokedy,1,0
+full,4,shedy qokedy qokeedy qokeedy,0,0
+full,4,shedy qol shedy ol,1,0
+full,5,chey qol chedy qokeey qokeey,0,0
+full,5,chol chol chol chol chol,0,0
+full,5,chol chol chol chol daiin,0,0
+full,5,chol chol chol chol kor,0,0
+full,5,chol chol chol daiin chkaiin,0,0
+full,5,chol chol chol daiin chol,0,0
+full,5,chol chol chol daiin cthy,0,0
+full,5,ol shedy qokedy qokeedy qokedy,1,0
+full,5,ol shedy qokedy qokeedy qokeedy,0,0
+full,5,otedy qokedy qokedy qokedy qokedy,0,0
+full,5,qokain ol chedy qokain checthy,1,0
+full,5,qokal shedy qokedy qokeedy qokedy,1,0
+full,5,qokal shedy qokedy qokeedy qokeedy,0,0
+full,5,qokedy qokedy qokedy qokedy qokedy,0,0
+full,5,qoky shedy qokaiin chedy qokeedy,0,0
+full,5,qol chedy qokeey qokeey lchedy,0,0
+full,5,qol cheey chey qokeey okeey,0,0
+full,5,sheckhy qokedy qokedy qokedy qokedy,0,0
+full,5,shedy qokedy qokeedy qokeedy chedy,0,0
+T,4,chedy qokeey qokeey lchedy,0,0
+T,4,cheey chey qokeey okeey,1,0
+other_B,4,dar shedy qokain dar,1,0
+other_B,4,dar shedy qokain shey,1,0
+other_B,4,ol chedy qokain checthy,1,0
+other_B,4,ol cheey daiin shey,1,0
+other_B,4,ol s aiin shee,1,0
+other_B,4,ol shedy qokedy qokain,1,0
+other_B,4,ol shedy qokedy qokeedy,1,1
+other_B,4,ol shedy qokedy shedy,1,0
+other_B,4,otedy shedy qokeedy qokedy,1,0
+other_B,4,otedy shedy qokeedy qotedy,1,0
+other_B,4,qokain ol chedy qokain,1,0
+other_B,4,qokain ol chedy qol,1,0
+other_B,4,qokal shedy qokedy qokain,1,0
+other_B,4,qokal shedy qokedy qokeedy,1,0
+other_B,4,qokal shedy qokedy shedy,1,0
+other_B,4,qokar shedy qokain dar,1,0
+other_B,4,qokar shedy qokain shey,1,0
+other_B,4,qokedy qokedy qokedy qokedy,1,0
+other_B,4,sheckhy qokedy qokedy qokedy,1,0
+other_B,4,shedy qokedy qokeedy qokedy,1,0
+other_B,4,shedy qol shedy ol,1,0
+other_B,5,ol shedy qokedy qokeedy qokedy,1,0
+other_B,5,qokain ol chedy qokain checthy,1,0
+other_B,5,qokal shedy qokedy qokeedy qokedy,1,0
+other_B,5,qokedy qokedy qokedy qokedy qokedy,0,0
+other_B,5,sheckhy qokedy qokedy qokedy qokedy,0,0
+A,4,chol chol chol chol,0,0
+A,4,chol chol chol daiin,1,0
+A,4,chol chol chol kor,0,0
+A,4,chol chol daiin chkaiin,0,0
+A,4,chol chol daiin chol,0,0
+A,4,chol chol daiin cthy,0,0
+A,4,chor chol daiin chkaiin,1,0
+A,4,chor chol daiin chol,1,0
+A,4,chor chol daiin cthy,1,0
+A,4,daiin cthor chol chor,1,0
+A,4,dor chol chy chaiin,1,0
+A,4,qotor chol daiin chkaiin,1,0
+A,4,qotor chol daiin chol,1,0
+A,4,qotor chol daiin cthy,1,0
+A,5,chol chol chol chol chol,0,0
+A,5,chol chol chol chol daiin,0,0
+A,5,chol chol chol chol kor,0,0
+A,5,chol chol chol daiin chkaiin,0,0
+A,5,chol chol chol daiin chol,0,0
+A,5,chol chol chol daiin cthy,0,0

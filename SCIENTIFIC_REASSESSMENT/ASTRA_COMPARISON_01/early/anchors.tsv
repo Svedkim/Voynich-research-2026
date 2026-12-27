@@ -1,0 +1,180 @@
+mode	study	locus	hand	sheet	slot	fragment
+ZL	546	f75r.18	2	M1	3	qol shedy qol
+ZL	542	f76v.7	2	M2	7	okeedy otedy qokedy
+ZL	542	f76v.7	2	M2	8	otedy qokedy
+ZL	542	f76v.11	2	M2	6	qokedy oteedy shedy qokedy
+ZL	543	f77r.11	2	M3	1	qoteedy qokaiin shedy
+ZL	543	f77r.14	2	M3	4	qoteedy qokaiin shedy
+ZL	546	f77r.14	2	M3	5	qokaiin shedy qokeedy
+ZL	546	f77r.35	2	M3	3	chedy qokain sheedy
+ZL	543	f77r.37	2	M3	3	qoteedy qokain cheedy
+ZL	542	f78r.7	2	M4	2	otedy qokedy
+ZL	542	f78v.8	2	M4	4	oteedy qokeedy
+ZL	546	f78v.11	2	M4	1	qol chedy qol
+ZL	546	f78v.17	2	M4	1	qol sheedy qol
+ZL	546	f79v.6	2	M5	4	chedy qokain chedy
+ZL	546	f80r.29	2	M5	3	chedy qokain shedy
+ZL	542	f82v.9	2	M3	8	oteedy qokedy
+ZL	546	f83r.6	2	M2	5	qokaiin chedy qokeedy
+ZL	543	f84r.19	2	M1	5	qotedy qokain shedy
+ZL	542	f84v.12	2	M1	2	qokedy otedy shedy qokedy
+ZL	543	f103v.5	3	T1	8	qotedy qokaiin oly
+ZL	542	f105r.3	3	T3	9	otedy qokeedy
+ZL	546	f105r.8	3	T3	4	qokaiin chey qokeedy
+ZL	542	f106r.46	3	T4	3	otedy qokeedy
+ZL	546	f107v.35	3	T5	7	qokaiin chedy qokeedy
+ZL	542	f108r.31	3	T6	7	otedy qokedy
+ZL	542	f108r.47	3	T6	7	oteedy qokeedy
+ZL	542	f108r.48	3	T6	8	otedy qokedy
+ZL	542	f108v.1	3	T6	3	otedy qokeedy
+ZL	542	f108v.8	3	T6	2	okeedy oteedy qokeedy
+ZL	542	f108v.8	3	T6	3	oteedy qokeedy
+ZL	542	f111v.5	3	T6	4	otedy qokedy
+ZL	542	f112r.15	3	T5	3	otedy qokeedy
+ZL	542	f113v.5	3	T4	8	oteedy qokeedy
+ZL	543	f116r.13	3	T1	7	qoteedy qokain shety
+IT	546	f75r.18	2	M1	3	qol shedy qol
+IT	546	f75v.44	2	M1	7	qol chedy qol
+IT	542	f76v.7	2	M2	7	okeedy otedy qokedy
+IT	542	f76v.7	2	M2	8	otedy qokedy
+IT	542	f76v.11	2	M2	6	qokedy oteedy shedy qokedy
+IT	543	f77r.11	2	M3	1	qoteedy qokaiin shedy
+IT	543	f77r.14	2	M3	4	qoteedy qokaiin shedy
+IT	546	f77r.14	2	M3	5	qokaiin shedy qokeedy
+IT	546	f77r.35	2	M3	3	chedy qokain sheedy
+IT	543	f77r.37	2	M3	3	qoteedy qokain cheedy
+IT	542	f78r.7	2	M4	2	otedy qokedy
+IT	542	f78v.8	2	M4	4	oteedy qokeedy
+IT	546	f78v.11	2	M4	1	qol chedy qol
+IT	546	f78v.17	2	M4	1	qol sheedy qol
+IT	546	f79v.6	2	M5	4	chedy qokain chedy
+IT	546	f80r.29	2	M5	3	chedy qokain shedy
+IT	542	f82v.9	2	M3	8	oteedy qokedy
+IT	546	f83r.6	2	M2	5	qokaiin chedy qokeedy
+IT	543	f84r.19	2	M1	5	qotedy qokain shedy
+IT	542	f84v.12	2	M1	2	qokedy otedy shedy qokedy
+IT	543	f103v.5	3	T1	8	qotedy qokain oly
+IT	542	f105r.3	3	T3	9	otedy qokeedy
+IT	546	f105r.8	3	T3	5	qokaiin chey qokeedy
+IT	542	f106r.46	3	T4	3	otedy qokeedy
+IT	546	f107v.35	3	T5	7	qokaiin chedy qokeedy
+IT	542	f108r.31	3	T6	7	otedy qokedy
+IT	542	f108r.47	3	T6	7	oteedy qokeedy
+IT	542	f108r.48	3	T6	7	otedy qokedy
+IT	542	f108v.1	3	T6	3	otedy qokeedy
+IT	542	f108v.8	3	T6	2	okeedy oteedy qokeedy
+IT	542	f108v.8	3	T6	3	oteedy qokeedy
+IT	542	f108v.31	3	T6	8	otedy qokedy
+IT	542	f111r.38	3	T6	8	oteedy qokeedy
+IT	542	f111v.5	3	T6	4	otedy qokedy
+IT	542	f112r.15	3	T5	4	otedy qokeedy
+IT	542	f113v.5	3	T4	8	oteedy qokeedy
+IT	543	f116r.13	3	T1	8	qoteedy qokain shety
+ZLsplit	546	f75r.18	2	M1	3	qol shedy qol
+ZLsplit	546	f75v.44	2	M1	7	qol chedy qol
+ZLsplit	542	f76v.7	2	M2	7	okeedy otedy qokedy
+ZLsplit	542	f76v.7	2	M2	8	otedy qokedy
+ZLsplit	542	f76v.11	2	M2	6	qokedy oteedy shedy qokedy
+ZLsplit	543	f77r.11	2	M3	1	qoteedy qokaiin shedy
+ZLsplit	543	f77r.14	2	M3	4	qoteedy qokaiin shedy
+ZLsplit	546	f77r.14	2	M3	5	qokaiin shedy qokeedy
+ZLsplit	546	f77r.35	2	M3	3	chedy qokain sheedy
+ZLsplit	543	f77r.37	2	M3	3	qoteedy qokain cheedy
+ZLsplit	542	f78r.7	2	M4	2	otedy qokedy
+ZLsplit	542	f78v.8	2	M4	4	oteedy qokeedy
+ZLsplit	546	f78v.11	2	M4	1	qol chedy qol
+ZLsplit	546	f78v.17	2	M4	1	qol sheedy qol
+ZLsplit	546	f79v.6	2	M5	4	chedy qokain chedy
+ZLsplit	546	f80r.29	2	M5	3	chedy qokain shedy
+ZLsplit	542	f82v.9	2	M3	8	oteedy qokedy
+ZLsplit	546	f83r.6	2	M2	5	qokaiin chedy qokeedy
+ZLsplit	543	f84r.19	2	M1	5	qotedy qokain shedy
+ZLsplit	542	f84v.12	2	M1	2	qokedy otedy shedy qokedy
+ZLsplit	543	f103v.5	3	T1	8	qotedy qokaiin oly
+ZLsplit	542	f105r.3	3	T3	9	otedy qokeedy
+ZLsplit	546	f105r.8	3	T3	5	qokaiin chey qokeedy
+ZLsplit	542	f106r.46	3	T4	3	otedy qokeedy
+ZLsplit	546	f107v.35	3	T5	7	qokaiin chedy qokeedy
+ZLsplit	542	f108r.31	3	T6	7	otedy qokedy
+ZLsplit	542	f108r.47	3	T6	7	oteedy qokeedy
+ZLsplit	542	f108r.48	3	T6	8	otedy qokedy
+ZLsplit	542	f108v.1	3	T6	3	otedy qokeedy
+ZLsplit	542	f108v.8	3	T6	2	okeedy oteedy qokeedy
+ZLsplit	542	f108v.8	3	T6	3	oteedy qokeedy
+ZLsplit	542	f108v.31	3	T6	8	otedy qokedy
+ZLsplit	542	f111r.38	3	T6	8	otedy qokeedy
+ZLsplit	542	f111v.5	3	T6	4	otedy qokedy
+ZLsplit	542	f112r.15	3	T5	4	otedy qokeedy
+ZLsplit	542	f113v.5	3	T4	8	oteedy qokeedy
+ZLsplit	543	f116r.13	3	T1	8	qoteedy qokain shety
+ZLhard	546	f75r.18	2	M1	3	qol shedy qol
+ZLhard	542	f76v.7	2	M2	7	okeedy otedy qokedy
+ZLhard	542	f76v.7	2	M2	8	otedy qokedy
+ZLhard	542	f76v.11	2	M2	6	qokedy oteedy shedy qokedy
+ZLhard	543	f77r.11	2	M3	1	qoteedy qokaiin shedy
+ZLhard	543	f77r.14	2	M3	4	qoteedy qokaiin shedy
+ZLhard	546	f77r.14	2	M3	5	qokaiin shedy qokeedy
+ZLhard	546	f77r.35	2	M3	3	chedy qokain sheedy
+ZLhard	543	f77r.37	2	M3	3	qoteedy qokain cheedy
+ZLhard	542	f78r.7	2	M4	2	otedy qokedy
+ZLhard	542	f78v.8	2	M4	4	oteedy qokeedy
+ZLhard	546	f78v.11	2	M4	1	qol chedy qol
+ZLhard	546	f78v.17	2	M4	1	qol sheedy qol
+ZLhard	546	f79v.6	2	M5	4	chedy qokain chedy
+ZLhard	546	f80r.29	2	M5	3	chedy qokain shedy
+ZLhard	542	f82v.9	2	M3	8	oteedy qokedy
+ZLhard	546	f83r.6	2	M2	5	qokaiin chedy qokeedy
+ZLhard	543	f84r.19	2	M1	5	qotedy qokain shedy
+ZLhard	542	f84v.12	2	M1	2	qokedy otedy shedy qokedy
+ZLhard	543	f103v.5	3	T1	8	qotedy qokaiin oly
+ZLhard	542	f105r.3	3	T3	9	otedy qokeedy
+ZLhard	546	f105r.8	3	T3	4	qokaiin chey qokeedy
+ZLhard	542	f106r.46	3	T4	3	otedy qokeedy
+ZLhard	546	f107v.35	3	T5	7	qokaiin chedy qokeedy
+ZLhard	542	f108r.31	3	T6	7	otedy qokedy
+ZLhard	542	f108r.47	3	T6	7	oteedy qokeedy
+ZLhard	542	f108r.48	3	T6	8	otedy qokedy
+ZLhard	542	f108v.1	3	T6	3	otedy qokeedy
+ZLhard	542	f108v.8	3	T6	2	okeedy oteedy qokeedy
+ZLhard	542	f108v.8	3	T6	3	oteedy qokeedy
+ZLhard	542	f111v.5	3	T6	4	otedy qokedy
+ZLhard	542	f112r.15	3	T5	3	otedy qokeedy
+ZLhard	542	f113v.5	3	T4	8	oteedy qokeedy
+ZLhard	543	f116r.13	3	T1	7	qoteedy qokain shety
+IThard	546	f75r.18	2	M1	3	qol shedy qol
+IThard	546	f75v.44	2	M1	7	qol chedy qol
+IThard	542	f76v.7	2	M2	7	okeedy otedy qokedy
+IThard	542	f76v.7	2	M2	8	otedy qokedy
+IThard	542	f76v.11	2	M2	6	qokedy oteedy shedy qokedy
+IThard	543	f77r.11	2	M3	1	qoteedy qokaiin shedy
+IThard	543	f77r.14	2	M3	4	qoteedy qokaiin shedy
+IThard	546	f77r.14	2	M3	5	qokaiin shedy qokeedy
+IThard	546	f77r.35	2	M3	3	chedy qokain sheedy
+IThard	543	f77r.37	2	M3	3	qoteedy qokain cheedy
+IThard	542	f78r.7	2	M4	2	otedy qokedy
+IThard	542	f78v.8	2	M4	4	oteedy qokeedy
+IThard	546	f78v.11	2	M4	1	qol chedy qol
+IThard	546	f78v.17	2	M4	1	qol sheedy qol
+IThard	546	f79v.6	2	M5	4	chedy qokain chedy
+IThard	546	f80r.29	2	M5	3	chedy qokain shedy
+IThard	542	f82v.9	2	M3	8	oteedy qokedy
+IThard	546	f83r.6	2	M2	5	qokaiin chedy qokeedy
+IThard	543	f84r.19	2	M1	5	qotedy qokain shedy
+IThard	542	f84v.12	2	M1	2	qokedy otedy shedy qokedy
+IThard	543	f103v.5	3	T1	8	qotedy qokain oly
+IThard	542	f105r.3	3	T3	9	otedy qokeedy
+IThard	546	f105r.8	3	T3	5	qokaiin chey qokeedy
+IThard	542	f106r.46	3	T4	3	otedy qokeedy
+IThard	546	f107v.35	3	T5	7	qokaiin chedy qokeedy
+IThard	542	f108r.31	3	T6	7	otedy qokedy
+IThard	542	f108r.47	3	T6	7	oteedy qokeedy
+IThard	542	f108r.48	3	T6	7	otedy qokedy
+IThard	542	f108v.1	3	T6	3	otedy qokeedy
+IThard	542	f108v.8	3	T6	2	okeedy oteedy qokeedy
+IThard	542	f108v.8	3	T6	3	oteedy qokeedy
+IThard	542	f108v.31	3	T6	8	otedy qokedy
+IThard	542	f111r.38	3	T6	8	oteedy qokeedy
+IThard	542	f111v.5	3	T6	4	otedy qokedy
+IThard	542	f112r.15	3	T5	4	otedy qokeedy
+IThard	542	f113v.5	3	T4	8	oteedy qokeedy
+IThard	543	f116r.13	3	T1	8	qoteedy qokain shety

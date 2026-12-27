@@ -1,0 +1,11 @@
+--- scripts_v4/s2_run_study02.py	2026-12-24 22:44:15.293196421 +0100
++++ scripts_v4_1/s2_run_study02.py	2026-12-24 23:49:56.668249558 +0100
+@@ -165,7 +165,7 @@
+     ev = SC.select_arm(recs, 'evaluation')
+     r1 = T1.score_target1(ev, training_lines=[r['tokens'] for r in cal], training='calibration')['pooled']
+     r2 = T2.score_target2(ev, training_records=cal, training='calibration')
+-    r3 = T3.score_target3(ev, n_null=n_null, workers=workers)
++    r3 = T3.score_target3(ev, n_null=n_null, workers=_WORKERS)
+     v4 = voynich['T4']
+     r4 = T4.score_target4(ev, N_ttr=v4['tokens'])
+     r4['is_fixed_text'] = text_kind == 'fixed_natural_text'

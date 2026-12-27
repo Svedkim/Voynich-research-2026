@@ -1,0 +1,61 @@
+source,brackets,commas,wrap,pairs,target_panels,rival_panels,rival
+ZL3b-n.txt,first,join,0,790,3,2,al.oteey ar.al oteos.alar
+ZL3b-n.txt,first,join,1,824,3,2,aiin.oteey al.oteey ar.al oteos.alar
+ZL3b-n.txt,first,split,0,883,4,3,r.aiin
+ZL3b-n.txt,first,split,1,917,4,3,r.aiin
+ZL3b-n.txt,first,block,0,632,3,2,al.oteey ar.al oteos.alar
+ZL3b-n.txt,first,block,1,657,3,2,aiin.oteey al.oteey ar.al oteos.alar
+ZL3b-n.txt,block,join,0,749,3,2,al.oteey ar.al oteos.alar
+ZL3b-n.txt,block,join,1,780,3,2,aiin.oteey al.oteey ar.al oteos.alar
+ZL3b-n.txt,block,split,0,843,4,3,r.aiin
+ZL3b-n.txt,block,split,1,874,4,3,r.aiin
+ZL3b-n.txt,block,block,0,606,3,2,al.oteey ar.al oteos.alar
+ZL3b-n.txt,block,block,1,630,3,2,aiin.oteey al.oteey ar.al oteos.alar
+RF1b-e.txt,first,join,0,853,5,3,ar.aly
+RF1b-e.txt,first,join,1,887,5,3,ar.aly
+RF1b-e.txt,first,split,0,868,4,3,ar.aly
+RF1b-e.txt,first,split,1,902,4,3,ar.aly
+RF1b-e.txt,first,block,0,833,4,3,ar.aly
+RF1b-e.txt,first,block,1,866,4,3,ar.aly
+RF1b-e.txt,block,join,0,853,5,3,ar.aly
+RF1b-e.txt,block,join,1,887,5,3,ar.aly
+RF1b-e.txt,block,split,0,868,4,3,ar.aly
+RF1b-e.txt,block,split,1,902,4,3,ar.aly
+RF1b-e.txt,block,block,0,833,4,3,ar.aly
+RF1b-e.txt,block,block,1,866,4,3,ar.aly
+RF1b-er.txt,first,join,0,851,5,3,ar.aly
+RF1b-er.txt,first,join,1,884,5,3,ar.aly
+RF1b-er.txt,first,split,0,866,4,3,ar.aly
+RF1b-er.txt,first,split,1,899,4,3,ar.aly
+RF1b-er.txt,first,block,0,831,4,3,ar.aly
+RF1b-er.txt,first,block,1,863,4,3,ar.aly
+RF1b-er.txt,block,join,0,851,5,3,ar.aly
+RF1b-er.txt,block,join,1,884,5,3,ar.aly
+RF1b-er.txt,block,split,0,866,4,3,ar.aly
+RF1b-er.txt,block,split,1,899,4,3,ar.aly
+RF1b-er.txt,block,block,0,831,4,3,ar.aly
+RF1b-er.txt,block,block,1,863,4,3,ar.aly
+GC2a-n.txt,first,join,0,841,4,3,ay.ae9
+GC2a-n.txt,first,join,1,874,4,3,ay.ae9
+GC2a-n.txt,first,split,0,919,4,3,ay.ae9 ay.am s.am s.ay y.am
+GC2a-n.txt,first,split,1,952,4,3,ay.ae9 ay.am s.am s.ay y.am
+GC2a-n.txt,first,block,0,711,4,3,ay.ae9
+GC2a-n.txt,first,block,1,738,4,3,ay.ae9
+GC2a-n.txt,block,join,0,841,4,3,ay.ae9
+GC2a-n.txt,block,join,1,874,4,3,ay.ae9
+GC2a-n.txt,block,split,0,919,4,3,ay.ae9 ay.am s.am s.ay y.am
+GC2a-n.txt,block,split,1,952,4,3,ay.ae9 ay.am s.am s.ay y.am
+GC2a-n.txt,block,block,0,711,4,3,ay.ae9
+GC2a-n.txt,block,block,1,738,4,3,ay.ae9
+IT2a-n.txt,first,join,0,850,6,3,dal.al
+IT2a-n.txt,first,join,1,881,6,3,dal.al
+IT2a-n.txt,first,split,0,850,6,3,dal.al
+IT2a-n.txt,first,split,1,881,6,3,dal.al
+IT2a-n.txt,first,block,0,850,6,3,dal.al
+IT2a-n.txt,first,block,1,881,6,3,dal.al
+IT2a-n.txt,block,join,0,850,6,3,dal.al
+IT2a-n.txt,block,join,1,881,6,3,dal.al
+IT2a-n.txt,block,split,0,850,6,3,dal.al
+IT2a-n.txt,block,split,1,881,6,3,dal.al
+IT2a-n.txt,block,block,0,850,6,3,dal.al
+IT2a-n.txt,block,block,1,881,6,3,dal.al

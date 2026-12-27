@@ -1,0 +1,103 @@
+{
+ "workers": 6,
+ "cases": [
+  {
+   "family": "cremma_diplomatic",
+   "pool": "currierB_primary",
+   "scope": "evaluation",
+   "path": "/workspace/s2v3_work/writer_test_prose/cremma_diplomatic/currierB_primary/0.jsonl",
+   "n_lines_total": 1150,
+   "n_lines_scored": 568,
+   "largest_component": 407,
+   "floor": {
+    "smaller_piece": 3,
+    "scaled_min_smaller": 122,
+    "underpowered": true,
+    "reasons": [
+     "smaller piece < 10",
+     "smaller piece < ceil(59/198*N) = 122"
+    ]
+   },
+   "selected": "aa+di",
+   "observed_seconds": 8.51,
+   "nulls_3plus3_serial_seconds": 27.37,
+   "nulls_3plus3_parallel_seconds": 5.07,
+   "S_serial": {
+    "variable": [
+     2,
+     2,
+     5
+    ],
+    "fixed": [
+     2,
+     5,
+     4
+    ]
+   },
+   "S_parallel": {
+    "variable": [
+     2,
+     2,
+     5
+    ],
+    "fixed": [
+     2,
+     5,
+     4
+    ]
+   },
+   "serial_equals_parallel": true,
+   "parent_peak_rss_gb": 0.232,
+   "child_peak_rss_gb": 0.196
+  },
+  {
+   "family": "naibbe",
+   "pool": "currierB_strict_holdout",
+   "scope": "evaluation",
+   "path": "/workspace/s2v3_work/writer_test_gen/naibbe/currierB_strict_holdout/0.jsonl",
+   "n_lines_total": 540,
+   "n_lines_scored": 283,
+   "largest_component": 2,
+   "floor": {
+    "smaller_piece": 0,
+    "scaled_min_smaller": 1,
+    "underpowered": true,
+    "reasons": [
+     "largest component < 30",
+     "no clean split"
+    ]
+   },
+   "selected": null,
+   "observed_seconds": 3.36,
+   "nulls_3plus3_serial_seconds": 6.02,
+   "nulls_3plus3_parallel_seconds": 0.8,
+   "S_serial": {
+    "variable": [
+     0,
+     0,
+     0
+    ],
+    "fixed": [
+     0,
+     0,
+     0
+    ]
+   },
+   "S_parallel": {
+    "variable": [
+     0,
+     0,
+     0
+    ],
+    "fixed": [
+     0,
+     0,
+     0
+    ]
+   },
+   "serial_equals_parallel": true,
+   "parent_peak_rss_gb": 0.236,
+   "child_peak_rss_gb": 0.23
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+y, right edge, span from x 6850 2960 7947 1097
+y, right edge, span from x 6850 3000 7939 1089
+y, right edge, span from x 6850 3050 7928 1078
+y, right edge, span from x 6850 3100 7914 1064
+y, right edge, span from x 6850 3150 7902 1052
+f80r.19 115 empty column runs [(1679, 1695, 17)]
+f80r.19 125 empty column runs [(1679, 1685, 7), (1687, 1695, 9)]
+f80r.19 135 empty column runs [(1680, 1685, 6), (1687, 1695, 9)]
+f80r.30 115 empty column runs []
+f80r.30 125 empty column runs []
+f80r.30 135 empty column runs []
+209 (1062, 780) (1033, 808) first connected at grayscale < 128
+213 (1385, 2826) (1359, 2855) first connected at grayscale < 103

@@ -1,0 +1,49 @@
+##BIT  STA1 Curr
+#=~
+#(comment) 
+<(comment)>
+A1  O
+A2  9
+A3  A
+B1  8
+B2  E
+B3  J
+B4  6
+B5  7
+C1  R
+C2  2
+D1  4
+E1  I
+E2  D
+E3B7  G
+E3B8  K
+F1  N
+F2  II
+F3  T
+F5B7  H
+F5B8  L
+G1  M
+G2  III
+G3  U
+G4B7  1
+G4B8  5
+H1  3
+H2  I3
+H3  0
+J1  C
+K1  S
+K2  CC
+L1  Z
+M1  CCC
+N1  CCCC
+P1  B
+P2  V
+Q1  F
+Q2  P
+T1  W
+T2  Y
+U1  X
+U2  Q
+X1  n
+X2  v
+Z1  ?

@@ -1,0 +1,29 @@
+diagram,scan,selected_feature,diagnostic,ax,ay,bx,by,direction,bearing_cw_deg,signed_change_deg,detail
+Taurus I,1006203.tif,ground,left_half,1234.00,1551.00,1317.00,1610.00,up_normal,35.41,7.75,
+Taurus I,1006203.tif,ground,right_half,1317.00,1610.00,1400.00,1638.00,up_normal,18.64,-9.02,
+Taurus I,1006203.tif,ground,fine_lower_trace,1244.00,1563.00,1354.00,1635.00,up_normal,33.21,5.55,
+Taurus I,1006203.tif,ground,back_outline,1410.00,1435.00,1523.00,1438.00,up_normal,1.52,-26.14,
+Taurus I,1006203.tif,ground,toward_inner_center,1317.00,1594.50,1433.55,1430.21,direct,35.35,7.69,Endpoint distances to center 233.3 and 210.5 px
+Taurus I,1006203.tif,ground,toward_outer_center,1317.00,1594.50,1430.26,1425.94,direct,33.90,6.24,Endpoint distances to center 232.7 and 214.2 px
+Taurus I,1006203.tif,ground,green_columns_all,1241.00,1565.89,1397.00,1649.13,up_normal,28.08,0.42,146 columns. Vertical RMS 5.4 px
+Taurus I,1006203.tif,ground,green_columns_left,1241.00,1559.48,1319.00,1613.45,up_normal,34.68,7.02,79 columns. Vertical RMS 1.7 px
+Taurus I,1006203.tif,ground,green_columns_right,1320.00,1617.93,1397.00,1636.94,up_normal,13.87,-13.79,67 columns. Vertical RMS 3.4 px
+Taurus II,1006203.tif,ground,left_half,3065.00,1550.00,3152.00,1588.00,up_normal,23.59,5.36,
+Taurus II,1006203.tif,ground,right_half,3152.00,1588.00,3238.00,1607.00,up_normal,12.46,-5.78,
+Taurus II,1006203.tif,ground,fine_lower_trace,3066.00,1557.00,3239.00,1614.00,up_normal,18.24,0.00,
+Taurus II,1006203.tif,ground,lower_trace_with_faint_tail,3066.00,1557.00,3275.00,1625.00,up_normal,18.02,-0.21,
+Taurus II,1006203.tif,ground,lower_trace_before_merge,3066.00,1557.00,3150.00,1596.00,up_normal,24.90,6.67,
+Taurus II,1006203.tif,ground,back_outline,3167.00,1390.00,3309.00,1388.00,up_normal,359.19,-19.04,
+Taurus II,1006203.tif,ground,toward_inner_center,3151.50,1578.50,3233.20,1397.86,direct,24.34,6.10,Endpoint distances to center 226.8 and 209.2 px
+Taurus II,1006203.tif,ground,toward_outer_center,3151.50,1578.50,3231.35,1397.39,direct,23.79,5.56,Endpoint distances to center 225.8 and 209.7 px
+Taurus II,1006203.tif,ground,green_columns_all,3082.00,1562.60,3232.00,1612.51,up_normal,18.40,0.17,148 columns. Vertical RMS 3.9 px
+Taurus II,1006203.tif,ground,green_columns_left,3082.00,1557.34,3157.00,1592.65,up_normal,25.21,6.98,73 columns. Vertical RMS 2.8 px
+Taurus II,1006203.tif,ground,green_columns_right,3158.00,1593.24,3232.00,1607.18,up_normal,10.67,-7.57,75 columns. Vertical RMS 1.9 px
+Virgo,1006204.tif,star,outer_center,4604.12,1788.53,4436.00,1609.00,direct,316.88,-0.03,
+Scorpio,1006206.tif,star,outer_center,1259.37,1741.83,1262.00,1605.00,direct,1.10,-0.86,
+Taurus I,1006203.tif,foot,other_hindfoot,1281.00,1587.00,1407.00,1634.00,up_normal,20.46,-3.25,
+Taurus II,1006203.tif,foot,other_hindfoot,3036.00,1533.00,3222.00,1594.00,up_normal,18.16,-0.06,
+Leo,1006204.tif,foot,other_hindfoot,2097.00,1952.00,2402.00,1994.00,up_normal,7.84,0.37,
+Scorpio,1006206.tif,foot,other_hindfoot,1198.00,1921.00,1299.00,1948.00,up_normal,14.97,4.85,
+Libra,1006205.tif,beam,central_hanger,1676.00,1613.00,1668.00,1475.00,direct,356.68,0.27,
+Libra,1006205.tif,beam,pan_rims,1509.00,1764.00,1843.00,1731.00,up_normal,354.36,-2.05,

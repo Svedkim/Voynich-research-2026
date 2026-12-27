@@ -1,0 +1,288 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "title": "Shared material across studies",
+    "study_id": "senior_v9_2_shared_evidence_v0_1",
+    "created": "2026-12-20",
+    "version": "0.1",
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "authoritative_role": "CANDIDATE_DEPENDENCIES"
+  },
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "candidate_only": true,
+  "automatic_successor_authorized": false,
+  "junior_independent": true,
+  "historical_register": "scientific_question_reconciliation_v1_3",
+  "anchors": {
+    "r37": {
+      "question": "How much long verbatim reuse survives strict tokenization?",
+      "comment": "Exact triples sometimes stop despite two available flanks. Approximate extensions answer a separate question."
+    },
+    "r70": {
+      "question": "Can paragraphs identify their physical bifolio within section, hand and regime?",
+      "comment": "Assigned sheet pairs are compared directly. Paragraph retrieval is untested here."
+    },
+    "r71": {
+      "question": "Can paragraphs identify an exact page within its correct bifolio beyond length?",
+      "comment": "No page prediction within a known sheet was attempted."
+    },
+    "r72": {
+      "question": "Does raw bifolio recognition retain a sufficient advantage over length on fresh holdouts?",
+      "comment": "The T-6 examples depend on selection. There is no fresh held-out sheet test."
+    },
+    "r73": {
+      "question": "What carries the bifolio signature beyond length and format?",
+      "comment": "The raw sheet count and the opportunity-normalised rank differ. Mechanism unresolved."
+    },
+    "r74": {
+      "question": "Does residual adjacency identify a bifolio once context size is balanced?",
+      "comment": "Preserving adjacent pairs in the midpoint comparison does not test balanced sheet identification."
+    },
+    "r147": {
+      "question": "Do candidate visual units support the proposed token boundaries or an alternative grouping?",
+      "comment": "Local crops constrain selected endings. Decisions on the f75v spaces remain open."
+    },
+    "r242": {
+      "question": "Do alternate transcriptions preserve exact-repeat versus varied-member classifications on the same physical spans?",
+      "comment": "Aligned changed forms can preserve a match. Correspondence to the underlying strokes remains uncertain."
+    },
+    "r347": {
+      "question": "Is lack of repeated five-group runs distinctive among tested generators?",
+      "comment": "Approximate five-group matches do not establish the diagnostic value of verbatim repeats."
+    },
+    "r365": {
+      "question": "Do parallel passages retain exact matches in alternate transcriptions?",
+      "comment": "Distinguish literal survival, changes passing the rule, failures and uncertain alignment."
+    },
+    "r368": {
+      "question": "Do repeated flanks restrict a variable middle reliably?",
+      "comment": "An edit midpoint is a triple at equal distance from two endpoints. It does not predict a hidden middle from flanks."
+    }
+  },
+  "reclassifications": 0,
+  "identical_inputs": [
+    {
+      "sha256": "f20d4032f236e6e90f16c7ed79507871518f91ef9053f63ac9962bb38029cf02",
+      "members": [
+        [
+          "06",
+          "input/pairs.csv"
+        ],
+        [
+          "07",
+          "input/pairs.csv"
+        ],
+        [
+          "08",
+          "input/pairs.csv"
+        ],
+        [
+          "09",
+          "input/pairs.csv"
+        ],
+        [
+          "T6",
+          "input/pairs.csv"
+        ]
+      ]
+    },
+    {
+      "sha256": "3682d68fabb7e2a244cbe87e6e9cd1f72bf57fc574562fe65fc8ff760f78b191",
+      "members": [
+        [
+          "06",
+          "input/groups.csv"
+        ],
+        [
+          "07",
+          "input/groups.csv"
+        ],
+        [
+          "08",
+          "input/groups.csv"
+        ],
+        [
+          "09",
+          "input/groups.csv"
+        ],
+        [
+          "T6",
+          "input/groups.csv"
+        ]
+      ]
+    },
+    {
+      "sha256": "2b1a98af8c3f2dfc481b3a89183672b675758940e0a30d82a5ebaadb7025c86b",
+      "members": [
+        [
+          "09",
+          "input/versions.json"
+        ],
+        [
+          "10",
+          "input/versions.json"
+        ],
+        [
+          "11",
+          "input/versions.json"
+        ]
+      ]
+    },
+    {
+      "sha256": "03c46871eb0bad17a0eef2d8373a19f9c2f9f5d45a4352bb6bcb9b9fcdc8d615",
+      "members": [
+        [
+          "08",
+          "archive"
+        ],
+        [
+          "MP",
+          "cat/O08.zip"
+        ]
+      ]
+    },
+    {
+      "sha256": "8b80c751216fe314e199a773f092a20e27356bf77388befe0261374802fb26b3",
+      "members": [
+        [
+          "MP",
+          "cat/overlaps.csv"
+        ],
+        [
+          "T6",
+          "input/midpoint_overlaps.csv"
+        ]
+      ]
+    },
+    {
+      "sha256": "0cd056a425a89fc7c9569e52966a39f85a84e78c85c9aa272a4154b007738ace",
+      "members": [
+        [
+          "MP",
+          "alt/alternate_lines.json"
+        ],
+        [
+          "T6",
+          "input/alternate_lines.json"
+        ]
+      ]
+    }
+  ],
+  "convention": "One-based main addresses. Catalogue IDs refer to input/pairs.csv. MP denotes Midpoints. T6 denotes the physical bifolio study. Selected overlaps are evidence dependencies, never independent votes.",
+  "witnesses": [
+    {
+      "id": "M5",
+      "sites": [
+        "f79r.7:5-10",
+        "f80r.35:5-10"
+      ],
+      "prefix_ids": [
+        15886,
+        15887,
+        15888
+      ],
+      "main_costs": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "IT_costs": [
+        1,
+        2,
+        1,
+        1,
+        0,
+        3
+      ],
+      "all_pass": [
+        false,
+        true,
+        false
+      ],
+      "maximal_id": 15888,
+      "uses": {
+        "03": "Gradual/longer.csv, has198=0 and has_gradual=0",
+        "06": "P06/chains/physical_extensions.csv, direct extension of 15886 in the 57. Gradual triples use other partners.",
+        "08": "O08/audit/whole_maximal.csv, offset overlap with 12910",
+        "09": "R09/partners/comparison.csv, return at groups 3–8 shares 5–8",
+        "10": "Photo10/scores.csv, both short forms needed",
+        "11": "T11/offsets_links.csv and T11/longer/aligned.csv, IT passes only the five of these prefixes",
+        "MP": "Midpoints/cat/overlaps.csv, overlapping matches",
+        "T6": "across/direct_cases.csv, only six in assigned M. The five is nested."
+      }
+    },
+    {
+      "id": "bridges",
+      "sites": [
+        "f103r.19",
+        "f103v.6"
+      ],
+      "ids": [
+        22987,
+        22993
+      ],
+      "whole": 22988,
+      "studies": [
+        "06",
+        "07",
+        "09"
+      ],
+      "evidence": "P06/paired_shifts.csv and R09/choice/opposite_links.csv. The bridges overlap. Removing 22987 breaks the opposite pairing while retaining both returns."
+    },
+    {
+      "id": "T6a",
+      "sites": [
+        "f111v.38:7",
+        "f103r.50:5",
+        "f103v.17:2",
+        "f79v.24:6",
+        "f116r.17:2"
+      ],
+      "ids": [
+        23249,
+        23557
+      ],
+      "studies": [
+        "07",
+        "08",
+        "MP",
+        "T6"
+      ],
+      "evidence": "S07/line38.csv, O08/audit/whole_maximal.csv, Midpoints/var/seed_sites.csv, streak/links.csv. Whole 23249 also supplies midpoint evidence. Link 23557 turns to line 39 outside 11."
+    },
+    {
+      "id": "T6b",
+      "sites": [
+        "f84r.22",
+        "f83r.7",
+        "f84v.8",
+        "f108r.48"
+      ],
+      "ids": [
+        19744,
+        20596
+      ],
+      "studies": [
+        "ASTRA",
+        "08",
+        "MP",
+        "T6"
+      ],
+      "evidence": "Midpoints/cat/overlaps.csv and T6 prior/README.md. The two overlap IDs are distinct from the whole match to f108r.48. The ASTRA comparison reuses material."
+    },
+    {
+      "id": "spaces",
+      "sites": [
+        "f75v.41",
+        "f75v.44"
+      ],
+      "studies": [
+        "11"
+      ],
+      "evidence": "T11/boundary/individual.csv and T11/new_doubles.csv. Alternative individual group divisions can join members of two components. Joined endpoint pairs reuse the same intermediate sites."
+    }
+  ]
+}

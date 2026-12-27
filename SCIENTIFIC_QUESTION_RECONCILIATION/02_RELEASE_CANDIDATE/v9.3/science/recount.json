@@ -1,0 +1,119 @@
+{
+  "distinct inventory paths checked": 600,
+  "QM assignments, disjoint, >= actual, combinations with 2+ controls, sheets passing": [
+    120,
+    28,
+    11,
+    2,
+    0
+  ],
+  "12 long, no whole match, no prior, no prior or whole match, all readings cross-face": [
+    92,
+    71,
+    44,
+    36,
+    14
+  ],
+  "12 median shuffled and adjacent-pair controls": [
+    9.0,
+    87.5
+  ],
+  "13 interior ends, shorter centrally, shorter always": [
+    40,
+    39,
+    38
+  ],
+  "13 olchedy occurrences, recorded divisions": [
+    12,
+    5
+  ],
+  "14 strict shift pairs, strings, edited comparison n, observed adjacent, flat and contextual sums": [
+    19,
+    15,
+    283,
+    216,
+    34.0,
+    215.5
+  ],
+  "15 S series n, positive standard, all 27": [
+    5,
+    5,
+    3
+  ],
+  "15 X series n, positive standard, all 27": [
+    19,
+    17,
+    11
+  ],
+  "15 E series n, positive standard, all 27": [
+    12,
+    12,
+    9
+  ],
+  "16 both lines removed, primary alternatives including M-1, disjoint matches, rank": [
+    45,
+    8,
+    1
+  ],
+  "16 both lines removed, strict alternatives including M-1, disjoint matches, rank": [
+    45,
+    2,
+    11
+  ],
+  "f108 incident at 30, cross-leaf, recorded maximum disjoint": [
+    39,
+    29,
+    13
+  ],
+  "Fourth opportunities, distinct faces, intersection": [
+    7,
+    10,
+    7,
+    9,
+    0
+  ],
+  "Fourth two, three, four corners per adjacent set": [
+    129,
+    131,
+    47
+  ],
+  "Placement ending predictions, sheets, positive, pooled gain in nats": [
+    2948,
+    16,
+    8,
+    0.00027345
+  ],
+  "Placement two edits, same inventory indels, whole swaps, same face": [
+    2519,
+    66,
+    19,
+    5
+  ],
+  "Bridge four-line occurrences anywhere, 999 per model": [
+    0,
+    4,
+    454,
+    131
+  ],
+  "Bridge clean, any output, correct in list, single output, single correct": [
+    11008,
+    3922,
+    1,
+    731,
+    0
+  ],
+  "IPR directed targets, probes, blocks, A-E and Z at 100, block mean difference": [
+    76,
+    74,
+    32,
+    1,
+    4,
+    -0.046875
+  ],
+  "IPR graph pairs, nonzero pairs, top five path and degree rates": [
+    16,
+    1,
+    0.11808,
+    0.1136
+  ]
+}

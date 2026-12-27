@@ -1,0 +1,16 @@
+{
+ "overall": "CONFIRMED",
+ "axes": {
+  "transcription": "CONFIRMED",
+  "currier": "CONFIRMED",
+  "section": "CONFIRMED"
+ },
+ "specificity": "NON_SPECIFIC",
+ "gate": {
+  "label": "FAIL",
+  "reasons": [
+   "a gating control is comparable (retired as a Voynich-specific discriminator)"
+  ],
+  "notes": []
+ }
+}

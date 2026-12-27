@@ -1,0 +1,66 @@
+file,policy,run,occurrences,panels,faces,leaves,outer_loci,middle_loci,last_loci
+ZL3b-n.txt,letters,aiinoteeo,5,3,3,2,f70v2.1,f72r3.26,f70v2.32 f72v1.33
+ZL3b-n.txt,letters,aiinoteey,3,3,2,2,f72r1.1 f72r3.1,f70v2.21,
+ZL3b-n.txt,letters,araiinche,3,3,2,1,f72r3.1 f72v1.1,f72v2.20,
+ZL3b-n.txt,letters,aroteodyo,3,3,3,2,f71r.1 f72r3.1 f72v3.1,,
+ZL3b-n.txt,letters,daiinokee,3,3,2,2,f72r2.6 f72r3.1,f71r.12,
+ZL3b-n.txt,letters,eeydaiino,3,3,3,2,f71v.1 f72r2.6 f72v3.1,,
+ZL3b-n.txt,letters,eosaiinch,3,3,3,3,f73r.5,,f70v1.12 f72r1.18
+ZL3b-n.txt,letters,olaiinote,4,3,2,2,f70v2.1 f72r3.1,f72r2.22 f72r3.26,
+ZL3b-n.txt,letters,otaiinshe,3,3,2,2,f70v1.1,f72r1.12 f72r3.14,
+ZL3b-n.txt,letters,oteodyote,3,3,3,2,f72r3.1 f72v3.1,f71r.12,
+ZL3b-n.txt,letters,oteodyshe,3,3,3,3,f70v1.1 f72v3.1 f73v.5,,
+ZL3b-n.txt,letters,oteosaiin,5,5,2,2,f72r2.6,,f70v1.12 f70v2.32 f72r1.18 f72r3.34
+ZL3b-n.txt,letters,roteodyot,3,3,3,2,f71r.1 f72r3.1 f72v3.1,,
+ZL3b-n.txt,whole_pair,oteosaiin,3,3,2,2,f72r2.6,,f70v2.32 f72r1.18
+ZL3b-n.txt,any_pair,oteos.aiin,3,3,2,2,f72r2.6,,f70v2.32 f72r1.18
+RF1b-e.txt,letters,aiinoteeo,5,3,3,2,f70v2.1,f72r3.26,f70v2.32 f72v1.33
+RF1b-e.txt,letters,aiinoteey,3,3,2,2,f72r1.1 f72r3.1,f70v2.21,
+RF1b-e.txt,letters,eosaiinch,3,3,3,3,f73r.5,,f70v1.12 f72r1.18
+RF1b-e.txt,letters,olaiinote,4,3,2,2,f70v2.1 f72r3.1,f72r2.22 f72r3.26,
+RF1b-e.txt,letters,otaiinshe,3,3,2,2,f70v1.1,f72r1.12 f72r3.14,
+RF1b-e.txt,letters,oteosaiin,7,7,3,2,f72r2.6,f72v3.20,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+RF1b-e.txt,whole_pair,oteosaiin,5,5,3,2,f72r2.6,f72v3.20,f70v2.32 f72r1.18 f72r3.34
+RF1b-e.txt,any_pair,ar.aly,3,3,3,3,f70v1.1,f71v.12,f72r2.32
+RF1b-e.txt,any_pair,oteos.aiin,5,5,3,2,f72r2.6,f72v3.20,f70v2.32 f72r1.18 f72r3.34
+RF1b-er.txt,letters,aiinoteeo,5,3,3,2,f70v2.1,f72r3.26,f70v2.32 f72v1.33
+RF1b-er.txt,letters,aiinoteey,3,3,2,2,f72r1.1 f72r3.1,f70v2.21,
+RF1b-er.txt,letters,aroteodyo,3,3,3,2,f71r.1 f72r3.1 f72v3.1,,
+RF1b-er.txt,letters,eeydaiino,3,3,3,2,f71v.1 f72r2.6 f72v3.1,,
+RF1b-er.txt,letters,eosaiinch,3,3,3,3,f73r.5,,f70v1.12 f72r1.18
+RF1b-er.txt,letters,olaiinote,4,3,2,2,f70v2.1 f72r3.1,f72r2.22 f72r3.26,
+RF1b-er.txt,letters,otaiinshe,3,3,2,2,f70v1.1,f72r1.12 f72r3.14,
+RF1b-er.txt,letters,oteodyote,3,3,3,2,f72r3.1 f72v3.1,f71r.12,
+RF1b-er.txt,letters,oteosaiin,7,7,3,2,f72r2.6,f72v3.20,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+RF1b-er.txt,letters,roteodyot,3,3,3,2,f71r.1 f72r3.1 f72v3.1,,
+RF1b-er.txt,whole_pair,oteosaiin,5,5,3,2,f72r2.6,f72v3.20,f70v2.32 f72r1.18 f72r3.34
+RF1b-er.txt,any_pair,ar.aly,3,3,3,3,f70v1.1,f71v.12,f72r2.32
+RF1b-er.txt,any_pair,oteos.aiin,5,5,3,2,f72r2.6,f72v3.20,f70v2.32 f72r1.18 f72r3.34
+GC2a-n.txt,letters,8aeokco,3,3,2,2,f72v3.1 f73v.5,f72v2.20,
+GC2a-n.txt,letters,9okcosa,4,3,3,2,f72v1.1 f73r.5,,f72r3.34
+GC2a-n.txt,letters,C79okco,3,3,2,2,f70v2.1,f72r1.12 f72r3.14,
+GC2a-n.txt,letters,ae9okco,5,3,3,3,f72v1.1 f73r.5,f70v2.21,f70v2.32 f73r.33
+GC2a-n.txt,letters,ayokco8,3,3,3,2,f70v2.1 f72r3.1 f72v3.1,,
+GC2a-n.txt,letters,hco8ayo,3,3,3,2,f71r.1 f72r3.1,f71v.12,
+GC2a-n.txt,letters,kc9okco,3,3,2,2,f72v1.1,f71r.12 f72v2.20,
+GC2a-n.txt,letters,kcosaea,4,3,3,3,f70v2.1 f72v1.1 f73r.5,,
+GC2a-n.txt,letters,o89okco,3,3,3,3,f70v1.1,f71r.12,f72r3.34
+GC2a-n.txt,letters,ohco7ae,3,3,2,2,f72r1.1 f72r2.6,,f70v1.12
+GC2a-n.txt,letters,ohco8ae,3,3,3,2,f71v.1 f72r2.6,f72v2.20,
+GC2a-n.txt,letters,ohco8ay,4,4,3,2,f71r.1 f72r1.1 f72r3.1,f71v.12,
+GC2a-n.txt,letters,ohcoeoe,3,3,3,2,f72r2.6 f72v2.1,,f70v1.12
+GC2a-n.txt,letters,okco89o,4,3,3,2,f72r3.1 f72v1.1,f71r.12 f72r3.14,
+GC2a-n.txt,letters,okcosam,7,7,3,2,f72r2.6,f72v3.20,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+GC2a-n.txt,whole_pair,okcosam,4,4,3,2,f72r2.6,f72v3.20,f70v2.32 f72r3.34
+GC2a-n.txt,any_pair,ay.ae9,3,3,3,3,f70v1.1,f71v.12,f72r2.32
+GC2a-n.txt,any_pair,okcos.am,4,4,3,2,f72r2.6,f72v3.20,f70v2.32 f72r3.34
+IT2a-n.txt,letters,aroteodyo,3,3,3,2,f71r.1 f72r3.1 f72v3.1,,
+IT2a-n.txt,letters,daiinokee,3,3,2,2,f72r2.6 f72r3.1,f71r.12,
+IT2a-n.txt,letters,eosaiinch,3,3,3,3,f73r.5,,f70v1.12 f72r1.18
+IT2a-n.txt,letters,otaiinshe,3,3,2,2,f70v1.1,f72r1.12 f72r3.14,
+IT2a-n.txt,letters,oteodyote,3,3,3,2,f72r3.1 f72v3.1,f71r.12,
+IT2a-n.txt,letters,oteosaiin,7,7,3,2,f72r2.6,f72v3.20,f70v1.12 f70v2.32 f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,letters,roteodyot,3,3,3,2,f71r.1 f72r3.1 f72v3.1,,
+IT2a-n.txt,whole_pair,oteosaiin,6,6,3,2,f72r2.6,f72v3.20,f70v2.32 f72r1.18 f72r3.34 f72v1.33
+IT2a-n.txt,any_pair,dal.al,3,3,2,2,f71v.1,f70v2.21,f70v1.12
+IT2a-n.txt,any_pair,oteos.aiin,6,6,3,2,f72r2.6,f72v3.20,f70v2.32 f72r1.18 f72r3.34 f72v1.33

@@ -1,0 +1,26 @@
+id,kind,x0,y0,x1,y1,y_anchor,remarks
+T01,trace,111,314,118,322,318.0,Brown double fleck in edge discoloration.
+T02,trace,125,409,144,438,423.5,Diffuse oblique brown smear with broken outline.
+M01,mark,228,466,274,501,483.5,"Medium brown angular sweep rising right, diagonal return and heavy rightward foot. Core y [466,501) = 35 px."
+T03,trace,159,468,163,472,470.0,Very dark isolated dot.
+T04,trace,127,473,130,478,475.5,Faint short upright brown fleck.
+M02,mark,252,581,273,616,598.5,"Dark brown double lobe, upper lobe filled and lower loop with a small aperture. Core y [581,616) = 35 px."
+T05,trace,272,591,276,594,592.5,"Fine horizontal line reaching mask boundary, possibly surface texture."
+T06,trace,114,596,116,598,597.0,Minute brown dot near edge.
+M03,mark,229,692,281,757,702.0,"Brown triangular opening over broad cross stroke. Thin long tapered stem excluded from core. Core y [692,712) = 20 px."
+T07,trace,142,701,153,709,705.0,Reddish brown short oblique dash.
+T08,trace,105,734,112,749,741.5,Brown patch cut off at left edge.
+M04,mark,228,866,259,905,885.5,"Brown open arch with narrow neck and thick rounded hook turned right. Core y [866,905) = 39 px."
+T09,trace,153,870,155,873,871.5,Tiny brown fleck.
+T10,trace,164,913,167,917,915.0,Small brown point.
+M05,mark,232,1036,253,1060,1048.0,"Small tilted dark brown ring with uneven broad lower rim. Core y [1036,1060) = 24 px."
+T11,trace,131,1107,134,1110,1108.5,Small dark point.
+T12,trace,167,1152,171,1158,1155.0,Very dark isolated dot.
+M06,mark,236,1200,264,1237,1216.0,"Dark brown loop over crossed legs. Thin left tip excluded from core. Core y [1200,1232) = 32 px."
+M07,mark,246,1384,283,1447,1420.0,"Two long brown uprights joined near top with a loop above right and a short right foot. Core follows paired stems. Core y [1395,1445) = 50 px."
+M08,mark,251,1543,283,1592,1567.5,"Dark brown arch open at left with fine descending curve and heavy angular pendant foot. Core y [1543,1592) = 49 px."
+M09,mark,248,1792,290,1834,1813.0,"Brown reverse S curve, narrow open top and heavier lower curl opening right. Core y [1792,1834) = 42 px."
+T13,trace,120,2034,122,2038,2036.0,Tiny brown fleck in mottled area.
+T14,trace,124,2112,130,2118,2115.0,Dark round spot in lower left cluster.
+T15,trace,140,2119,150,2127,2123.0,Short dark curved dash in lower left cluster.
+T16,trace,119,2138,134,2146,2142.0,Faint broken brown line beneath dark pair.

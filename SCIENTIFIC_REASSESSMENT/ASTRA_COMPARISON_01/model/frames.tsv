@@ -1,0 +1,13 @@
+source	commas	opening	total	ok_family	addr_start_middle
+ZL3b	split	shey	8	6	f75r.22:2 qokain | f75r.22:7 kar | f75v.49:2 okain | f79r.15:2 qokal | f80v.12:3 qokain | f103r.19:4 qokaiin | f111v.39:8 qokain | f116r.38:6 okaiin
+ZL3b	split	chey	10	0	f79r.14:7 dain | f81v.25:8 qol | f82r.21:6 qol | f84r.21:6 okal | f95r1.8:6 lchedy | f104v.4:7 qol | f107v.31:2 lkaiin | f108r.15:3 qokeey | f111v.32:6 qol | f114r.25:2 qokeedy
+ZL3b	join	shey	6	5	f75v.49:2 okain | f79r.15:2 qokal | f80v.12:2 qokain | f103r.19:4 qokaiin | f111v.39:8 qokain | f116r.38:6 okaiin
+ZL3b	join	chey	6	0	f82r.21:6 qol | f95r1.8:6 lchedy | f104v.4:7 qol | f107v.31:2 lkaiin | f108r.15:3 qokeey | f111v.32:5 qol
+ZL3b	break	shey	8	6	f75r.22:3 qokain | f75r.22:9 kar | f75v.49:2 okain | f79r.15:2 qokal | f80v.12:4 qokain | f103r.19:4 qokaiin | f111v.39:8 qokain | f116r.38:6 okaiin
+ZL3b	break	chey	9	0	f79r.14:7 dain | f82r.21:6 qol | f84r.21:8 okal | f95r1.8:6 lchedy | f104v.4:7 qol | f107v.31:2 lkaiin | f108r.15:3 qokeey | f111v.32:7 qol | f114r.25:3 qokeedy
+IT2a	split	shey	8	6	f75r.22:2 qokain | f75r.22:7 kar | f75v.49:2 okain | f79r.15:2 qokal | f80v.12:3 qokaiin | f103r.19:4 qokaiin | f111v.39:8 qokain | f116r.38:6 okain
+IT2a	split	chey	9	0	f79r.14:7 dain | f81v.25:7 qol | f82r.21:6 qol | f84r.21:5 okal | f104v.4:7 qol | f107v.31:2 lkaiin | f108r.15:3 qokeey | f111v.32:6 qol | f114r.25:2 qokeedy
+IT2a	join	shey	8	6	f75r.22:2 qokain | f75r.22:7 kar | f75v.49:2 okain | f79r.15:2 qokal | f80v.12:3 qokaiin | f103r.19:4 qokaiin | f111v.39:8 qokain | f116r.38:6 okain
+IT2a	join	chey	9	0	f79r.14:7 dain | f81v.25:7 qol | f82r.21:6 qol | f84r.21:5 okal | f104v.4:7 qol | f107v.31:2 lkaiin | f108r.15:3 qokeey | f111v.32:6 qol | f114r.25:2 qokeedy
+IT2a	break	shey	8	6	f75r.22:2 qokain | f75r.22:7 kar | f75v.49:2 okain | f79r.15:2 qokal | f80v.12:3 qokaiin | f103r.19:4 qokaiin | f111v.39:8 qokain | f116r.38:6 okain
+IT2a	break	chey	9	0	f79r.14:7 dain | f81v.25:7 qol | f82r.21:6 qol | f84r.21:5 okal | f104v.4:7 qol | f107v.31:2 lkaiin | f108r.15:3 qokeey | f111v.32:6 qol | f114r.25:2 qokeedy

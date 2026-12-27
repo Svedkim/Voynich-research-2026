@@ -1,0 +1,29 @@
+ID,status,x,low,high,feature,note
+C01,OK,717,715,719,Thin near outline of upright yellowish stem,Row departs downward and another row is close above the band
+C02,OK,1021,1020,1023,Pale stem below rightward fork,Row rises above band near fork
+C03,OK,943,941,946,Curved edge of striped lobe above red inset,Row rises above band and the nearer thin arc is a text tail
+C04,OK,1149,1148,1151,Lower left scallop of green lobed head,Row sinks below band near contour
+C05,OK,612,611,614,Slim vertical green striped stem,Body overlaps lower band
+C06,OK,1008,1006,1010,Dark green upright blade narrowing downward,Body overlaps band
+C07,OK,1197,1195,1200,Left edge of branching green stalk,Body overlaps band
+C08,OK,585,584,587,Upper left point of ochre leaf below green leaf,Row sinks below band
+C09,OK,721,720,724,Broad upright green blade,Dark outline partly covered by paint and row in band
+C10,OK,886,884,889,Left point of outlined lobe just beneath red stripe,Row rises above band
+C11,OK,832,831,834,Unfilled upright stalk with parallel outlines,Row sinks below band
+C12,OK,880,877,884,Faint left outline of broad yellow green stem,Row drops to lower edge with only tops of body strokes in band
+C13,OK,392,389,395,Slanting stalk below blue striped bud,Body overlaps band
+C14,OK,1039,1038,1040,Left stem of red striped pair,Row sinks below band
+C15,REJECT,,,,No visible plant contour,Field clipped to the right
+C16,REJECT,1043,1042,1045,Thin left stem at red striped fork,Band falls between bodies at left with only projecting strokes
+C17,OK,793,786,802,Lower edge of green leaf before vertical stalk,Row sinks below band and leaf grazes upper band edge
+C18,OK,565,558,575,Sloping underside of wide turquoise leaf,Row sinks below band and dark line partly covered by pigment
+C19,OK,1147,1145,1150,Left outline of dark blue swelling below neck,Body overlaps band
+C20,OK,1101,1094,1109,Curved underside of green leaf before stalk,Body in band with close contact between drawing and text
+C21,OK,1221,1220,1223,Thin outline left of large dark blue shape,Body overlaps low edge at left then sinks below band
+C22,OK,1084,1081,1086,Long pointed segment angled down and left,Body overlaps band
+C23,OK,733,731,735,Slender upright ochre stalk,Row sinks below band
+C24,REJECT,876,875,879,Upturned point of outlined striped lobe,Only projecting strokes at left between rows
+C25,REJECT,,,,No visible plant contour,Field clipped to the right
+C26,OK,172,170,180,Leftward tip of narrow petal on spiky flower,Body in band and lower point grazes lower edge
+C27,UNCERTAIN,960,958,972,Small spur at left edge of broad bent green stalk,Body in band but short ink mark may be separate from clear stalk at 970
+C28,OK,414,411,418,Oblique lower outline of green leaf pointing down and right,Body overlaps upper band

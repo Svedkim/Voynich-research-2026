@@ -1,0 +1,414 @@
+version,row,ordinal_eligible_in_file,quartet,proposed,correct,left_support,right_support
+ZL3b-n.txt,f3r.20,153,chol.odaiin.chol.s,daiin,0,f89r2.13,f24r.18
+ZL3b-n.txt,f9v.3,414,chor.ykaiin.daiin.cthy,chol,0,f21r.12 f32v.10,f15v.11 f3r.3
+ZL3b-n.txt,f15v.12,582,daiin.cthor.chol.chor,cthor,1,f19r.10,f9v.2
+ZL3b-n.txt,f18v.7,724,dor.chod.qokol.daiin,sheey,0,f89v1.6,f102r2.18
+ZL3b-n.txt,f21r.12,881,chor.chol.daiin.chkaiin,chol,1,f32v.10,f28v.5
+ZL3b-n.txt,f46r.13,2178,shol.okeey.chol.dar,chol,0,f42r.21,f8v.5
+ZL3b-n.txt,f55r.3,2633,okar.chky.chdy.qokar,chdy,0,f33v.6,f95r2.6
+ZL3b-n.txt,f58v.30,3006,sheky.qokal.qokeey.okain,shedy,0,f116r.25,f79v.38
+ZL3b-n.txt,f68v3.3,3304,chor.cheky.daiin.dar,chol,0,f21r.12 f32v.10,f10r.8
+ZL3b-n.txt,f75v.40,3527,qol.qol.ol.sheedy,shedy,0,f76r.53,f78v.24
+ZL3b-n.txt,f76r.23,3691,qokedy.chedy.chedy.qokain,qoky,0,f84r.31,f80r.29
+ZL3b-n.txt,f76r.29,3712,qokar.shedy.shedy.qokar,ol,0,f80r.41,f81v.19
+ZL3b-n.txt,f76r.29,3714,shedy.qokar.shedy.qokain,qol,0,f78r.40,f80r.35
+ZL3b-n.txt,f76v.41,4047,chedy.qokedy.chedy.qol,qol,0,f75v.44,f78v.11
+ZL3b-n.txt,f77r.11,4064,shedy.shcthey.qokeedy.oteedy,qokeey,0,f116r.25,f108v.35
+ZL3b-n.txt,f77r.15,4079,shedy.qotol.shedy.qokaiin,qol,0,f80r.35,f78r.40
+ZL3b-n.txt,f77r.16,4085,shedy.qolcheedy.qokeedy.lol,chedy,0,f76v.2,f107v.35
+ZL3b-n.txt,f77r.21,4103,chedaiin.shedy.qokeedy.qokedy,chey,0,f76v.3,f105r.8 f108v.38
+ZL3b-n.txt,f77r.23,4118,lchedy.olshedy.qokeedy.chedy,qokeedy,0,f108r.49,f84r.22
+ZL3b-n.txt,f78r.5,4343,dol.chedy.qokedy.qokain,shedy,0,f83v.2,f77v.16 f77v.38
+ZL3b-n.txt,f78r.18,4385,qokain.dar.ar.okain,char,0,f113v.32,f116r.2
+ZL3b-n.txt,f78v.5,4442,dar.okal.dal.olchedy,okal,1,f89v2.16,f75v.3
+ZL3b-n.txt,f78v.7,4444,otedy.shedy.qokeedy.qokedy,qokedy,0,f108r.48,f76r.52 f84r.15
+ZL3b-n.txt,f78v.13,4465,qokedy.qokey.qol.chedy,chedy,0,f76v.41,f75v.44
+ZL3b-n.txt,f79v.6,4703,ain.chedy.qokain.chedy,shey,0,f116r.39,f111v.39
+ZL3b-n.txt,f80r.38,4998,qokain.sheky.qokain.ol,olshey,0,f75v.47,f103v.37
+ZL3b-n.txt,f80r.42,5013,qokain.checthy.qokain.ol,olshey,0,f75v.47,f103v.37
+ZL3b-n.txt,f80r.45,5024,shedy.qokan.chedy.qotain,qotain,0,f83v.5,f111v.20
+ZL3b-n.txt,f80v.20,5121,ol.cheey.daiin.shey,cheey,1,f84v.11,f82r.1
+ZL3b-n.txt,f81r.13,5247,shedy.qotedy.qol.chedy,chedy,0,f77v.12,f75v.44
+ZL3b-n.txt,f82r.23,5478,qokeey.lcheey.daiin.chey,chey,0,f31r.3,f83r.3
+ZL3b-n.txt,f82v.11,5551,qokeey.cheeky.qokal.dal,chckhy,0,f103r.17,f54v.10
+ZL3b-n.txt,f82v.26,5620,sheedy.qokal.shedy.qokaiin,qol,0,f75r.18,f78r.40
+ZL3b-n.txt,f82v.29,5630,chey.qoky.shedy.qokaiin,lchedy,0,f80v.26,f39r.8
+ZL3b-n.txt,f82v.30,5636,chey.qokain.shedy.qokaiin,lchedy,0,f80v.26,f39r.8
+ZL3b-n.txt,f83r.6,5700,qokal.olchedy.qokaiin.chedy,shedy,0,f82v.26,f103v.6 f107v.35
+ZL3b-n.txt,f83v.11,5820,qokedy.okail.shedy.qoky,dain,0,f75r.46,f111r.6
+ZL3b-n.txt,f83v.26,5887,shey.qokar.shedy.qokain,qokaiin,0,f103r.20,f80v.8
+ZL3b-n.txt,f84r.22,5945,qokal.ol.shedy.qokedy,qokal,0,f77v.39,f83r.23
+ZL3b-n.txt,f84v.20,6085,qoky.qokedy.shedy.qoteedy,qokal,0,f80r.22,f116r.23
+ZL3b-n.txt,f84v.30,6112,ol.keed.qokedy.qokey,chedy,0,f112r.30,f78v.13
+ZL3b-n.txt,f84v.36,6134,shey.shes.ol.shedy,qokaiin,0,f80v.20,f76r.56
+ZL3b-n.txt,f89r2.13,6974,chor.cheky.chol.daiin,otol,0,f10r.8,f28v.5
+ZL3b-n.txt,f103r.36,8286,qokeey.shdy.otey.qokeey,qokeey,0,f75v.45,f112r.11
+ZL3b-n.txt,f103r.50,8329,qol.cheey.chey.qokeey,cheey,1,f79r.14,f108r.15
+ZL3b-n.txt,f103v.2,8352,shey.qokal.shedy.qokeedy,lkain,0,f108v.37,f76r.17
+ZL3b-n.txt,f103v.6,8379,qoky.shedy.qokaiin.chedy,shedy,1,f82v.29,f107v.35
+ZL3b-n.txt,f104v.6,8772,chedy.shedy.qokain.cheedy,qoteedy,0,f116r.13,f77r.37
+ZL3b-n.txt,f105r.8,8981,qokaiin.chey.qokeedy.qokedy,shedy,0,f77r.14,f78v.7
+ZL3b-n.txt,f105v.16,9211,aiin.cpheor.aiin.okal,or,0,f33r.7,f55r.5
+ZL3b-n.txt,f106r.46,9476,qokaiin.ykar.qokain.cheedy,shedy,0,f80v.8,f104v.6
+ZL3b-n.txt,f106v.43,9657,chedy.okeey.qokeedy.okeey,okeedy,0,f103r.36,f111r.20
+ZL3b-n.txt,f107r.35,9826,chedy.qotaiin.al.ol,sar,0,f83v.16,f86v4.6
+ZL3b-n.txt,f107v.35,10057,chcthy.lkar.shedy.qokaiin,qokain,0,f80r.30,f82v.30
+ZL3b-n.txt,f107v.35,10059,shedy.qokaiin.chedy.qokeedy,qokaiin,1,f103v.6,f83r.6
+ZL3b-n.txt,f108r.6,10130,cheol.qo.qokeey.qokeey,chedy,0,f112v.22,f103r.53
+ZL3b-n.txt,f108r.31,10257,otedy.qokedy.qokedy.qokal,shedy,0,f84v.12,f103r.32
+ZL3b-n.txt,f108r.42,10309,qokeey.chedal.chedy.qokeey,qokeey,0,f76r.19,f103r.53
+ZL3b-n.txt,f108v.37,10542,shey.lkain.shedy.qokain,qokaiin,0,f103r.20,f80v.8
+ZL3b-n.txt,f111r.7,10672,qokeey.checthey.oteedy.lchedy,qokedy,0,f76v.11,f105r.8
+ZL3b-n.txt,f111v.39,11121,chedy.chcthy.qokain.chedy,chedy,0,f76r.23,f79v.6
+ZL3b-n.txt,f112v.22,11408,ol.cheol.chedy.qokeey,aiin,0,f104v.25 f78r.38,f111r.30
+ZL3b-n.txt,f114r.38,12084,qoeedy.qokchedy.cheey.raiin,ol,0,f84v.11,f116r.20
+ZL3b-n.txt,f116r.23,12829,shedy.qokal.shedy.qoteedy,qokedy,0,f83v.2,f84v.20
+RF1b-e.txt,f3r.20,164,chol.odaiin.chol.s,daiin,0,f89r2.13,f24r.18
+RF1b-e.txt,f9v.3,468,chor.ykaiin.daiin.cthy,chol,0,f21r.12 f32v.10,f15v.11 f3r.3
+RF1b-e.txt,f15v.12,711,daiin.cthor.chol.chor,cthor,1,f19r.10,f9v.2
+RF1b-e.txt,f18v.7,893,dor.chod.qokol.daiin,sheey,0,f89v1.6,f102r2.18
+RF1b-e.txt,f21r.12,1064,chor.chol.daiin.chkaiin,chol,1,f32v.10,f28v.5
+RF1b-e.txt,f48v.6,2445,or.otees.ol.or,aiin,0,f101r.5 f79r.13,f86v6.7
+RF1b-e.txt,f54r.9,2710,s.sho.chol.daiin,chol,0,f29v.2,f56v.15 f56v.16
+RF1b-e.txt,f55v.10,2791,ol.s.aiin.okaiin,ls,0,f108v.18,f58r.38
+RF1b-e.txt,f68v3.3,3388,chor.cheky.daiin.dar,chol,0,f21r.12 f32v.10,f10r.8
+RF1b-e.txt,f75v.44,3555,ol.chedy.qol.chedy,chey,0,f81v.25,f104v.4 f111v.32 f82r.21
+RF1b-e.txt,f76v.41,3934,chedy.qokedy.chedy.qol,qol,0,f75v.44,f78v.11
+RF1b-e.txt,f77r.21,3967,chedaiin.shedy.qokeedy.qokedy,chey,0,f76v.3,f108v.38
+RF1b-e.txt,f78r.19,4136,y.ches.aiin.okeedy,or,0,f55r.5,f106v.23
+RF1b-e.txt,f78r.37,4168,aiin.shes.aiin.oly,s,0,f105v.30,f94v.9
+RF1b-e.txt,f78v.7,4188,shedy.otedy.shedy.qokeedy,otaiin,0,f103r.10,f83v.5
+RF1b-e.txt,f78v.13,4208,qokedy.qoteo.qol.chedy,chedy,0,f76v.41,f75v.44
+RF1b-e.txt,f78v.30,4250,okal.oltal.qokar.ary,shey,0,f84r.24,f101v.26
+RF1b-e.txt,f79r.14,4304,chey.dain.chedy.qol,qol,0,f104v.4 f111v.32 f82r.21,f78v.11
+RF1b-e.txt,f79r.25,4349,qol.shey.qokar.shedy,chedy,0,f82v.12,f76r.19
+RF1b-e.txt,f79v.39,4509,sheey.or.or.aiin,or,1,f76r.55,f104r.28
+RF1b-e.txt,f80v.20,4753,ol.cheey.daiin.shey,cheey,1,f84v.11,f82r.1
+RF1b-e.txt,f81r.2,4846,qokol.chol.otar.chedy,cheol,0,f86v6.9,f76r.35
+RF1b-e.txt,f82r.21,4997,chey.qol.chedy.qokeey,qol,1,f104v.4 f111v.32,f81r.20
+RF1b-e.txt,f82v.22,5090,shey.qokain.ol.checkhy,qokedy,0,f81r.17,f76v.20
+RF1b-e.txt,f85r1.13,5484,ol.s.aiin.ol,r,0,f105r.15,f108v.20 f79r.15
+RF1b-e.txt,f86v4.6,5542,sheey.qokey.or.aiin,or,0,f76r.55 f79v.39,f104r.28 f79v.39
+RF1b-e.txt,f86v6.23,5686,ar.dair.ain.ol,ar,0,f111v.36,f89r2.28
+RF1b-e.txt,f86v5.23,5933,cheey.or.aiin.ody,s,0,f114v.7,f95v1.12
+RF1b-e.txt,f88v.9,6133,y.s.aiin.chody,or,0,f55r.5,f86v5.32
+RF1b-e.txt,f89r2.13,6248,chor.cheky.chol.daiin,otol,0,f10r.8,f28v.5
+RF1b-e.txt,f101r.5,6911,oteol.or.aiin.ol,or,1,f43v.12,f79r.13 f86v4.7 f86v6.7
+RF1b-e.txt,f103r.13,7292,qokar.checkhy.qokain.chedy,shey,0,f82v.28,f111v.39 f75r.22
+RF1b-e.txt,f103r.28,7356,qokeey.otain.ain.ol,r,0,f82v.31,f75r.5
+RF1b-e.txt,f103r.36,7386,qokeey.shdy.otey.qokeey,qokeey,0,f75v.45,f112r.11
+RF1b-e.txt,f103r.50,7416,qol.cheey.chey.qokeey,cheey,1,f79r.14,f108r.15
+RF1b-e.txt,f104v.27,7948,aiin.chpchs.aiin.al,s,0,f105v.30,f58v.27
+RF1b-e.txt,f105v.16,8288,aiin.cpheor.aiin.okal,or,0,f113v.42 f33r.7,f55r.5
+RF1b-e.txt,f107r.35,8810,chedy.qotaiin.al.ol,sar,0,f83v.16,f86v4.6
+RF1b-e.txt,f111v.14,9720,qokain.chear.ol.ain,dar,0,f75v.47,f86v6.14
+RF1b-e.txt,f111v.17,9735,shey.okaiin.sheey.qokain,ol,0,f77v.30,f75v.40
+RF1b-e.txt,f112r.18,9961,chey.dalchd.aiin.okal,or,0,f104v.38,f55r.5
+RF1b-e.txt,f112r.20,9977,okeeey.dal.aiin.ody,s,0,f99r.43,f95v1.12
+RF1b-e.txt,f113r.6,10217,cheey.oteeos.aiin.otain,s,0,f114v.7,f104r.45
+RF1b-e.txt,f113r.43,10377,aiin.cheeey.ol.chedy,otaiin,0,f33r.5,f80v.24
+RF1b-e.txt,f113v.2,10424,ar.al.ar.aiin,al,1,f112r.32,f76r.15
+RF1b-er.txt,f3r.20,217,chol.odaiin.chol.s,daiin,0,f89r2.13,f24r.18
+RF1b-er.txt,f9v.3,598,chor.ykaiin.daiin.cthy,chol,0,f21r.12 f32v.10,f15v.11 f3r.3
+RF1b-er.txt,f15v.8,887,oiin.oty.shol.daiin,sho,0,f23v.7,f56v.13
+RF1b-er.txt,f15v.12,895,daiin.cthor.chol.chor,cthor,1,f19r.10,f9v.2
+RF1b-er.txt,f18v.7,1111,dor.chod.qokol.daiin,sheey,0,f89v1.6,f102r2.18
+RF1b-er.txt,f21r.12,1337,chor.chol.daiin.chkaiin,chol,1,f32v.10,f28v.5
+RF1b-er.txt,f26v.5,1701,qoteedy.qokody.qotedy.qotedy,chedy,0,f76v.13,f82v.7
+RF1b-er.txt,f34r.13,2221,qokchdy.chor.ar.aiiin,s,0,f46r.7,f115r.26
+RF1b-er.txt,f36r.3,2376,qotchy.tchy.daiin.daiin,qotchy,0,f19v.5,f115r.17
+RF1b-er.txt,f47r.3,3403,dor.chol.chy.chaiin,chol,1,f101r.5,f4r.3
+RF1b-er.txt,f48v.6,3548,or.otees.ol.or,aiin,0,f101r.5 f79r.13,f86v6.7
+RF1b-er.txt,f50r.5,3683,qokchdy.okar.ar.y,s,0,f34r.7 f46r.7,f54r.3
+RF1b-er.txt,f54r.9,3965,s.sho.chol.daiin,chol,0,f29v.2,f56v.15 f56v.16
+RF1b-er.txt,f55r.3,4041,okar.chky.chdy.qokar,chdy,0,f33v.6,f95r2.6
+RF1b-er.txt,f55v.10,4130,ol.s.aiin.okaiin,ls,0,f108v.18,f58r.38
+RF1b-er.txt,f68v3.3,5080,chor.cheky.daiin.dar,chol,0,f21r.12 f32v.10,f10r.8
+RF1b-er.txt,f75r.13,5168,qokedy.qokedy.qokedy.qokain,chedy,0,f41r.7,f78r.5
+RF1b-er.txt,f75r.29,5208,dain.olchey.qokeedy.chedy,chey,0,f108r.20,f114r.25
+RF1b-er.txt,f75v.39,5352,sheedy.qokeor.sheedy.qokal,qol,0,f76v.13,f82v.26
+RF1b-er.txt,f75v.40,5361,qol.qol.ol.sheedy,shedy,0,f76r.53,f78v.24
+RF1b-er.txt,f75v.41,5371,shey.qoin.ol.shey,qokain,0,f82v.22,f103v.37
+RF1b-er.txt,f75v.44,5392,al.sheckhy.qokain.ol,chedy,0,f80v.31,f77v.27
+RF1b-er.txt,f75v.44,5395,ol.chedy.qol.chedy,chey,0,f81v.25,f104v.4 f111v.32 f82r.21
+RF1b-er.txt,f75v.47,5417,qokain.dar.ol.shedy,chedy,0,f79v.6,f81v.17
+RF1b-er.txt,f76r.3,5460,shol.qoty.ol.chedy,dar,0,f82v.12,f84v.14
+RF1b-er.txt,f76r.23,5581,qokedy.chedy.chedy.qokain,qoky,0,f84r.31,f80r.29
+RF1b-er.txt,f76r.29,5622,qokar.shedy.shedy.qokar,ol,0,f80r.41,f81v.19
+RF1b-er.txt,f76r.29,5624,shedy.qokar.shedy.qokain,qol,0,f78r.40,f80r.35
+RF1b-er.txt,f76r.29,5625,qokar.shedy.qokain.dar,chedy,0,f75v.15,f78r.18
+RF1b-er.txt,f76r.52,5798,qokedy.qokeedy.qokedy.lkedy,chedy,0,f41r.7,f108r.18
+RF1b-er.txt,f76v.41,6073,chedy.qokedy.chedy.qol,qol,0,f75v.44,f78v.11
+RF1b-er.txt,f77r.11,6092,shedy.shcthey.qokeedy.oteedy,qokeey,0,f116r.25,f108v.35
+RF1b-er.txt,f77r.15,6110,shedy.qotol.shedy.qokaiin,qol,0,f80r.35,f78r.40
+RF1b-er.txt,f77r.15,6113,qokaiin.sheety.qokeedy.lchedy,chedy,0,f107v.35,f83r.6
+RF1b-er.txt,f77r.16,6119,shedy.qolcheedy.qokeedy.lol,chedy,0,f76v.2,f107v.35
+RF1b-er.txt,f77r.21,6143,chedaiin.shedy.qokeedy.qokedy,chey,0,f76v.3,f105r.8 f108v.38
+RF1b-er.txt,f77r.23,6158,lchedy.olshedy.qokeedy.chedy,qokeedy,0,f108r.49,f84r.22
+RF1b-er.txt,f77v.9,6286,ol.sheedy.qokedy.chedy,chedy,0,f112r.30,f76v.41
+RF1b-er.txt,f77v.12,6307,qokal.shedy.chedy.qol,dain,0,f75r.30,f79r.14
+RF1b-er.txt,f78r.5,6457,dal.chedy.qokedy.qokain,shedy,0,f84v.28,f77v.16 f77v.38
+RF1b-er.txt,f78r.19,6519,y.ches.aiin.okeedy,or,0,f55r.5,f106v.23
+RF1b-er.txt,f78r.37,6586,aiin.shes.aiin.oly,s,0,f105v.30,f94v.9
+RF1b-er.txt,f78v.7,6633,otedy.shedy.qokeedy.qokedy,qokedy,0,f108r.48,f76r.52 f84r.15
+RF1b-er.txt,f78v.13,6666,qokedy.qoteo.qol.chedy,chedy,0,f76v.41,f75v.44
+RF1b-er.txt,f78v.30,6765,okal.oltal.qokar.ary,shey,0,f84r.24,f101v.26
+RF1b-er.txt,f79r.14,6851,chey.dain.chedy.qol,qol,0,f104v.4 f111v.32 f82r.21,f78v.11
+RF1b-er.txt,f79r.25,6913,qol.shey.qokar.shedy,chedy,0,f82v.12,f76r.19
+RF1b-er.txt,f79v.6,7011,ain.chedy.qokain.chedy,shey,0,f116r.39,f111v.39 f75r.22
+RF1b-er.txt,f79v.6,7012,chedy.qokain.chedy.ol,qokal,0,f77v.13,f81v.15
+RF1b-er.txt,f79v.6,7014,chedy.ol.shedy.dar,okar,0,f81r.3,f75r.11
+RF1b-er.txt,f79v.39,7183,sheey.or.or.aiin,or,1,f76r.55,f104r.28
+RF1b-er.txt,f80r.29,7348,chedy.qokain.shedy.qol,qokar,0,f76r.19,f84v.26
+RF1b-er.txt,f80r.35,7379,shedy.qol.shedy.qokain,qokar,0,f75r.32,f76r.29 f83v.26
+RF1b-er.txt,f80r.45,7437,shedy.qokan.chedy.qotain,qotain,0,f83v.5,f111v.20
+RF1b-er.txt,f80v.20,7577,ol.cheey.daiin.shey,cheey,1,f84v.11,f82r.1
+RF1b-er.txt,f81r.2,7707,qokol.chol.otar.chedy,cheol,0,f86v6.9,f76r.35
+RF1b-er.txt,f81r.13,7737,shedy.qotedy.qol.chedy,chedy,0,f77v.12,f75v.44
+RF1b-er.txt,f81v.7,7847,daiin.qokeedal.daiin.chckhy,chor,0,f19v.10,f7r.10
+RF1b-er.txt,f82r.23,8049,qokeey.lcheey.daiin.chey,chey,0,f31r.3,f83r.3
+RF1b-er.txt,f82v.22,8203,shey.qokain.ol.checkhy,qokedy,0,f81r.17,f76v.20
+RF1b-er.txt,f82v.26,8225,sheedy.qokal.shedy.qokaiin,qol,0,f75r.18,f78r.40
+RF1b-er.txt,f82v.29,8235,chey.qoky.shedy.qokaiin,lchedy,0,f80v.26,f39r.8
+RF1b-er.txt,f82v.30,8241,chey.qokain.shedy.qokaiin,lchedy,0,f80v.26,f39r.8
+RF1b-er.txt,f83r.6,8318,qokal.olchedy.qokaiin.chedy,shedy,0,f82v.26,f103v.6 f107v.35
+RF1b-er.txt,f83v.11,8468,qokedy.okail.shedy.qoky,dain,0,f75r.46,f111r.6
+RF1b-er.txt,f83v.26,8550,shey.qokar.shedy.qokain,qokaiin,0,f103r.20,f80v.8
+RF1b-er.txt,f83v.29,8558,ol.cheal.shedy.chey,qokar,0,f78v.21,f75r.31
+RF1b-er.txt,f84r.15,8591,qokeey.dar.shedy.qokedy,oteedy,0,f79v.38,f76v.11
+RF1b-er.txt,f84r.15,8594,qokedy.qokeedy.qokedy.chedy,chedy,0,f41r.7,f76v.41
+RF1b-er.txt,f84r.22,8646,qokal.ol.shedy.qokedy,qokal,0,f77v.39,f83r.23
+RF1b-er.txt,f84r.22,8648,shedy.qokedy.qokeedy.qokeedy,qotedy,0,f43r.12,f77r.42
+RF1b-er.txt,f84v.36,8924,shey.shes.ol.shedy,qokaiin,0,f80v.20,f76r.56
+RF1b-er.txt,f85r1.13,9040,ol.s.aiin.ol,r,0,f105r.15,f108v.20 f79r.15
+RF1b-er.txt,f86v4.6,9182,sheey.qokey.or.aiin,or,0,f76r.55 f79v.39,f104r.28 f79v.39
+RF1b-er.txt,f86v6.23,9364,ar.dair.ain.ol,ar,0,f111v.36,f89r2.28
+RF1b-er.txt,f86v5.23,9678,cheey.or.aiin.ody,s,0,f114v.7,f95v1.12
+RF1b-er.txt,f88r.27,9909,chol.cheey.ar.aiin,okain,0,f114r.44,f113v.41
+RF1b-er.txt,f88v.9,9946,y.s.aiin.chody,or,0,f55r.5,f86v5.32
+RF1b-er.txt,f89r1.17,10033,daiin.ykhedy.daiin.dam,dal,0,f108r.16,f105r.24
+RF1b-er.txt,f89r2.13,10118,chor.cheky.chol.daiin,otol,0,f10r.8,f28v.5
+RF1b-er.txt,f101r.5,11242,oteol.or.aiin.ol,or,1,f43v.12,f79r.13 f86v4.7 f86v6.7
+RF1b-er.txt,f103r.28,11881,qokeey.otain.ain.ol,r,0,f82v.31,f75r.5
+RF1b-er.txt,f103r.36,11925,qokeey.shdy.otey.qokeey,qokeey,0,f75v.45,f112r.11
+RF1b-er.txt,f103r.50,11991,qol.cheey.chey.qokeey,cheey,1,f79r.14,f108r.15
+RF1b-er.txt,f103r.53,12008,chedy.qokeey.qokeey.lchedy,qokeey,1,f112v.16,f111r.20
+RF1b-er.txt,f103v.2,12021,shey.qokal.shedy.qokeedy,lkain,0,f108v.37,f76r.17
+RF1b-er.txt,f103v.6,12054,qoky.shedy.qokaiin.chedy,shedy,1,f82v.29,f107v.35
+RF1b-er.txt,f103v.34,12231,daiin.sheey.ol.chey,chey,0,f79r.32,f75v.12
+RF1b-er.txt,f104v.6,12625,chedy.shedy.qokain.cheedy,qoteedy,0,f116r.13,f77r.37
+RF1b-er.txt,f104v.27,12770,aiin.chpchs.aiin.al,s,0,f105v.30,f58v.27
+RF1b-er.txt,f105r.8,12939,qokaiin.chey.qokeedy.qokedy,shedy,0,f77r.14 f82r.28,f78v.7
+RF1b-er.txt,f105v.16,13254,aiin.cpheor.aiin.okal,or,0,f113v.42 f33r.7,f55r.5
+RF1b-er.txt,f106r.46,13654,qokaiin.ykar.qokain.cheedy,shedy,0,f80v.8,f104v.6
+RF1b-er.txt,f106v.23,13797,chedy.qotaiin.or.aiin,chckhy,0,f103r.3,f76r.47
+RF1b-er.txt,f107r.35,14127,chedy.qotaiin.al.ol,sar,0,f83v.16,f86v4.6
+RF1b-er.txt,f107v.35,14427,chcthy.lkar.shedy.qokaiin,qokain,0,f80r.30,f82v.30
+RF1b-er.txt,f107v.35,14428,lkar.shedy.qokaiin.chedy,chedy,0,f105r.31,f76v.32
+RF1b-er.txt,f107v.35,14429,shedy.qokaiin.chedy.qokeedy,qokaiin,1,f103v.6,f83r.6
+RF1b-er.txt,f107v.35,14430,qokaiin.chedy.qokeedy.lol,shedy,0,f77r.14 f82r.28,f76v.38
+RF1b-er.txt,f108r.6,14544,cheol.qo.qokeey.qokeey,chedy,0,f112v.22,f103r.53
+RF1b-er.txt,f108r.31,14705,otedy.qokedy.qokedy.qokal,shedy,0,f84v.12,f103r.32
+RF1b-er.txt,f108r.40,14762,chol.qekeey.ar.aiin,okain,0,f114r.44,f113v.41
+RF1b-er.txt,f108r.42,14774,qokeey.chedal.chedy.qokeey,qokeey,0,f76r.19,f103r.53
+RF1b-er.txt,f111r.7,15245,qokeey.checthey.oteedy.lchedy,qokedy,0,f76v.11,f105r.8
+RF1b-er.txt,f111v.14,15713,qokain.chear.ol.ain,dar,0,f75v.47,f86v6.14
+RF1b-er.txt,f111v.17,15743,shey.okaiin.sheey.qokain,ol,0,f77v.30,f75v.40
+RF1b-er.txt,f111v.39,15905,chedy.chcthy.qokain.chedy,chedy,0,f76r.23,f79v.6
+RF1b-er.txt,f112r.18,16072,chey.dalchd.aiin.okal,or,0,f104v.38,f55r.5
+RF1b-er.txt,f112r.20,16088,okeeey.dal.aiin.ody,s,0,f99r.43,f95v1.12
+RF1b-er.txt,f112v.21,16335,chol.keedy.qokaiin.shedy,chedy,0,f115r.11,f77r.16
+RF1b-er.txt,f113r.6,16524,cheey.oteeos.aiin.otain,s,0,f114v.7,f104r.45
+RF1b-er.txt,f113r.43,16770,ar.al.s.aiin,ol,0,f82r.16,f55v.10 f78r.37 f85r1.13 f94v.9
+RF1b-er.txt,f113r.43,16773,aiin.cheeey.ol.chedy,otaiin,0,f33r.5,f80v.24
+RF1b-er.txt,f113v.2,16844,ar.al.ar.aiin,al,1,f112r.32,f76r.15
+RF1b-er.txt,f113v.23,16983,qokaiin.chakair.okar.al,qokar,0,f86v6.28,f55r.2
+RF1b-er.txt,f113v.48,17140,qol.lsheedy.qokaiin.chedy,shedy,0,f78r.40,f103v.6 f107v.35
+RF1b-er.txt,f114r.38,17405,qoeedy.qokchedy.cheey.raiin,ol,0,f84v.11,f116r.20
+RF1b-er.txt,f116r.39,18502,ain.shey.qokain.ol,chedy,0,f79v.6,f77v.27
+GC2a-n.txt,f14v.8,830,8am.oh2o89.8am.8oe,1c89,0,f105v.5,f84v.17
+GC2a-n.txt,f15v.12,883,8am.Koy.1oe.1oy,Koy,1,f19r.10,f9v.2
+GC2a-n.txt,f21r.12,1207,1oy.1oe.8am.1ham,1oe,1,f32v.10,f28v.5
+GC2a-n.txt,f34r.4,2067,8am.1c9.am.29,1Cs,0,f88v.23,f43v.4
+GC2a-n.txt,f40r.5,2537,ohay.ohoe.oe.1c89,okay,0,f75r.34,f105r.36
+GC2a-n.txt,f48v.6,3376,oy.okCs.oe.oy,am,0,f101r.5 f79r.13 f86v4.7 f86v6.7,f81r.5 f86v6.7
+GC2a-n.txt,f54r.9,3807,s.2o.1oe.8am,1oe,0,f29v.2,f56v.15 f56v.16
+GC2a-n.txt,f75r.23,4882,4ohae.s2c9.4oe.1c89,ohC9,0,f81v.24,f116r.17
+GC2a-n.txt,f75v.3,5005,8ae.oe.1c89.8am,oy,0,f76r.54,f31r.14
+GC2a-n.txt,f75v.44,5081,oe.1c89.4oe.1c89,1c9,0,f81v.25,f104v.4 f111v.32 f82r.21
+GC2a-n.txt,f76r.3,5134,2oe.4ok9.oe.1c79,8ay,0,f82v.12,f84v.14
+GC2a-n.txt,f76r.47,5352,1H9.oy.am.2C9,ay,0,f33v.9,f106r.40
+GC2a-n.txt,f77v.9,5781,oe.5cc89.4ohc89.1c89,1c89,0,f112r.30,f76v.41
+GC2a-n.txt,f77v.36,5908,4oe.y.am.1c9,y,1,f76v.41,f108v.14
+GC2a-n.txt,f78r.37,6039,am.3ct.am.oe9,s,0,f105v.30,f94v.9
+GC2a-n.txt,f78r.38,6042,am.okcc89.oe.am,oy,0,f54r.9,f101v.22
+GC2a-n.txt,f78v.13,6117,4ohc89.4okco.4oe.1c89,1c89,0,f76v.41,f75v.44
+GC2a-n.txt,f78v.25,6171,oy.2cHc89.oy.oe,am,0,f101v.20,f54r.9
+GC2a-n.txt,f78v.27,6179,oes.5C9.oe.1c79,am,0,f50v.4,f40v.6
+GC2a-n.txt,f78v.30,6200,ohae.oekae.4ohay.ax9,2c9,0,f84r.24,f101v.26
+GC2a-n.txt,f79r.25,6315,4oe.2c9.4ohay.2c89,1c89,0,f82v.12,f76r.19
+GC2a-n.txt,f79r.37,6360,oe.5C9.oe.2C9,oe,0,f81r.5,f86v4.6
+GC2a-n.txt,f80r.38,6717,4ohan.2ch9.4ohan.oe,2cH9,0,f116r.42,f75v.44
+GC2a-n.txt,f80r.42,6732,4ohan.1cK9.4ohan.oe,2cH9,0,f116r.42,f75v.44
+GC2a-n.txt,f80v.24,6886,oe.1c89.4oh9.8am,2c89,0,f75r.12,f76v.40
+GC2a-n.txt,f81r.2,6983,4ohoe.1oe.okay.1c89,1coe,0,f86v6.9,f76r.35
+GC2a-n.txt,f81r.5,6999,oe.am.oe.oy,am,1,f102r2.3,f86v6.7
+GC2a-n.txt,f81r.5,7000,am.oe.oy.an,oe,1,f86v6.7,f48v.6
+GC2a-n.txt,f82r.21,7273,1c9.4oe.1c89.4ohC9,4oe,1,f104v.4 f111v.32,f81r.20
+GC2a-n.txt,f84r.23,7808,oe.8an.oe.oy,am,0,f102r2.3 f81r.5,f81r.5 f86v6.7
+GC2a-n.txt,f86v4.6,8249,2C9.4ohc9.oy.am,oy,0,f79v.39,f104r.28
+GC2a-n.txt,f86v6.7,8314,oy.am.oe.oy,am,1,f101r.5 f79r.13,f81r.5
+GC2a-n.txt,f86v6.23,8429,ay.8az.an.oe,ay,0,f111v.36,f89r2.28
+GC2a-n.txt,f88v.9,8981,9.s.am.1o89,oy,0,f55r.5,f86v5.32
+GC2a-n.txt,f101r.5,10225,okcoe.oy.am.oe,oy,1,f43v.12,f79r.13 f86v4.7 f86v6.7
+GC2a-n.txt,f101v.26,10365,oy.aeay.2c9.4ohay,ae,0,f79r.19,f116r.46
+GC2a-n.txt,f102r2.5,10435,oy.9kcoy.1oe.1oh9,1oe,0,f54r.10,f44v.11
+GC2a-n.txt,f102v2.21,10498,1c9.hC9.s.am,Hc9,0,f88r.28,f87r.15
+GC2a-n.txt,f103r.28,10752,4ohC9.okan.an.oe,y,0,f82v.31,f75r.5
+GC2a-n.txt,f103r.36,10782,4ohC9.289.okc9.4ohC9,4ohC9,0,f75v.45,f112r.11
+GC2a-n.txt,f105v.16,11651,am.Jcoy.am.ohae,oy,0,f113v.42 f33r.7,f55r.5
+GC2a-n.txt,f106v.19,11982,8ay.29.okam.okae,oham,0,f107r.34,f114v.31
+GC2a-n.txt,f107r.35,12225,1c89.4okam.ae.oe,say,0,f83v.16,f86v4.6
+GC2a-n.txt,f108v.35,12963,8am.1c89.e.1c89,2c9,0,f103v.41,f83r.19
+GC2a-n.txt,f111v.10,13435,e.oe.am.2c9,s,0,f104r.45,f82v.36
+GC2a-n.txt,f111v.14,13458,4ohan.1cay.oe.an,8ay,0,f75v.47,f86v6.14
+GC2a-n.txt,f112r.18,13725,1c9.8ae16.am.ohae,oy,0,f104v.38,f55r.5
+GC2a-n.txt,f113r.43,14203,am.1d9.oe.1c89,okam,0,f33r.5,f80v.24
+GC2a-n.txt,f113v.2,14247,ay.ae.ay.am,ae,1,f112r.32,f76r.15
+IT2a-n.txt,f9v.3,646,chor.ykaiin.daiin.cthy,chol,0,f21r.12 f32v.10,f15v.11 f3r.3
+IT2a-n.txt,f9v.3,648,daiin.cthy.otaiin.oky,otaiin,0,f101r.7,f50v.9
+IT2a-n.txt,f10v.7,736,qokol.chyky.chol.cheky,qokaiin,0,f45r.2,f84r.21
+IT2a-n.txt,f15v.8,954,oiin.oty.shol.daiin,sho,0,f23v.7,f56v.13
+IT2a-n.txt,f15v.12,961,daiin.cthor.chol.chor,cthor,1,f19r.10,f9v.2
+IT2a-n.txt,f18v.7,1190,dor.chod.qokol.daiin,sheey,0,f89v1.6,f102r2.18
+IT2a-n.txt,f21r.12,1436,chor.chol.daiin.chkaiin,chol,1,f32v.10,f28v.5
+IT2a-n.txt,f26v.5,1821,qoteedy.qokody.qotedy.qotedy,chedy,0,f76v.13,f82v.7
+IT2a-n.txt,f35v.12,2519,daiin.daiin.dal.s,daiin,1,f66r.68,f43r.2
+IT2a-n.txt,f38r.4,2624,r.odaiin.daiin.sy,ol,0,f23r.7,f102v2.32
+IT2a-n.txt,f42r.20,3019,okol.sho.chol.chol,chol,0,f44v.11,f8v.8
+IT2a-n.txt,f46r.13,3548,shol.okeey.chol.dar,chol,0,f42r.21,f8v.5
+IT2a-n.txt,f47r.3,3618,dor.chol.chy.chaiin,chol,1,f101r.5,f4r.3
+IT2a-n.txt,f47r.9,3645,kor.chaiin.okal.chol,aiin,0,f33r.5,f55r.5
+IT2a-n.txt,f48v.6,3777,or.otees.ol.or,aiin,0,f79r.13,f86v6.7
+IT2a-n.txt,f55r.3,4294,okar.chky.chdy.qokar,chdy,0,f33v.6,f95r2.6
+IT2a-n.txt,f58v.30,4956,sheky.qokal.qokeey.okain,shedy,0,f116r.25,f79v.38
+IT2a-n.txt,f75r.12,5483,shey.dy.ol.shedy,qokaiin,0,f80v.20,f76r.56
+IT2a-n.txt,f75r.13,5485,qokedy.qokedy.qokedy.qokain,chedy,0,f41r.7,f78r.5
+IT2a-n.txt,f75r.14,5488,ol.keeshy.qokain.dy,chedy,0,f80r.16 f80v.31,f78r.41
+IT2a-n.txt,f75r.22,5509,shey.kar.chedy.sar,qokaiin,0,f103r.19 f80v.12,f83v.16
+IT2a-n.txt,f75r.28,5525,qokeey.sol.ol.dair,dol,0,f102r2.11 f102v2.20,f32r.7
+IT2a-n.txt,f75r.29,5540,dain.olchey.qokeedy.chedy,chey,0,f108r.20,f114r.25
+IT2a-n.txt,f75r.35,5575,qokain.sheety.qokain.dar,shedy,0,f82v.30,f76r.29
+IT2a-n.txt,f75v.39,5696,sheedy.qokeor.sheedy.qokal,qol,0,f76v.13,f82v.26
+IT2a-n.txt,f75v.40,5705,qol.qol.ol.sheedy,shedy,0,f76r.53,f78v.24
+IT2a-n.txt,f75v.44,5738,ol.sheckhy.qokain.ol,chedy,0,f78r.18 f80r.16 f80v.31,f77v.27
+IT2a-n.txt,f75v.44,5742,chedy.qol.chedy.qol,qol,1,f77r.34,f78v.11
+IT2a-n.txt,f75v.45,5751,okeedy.qokeed.qokeey.qokeey,shedy,0,f79v.38,f103r.46
+IT2a-n.txt,f75v.47,5762,qokain.olshey.qokain.dar,shedy,0,f82v.30,f76r.29
+IT2a-n.txt,f75v.49,5780,shey.okain.chedy.qol,qokain,0,f111v.39,f80v.4
+IT2a-n.txt,f76r.3,5807,shol.qoty.ol.chedy,dar,0,f82v.12,f84v.14
+IT2a-n.txt,f76r.23,5932,qokedy.chedy.chedy.qokain,qoky,0,f84r.31,f80r.29
+IT2a-n.txt,f76r.28,5972,sheey.chear.ol.aiin,chol,0,f79v.17,f41v.5
+IT2a-n.txt,f76r.29,5981,qokar.shedy.shedy.qokar,ol,0,f80r.41,f81v.19
+IT2a-n.txt,f76r.29,5983,shedy.qokar.shedy.qokain,qokain,0,f75r.40,f82v.30
+IT2a-n.txt,f76r.29,5984,qokar.shedy.qokain.dar,chedy,0,f75v.15,f78r.18
+IT2a-n.txt,f76r.46,6119,chedy.okar.chedy.otar,qokain,0,f79v.6,f116r.22
+IT2a-n.txt,f76r.52,6158,qokedy.qokeedy.qokedy.lkedy,chedy,0,f41r.7,f108r.18
+IT2a-n.txt,f76v.23,6345,qokol.shedy.shedy.chedy,dal,0,f82v.11,f66r.61
+IT2a-n.txt,f76v.41,6461,chedy.qokedy.chedy.qol,qol,0,f75v.44 f77r.34,f75v.44 f78v.11
+IT2a-n.txt,f77r.11,6484,shedy.shcthey.qokeedy.oteedy,qokeey,0,f116r.25,f108v.35
+IT2a-n.txt,f77r.15,6504,shedy.qotol.shedy.qokaiin,qol,0,f78r.40 f80r.35,f78r.40 f80r.35
+IT2a-n.txt,f77r.15,6507,qokaiin.sheety.qokeedy.lchedy,chedy,0,f107v.35,f83r.6
+IT2a-n.txt,f77r.16,6513,shedy.qolcheedy.qokeedy.lol,chedy,0,f76v.2,f107v.35
+IT2a-n.txt,f77r.21,6538,chedaiin.shedy.qokeedy.qokedy,chey,0,f76v.3,f105r.8 f108v.38
+IT2a-n.txt,f77r.23,6553,lchedy.olshedy.qokeedy.chedy,qokeedy,0,f108r.49,f84r.22
+IT2a-n.txt,f77r.34,6593,shedy.chedy.qol.chedy,qokey,0,f108v.28,f78v.13
+IT2a-n.txt,f77v.9,6690,ol.chs.ol.sheedy,ol,0,f81r.5,f75r.5
+IT2a-n.txt,f77v.9,6692,ol.sheedy.qokedy.chedy,chedy,0,f112r.30,f76v.41
+IT2a-n.txt,f77v.10,6697,shedy.qokal.chedy.qokedy,qokol,0,f83v.6,f108r.18
+IT2a-n.txt,f77v.12,6714,qokal.shedy.chedy.qol,dain,0,f75r.30,f79r.14
+IT2a-n.txt,f77v.13,6723,chedy.qokal.chedy.qokey,qol,0,f75v.44,f78v.15
+IT2a-n.txt,f77v.16,6735,daiin.okaiin.shedy.qokedy,dal,0,f66r.61,f84v.28
+IT2a-n.txt,f78r.5,6885,dol.chedy.qokedy.qokain,shedy,0,f83v.2,f77v.16
+IT2a-n.txt,f78r.18,6949,qokain.dar.ar.okain,char,0,f113v.32,f116r.2
+IT2a-n.txt,f78r.37,7028,aiin.shes.aiin.oly,s,0,f105v.30,f94v.9
+IT2a-n.txt,f78r.38,7030,aiin.oteedy.ol.aiin,or,0,f54r.9,f101v.22
+IT2a-n.txt,f78r.40,7033,shedy.qol.shedy.qokaiin,qokal,0,f116r.23,f82v.26
+IT2a-n.txt,f78v.5,7074,dar.okal.dal.olchedy,okal,1,f89v2.16,f75v.3
+IT2a-n.txt,f78v.7,7084,otedy.shedy.qokeedy.qokedy,qokedy,0,f108r.48,f76r.52 f84r.15
+IT2a-n.txt,f78v.13,7118,qokedy.qokey.qol.chedy,chedy,0,f76v.41,f75v.44 f77r.34
+IT2a-n.txt,f78v.25,7187,or.sheckhedy.or.ol,aiin,0,f101v.20,f54r.9
+IT2a-n.txt,f79r.14,7325,chey.dain.chedy.qol,qol,0,f104v.4 f111v.32 f81v.25 f82r.21,f75v.44 f78v.11
+IT2a-n.txt,f79r.25,7395,qol.shey.qokar.shedy,chedy,0,f82v.12,f76r.19
+IT2a-n.txt,f79v.6,7517,ain.chedy.qokain.chedy,shey,0,f116r.39,f111v.39 f75r.22
+IT2a-n.txt,f79v.32,7657,or.ocheey.ol.ol,ain,0,f89r2.28,f75r.5
+IT2a-n.txt,f80r.13,7737,qokain.qokar.qokain.chedy,shey,0,f111v.19,f75r.22
+IT2a-n.txt,f80r.29,7869,chedy.qokain.shedy.qol,qokar,0,f76r.19,f84v.26
+IT2a-n.txt,f80r.35,7905,shedy.qol.shedy.qokaiin,qokal,0,f116r.23,f82v.26
+IT2a-n.txt,f80r.45,7964,shedy.qokan.chedy.qotain,qotain,0,f83v.5,f111v.20
+IT2a-n.txt,f80v.20,8123,ol.cheey.daiin.shey,cheey,1,f84v.11,f82r.1
+IT2a-n.txt,f80v.24,8150,ol.chedy.qoky.daiin,shedy,0,f75r.12,f76v.40
+IT2a-n.txt,f81r.2,8273,qokol.chol.otar.chedy,cheol,0,f86v6.9,f76r.35
+IT2a-n.txt,f81r.5,8286,ol.ol.ol.aiin,or,0,f102v2.19,f101v.22
+IT2a-n.txt,f81r.5,8287,ol.ol.aiin.ol,s,0,f55v.10 f94v.9,f85r1.13
+IT2a-n.txt,f81r.13,8307,shedy.qotedy.qol.chedy,chedy,0,f77r.34 f77v.12,f75v.44
+IT2a-n.txt,f81r.15,8314,ol.cheedy.qokeedy.otedy,cheedy,1,f83v.24,f108r.38
+IT2a-n.txt,f81v.7,8427,daiin.qokeedal.daiin.chckhy,chor,0,f19v.10,f7r.10
+IT2a-n.txt,f81v.25,8541,ol.chey.qol.chedy,chedy,0,f75v.44 f84v.16,f77r.34
+IT2a-n.txt,f82r.23,8654,qokeey.lcheey.daiin.chey,chey,0,f31r.3,f83r.3
+IT2a-n.txt,f82v.26,8851,sheedy.qokal.shedy.qokaiin,qol,0,f75r.18,f78r.40 f80r.35
+IT2a-n.txt,f82v.29,8861,chey.qoky.shedy.qokaiin,lchedy,0,f80v.26,f39r.8
+IT2a-n.txt,f82v.30,8867,chey.qokain.shedy.qokain,dal,0,f76r.32,f75r.32
+IT2a-n.txt,f82v.32,8878,ol.loraiin.chey.qokain,aiin,0,f106v.33,f80v.39
+IT2a-n.txt,f83r.6,8947,qokal.olchedy.qokaiin.chedy,shedy,0,f82v.26,f103v.6 f107v.35
+IT2a-n.txt,f83v.11,9112,qokedy.okail.shedy.qoky,dain,0,f75r.46,f111r.6
+IT2a-n.txt,f83v.26,9198,shey.qokar.shedy.qokain,qokain,0,f103r.20,f82v.30
+IT2a-n.txt,f83v.28,9206,qol.oqo.qokain.ol,chedy,0,f75r.33,f77v.27
+IT2a-n.txt,f83v.29,9208,ol.cheal.shedy.chey,qokar,0,f78v.21,f75r.31
+IT2a-n.txt,f84r.15,9243,qokedy.qokeedy.qokedy.chedy,chedy,0,f41r.7,f76v.41
+IT2a-n.txt,f84r.18,9269,ol.shedy.qokedy.shedy,shedy,1,f81v.18,f83v.2
+IT2a-n.txt,f84r.22,9302,qokal.ol.shedy.qokedy,qokal,0,f77v.39,f83r.23
+IT2a-n.txt,f84v.30,9567,ol.keed.qokedy.qokey,chedy,0,f112r.30,f78v.13
+IT2a-n.txt,f84v.36,9602,shey.shes.ol.shedy,qokaiin,0,f80v.20,f76r.56
+IT2a-n.txt,f86v6.7,9936,qokaiin.ylchedor.or.aiin,cheey,0,f104v.33,f88r.27
+IT2a-n.txt,f89r1.17,10792,daiin.ykeedy.daiin.dam,dal,0,f108r.16,f105r.24
+IT2a-n.txt,f89r2.7,10836,aiin.cheodal.daiin.chy,chol,0,f101r.2,f20v.10
+IT2a-n.txt,f89r2.28,10966,ain.or.ain.ol,r,0,f76v.27,f75r.5
+IT2a-n.txt,f89v1.10,11095,daiin.chekal.dal.s,daiin,0,f35v.12 f66r.68,f35v.12 f43r.2
+IT2a-n.txt,f101r.2,12046,or.aiin.chol.daiin,chol,0,f54r.10,f56v.15 f56v.16
+IT2a-n.txt,f101r.8,12140,daiin.shok.chol.chol,or,0,f41v.5,f54r.10
+IT2a-n.txt,f103r.36,12850,qokeey.shdy.otey.qokeey,qokeey,0,f75v.45,f112r.11
+IT2a-n.txt,f103r.50,12928,qol.cheey.chey.qokeey,cheey,1,f79r.14,f108r.15
+IT2a-n.txt,f103v.6,12994,qoky.shedy.qokaiin.chedy,shedy,1,f82v.29,f107v.35
+IT2a-n.txt,f103v.7,13003,shedy.shedy.qokaiin.ol,chey,0,f76v.40,f79r.33
+IT2a-n.txt,f103v.34,13179,daiin.sheey.ol.chey,chey,0,f79r.32,f75v.12
+IT2a-n.txt,f103v.37,13195,ol.shey.qokain.ol,chedy,0,f78r.18 f80r.16 f80v.31,f77v.27
+IT2a-n.txt,f104v.6,13605,chedy.shedy.qokain.cheedy,qoteedy,0,f116r.13,f77r.37
+IT2a-n.txt,f104v.27,13764,aiin.chpchs.aiin.al,s,0,f105v.30,f58v.27
+IT2a-n.txt,f105r.8,13949,qokaiin.chey.qokeedy.qokedy,shedy,0,f77r.14,f78v.7
+IT2a-n.txt,f105v.16,14269,aiin.cpheor.aiin.okal,or,0,f33r.7,f55r.5
+IT2a-n.txt,f106r.46,14702,qokaiin.ykar.qokain.cheedy,shedy,0,f80v.8,f104v.6
+IT2a-n.txt,f106v.8,14766,cheo.rol.aiin.otaiin,or,0,f104v.38,f33r.5
+IT2a-n.txt,f106v.19,14834,dar.shy.otaiin.otal,okaiin,0,f107r.34,f114v.31
+IT2a-n.txt,f106v.33,14923,chey.ol.aiin.chey,or,0,f104v.38,f112v.18
+IT2a-n.txt,f106v.43,14982,chedy.okeey.qokeedy.okeey,okeedy,0,f103r.36,f111r.20
+IT2a-n.txt,f107r.11,15093,l.or.aiin.okaiin,s,0,f104r.45,f55v.10
+IT2a-n.txt,f107r.35,15247,chedy.qotaiin.al.ol,sar,0,f83v.16,f86v4.6
+IT2a-n.txt,f107v.35,15573,shedy.qokaiin.chedy.qokeedy,qokaiin,1,f103v.6,f83r.6
+IT2a-n.txt,f108r.6,15696,cheol.qo.qokeey.qokeey,chedy,0,f112v.22,f103r.53
+IT2a-n.txt,f108r.31,15872,otedy.qokedy.qokedy.qokal,shedy,0,f84v.12,f103r.32
+IT2a-n.txt,f108r.42,15941,qokeey.chedal.chedy.qokeey,qokeey,0,f76r.19,f103r.53
+IT2a-n.txt,f108v.52,16404,cheol.qokeedy.qokeedy.chedy,chey,0,f76v.28,f114r.25
+IT2a-n.txt,f111r.4,16439,daiin.okedal.chedy.qokedy,sal,0,f77v.20,f81r.27
+IT2a-n.txt,f111r.7,16461,qokeey.checthey.oteedy.lchedy,qokedy,0,f76v.11,f105r.8
+IT2a-n.txt,f111v.14,16974,qokain.chear.ol.ain,dar,0,f75v.47,f86v6.14
+IT2a-n.txt,f111v.39,17179,chedy.chcthy.qokain.chedy,chedy,0,f76r.23,f79v.6
+IT2a-n.txt,f112r.18,17358,chey.dalchd.aiin.okal,or,0,f104v.38,f55r.5
+IT2a-n.txt,f112r.20,17376,okeeey.dal.aiin.ody,s,0,f99r.43,f95v1.12
+IT2a-n.txt,f112v.21,17637,chol.keedy.qokaiin.shedy,chedy,0,f115r.11,f77r.16
+IT2a-n.txt,f112v.22,17641,ol.cheol.chedy.qokeey,aiin,0,f104v.25 f78r.38,f111r.30
+IT2a-n.txt,f112v.23,17647,ol.cheedaiin.sheedy.qokeedy,ol,0,f75r.5,f104r.4
+IT2a-n.txt,f113r.6,17840,cheey.oteeos.aiin.otain,s,0,f114v.7,f104r.45
+IT2a-n.txt,f113r.43,18107,aiin.cheeey.ol.chedy,otaiin,0,f33r.5,f80v.24
+IT2a-n.txt,f115r.11,19120,chedy.chol.chedy.qokaiin,qol,0,f75v.44,f77r.34
+IT2a-n.txt,f116r.38,19917,shey.okain.chedy.qokeedy,qokaiin,0,f80v.12,f107v.35 f83r.6

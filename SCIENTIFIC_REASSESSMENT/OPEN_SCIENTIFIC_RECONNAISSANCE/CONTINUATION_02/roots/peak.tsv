@@ -1,0 +1,121 @@
+source	fragment	label	page	rule	length	best_rows
+ZL3b-n.txt	212	koldarod	f18v	prefix	6	f18v.7=koldar
+ZL3b-n.txt	212	koldarod	f18v	any	6	f18v.7=koldar
+ZL3b-n.txt	212	koldarod	f18v	prefix_keep_divisions	3	f18v.7=kol f18v.10=kol
+ZL3b-n.txt	212	koldarod	f23r	prefix	4	f23r.4=kold f23r.6=kold f23r.9=kold
+ZL3b-n.txt	212	koldarod	f23r	any	5	f23r.7=oldar
+ZL3b-n.txt	212	koldarod	f23r	prefix_keep_divisions	4	f23r.4=kold
+ZL3b-n.txt	212	koldarod	f18r	prefix	1	f18r.1=k f18r.2=k f18r.3=k f18r.4=k f18r.6=k f18r.8=k f18r.9=k f18r.10=k f18r.11=k f18r.12=k f18r.13=k
+ZL3b-n.txt	212	koldarod	f18r	any	6	f18r.1=oldaro
+ZL3b-n.txt	212	koldarod	f18r	prefix_keep_divisions	1	f18r.1=k f18r.2=k f18r.3=k f18r.4=k f18r.6=k f18r.8=k f18r.9=k f18r.10=k f18r.11=k f18r.12=k f18r.13=k
+ZL3b-n.txt	212	koldarod	f23v	prefix	5	f23v.6=kolda f23v.7=kolda
+ZL3b-n.txt	212	koldarod	f23v	any	5	f23v.6=kolda f23v.7=kolda f23v.9=oldar
+ZL3b-n.txt	212	koldarod	f23v	prefix_keep_divisions	3	f23v.6=kol f23v.7=kol
+ZL3b-n.txt	213	odalydary	f18v	prefix	2	f18v.7=od
+ZL3b-n.txt	213	odalydary	f18v	any	4	f18v.8=ydar
+ZL3b-n.txt	213	odalydary	f18v	prefix_keep_divisions	2	f18v.7=od
+ZL3b-n.txt	213	odalydary	f23r	prefix	4	f23r.10=odal
+ZL3b-n.txt	213	odalydary	f23r	any	5	f23r.10=ydary
+ZL3b-n.txt	213	odalydary	f23r	prefix_keep_divisions	4	f23r.10=odal
+ZL3b-n.txt	213	odalydary	f18r	prefix	2	f18r.1=od f18r.8=od
+ZL3b-n.txt	213	odalydary	f18r	any	5	f18r.8=ydary
+ZL3b-n.txt	213	odalydary	f18r	prefix_keep_divisions	2	f18r.1=od f18r.8=od
+ZL3b-n.txt	213	odalydary	f23v	prefix	3	f23v.1=oda
+ZL3b-n.txt	213	odalydary	f23v	any	4	f23v.5=dary
+ZL3b-n.txt	213	odalydary	f23v	prefix_keep_divisions	3	f23v.1=oda
+RF1b-e.txt	212	koldarod	f18v	prefix	6	f18v.7=koldar
+RF1b-e.txt	212	koldarod	f18v	any	6	f18v.7=koldar
+RF1b-e.txt	212	koldarod	f18v	prefix_keep_divisions	3	f18v.7=kol f18v.10=kol
+RF1b-e.txt	212	koldarod	f23r	prefix	4	f23r.4=kold f23r.6=kold f23r.9=kold
+RF1b-e.txt	212	koldarod	f23r	any	5	f23r.7=oldar
+RF1b-e.txt	212	koldarod	f23r	prefix_keep_divisions	4	f23r.4=kold f23r.9=kold
+RF1b-e.txt	212	koldarod	f18r	prefix	1	f18r.1=k f18r.2=k f18r.3=k f18r.4=k f18r.6=k f18r.8=k f18r.9=k f18r.10=k f18r.11=k f18r.12=k f18r.13=k
+RF1b-e.txt	212	koldarod	f18r	any	5	f18r.1=oldar
+RF1b-e.txt	212	koldarod	f18r	prefix_keep_divisions	1	f18r.1=k f18r.2=k f18r.3=k f18r.4=k f18r.6=k f18r.8=k f18r.9=k f18r.10=k f18r.11=k f18r.12=k f18r.13=k
+RF1b-e.txt	212	koldarod	f23v	prefix	5	f23v.6=kolda f23v.7=kolda
+RF1b-e.txt	212	koldarod	f23v	any	5	f23v.6=kolda f23v.7=kolda f23v.9=oldar
+RF1b-e.txt	212	koldarod	f23v	prefix_keep_divisions	3	f23v.6=kol f23v.7=kol
+RF1b-e.txt	213	odalydyry	f18v	prefix	2	f18v.7=od f18v.10=od
+RF1b-e.txt	213	odalydyry	f18v	any	3	f18v.1=dal f18v.9=ydy
+RF1b-e.txt	213	odalydyry	f18v	prefix_keep_divisions	2	f18v.7=od
+RF1b-e.txt	213	odalydyry	f23r	prefix	4	f23r.10=odal f23r.11=odal
+RF1b-e.txt	213	odalydyry	f23r	any	4	f23r.10=odal f23r.11=odal
+RF1b-e.txt	213	odalydyry	f23r	prefix_keep_divisions	4	f23r.10=odal
+RF1b-e.txt	213	odalydyry	f18r	prefix	2	f18r.1=od
+RF1b-e.txt	213	odalydyry	f18r	any	3	f18r.1=dal f18r.6=dal f18r.10=lyd
+RF1b-e.txt	213	odalydyry	f18r	prefix_keep_divisions	2	f18r.1=od
+RF1b-e.txt	213	odalydyry	f23v	prefix	3	f23v.1=oda
+RF1b-e.txt	213	odalydyry	f23v	any	3	f23v.1=oda f23v.4=dal f23v.9=dal
+RF1b-e.txt	213	odalydyry	f23v	prefix_keep_divisions	3	f23v.1=oda
+RF1b-er.txt	212	koldarod	f18v	prefix	6	f18v.7=koldar
+RF1b-er.txt	212	koldarod	f18v	any	6	f18v.7=koldar
+RF1b-er.txt	212	koldarod	f18v	prefix_keep_divisions	3	f18v.7=kol f18v.10=kol
+RF1b-er.txt	212	koldarod	f23r	prefix	4	f23r.4=kold f23r.6=kold f23r.9=kold
+RF1b-er.txt	212	koldarod	f23r	any	5	f23r.7=oldar
+RF1b-er.txt	212	koldarod	f23r	prefix_keep_divisions	4	f23r.4=kold f23r.9=kold
+RF1b-er.txt	212	koldarod	f18r	prefix	1	f18r.1=k f18r.2=k f18r.3=k f18r.4=k f18r.6=k f18r.8=k f18r.9=k f18r.10=k f18r.11=k f18r.12=k f18r.13=k
+RF1b-er.txt	212	koldarod	f18r	any	5	f18r.1=oldar
+RF1b-er.txt	212	koldarod	f18r	prefix_keep_divisions	1	f18r.1=k f18r.2=k f18r.3=k f18r.4=k f18r.6=k f18r.8=k f18r.9=k f18r.10=k f18r.11=k f18r.12=k f18r.13=k
+RF1b-er.txt	212	koldarod	f23v	prefix	5	f23v.6=kolda f23v.7=kolda
+RF1b-er.txt	212	koldarod	f23v	any	5	f23v.6=kolda f23v.7=kolda f23v.9=oldar
+RF1b-er.txt	212	koldarod	f23v	prefix_keep_divisions	3	f23v.6=kol f23v.7=kol
+RF1b-er.txt	213	odalydyry	f18v	prefix	2	f18v.7=od f18v.10=od
+RF1b-er.txt	213	odalydyry	f18v	any	3	f18v.1=dal f18v.9=ydy
+RF1b-er.txt	213	odalydyry	f18v	prefix_keep_divisions	2	f18v.7=od
+RF1b-er.txt	213	odalydyry	f23r	prefix	4	f23r.10=odal f23r.11=odal
+RF1b-er.txt	213	odalydyry	f23r	any	4	f23r.10=odal f23r.11=odal
+RF1b-er.txt	213	odalydyry	f23r	prefix_keep_divisions	4	f23r.10=odal
+RF1b-er.txt	213	odalydyry	f18r	prefix	2	f18r.1=od
+RF1b-er.txt	213	odalydyry	f18r	any	3	f18r.1=dal f18r.6=dal f18r.10=lyd
+RF1b-er.txt	213	odalydyry	f18r	prefix_keep_divisions	2	f18r.1=od
+RF1b-er.txt	213	odalydyry	f23v	prefix	3	f23v.1=oda
+RF1b-er.txt	213	odalydyry	f23v	any	3	f23v.1=oda f23v.4=dal f23v.9=dal
+RF1b-er.txt	213	odalydyry	f23v	prefix_keep_divisions	3	f23v.1=oda
+GC2a-n.txt	212	hoe8ayo8	f18v	prefix	6	f18v.7=hoe8ay
+GC2a-n.txt	212	hoe8ayo8	f18v	any	6	f18v.7=hoe8ay
+GC2a-n.txt	212	hoe8ayo8	f18v	prefix_keep_divisions	3	f18v.7=hoe f18v.10=hoe
+GC2a-n.txt	212	hoe8ayo8	f23r	prefix	4	f23r.4=hoe8 f23r.6=hoe8 f23r.9=hoe8
+GC2a-n.txt	212	hoe8ayo8	f23r	any	5	f23r.7=oe8ay
+GC2a-n.txt	212	hoe8ayo8	f23r	prefix_keep_divisions	4	f23r.4=hoe8
+GC2a-n.txt	212	hoe8ayo8	f18r	prefix	1	f18r.1=h f18r.2=h f18r.3=h f18r.4=h f18r.6=h f18r.8=h f18r.9=h f18r.10=h f18r.11=h f18r.12=h f18r.13=h
+GC2a-n.txt	212	hoe8ayo8	f18r	any	5	f18r.1=oe8ay
+GC2a-n.txt	212	hoe8ayo8	f18r	prefix_keep_divisions	1	f18r.1=h f18r.2=h f18r.3=h f18r.4=h f18r.6=h f18r.8=h f18r.9=h f18r.10=h f18r.11=h f18r.12=h f18r.13=h
+GC2a-n.txt	212	hoe8ayo8	f23v	prefix	5	f23v.6=hoe8a f23v.7=hoe8a
+GC2a-n.txt	212	hoe8ayo8	f23v	any	5	f23v.6=hoe8a f23v.7=hoe8a f23v.9=oe8ay
+GC2a-n.txt	212	hoe8ayo8	f23v	prefix_keep_divisions	3	f23v.6=hoe f23v.7=hoe
+GC2a-n.txt	213	o8ae989y9	f18v	prefix	2	f18v.7=o8 f18v.10=o8
+GC2a-n.txt	213	o8ae989y9	f18v	any	3	f18v.1=8ae f18v.9=989
+GC2a-n.txt	213	o8ae989y9	f18v	prefix_keep_divisions	1	f18v.1=o f18v.2=o f18v.3=o f18v.4=o f18v.5=o f18v.6=o f18v.7=o f18v.8=o f18v.9=o f18v.10=o
+GC2a-n.txt	213	o8ae989y9	f23r	prefix	4	f23r.10=o8ae f23r.11=o8ae
+GC2a-n.txt	213	o8ae989y9	f23r	any	4	f23r.10=o8ae f23r.11=o8ae
+GC2a-n.txt	213	o8ae989y9	f23r	prefix_keep_divisions	4	f23r.10=o8ae
+GC2a-n.txt	213	o8ae989y9	f18r	prefix	2	f18r.1=o8
+GC2a-n.txt	213	o8ae989y9	f18r	any	3	f18r.1=8ae f18r.6=8ae f18r.10=e98
+GC2a-n.txt	213	o8ae989y9	f18r	prefix_keep_divisions	2	f18r.1=o8
+GC2a-n.txt	213	o8ae989y9	f23v	prefix	3	f23v.1=o8a
+GC2a-n.txt	213	o8ae989y9	f23v	any	3	f23v.1=o8a f23v.4=8ae f23v.9=8ae
+GC2a-n.txt	213	o8ae989y9	f23v	prefix_keep_divisions	3	f23v.1=o8a
+IT2a-n.txt	212	koldarod	f18v	prefix	6	f18v.7=koldar
+IT2a-n.txt	212	koldarod	f18v	any	6	f18v.7=koldar
+IT2a-n.txt	212	koldarod	f18v	prefix_keep_divisions	3	f18v.7=kol f18v.10=kol
+IT2a-n.txt	212	koldarod	f23r	prefix	4	f23r.4=kold f23r.6=kold f23r.9=kold
+IT2a-n.txt	212	koldarod	f23r	any	5	f23r.7=oldar
+IT2a-n.txt	212	koldarod	f23r	prefix_keep_divisions	4	f23r.4=kold
+IT2a-n.txt	212	koldarod	f18r	prefix	1	f18r.1=k f18r.2=k f18r.3=k f18r.4=k f18r.6=k f18r.8=k f18r.9=k f18r.10=k f18r.11=k f18r.12=k f18r.13=k
+IT2a-n.txt	212	koldarod	f18r	any	6	f18r.1=oldaro
+IT2a-n.txt	212	koldarod	f18r	prefix_keep_divisions	1	f18r.1=k f18r.2=k f18r.3=k f18r.4=k f18r.6=k f18r.8=k f18r.9=k f18r.10=k f18r.11=k f18r.12=k f18r.13=k
+IT2a-n.txt	212	koldarod	f23v	prefix	5	f23v.6=kolda f23v.7=kolda
+IT2a-n.txt	212	koldarod	f23v	any	5	f23v.6=kolda f23v.7=kolda f23v.9=oldar
+IT2a-n.txt	212	koldarod	f23v	prefix_keep_divisions	3	f23v.6=kol f23v.7=kol
+IT2a-n.txt	213	odalydary	f18v	prefix	2	f18v.7=od
+IT2a-n.txt	213	odalydary	f18v	any	4	f18v.8=ydar
+IT2a-n.txt	213	odalydary	f18v	prefix_keep_divisions	2	f18v.7=od
+IT2a-n.txt	213	odalydary	f23r	prefix	4	f23r.10=odal
+IT2a-n.txt	213	odalydary	f23r	any	5	f23r.10=ydary
+IT2a-n.txt	213	odalydary	f23r	prefix_keep_divisions	4	f23r.10=odal
+IT2a-n.txt	213	odalydary	f18r	prefix	2	f18r.1=od f18r.8=od
+IT2a-n.txt	213	odalydary	f18r	any	5	f18r.8=ydary
+IT2a-n.txt	213	odalydary	f18r	prefix_keep_divisions	2	f18r.1=od f18r.8=od
+IT2a-n.txt	213	odalydary	f23v	prefix	3	f23v.1=oda
+IT2a-n.txt	213	odalydary	f23v	any	4	f23v.5=dary
+IT2a-n.txt	213	odalydary	f23v	prefix_keep_divisions	3	f23v.1=oda

@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+type: dataset
+title: "Voynich Manuscript Research"
+authors:
+  - family-names: Svedberg
+    given-names: Kim
+message: >-
+  Please cite Voynich Manuscript Research, directed by Kim Svedberg.
+  Research was conducted using OpenAI ChatGPT and xAI Grok.
+  For a specific finding, include the study title and the commit or release used.
+  See LICENSE.md for the scope of CC BY 4.0 for original research and data
+  and MIT for original software. Third-party materials retain their own terms.
+abstract: >-
+  A collection of studies, measurements, datasets and analysis scripts
+  examining the writing, layout and physical structure of the Voynich
+  Manuscript (Beinecke MS 408). Kim Svedberg directed the project.
+  ChatGPT and Grok conducted the analyses and wrote the research reports.
+repository-code: "https://github.com/Svedkim/Voynich-research-2026"
+url: "https://github.com/Svedkim/Voynich-research-2026"
+keywords:
+  - Voynich Manuscript
+  - manuscript studies
+  - computational linguistics
+  - palaeography

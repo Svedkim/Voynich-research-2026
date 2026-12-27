@@ -1,0 +1,1641 @@
+{
+  "date": "2026-12-13",
+  "status": "TRANSFER_PREPARED_NOT_ACTIVATED",
+  "purpose": "Author-approved repository consolidation only; no scientific integration or corpus release.",
+  "source": {
+    "repository": "Svedkim/Voynich-Graphical-Research",
+    "branch": "main",
+    "commit": "0908346f8efba10f081be8f439a3a7ce39e89b9b",
+    "tree": "5e6ab9c9879a4eeda0cc654dff35b8edec8f2c64",
+    "tracked_files": 184,
+    "total_file_bytes": 565771876
+  },
+  "target": {
+    "repository": "Svedkim/Voynich-Research",
+    "branch": "main",
+    "base_commit": "4b196a5465031053dc1a59ea7face3a912810d6c",
+    "base_tree": "79c0f4d747fd8d97964a83c94d12d10646c26363",
+    "staging_branch": "migration/graphical-consolidation-2026-12-13",
+    "prefix": "GRAPHICAL_RESEARCH/"
+  },
+  "duplicates": {
+    "policy": "Preserve existing paths and exact source subtree; references to identical blobs count as one evidence item. Do not remove historical files.",
+    "same_blob_matches": [
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/Atlas_3-01.pdf",
+        "senior_paths": [
+          "GRAPHICAL_RESEARCH_EVIDENCE/RECOVERY_3-01_GRAPHICAL_GROUPING/Atlas_3-01.pdf"
+        ],
+        "git_blob_sha1": "ec4909d3dc5f54ce5572c567ebf7835806165168",
+        "bytes": 7584590
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/README.md",
+        "senior_paths": [
+          "GRAPHICAL_RESEARCH_EVIDENCE/RECOVERY_3-01_GRAPHICAL_GROUPING/README.md"
+        ],
+        "git_blob_sha1": "8363aad282f4981413d687ec24ccaa375298942f",
+        "bytes": 834
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/Recovery_3-01_Graphical_Grouping.zip",
+        "senior_paths": [
+          "GRAPHICAL_RESEARCH_EVIDENCE/RECOVERY_3-01_GRAPHICAL_GROUPING/Recovery_3-01_Graphical_Grouping.zip"
+        ],
+        "git_blob_sha1": "221d78877a969d6db932323075f5c7265f3ab506",
+        "bytes": 10646280
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/Report_3-01.pdf",
+        "senior_paths": [
+          "GRAPHICAL_RESEARCH_EVIDENCE/RECOVERY_3-01_GRAPHICAL_GROUPING/Report_3-01.pdf"
+        ],
+        "git_blob_sha1": "f4f81fcab0ad2702aef3447f9cd03a4fcf24c430",
+        "bytes": 574104
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/SHA256SUMS",
+        "senior_paths": [
+          "GRAPHICAL_RESEARCH_EVIDENCE/RECOVERY_3-01_GRAPHICAL_GROUPING/SHA256SUMS"
+        ],
+        "git_blob_sha1": "a20d8ce262722a2511b53d3b5bae7c6a71815e01",
+        "bytes": 347
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/comparison.csv",
+        "senior_paths": [
+          "GRAPHICAL_RESEARCH_EVIDENCE/RECOVERY_3-01_GRAPHICAL_GROUPING/comparison.csv"
+        ],
+        "git_blob_sha1": "6d9c33b99bdfb047af7332fada9dc8d3e5ad369f",
+        "bytes": 21077
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/Atlas_3-02.pdf",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/Atlas_3-02.pdf"
+        ],
+        "git_blob_sha1": "1074e5835792a35c8b41f77c5455a4c1393a18e2",
+        "bytes": 8081511
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/README.md",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/README.md"
+        ],
+        "git_blob_sha1": "0c0c6eabdf4bacf0a8d28a0691102d20c13362eb",
+        "bytes": 8971
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/Recovery_3-02_Evidence.zip",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/Recovery_3-02_Evidence.zip"
+        ],
+        "git_blob_sha1": "a46717852c64cfb4093d373169b72000ca20391c",
+        "bytes": 7024045
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/Report_3-02.pdf",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/Report_3-02.pdf"
+        ],
+        "git_blob_sha1": "5c45042f7fb439d882e7cb91f46d03220eb83dc1",
+        "bytes": 376561
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/SHA256SUMS.txt",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/SHA256SUMS.txt"
+        ],
+        "git_blob_sha1": "e23881757ce13342fec8978e04cd6c84b5cf059d",
+        "bytes": 2625
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/agreement.csv",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/agreement.csv"
+        ],
+        "git_blob_sha1": "76c808a8a43f698f9bed317b58e1308c61db7eaf",
+        "bytes": 558
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/estimates.csv",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/estimates.csv"
+        ],
+        "git_blob_sha1": "6994ca242b4bf15cfc7708dfd912e4a2f83dafa3",
+        "bytes": 499
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/matched.csv",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/matched.csv"
+        ],
+        "git_blob_sha1": "72244e17870bbeca35023994b9f144b34e350b3b",
+        "bytes": 1114
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/measurements.csv",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/measurements.csv"
+        ],
+        "git_blob_sha1": "03c3c3db7333a35d58cef28cca5921b74436b4e3",
+        "bytes": 43378
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/DM1.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/DM1.png"
+        ],
+        "git_blob_sha1": "d1a77b7e7ceac08ba7f7261b9c5ba87817438923",
+        "bytes": 1589320
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/DV1.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/DV1.png"
+        ],
+        "git_blob_sha1": "2fbbae450d396c047e48a20ef2c4f2c97f9891d1",
+        "bytes": 2010187
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM1.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM1.png"
+        ],
+        "git_blob_sha1": "77fbaf2a93d6296a1f804b232c0d3e5f024df0e3",
+        "bytes": 1985470
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM10.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM10.png"
+        ],
+        "git_blob_sha1": "679280fc5cb489315ba28ba6418335a19a14122c",
+        "bytes": 1989345
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM11.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM11.png"
+        ],
+        "git_blob_sha1": "95330b45c7144f01370c0e8e0271475c3d26696c",
+        "bytes": 616721
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM2.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM2.png"
+        ],
+        "git_blob_sha1": "781242d5883863504c5c3db20f1aae6a95dd3489",
+        "bytes": 2004934
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM3.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM3.png"
+        ],
+        "git_blob_sha1": "698b6afb9092ab6a163010cbde1811394a75c72f",
+        "bytes": 1959164
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM4.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM4.png"
+        ],
+        "git_blob_sha1": "86643a8a7574258fea6418f7643bba90d8802e38",
+        "bytes": 1913487
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM5.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM5.png"
+        ],
+        "git_blob_sha1": "38eb445517563e09b1e9c55b8f33abb16f0a55d5",
+        "bytes": 1965863
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM6.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM6.png"
+        ],
+        "git_blob_sha1": "ee50e6fde8cf7e5aa1fc3beb812ec9bfbb63cc72",
+        "bytes": 1952232
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM7.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM7.png"
+        ],
+        "git_blob_sha1": "3626d84ad73e4de93d74d1a9543beabd6f491325",
+        "bytes": 1967931
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM8.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM8.png"
+        ],
+        "git_blob_sha1": "e00a8d79f0d41a47f34fb5969b24b14e8cc9fe9e",
+        "bytes": 1939832
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM9.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RM9.png"
+        ],
+        "git_blob_sha1": "dbb96b9dcf87d352e8b9e0d15f864ac1dbc0abdb",
+        "bytes": 1985843
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV1.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV1.png"
+        ],
+        "git_blob_sha1": "8fc86aa1a7621943bdef11d5c7b38103c142b780",
+        "bytes": 2554447
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV10.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV10.png"
+        ],
+        "git_blob_sha1": "96c973cbb1f28a74cf31a95367f2c29d726930c4",
+        "bytes": 2546639
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV11.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV11.png"
+        ],
+        "git_blob_sha1": "bbc9cd1a800947a40d2003ba9b3e3f7deef21aa5",
+        "bytes": 778659
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV2.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV2.png"
+        ],
+        "git_blob_sha1": "5d4d98895db3eab75c602d6d3914b518386e7ed1",
+        "bytes": 2576931
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV3.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV3.png"
+        ],
+        "git_blob_sha1": "85f7413a3911a60841d157c449057a173e6e2bec",
+        "bytes": 2515910
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV4.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV4.png"
+        ],
+        "git_blob_sha1": "065cf70de0aad476efcf32626ddc4a909af6f5d3",
+        "bytes": 2456583
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV5.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV5.png"
+        ],
+        "git_blob_sha1": "7ed90328b5688e3715cdd043c46c47e1a211a211",
+        "bytes": 2512214
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV6.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV6.png"
+        ],
+        "git_blob_sha1": "4c593202f69cd91a90c589bc6e831c912449a16e",
+        "bytes": 2501381
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV7.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV7.png"
+        ],
+        "git_blob_sha1": "e4a1c11d236fade777f0d37d59538a3dcd5e9cbb",
+        "bytes": 2520405
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV8.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV8.png"
+        ],
+        "git_blob_sha1": "703f2c14ae006d42def13348116926a961454f2e",
+        "bytes": 2492874
+      },
+      {
+        "graphical_path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV9.png",
+        "senior_paths": [
+          "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/packets/RV9.png"
+        ],
+        "git_blob_sha1": "1464141e755d2e1befe4ecc8517edf4456f1ae4c",
+        "bytes": 2547198
+      }
+    ]
+  },
+  "file_manifest": [
+    {
+      "path": "00_NAVIGATION/README.md",
+      "destination": "GRAPHICAL_RESEARCH/00_NAVIGATION/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "dbd47816c25a191af1a25eb0059f5c1478828328",
+      "bytes": 267
+    },
+    {
+      "path": "00_NAVIGATION/RESEARCH_STATUS.md",
+      "destination": "GRAPHICAL_RESEARCH/00_NAVIGATION/RESEARCH_STATUS.md",
+      "mode": "100644",
+      "git_blob_sha1": "47ecdc5fb8a4a176f7287cf09375b80720a644ec",
+      "bytes": 28062
+    },
+    {
+      "path": "01_INITIAL_DISCOVERY/Manuscript_discovery.pdf",
+      "destination": "GRAPHICAL_RESEARCH/01_INITIAL_DISCOVERY/Manuscript_discovery.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "837f3f40201bb91c59effedb23fd6d3df0d15864",
+      "bytes": 8261519
+    },
+    {
+      "path": "01_INITIAL_DISCOVERY/Manuscript_evidence.zip",
+      "destination": "GRAPHICAL_RESEARCH/01_INITIAL_DISCOVERY/Manuscript_evidence.zip",
+      "mode": "100644",
+      "git_blob_sha1": "8d8e6a48390c1137973a40b98053396dba3b6131",
+      "bytes": 14048586
+    },
+    {
+      "path": "01_INITIAL_DISCOVERY/README.md",
+      "destination": "GRAPHICAL_RESEARCH/01_INITIAL_DISCOVERY/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "03204827bc95ca8471ab758f1c0d2fb2746cc8b4",
+      "bytes": 271
+    },
+    {
+      "path": "01_INITIAL_DISCOVERY/V01.png",
+      "destination": "GRAPHICAL_RESEARCH/01_INITIAL_DISCOVERY/V01.png",
+      "mode": "100644",
+      "git_blob_sha1": "c45fd5092fdea292983e3892856a5bf1467675aa",
+      "bytes": 129511
+    },
+    {
+      "path": "02_SYSTEMATIC_INVENTORY/J1.png",
+      "destination": "GRAPHICAL_RESEARCH/02_SYSTEMATIC_INVENTORY/J1.png",
+      "mode": "100644",
+      "git_blob_sha1": "54cb734fee35deb9cef66f37d8893812d7bc6062",
+      "bytes": 63852
+    },
+    {
+      "path": "02_SYSTEMATIC_INVENTORY/README.md",
+      "destination": "GRAPHICAL_RESEARCH/02_SYSTEMATIC_INVENTORY/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "527974cd1da48475d06911aeb54c9dbafbd8e967",
+      "bytes": 248
+    },
+    {
+      "path": "02_SYSTEMATIC_INVENTORY/V01_inventory.csv",
+      "destination": "GRAPHICAL_RESEARCH/02_SYSTEMATIC_INVENTORY/V01_inventory.csv",
+      "mode": "100644",
+      "git_blob_sha1": "8926f6c4fc56dc2c4526a431b133d901ed01e3e5",
+      "bytes": 91272
+    },
+    {
+      "path": "02_SYSTEMATIC_INVENTORY/V01_stage2_evidence.zip",
+      "destination": "GRAPHICAL_RESEARCH/02_SYSTEMATIC_INVENTORY/V01_stage2_evidence.zip",
+      "mode": "100644",
+      "git_blob_sha1": "3ae5783f92cc0b551c92a561f822f39631037705",
+      "bytes": 98040359
+    },
+    {
+      "path": "02_SYSTEMATIC_INVENTORY/V01_stage2_report.pdf",
+      "destination": "GRAPHICAL_RESEARCH/02_SYSTEMATIC_INVENTORY/V01_stage2_report.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "a9a807a8229e0b82cc12d7cb73bb16955bcc44b6",
+      "bytes": 5571861
+    },
+    {
+      "path": "03_VALIDATION/README.md",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "59e0806ab78345cf89b44fa576aa57b184d92dc4",
+      "bytes": 917
+    },
+    {
+      "path": "03_VALIDATION/STAGE4_STARS_J_L/README.md",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/STAGE4_STARS_J_L/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "92c2e94f007d798b71dd65231e0c984fc05e56d5",
+      "bytes": 1798
+    },
+    {
+      "path": "03_VALIDATION/STAGE4_STARS_J_L/Stage4_agreement.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/STAGE4_STARS_J_L/Stage4_agreement.csv",
+      "mode": "100644",
+      "git_blob_sha1": "c7995a549bd5bb7d68b69d3135583a68fcad7892",
+      "bytes": 900
+    },
+    {
+      "path": "03_VALIDATION/STAGE4_STARS_J_L/Stage4_agreement.pdf",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/STAGE4_STARS_J_L/Stage4_agreement.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "f3a2cceb4a2e6e6a838fd1c5fbcfd0d683357a65",
+      "bytes": 755323
+    },
+    {
+      "path": "03_VALIDATION/STAGE4_STARS_J_L/Stage4_crop_index.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/STAGE4_STARS_J_L/Stage4_crop_index.csv",
+      "mode": "100644",
+      "git_blob_sha1": "4a29508a2038c9d6d95fe59c3f5f7b3d04d5f62e",
+      "bytes": 761855
+    },
+    {
+      "path": "03_VALIDATION/STAGE4_STARS_J_L/Stage4_inventory.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/STAGE4_STARS_J_L/Stage4_inventory.csv",
+      "mode": "100644",
+      "git_blob_sha1": "ab644a72e6e7bcecef7bcf6d1bf30b6f26943061",
+      "bytes": 296725
+    },
+    {
+      "path": "03_VALIDATION/STAGE4_STARS_J_L/Stage4_page_results.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/STAGE4_STARS_J_L/Stage4_page_results.csv",
+      "mode": "100644",
+      "git_blob_sha1": "2e33e1c171f080139383e64f27096b96ec85881a",
+      "bytes": 490
+    },
+    {
+      "path": "03_VALIDATION/STAGE4_STARS_J_L/Stage4_report.pdf",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/STAGE4_STARS_J_L/Stage4_report.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "a687e911a0a32f6a8d3f688d57f733183bc47fcd",
+      "bytes": 2922979
+    },
+    {
+      "path": "03_VALIDATION/STAGE4_STARS_J_L/Stage4_spacing_controls.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/STAGE4_STARS_J_L/Stage4_spacing_controls.csv",
+      "mode": "100644",
+      "git_blob_sha1": "d48b5d4773139b623950d7bc7aff343ef8c18e35",
+      "bytes": 1679
+    },
+    {
+      "path": "03_VALIDATION/STAGE4_STARS_J_L/Stage4_width_controls.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/STAGE4_STARS_J_L/Stage4_width_controls.csv",
+      "mode": "100644",
+      "git_blob_sha1": "06780d2eb5ad0c2ff71dc1d7ab37ff76a3b2a6f2",
+      "bytes": 642
+    },
+    {
+      "path": "03_VALIDATION/SUPPLEMENTARY_H_I/README.md",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/SUPPLEMENTARY_H_I/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "0494fa71759a0a97cf05c0766b1f3383bd959a2d",
+      "bytes": 1544
+    },
+    {
+      "path": "03_VALIDATION/SUPPLEMENTARY_H_I/Stage3B_assessments.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/SUPPLEMENTARY_H_I/Stage3B_assessments.csv",
+      "mode": "100644",
+      "git_blob_sha1": "bdb64307ab5f39b8642a09642e1164375f7161e0",
+      "bytes": 762
+    },
+    {
+      "path": "03_VALIDATION/SUPPLEMENTARY_H_I/Stage3B_inventory.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/SUPPLEMENTARY_H_I/Stage3B_inventory.csv",
+      "mode": "100644",
+      "git_blob_sha1": "48dfc60db6090f58324b4205394ad30dc9aa4205",
+      "bytes": 62582
+    },
+    {
+      "path": "03_VALIDATION/SUPPLEMENTARY_H_I/Stage3B_page_results.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/SUPPLEMENTARY_H_I/Stage3B_page_results.csv",
+      "mode": "100644",
+      "git_blob_sha1": "9feeeaad99495e93a2c4cb69e1fa1affd748f0e1",
+      "bytes": 367
+    },
+    {
+      "path": "03_VALIDATION/SUPPLEMENTARY_H_I/Stage3B_seven_pages.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/SUPPLEMENTARY_H_I/Stage3B_seven_pages.csv",
+      "mode": "100644",
+      "git_blob_sha1": "d2ae13dad87165e2bff17e45c9d0ff6b825f6c11",
+      "bytes": 839
+    },
+    {
+      "path": "03_VALIDATION/SUPPLEMENTARY_H_I/Stage3B_validation.pdf",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/SUPPLEMENTARY_H_I/Stage3B_validation.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "117c8f1b6d68db50468f79eac7bcb07c11318865",
+      "bytes": 2961940
+    },
+    {
+      "path": "03_VALIDATION/Stage3_inventory.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/Stage3_inventory.csv",
+      "mode": "100644",
+      "git_blob_sha1": "124c63721e99aa3454ea16f6e9471b18533abad2",
+      "bytes": 140542
+    },
+    {
+      "path": "03_VALIDATION/Stage3_page_results.csv",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/Stage3_page_results.csv",
+      "mode": "100644",
+      "git_blob_sha1": "0b6ef2be9b1e9ed8e83eba244838e4dad7942eb9",
+      "bytes": 656
+    },
+    {
+      "path": "03_VALIDATION/Stage3_validation.pdf",
+      "destination": "GRAPHICAL_RESEARCH/03_VALIDATION/Stage3_validation.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "24186f57b112e88bb1b957ff9e133b90863e2dfd",
+      "bytes": 5548393
+    },
+    {
+      "path": "04_GRAPHICAL_REPRESENTATION/README.md",
+      "destination": "GRAPHICAL_RESEARCH/04_GRAPHICAL_REPRESENTATION/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "8cc3305e8790e7117c5927f13531cab0271690b6",
+      "bytes": 294
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/Bitrans_manual.pdf",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/Bitrans_manual.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "7ee44633657e5830e9da830b369bdc97bcc881a3",
+      "bytes": 1162524
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/CD2a_0.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/CD2a_0.txt",
+      "mode": "100644",
+      "git_blob_sha1": "764dc060ce3d0c68957e86ac639935810793eae3",
+      "bytes": 195359
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/CD2a_1.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/CD2a_1.txt",
+      "mode": "100644",
+      "git_blob_sha1": "a215bd903c211a94929e1b198924d6759fb6da3a",
+      "bytes": 195359
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/Curr-Eva_def.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/Curr-Eva_def.bit",
+      "mode": "100644",
+      "git_blob_sha1": "148a207d1fc32bc247438c8c03926fbf573863b4",
+      "bytes": 308
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/Eva-Cuva.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/Eva-Cuva.bit",
+      "mode": "100644",
+      "git_blob_sha1": "72a7a99b768ade5398e4c39d3567b059240e7f04",
+      "bytes": 311
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/EvaT.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/EvaT.bit",
+      "mode": "100644",
+      "git_blob_sha1": "2fea4c9be6140d9066329471f9f2523a2f9efb94",
+      "bytes": 354
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/FG2a.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/FG2a.txt",
+      "mode": "100644",
+      "git_blob_sha1": "0878c01cdc52819ad14034231ebefbce4264d132",
+      "bytes": 393038
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/FSG-Eva_def.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/FSG-Eva_def.bit",
+      "mode": "100644",
+      "git_blob_sha1": "467db383e6585209ac599adef15f72aa5b482eea",
+      "bytes": 239
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/GC2a_0.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/GC2a_0.txt",
+      "mode": "100644",
+      "git_blob_sha1": "e2fcf9f48ae4d16813d59a9d97bad9139fecab04",
+      "bytes": 468252
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/GC2a_1.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/GC2a_1.txt",
+      "mode": "100644",
+      "git_blob_sha1": "49f4ae65ae0e1a465a264d04bf2710dc76a9303a",
+      "bytes": 468252
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/IT2a.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/IT2a.txt",
+      "mode": "100644",
+      "git_blob_sha1": "5efbac876c9307484254f7eb932bc67d83858235",
+      "bytes": 460923
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/README.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "e8564cbbf6da1817743f8f0235a529eb7e6f8551",
+      "bytes": 9777
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/RF1b.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/RF1b.txt",
+      "mode": "100644",
+      "git_blob_sha1": "6ab35b1f03b383aa3c99f1b91311c13c3e8bcabb",
+      "bytes": 463638
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-Curr_def.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-Curr_def.bit",
+      "mode": "100644",
+      "git_blob_sha1": "fc4fba3d5719513921ebb296daeec95ca2ff00d0",
+      "bytes": 337
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-EvaT_def.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-EvaT_def.bit",
+      "mode": "100644",
+      "git_blob_sha1": "ab92e1da2b9458f2988d39384d1db0955e2436eb",
+      "bytes": 466
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-Eva_Bint.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-Eva_Bint.bit",
+      "mode": "100644",
+      "git_blob_sha1": "d89b27e6cb06bdd63acd04502f5c08f0382351d1",
+      "bytes": 2188
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-Eva_Eint.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-Eva_Eint.bit",
+      "mode": "100644",
+      "git_blob_sha1": "2e9cec4a34a63fc55ae20b258149dde34af847f9",
+      "bytes": 2845
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-Eva_def.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-Eva_def.bit",
+      "mode": "100644",
+      "git_blob_sha1": "cfa3051b506a46ec9fe76af16da00446d2e6d5d2",
+      "bytes": 2452
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-FSG_def.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-FSG_def.bit",
+      "mode": "100644",
+      "git_blob_sha1": "07fcd687661a04d04b7626ee468c79a8a1705059",
+      "bytes": 301
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-aaa.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-aaa.bit",
+      "mode": "100644",
+      "git_blob_sha1": "611e203b9a21587e4fc6c11fc39acdd828263d1b",
+      "bytes": 3746
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-v101_def.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA-v101_def.bit",
+      "mode": "100644",
+      "git_blob_sha1": "e7608d683873417ad4359f7dd31c23f6bc759e77",
+      "bytes": 1636
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA1R.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA1R.bit",
+      "mode": "100644",
+      "git_blob_sha1": "d82fd9b562bbae8f73c3183e187471566eecaae9",
+      "bytes": 814
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA1_def.pdf",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA1_def.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "e1ffbc97d940c88d3fd33e0b9e6aa4ec47cf1f18",
+      "bytes": 1159908
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STAR-aaa.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STAR-aaa.bit",
+      "mode": "100644",
+      "git_blob_sha1": "5948d5c28d66abc73b3b94df518ad0f98e48bae5",
+      "bytes": 2558
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA_L0-1.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA_L0-1.bit",
+      "mode": "100644",
+      "git_blob_sha1": "19136c8005c9a2ac0e3601c6cd670e8a33ecfbff",
+      "bytes": 80
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA_L0-2.bit",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA_L0-2.bit",
+      "mode": "100644",
+      "git_blob_sha1": "611e2c5d687346e1437be7e153e58a021ebbe899",
+      "bytes": 157
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/VT0e.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/VT0e.txt",
+      "mode": "100644",
+      "git_blob_sha1": "3024bc80dfadbdd607236ceefc11e52af21cfe08",
+      "bytes": 453846
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/ZL3b.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/ZL3b.txt",
+      "mode": "100644",
+      "git_blob_sha1": "972691f051f6293e5fa0374e957bfc6c5d4a50e3",
+      "bytes": 472861
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/bitrans.c",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/bitrans.c",
+      "mode": "100644",
+      "git_blob_sha1": "c9fe334ebd662016ce16336bb152187d952dfd59",
+      "bytes": 43334
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/parse_ivtff%281%29.py",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/parse_ivtff%281%29.py",
+      "mode": "100644",
+      "git_blob_sha1": "b2119f5846eac97346d7ce575cbb3884eb0cc4d9",
+      "bytes": 4812
+    },
+    {
+      "path": "05_EVA_COMPARISON/00_SOURCE_ARCHIVE/voynich_transliteration_corpus_pack_v1.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/voynich_transliteration_corpus_pack_v1.txt",
+      "mode": "100644",
+      "git_blob_sha1": "57bbe5dc6dd957c3c53d3d3c65a166d4a82ce24a",
+      "bytes": 1838689
+    },
+    {
+      "path": "05_EVA_COMPARISON/BGT1/BGT-1_Preflight_2026-12-12.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/BGT1/BGT-1_Preflight_2026-12-12.md",
+      "mode": "100644",
+      "git_blob_sha1": "7ee1e34c9e4a55319cc7d4453a05b3d22c50ab3d",
+      "bytes": 26099
+    },
+    {
+      "path": "05_EVA_COMPARISON/BGT1/BGT-1_v0.2_Closeout_2026-12-12.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/BGT1/BGT-1_v0.2_Closeout_2026-12-12.md",
+      "mode": "100644",
+      "git_blob_sha1": "1849d068dbd1fc15891ee388ef4ce5207d866c5a",
+      "bytes": 5334
+    },
+    {
+      "path": "05_EVA_COMPARISON/BGT1/BGT-1_v0.2_Design_Freeze.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/BGT1/BGT-1_v0.2_Design_Freeze.md",
+      "mode": "100644",
+      "git_blob_sha1": "3f26b0fba6b483a6c9baf4f2903a72cc3a0ad4c4",
+      "bytes": 13771
+    },
+    {
+      "path": "05_EVA_COMPARISON/BGT1/BGT-1_v0.3_Amendment.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/BGT1/BGT-1_v0.3_Amendment.md",
+      "mode": "100644",
+      "git_blob_sha1": "227661cd92d8241ed64ba460478c187c22a39cff",
+      "bytes": 1973
+    },
+    {
+      "path": "05_EVA_COMPARISON/BGT1/BGT-1_v0.3_Closeout_2026-12-12.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/BGT1/BGT-1_v0.3_Closeout_2026-12-12.md",
+      "mode": "100644",
+      "git_blob_sha1": "3d8c760fba3d2fa466e1d940c277e332eaadf588",
+      "bytes": 6168
+    },
+    {
+      "path": "05_EVA_COMPARISON/BGT1/README.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/BGT1/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "810417ff7bb4060fc12c60316799214d3a0eaf91",
+      "bytes": 2903
+    },
+    {
+      "path": "05_EVA_COMPARISON/GROUPING_V1/README.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/GROUPING_V1/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "432bc114289bf3876084e56857518f58609d5128",
+      "bytes": 2272
+    },
+    {
+      "path": "05_EVA_COMPARISON/GROUPING_V1/Voynich_Grouping_Brief.pdf",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/GROUPING_V1/Voynich_Grouping_Brief.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "d5584135790f3bda67daf0770ef930aabee714f2",
+      "bytes": 99476
+    },
+    {
+      "path": "05_EVA_COMPARISON/GROUPING_V1/Voynich_Grouping_Inventory_v1.html",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/GROUPING_V1/Voynich_Grouping_Inventory_v1.html",
+      "mode": "100644",
+      "git_blob_sha1": "8b3d64fe89822f04a0eb96c2ec613b52043c8d0b",
+      "bytes": 1797701
+    },
+    {
+      "path": "05_EVA_COMPARISON/GROUPING_V1/Voynich_Grouping_Results_v1.pdf",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/GROUPING_V1/Voynich_Grouping_Results_v1.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "1da515f36e3a698f47c77128078d3bdff26714b2",
+      "bytes": 92815
+    },
+    {
+      "path": "05_EVA_COMPARISON/GROUPING_V1/Voynich_Grouping_v1_Review_2026-12-12.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/GROUPING_V1/Voynich_Grouping_v1_Review_2026-12-12.md",
+      "mode": "100644",
+      "git_blob_sha1": "0c14ea4ff972622fc931b4fc3048ff60db1f8aa1",
+      "bytes": 21063
+    },
+    {
+      "path": "05_EVA_COMPARISON/README.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "099ae1d5b978dd60f0ac46b5dd1a9b96a2574763",
+      "bytes": 2002
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/Atlas_3-01.pdf",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/Atlas_3-01.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "ec4909d3dc5f54ce5572c567ebf7835806165168",
+      "bytes": 7584590
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/README.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "8363aad282f4981413d687ec24ccaa375298942f",
+      "bytes": 834
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/Recovery_3-01_Graphical_Grouping.zip",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/Recovery_3-01_Graphical_Grouping.zip",
+      "mode": "100644",
+      "git_blob_sha1": "221d78877a969d6db932323075f5c7265f3ab506",
+      "bytes": 10646280
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/Report_3-01.pdf",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/Report_3-01.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "f4f81fcab0ad2702aef3447f9cd03a4fcf24c430",
+      "bytes": 574104
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/SHA256SUMS",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/SHA256SUMS",
+      "mode": "100644",
+      "git_blob_sha1": "a20d8ce262722a2511b53d3b5bae7c6a71815e01",
+      "bytes": 347
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/comparison.csv",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/comparison.csv",
+      "mode": "100644",
+      "git_blob_sha1": "6d9c33b99bdfb047af7332fada9dc8d3e5ad369f",
+      "bytes": 21077
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/Atlas_3-02.pdf",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/Atlas_3-02.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "1074e5835792a35c8b41f77c5455a4c1393a18e2",
+      "bytes": 8081511
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/README.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "0c0c6eabdf4bacf0a8d28a0691102d20c13362eb",
+      "bytes": 8971
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/Recovery_3-02_Evidence.zip",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/Recovery_3-02_Evidence.zip",
+      "mode": "100644",
+      "git_blob_sha1": "a46717852c64cfb4093d373169b72000ca20391c",
+      "bytes": 7024045
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/Report_3-02.pdf",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/Report_3-02.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "5c45042f7fb439d882e7cb91f46d03220eb83dc1",
+      "bytes": 376561
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/SHA256SUMS.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/SHA256SUMS.txt",
+      "mode": "100644",
+      "git_blob_sha1": "e23881757ce13342fec8978e04cd6c84b5cf059d",
+      "bytes": 2625
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/agreement.csv",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/agreement.csv",
+      "mode": "100644",
+      "git_blob_sha1": "76c808a8a43f698f9bed317b58e1308c61db7eaf",
+      "bytes": 558
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/estimates.csv",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/estimates.csv",
+      "mode": "100644",
+      "git_blob_sha1": "6994ca242b4bf15cfc7708dfd912e4a2f83dafa3",
+      "bytes": 499
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/matched.csv",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/matched.csv",
+      "mode": "100644",
+      "git_blob_sha1": "72244e17870bbeca35023994b9f144b34e350b3b",
+      "bytes": 1114
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/measurements.csv",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/measurements.csv",
+      "mode": "100644",
+      "git_blob_sha1": "03c3c3db7333a35d58cef28cca5921b74436b4e3",
+      "bytes": 43378
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/DM1.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/DM1.png",
+      "mode": "100644",
+      "git_blob_sha1": "d1a77b7e7ceac08ba7f7261b9c5ba87817438923",
+      "bytes": 1589320
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/DV1.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/DV1.png",
+      "mode": "100644",
+      "git_blob_sha1": "2fbbae450d396c047e48a20ef2c4f2c97f9891d1",
+      "bytes": 2010187
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM1.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM1.png",
+      "mode": "100644",
+      "git_blob_sha1": "77fbaf2a93d6296a1f804b232c0d3e5f024df0e3",
+      "bytes": 1985470
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM10.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM10.png",
+      "mode": "100644",
+      "git_blob_sha1": "679280fc5cb489315ba28ba6418335a19a14122c",
+      "bytes": 1989345
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM11.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM11.png",
+      "mode": "100644",
+      "git_blob_sha1": "95330b45c7144f01370c0e8e0271475c3d26696c",
+      "bytes": 616721
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM2.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM2.png",
+      "mode": "100644",
+      "git_blob_sha1": "781242d5883863504c5c3db20f1aae6a95dd3489",
+      "bytes": 2004934
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM3.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM3.png",
+      "mode": "100644",
+      "git_blob_sha1": "698b6afb9092ab6a163010cbde1811394a75c72f",
+      "bytes": 1959164
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM4.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM4.png",
+      "mode": "100644",
+      "git_blob_sha1": "86643a8a7574258fea6418f7643bba90d8802e38",
+      "bytes": 1913487
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM5.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM5.png",
+      "mode": "100644",
+      "git_blob_sha1": "38eb445517563e09b1e9c55b8f33abb16f0a55d5",
+      "bytes": 1965863
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM6.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM6.png",
+      "mode": "100644",
+      "git_blob_sha1": "ee50e6fde8cf7e5aa1fc3beb812ec9bfbb63cc72",
+      "bytes": 1952232
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM7.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM7.png",
+      "mode": "100644",
+      "git_blob_sha1": "3626d84ad73e4de93d74d1a9543beabd6f491325",
+      "bytes": 1967931
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM8.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM8.png",
+      "mode": "100644",
+      "git_blob_sha1": "e00a8d79f0d41a47f34fb5969b24b14e8cc9fe9e",
+      "bytes": 1939832
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM9.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RM9.png",
+      "mode": "100644",
+      "git_blob_sha1": "dbb96b9dcf87d352e8b9e0d15f864ac1dbc0abdb",
+      "bytes": 1985843
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV1.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV1.png",
+      "mode": "100644",
+      "git_blob_sha1": "8fc86aa1a7621943bdef11d5c7b38103c142b780",
+      "bytes": 2554447
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV10.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV10.png",
+      "mode": "100644",
+      "git_blob_sha1": "96c973cbb1f28a74cf31a95367f2c29d726930c4",
+      "bytes": 2546639
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV11.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV11.png",
+      "mode": "100644",
+      "git_blob_sha1": "bbc9cd1a800947a40d2003ba9b3e3f7deef21aa5",
+      "bytes": 778659
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV2.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV2.png",
+      "mode": "100644",
+      "git_blob_sha1": "5d4d98895db3eab75c602d6d3914b518386e7ed1",
+      "bytes": 2576931
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV3.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV3.png",
+      "mode": "100644",
+      "git_blob_sha1": "85f7413a3911a60841d157c449057a173e6e2bec",
+      "bytes": 2515910
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV4.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV4.png",
+      "mode": "100644",
+      "git_blob_sha1": "065cf70de0aad476efcf32626ddc4a909af6f5d3",
+      "bytes": 2456583
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV5.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV5.png",
+      "mode": "100644",
+      "git_blob_sha1": "7ed90328b5688e3715cdd043c46c47e1a211a211",
+      "bytes": 2512214
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV6.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV6.png",
+      "mode": "100644",
+      "git_blob_sha1": "4c593202f69cd91a90c589bc6e831c912449a16e",
+      "bytes": 2501381
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV7.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV7.png",
+      "mode": "100644",
+      "git_blob_sha1": "e4a1c11d236fade777f0d37d59538a3dcd5e9cbb",
+      "bytes": 2520405
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV8.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV8.png",
+      "mode": "100644",
+      "git_blob_sha1": "703f2c14ae006d42def13348116926a961454f2e",
+      "bytes": 2492874
+    },
+    {
+      "path": "05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV9.png",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/packets/RV9.png",
+      "mode": "100644",
+      "git_blob_sha1": "1464141e755d2e1befe4ecc8517edf4456f1ae4c",
+      "bytes": 2547198
+    },
+    {
+      "path": "05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/README.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "28ef47e93b0e53e2ec5760b63e01132c7e45be32",
+      "bytes": 1970
+    },
+    {
+      "path": "05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/Stage5A_Atlas.html",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/Stage5A_Atlas.html",
+      "mode": "100644",
+      "git_blob_sha1": "9bbcdb2d2dfa74b136723940b4d4b46510d2fa87",
+      "bytes": 12395332
+    },
+    {
+      "path": "05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/Stage5A_Audit.pdf",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/Stage5A_Audit.pdf",
+      "mode": "100644",
+      "git_blob_sha1": "e72cd6668dfd03d21f9df3526c3ae6732cafe700",
+      "bytes": 2309373
+    },
+    {
+      "path": "05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/Stage5A_Reproducibility.zip",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/Stage5A_Reproducibility.zip",
+      "mode": "100644",
+      "git_blob_sha1": "1ebba21c146ac41624f2603dc6fb4da88a997a8b",
+      "bytes": 21337727
+    },
+    {
+      "path": "05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/Voynich_Stage5A_Result_Review_2026-12-12.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/Voynich_Stage5A_Result_Review_2026-12-12.md",
+      "mode": "100644",
+      "git_blob_sha1": "f17cd41b12d073997e1f9207e9c962a4e68d3dad",
+      "bytes": 19318
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/00_PREREGISTRATION_AND_INITIAL_FREEZE/URT0_final_scientific_execution_authorization_v0.1.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/00_PREREGISTRATION_AND_INITIAL_FREEZE/URT0_final_scientific_execution_authorization_v0.1.json",
+      "mode": "100644",
+      "git_blob_sha1": "b5117cdd1877c6238ec2eeccc7a43a149c3d877f",
+      "bytes": 376
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/00_PREREGISTRATION_AND_INITIAL_FREEZE/URT0_implementation_freeze_v0.1_COORDINATOR_REVIEW.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/00_PREREGISTRATION_AND_INITIAL_FREEZE/URT0_implementation_freeze_v0.1_COORDINATOR_REVIEW.md",
+      "mode": "100644",
+      "git_blob_sha1": "487e6493aaa7b2da48ccddf3498ab9e642fe3e0f",
+      "bytes": 6429
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/00_PREREGISTRATION_AND_INITIAL_FREEZE/URT0_outcome_blind_execution_annex_draft_v0.1.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/00_PREREGISTRATION_AND_INITIAL_FREEZE/URT0_outcome_blind_execution_annex_draft_v0.1.json",
+      "mode": "100644",
+      "git_blob_sha1": "046a507f5df47475393410847f414a75667efcc1",
+      "bytes": 94703
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/00_PREREGISTRATION_AND_INITIAL_FREEZE/URT0_unit_representation_transfer_audit_frozen_prereg_v0.1.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/00_PREREGISTRATION_AND_INITIAL_FREEZE/URT0_unit_representation_transfer_audit_frozen_prereg_v0.1.json",
+      "mode": "100644",
+      "git_blob_sha1": "2f108dcdd9822df86b828fc9e1b3c5c5ca4209dd",
+      "bytes": 17036
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/01_REVISION_V0_1_1/URT0_final_scientific_execution_authorization_v0.1.1.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/01_REVISION_V0_1_1/URT0_final_scientific_execution_authorization_v0.1.1.json",
+      "mode": "100644",
+      "git_blob_sha1": "d2980dc1980b293b437984e415e75a55afcce00c",
+      "bytes": 376
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/02_REVISION_V0_1_2/URT0_execution_freeze_manifest_v0.1.2.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/02_REVISION_V0_1_2/URT0_execution_freeze_manifest_v0.1.2.json",
+      "mode": "100644",
+      "git_blob_sha1": "a0990a264333c3114c21e99e4fc3e95f92187c9c",
+      "bytes": 5618
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/02_REVISION_V0_1_2/URT0_final_scientific_execution_authorization_v0.1.2.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/02_REVISION_V0_1_2/URT0_final_scientific_execution_authorization_v0.1.2.json",
+      "mode": "100644",
+      "git_blob_sha1": "c87d55c234058190b8b874f54f3032f6d2e05482",
+      "bytes": 376
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/02_REVISION_V0_1_2/URT0_v0.1.2_coordinator_review_memo.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/02_REVISION_V0_1_2/URT0_v0.1.2_coordinator_review_memo.md",
+      "mode": "100644",
+      "git_blob_sha1": "11df93dcbeee06e5920c33ab7d55eccaf1e51250",
+      "bytes": 5218
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_execution_freeze_manifest_v0.1.3.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_execution_freeze_manifest_v0.1.3.json",
+      "mode": "100644",
+      "git_blob_sha1": "969e22e9b943cd1ed6010a6ce01f767f74f40699",
+      "bytes": 7001
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_final_scientific_execution_authorization_v0.1.3.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_final_scientific_execution_authorization_v0.1.3.json",
+      "mode": "100644",
+      "git_blob_sha1": "e160ddd16b51c1ff73a8e75a2bf4c17a5f83d948",
+      "bytes": 376
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_infrastructure_delta_manifest_v0.1.3.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_infrastructure_delta_manifest_v0.1.3.json",
+      "mode": "100644",
+      "git_blob_sha1": "f26f3a66ab85aaced2f2d6d9651d9bafc658759a",
+      "bytes": 45013
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_scientific_invariant_parity_report_v0.1.3.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_scientific_invariant_parity_report_v0.1.3.json",
+      "mode": "100644",
+      "git_blob_sha1": "92288314526fe139863c53e0c843fb0ff5586d2b",
+      "bytes": 7983
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_v0.1.3_COORDINATOR_REVIEW.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_v0.1.3_COORDINATOR_REVIEW.md",
+      "mode": "100644",
+      "git_blob_sha1": "b3341d080bb6c9c699246af805f4478df86ad4b2",
+      "bytes": 2412
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_v0.1.3_delivery_manifest.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_v0.1.3_delivery_manifest.json",
+      "mode": "100644",
+      "git_blob_sha1": "7ed6f948720bb2aff7b71f905fbdcf05373ef940",
+      "bytes": 1589
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/04_FINAL_V0_1_4_FREEZE_AND_AUTHORIZATION/URT0_final_scientific_execution_authorization_v0.1.4.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/04_FINAL_V0_1_4_FREEZE_AND_AUTHORIZATION/URT0_final_scientific_execution_authorization_v0.1.4.json",
+      "mode": "100644",
+      "git_blob_sha1": "e831928bdb8fb795f1a683de34711db09226924c",
+      "bytes": 376
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/04_FINAL_V0_1_4_FREEZE_AND_AUTHORIZATION/URT0_v0.1.3_to_v0.1.4_compact_delta.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/04_FINAL_V0_1_4_FREEZE_AND_AUTHORIZATION/URT0_v0.1.3_to_v0.1.4_compact_delta.json",
+      "mode": "100644",
+      "git_blob_sha1": "88414453d028018e8f473b2e372d7a2555d47eb2",
+      "bytes": 2267
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/04_FINAL_V0_1_4_FREEZE_AND_AUTHORIZATION/URT0_v0.1.4_scientific_invariant_parity_compact.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/04_FINAL_V0_1_4_FREEZE_AND_AUTHORIZATION/URT0_v0.1.4_scientific_invariant_parity_compact.json",
+      "mode": "100644",
+      "git_blob_sha1": "c820643152e0e1f882b88d6a92ca82996b6ce8cd",
+      "bytes": 1441
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/04_FINAL_V0_1_4_FREEZE_AND_AUTHORIZATION/URT0_v0.1.4_successor_freeze_identities.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/04_FINAL_V0_1_4_FREEZE_AND_AUTHORIZATION/URT0_v0.1.4_successor_freeze_identities.json",
+      "mode": "100644",
+      "git_blob_sha1": "e3c51082feeb0593d48315f28903a8a408247bfe",
+      "bytes": 2709
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/04_FINAL_V0_1_4_FREEZE_AND_AUTHORIZATION/execution_freeze_manifest.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/04_FINAL_V0_1_4_FREEZE_AND_AUTHORIZATION/execution_freeze_manifest.json",
+      "mode": "100644",
+      "git_blob_sha1": "25274d37c8a48a72deb182102c05d43cef8766af",
+      "bytes": 7817
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/05_U1_POST_REVEAL_CONSISTENCY_AUDIT/URT0_U1_non_scientific_consistency_audit_v0.1.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/05_U1_POST_REVEAL_CONSISTENCY_AUDIT/URT0_U1_non_scientific_consistency_audit_v0.1.json",
+      "mode": "100644",
+      "git_blob_sha1": "cc047fc63e16939fa386da0cab31f9490eeb568e",
+      "bytes": 6684
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_00.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_00.txt",
+      "mode": "100644",
+      "git_blob_sha1": "3f188b406ab2b81d8fe0d23cbb3ab4813dd08575",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_01.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_01.txt",
+      "mode": "100644",
+      "git_blob_sha1": "89be471baac5981008134b52cefaa38fccd49815",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_02.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_02.txt",
+      "mode": "100644",
+      "git_blob_sha1": "3fe970f1c957f85d65fdd29dea0ca5bbffb1bb2e",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_03.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_03.txt",
+      "mode": "100644",
+      "git_blob_sha1": "4482e4674ed2eecf63ae3fbcc375fe8eb46d1469",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_04.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_04.txt",
+      "mode": "100644",
+      "git_blob_sha1": "7b61937c24890db72a4787ce2607d1082970a0e9",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_05.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_05.txt",
+      "mode": "100644",
+      "git_blob_sha1": "8b390816a17d26232437097e6673474430dba0e6",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_06.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_06.txt",
+      "mode": "100644",
+      "git_blob_sha1": "8f66f28a7995572a6f9ae43e6761a3e944d51e25",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_07.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_07.txt",
+      "mode": "100644",
+      "git_blob_sha1": "06be15c249eed3850a49fd1cd3f218f71d65275c",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_08.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_08.txt",
+      "mode": "100644",
+      "git_blob_sha1": "039527ae583a4adac221ee61fe8e1add615584ae",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_09.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_09.txt",
+      "mode": "100644",
+      "git_blob_sha1": "eeabef091a8341d3020e29fb9ed812f0eb7f31e9",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_10.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_10.txt",
+      "mode": "100644",
+      "git_blob_sha1": "7d8fd81f272e0aff02221a44882d29a044c516e0",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_11.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_11.txt",
+      "mode": "100644",
+      "git_blob_sha1": "cf817a99a188b8aaf628e8d3ed1946b3706bb3c1",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_12.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_12.txt",
+      "mode": "100644",
+      "git_blob_sha1": "f208cf57a44d1cb8b9ee8c99746e50ba44b3d48e",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_13.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_13.txt",
+      "mode": "100644",
+      "git_blob_sha1": "432d69cdc7ceaa54f80a10468cbc94743d139036",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_14.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_14.txt",
+      "mode": "100644",
+      "git_blob_sha1": "5d1ce37306b601e82d43d79f9650cb637942d06f",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_15.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_15.txt",
+      "mode": "100644",
+      "git_blob_sha1": "e69cee6c01d46f617a3e5475da9b03a770ea8bf1",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_16.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_16.txt",
+      "mode": "100644",
+      "git_blob_sha1": "a3f56c63f448705c4692d5f43355e648d898b0ee",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_17.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_17.txt",
+      "mode": "100644",
+      "git_blob_sha1": "266e42974f95750c6a5491b2c86fbee8fd279ada",
+      "bytes": 250000
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_18.txt",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/joint_reveal_parts/part_18.txt",
+      "mode": "100644",
+      "git_blob_sha1": "a3a2c1fbf4b801db205a2631c6b74651a7fb37c2",
+      "bytes": 165409
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/voynich_URT0_closeout_corpus_patch_v0.1.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/06_TERMINAL_SCIENTIFIC_CLOSEOUT/voynich_URT0_closeout_corpus_patch_v0.1.json",
+      "mode": "100644",
+      "git_blob_sha1": "a2b15e85791986560576c71d30a930ff4536adda",
+      "bytes": 11040
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/07_CANONICAL_CORPUS_EXTRACTS/urt0_closeout_merge_validation_v8_8_41_v0_1.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/07_CANONICAL_CORPUS_EXTRACTS/urt0_closeout_merge_validation_v8_8_41_v0_1.json",
+      "mode": "100644",
+      "git_blob_sha1": "7426433c94e4c535deb22c36c061cc94f5f77520",
+      "bytes": 6458
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/07_CANONICAL_CORPUS_EXTRACTS/urt0_final_scientific_closeout_v0_1.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/07_CANONICAL_CORPUS_EXTRACTS/urt0_final_scientific_closeout_v0_1.json",
+      "mode": "100644",
+      "git_blob_sha1": "949d328c984bbe3cb561a173e1415dcad1451a8c",
+      "bytes": 11926
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/07_CANONICAL_CORPUS_EXTRACTS/urt0_u1_non_scientific_consistency_audit_v0_1.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/07_CANONICAL_CORPUS_EXTRACTS/urt0_u1_non_scientific_consistency_audit_v0_1.json",
+      "mode": "100644",
+      "git_blob_sha1": "459bed0540e02c28e06a7d7d04173688b78db1fa",
+      "bytes": 6683
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/MIGRATION_MANIFEST.json",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/MIGRATION_MANIFEST.json",
+      "mode": "100644",
+      "git_blob_sha1": "d122008dcb8276dc5cccd88664395e42d71e81c2",
+      "bytes": 9302
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/README.md",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "44776a97010ef57383f576669f31884188278fdc",
+      "bytes": 1907
+    },
+    {
+      "path": "05_EVA_COMPARISON/URT0/reconstruct_joint_reveal.py",
+      "destination": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/reconstruct_joint_reveal.py",
+      "mode": "100644",
+      "git_blob_sha1": "1f6e7e617cb7db0fe204b321ed95a01cc2d2e39c",
+      "bytes": 711
+    },
+    {
+      "path": "06_TOOLS/README.md",
+      "destination": "GRAPHICAL_RESEARCH/06_TOOLS/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "f140065f215a13e77999a78c0fe14aacf9ed5e55",
+      "bytes": 247
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/DISCOVERY/Page A.tif",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/DISCOVERY/Page A.tif",
+      "mode": "100644",
+      "git_blob_sha1": "92a9406df54516a5c828e7e5bb20af3d3ec34153",
+      "bytes": 30468790
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/DISCOVERY/Page B.tif",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/DISCOVERY/Page B.tif",
+      "mode": "100644",
+      "git_blob_sha1": "f2e87825b752b09d7d27cf516ee59ca38bc6a7c8",
+      "bytes": 31826078
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/DISCOVERY/README.md",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/DISCOVERY/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "42bb04b82f12f90f30ea66827f9cdb44517bfb72",
+      "bytes": 547
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/IMAGE_MANIFEST.csv",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/IMAGE_MANIFEST.csv",
+      "mode": "100644",
+      "git_blob_sha1": "172b116134b4b152f07b055e91ddbeb545fb67ba",
+      "bytes": 4053
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/Page C.tif",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/Page C.tif",
+      "mode": "100644",
+      "git_blob_sha1": "91078646fbc637084f8d6be60ec898436e48870f",
+      "bytes": 29656428
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/Page D.tif",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/Page D.tif",
+      "mode": "100644",
+      "git_blob_sha1": "1b6c7b8446da42885d6e66ba4c2305d9813cdc29",
+      "bytes": 30023188
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/Page E.tif",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/Page E.tif",
+      "mode": "100644",
+      "git_blob_sha1": "90a61b8d501bc4fb224b80eb2a3478bca0d8ae3d",
+      "bytes": 30441496
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/Page F.tif",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/Page F.tif",
+      "mode": "100644",
+      "git_blob_sha1": "f24d84e1d8f705ecd6563440d68964b34862da94",
+      "bytes": 31395962
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/Page G.tif",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/Page G.tif",
+      "mode": "100644",
+      "git_blob_sha1": "edafcb603b9b97da6d582b4429a08779278160cd",
+      "bytes": 31957412
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/README.md",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/PRIMARY_VALIDATION/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "0622729bd95cff481940e609090c1c9e808d8377",
+      "bytes": 768
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/README.md",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "34cb9c03fa328e873609c3cccc923a25d82cc67c",
+      "bytes": 2288
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/STARS_TRANSFER/Page J.tiff",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/STARS_TRANSFER/Page J.tiff",
+      "mode": "100644",
+      "git_blob_sha1": "95e7723ce058445b5fa33dab26ada5708a1bc3c3",
+      "bytes": 4153681
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/STARS_TRANSFER/Page K.tiff",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/STARS_TRANSFER/Page K.tiff",
+      "mode": "100644",
+      "git_blob_sha1": "05c225d134ebe5bd8a6519b10087629b6e168999",
+      "bytes": 4334030
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/STARS_TRANSFER/Page L.tiff",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/STARS_TRANSFER/Page L.tiff",
+      "mode": "100644",
+      "git_blob_sha1": "e2b5a97fcdc7125a9fd7c3398f6a389bc3be5bd1",
+      "bytes": 4162108
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/STARS_TRANSFER/README.md",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/STARS_TRANSFER/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "50bab3b6feb6f87a4a4f0dc68415af95bf249ea9",
+      "bytes": 684
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/SUPPLEMENTARY_VALIDATION/Page H.tif",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/SUPPLEMENTARY_VALIDATION/Page H.tif",
+      "mode": "100644",
+      "git_blob_sha1": "9273ec5d9fb61c64508d296feac28b00cef0762a",
+      "bytes": 32051898
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/SUPPLEMENTARY_VALIDATION/Page I.tif",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/SUPPLEMENTARY_VALIDATION/Page I.tif",
+      "mode": "100644",
+      "git_blob_sha1": "d857faf5d9c3a56c9bddda761fbbce740603fb55",
+      "bytes": 30468790
+    },
+    {
+      "path": "07_PHOTOGRAPHIC_SOURCES/SUPPLEMENTARY_VALIDATION/README.md",
+      "destination": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/SUPPLEMENTARY_VALIDATION/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "6844a482df78846573cbc1f357a6e099131800ec",
+      "bytes": 563
+    },
+    {
+      "path": "README.md",
+      "destination": "GRAPHICAL_RESEARCH/README.md",
+      "mode": "100644",
+      "git_blob_sha1": "59ec787f392757ae6480e3615de4f9f960b3139a",
+      "bytes": 1869
+    }
+  ],
+  "verification": {
+    "required": [
+      "Imported GRAPHICAL_RESEARCH tree SHA equals exact source root tree SHA",
+      "Original graphical main commit is an ancestor of combined commit",
+      "All original Senior files and modes unchanged outside new preparation and import paths",
+      "Main ref must be unchanged until verified promotion",
+      "No rebuild, scientific rerun, changed verdict or corpus activation"
+    ],
+    "limitations": [
+      "Cross-repository tree import via connected API rejected with HTTP 422; standard authenticated Git fetch/push needed.",
+      "This manifest covers source main snapshot and history reachable from main. Other historical refs, issues, PRs, and repository settings remain in original repository. No deletion or archive setting change before transfer verification."
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+source	substring	prose_line_count	prose_loci
+ZL3b-n.txt	qokeees	3	f18v.6 f23r.9 f113r.35
+ZL3b-n.txt	qokshy	8	f18v.3 f23r.8 f66r.57 f95v1.6 f103r.37 f103v.22 f106v.18 f107v.27
+ZL3b-n.txt	chkchy	6	f16v.11 f18v.3 f23r.10 f42v.4 f42v.12 f47v.3
+ZL3b-n.txt	dom	12	f3r.18 f6v.5 f15r.14 f18v.10 f19v.8 f22r.2 f23r.1 f24v.11 f36v.2 f54r.11 f90r2.5 f93r.12
+ZL3b-n.txt	qoeees	3	f18v.2 f105v.9 f113v.42
+ZL3b-n.txt	okshy	19	f13v.4 f14v.5 f15r.10 f17r.2 f18v.2 f18v.3 f23r.8 f27v.8 f29r.6 f66r.57 f86v3.21 f95v1.1 f95v1.2 f95v1.6 f103r.37 f103v.22 f106v.18 f106v.22 f107v.27
+ZL3b-n.txt	soeees	1	f102r2.16
+ZL3b-n.txt	eees	48	f2v.2 f3v.3 f6r.3 f7r.3 f7r.8 f7v.4 f9v.3 f13r.3 f16r.6 f17v.18 f18v.2 f18v.6 f21v.2 f21v.3 f23r.9 f23v.3 f24r.15 f30r.1 f43v.16 f44r.2 f44v.9 f49v.16 f52r.2 f53r.9 f55r.8 f56v.5 f80r.25 f86v5.15 f86v5.27 f90v1.1 f99v.10 f102r2.16 f102v2.21 f103r.49 f105v.9 f106r.7 f106r.11 f106r.22 f107r.28 f108v.27 f108v.28 f111r.33 f111v.50 f112v.1 f113r.35 f113v.42 f113v.43 f115v.21
+ZL3b-n.txt	koldarod	0	
+ZL3b-n.txt	odalydary	0	
+RF1b-e.txt	qokeees	3	f18v.6 f23r.9 f113r.35
+RF1b-e.txt	qokshy	7	f4v.4 f23r.8 f66r.57 f95v1.6 f103r.37 f103v.22 f107v.27
+RF1b-e.txt	chkchy	7	f16v.11 f18v.3 f23r.10 f42v.4 f42v.12 f47v.3 f50v.6
+RF1b-e.txt	dom	14	f3r.18 f6v.5 f15r.14 f18v.10 f19v.8 f22r.2 f23r.1 f24v.11 f36v.2 f54r.11 f57r.11 f90r2.5 f93r.12 f104v.1
+RF1b-e.txt	qoeees	3	f18v.2 f105v.9 f113v.42
+RF1b-e.txt	okshy	19	f4v.4 f13v.4 f14v.5 f15r.10 f17r.2 f18v.2 f21r.8 f23r.8 f23r.9 f27v.8 f29r.6 f66r.57 f86v3.21 f95v1.1 f95v1.6 f103r.37 f103v.22 f106v.22 f107v.27
+RF1b-e.txt	soeees	1	f102r2.16
+RF1b-e.txt	eees	52	f2v.2 f3v.3 f6r.3 f7r.3 f7r.8 f7v.4 f9v.3 f13r.3 f16r.6 f17v.18 f18v.2 f18v.6 f21v.2 f21v.3 f23r.9 f23v.3 f24r.11 f24r.15 f30r.1 f39r.7 f43v.16 f44r.2 f44v.9 f49v.16 f52r.2 f53r.9 f55r.8 f56v.5 f80r.25 f86v5.15 f86v5.27 f87r.12 f89v2.18 f90v1.1 f99v.10 f102r2.16 f102v2.21 f103r.49 f105v.9 f106r.7 f106r.11 f106r.22 f107r.28 f108v.27 f108v.28 f111r.33 f111v.50 f112v.1 f113r.35 f113v.42 f113v.43 f115v.21
+RF1b-e.txt	koldarod	0	
+RF1b-e.txt	odalydyry	0	
+RF1b-er.txt	qokeees	3	f18v.6 f23r.9 f113r.35
+RF1b-er.txt	qokshy	10	f4v.4 f18v.3 f23r.8 f52r.7 f66r.57 f95v1.6 f103r.37 f103v.22 f106v.18 f107v.27
+RF1b-er.txt	chkchy	7	f16v.11 f18v.3 f23r.10 f42v.4 f42v.12 f47v.3 f50v.6
+RF1b-er.txt	dom	14	f3r.18 f6v.5 f15r.14 f18v.10 f19v.8 f22r.2 f23r.1 f24v.11 f36v.2 f54r.11 f57r.11 f90r2.5 f93r.12 f104v.1
+RF1b-er.txt	qoeees	3	f18v.2 f105v.9 f113v.42
+RF1b-er.txt	okshy	23	f4v.4 f13v.4 f14v.5 f15r.10 f17r.2 f18v.2 f18v.3 f21r.8 f23r.8 f23r.9 f27v.8 f29r.6 f52r.7 f66r.57 f86v3.21 f95v1.1 f95v1.2 f95v1.6 f103r.37 f103v.22 f106v.18 f106v.22 f107v.27
+RF1b-er.txt	soeees	1	f102r2.16
+RF1b-er.txt	eees	52	f2v.2 f3v.3 f6r.3 f7r.3 f7r.8 f7v.4 f9v.3 f13r.3 f16r.6 f17v.18 f18v.2 f18v.6 f21v.2 f21v.3 f23r.9 f23v.3 f24r.11 f24r.15 f30r.1 f39r.7 f43v.16 f44r.2 f44v.9 f49v.16 f52r.2 f53r.9 f55r.8 f56v.5 f80r.25 f86v5.15 f86v5.27 f87r.12 f89v2.18 f90v1.1 f99v.10 f102r2.16 f102v2.21 f103r.49 f105v.9 f106r.7 f106r.11 f106r.22 f107r.28 f108v.27 f108v.28 f111r.33 f111v.50 f112v.1 f113r.35 f113v.42 f113v.43 f115v.21
+RF1b-er.txt	koldarod	0	
+RF1b-er.txt	odalydyry	0	
+GC2a-n.txt	4ohds	3	f18v.6 f23r.9 f113r.35
+GC2a-n.txt	4oh29	6	f23r.8 f66r.57 f95v1.6 f103r.37 f103v.22 f107v.27
+GC2a-n.txt	4oh59	3	f18v.3 f52r.7 f106v.18
+GC2a-n.txt	1h19	7	f16v.11 f18v.3 f23r.10 f42v.4 f42v.12 f47v.3 f50v.6
+GC2a-n.txt	8op	14	f3r.18 f6v.5 f15r.14 f18v.10 f19v.8 f22r.2 f23r.1 f24v.11 f36v.2 f54r.11 f57r.11 f90r2.5 f93r.12 f104v.1
+GC2a-n.txt	hoe8ayo8	0	
+GC2a-n.txt	o8ae989y9	0	
+IT2a-n.txt	qokeees	3	f18v.6 f23r.9 f113r.35
+IT2a-n.txt	qokshy	10	f4v.4 f18v.3 f23r.8 f52r.7 f66r.57 f95v1.6 f103r.37 f103v.22 f106v.18 f107v.27
+IT2a-n.txt	chkchy	6	f16v.11 f18v.3 f23r.10 f42v.4 f42v.12 f47v.3
+IT2a-n.txt	dom	15	f3r.18 f6v.5 f15r.14 f18v.10 f19v.8 f22r.2 f23r.1 f24v.11 f36v.2 f54r.6 f57r.11 f90r2.5 f93r.12 f102r1.16 f102v1.20
+IT2a-n.txt	qoeees	3	f18v.2 f105v.9 f113v.42
+IT2a-n.txt	okshy	22	f4v.4 f13v.4 f14v.5 f15r.10 f17r.2 f18v.2 f18v.3 f21r.8 f23r.8 f27v.8 f29r.6 f52r.7 f66r.57 f86v3.21 f95v1.1 f95v1.2 f95v1.6 f103r.37 f103v.22 f106v.18 f106v.22 f107v.27
+IT2a-n.txt	soeees	1	f102r2.16
+IT2a-n.txt	eees	51	f2v.2 f3v.3 f7r.3 f7r.8 f7v.4 f9v.3 f13r.3 f16r.6 f17v.18 f18v.2 f18v.6 f21v.2 f21v.3 f23r.9 f23v.3 f24r.15 f27v.4 f39r.7 f43v.16 f44r.2 f44v.9 f49v.16 f52r.2 f53r.9 f55r.8 f56v.5 f80r.25 f86v5.15 f86v5.27 f87r.12 f89v2.18 f90v1.1 f99v.10 f102r2.16 f102v2.21 f103r.49 f105v.9 f106r.7 f106r.11 f106r.22 f107r.28 f108v.27 f108v.28 f111r.33 f111r.46 f111v.50 f112v.1 f113r.35 f113v.42 f113v.43 f115v.21
+IT2a-n.txt	koldarod	0	
+IT2a-n.txt	odalydary	0	

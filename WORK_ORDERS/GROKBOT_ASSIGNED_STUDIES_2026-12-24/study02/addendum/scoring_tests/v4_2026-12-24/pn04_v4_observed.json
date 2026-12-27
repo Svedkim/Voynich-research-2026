@@ -1,0 +1,29 @@
+{
+ "code": "/workspace/voynich-study2-prep/addendum/scripts_v4",
+ "largest_component": 198,
+ "links": 325,
+ "routes": 341,
+ "selected": "ch+sh",
+ "piece_sizes": [
+  59,
+  138
+ ],
+ "S": 59,
+ "floor": {
+  "smaller_piece": 59,
+  "scaled_min_smaller": 59,
+  "underpowered": false,
+  "reasons": []
+ },
+ "tied_marker_classes": [
+  "ch+sh",
+  "hd+he"
+ ],
+ "recovered_v4": true,
+ "single_digraph_diagnostic": {
+  "digraph": "dc",
+  "smaller_piece": 1
+ },
+ "analyze_seconds": 160.7,
+ "peak_rss_gb": 1.638
+}

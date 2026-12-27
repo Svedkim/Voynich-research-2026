@@ -1,0 +1,124 @@
+mode	study	scope	observation	count	eligible
+ZL	542	all	equal e length	9	14
+ZL	542	omit M2 T6	equal e length	3	7
+ZL	543	all one	same third	10	1802
+ZL	543	all parallel	same third	2	387
+ZL	543	all opposed	same third	0	195
+ZL	543	omit M3 one	same third	7	1271
+ZL	543	omit M3 parallel	same third	0	314
+ZL	543	omit M3 opposed	same third	0	125
+ZL	544	omit M1 M3 T1 shedy	length gap 0	12	22
+ZL	544	omit M1 M3 T1 cheedy	length gap 1	6	8
+ZL	544	omit M1 M3 T1	equal length	824	1456
+ZL	547	H2 all	d gain among changed	19	39
+ZL	547	H2 all	same	55	94
+ZL	547	H2 nonopeners	d gain among changed	17	34
+ZL	547	H2 nonopeners	same	49	83
+ZL	548	M H2 opening	first with d	19	28
+ZL	548	M H2 other	first with d	342	511
+ZL	547	H3 all	d gain among changed	27	34
+ZL	547	H3 all	same	42	76
+ZL	547	H3 nonopeners	d gain among changed	26	32
+ZL	547	H3 nonopeners	same	33	65
+ZL	548	T H3 opening	first with d	74	95
+ZL	548	T H3 other	first with d	198	420
+IT	542	all	equal e length	11	16
+IT	542	omit M2 T6	equal e length	3	7
+IT	543	all one	same third	17	2502
+IT	543	all parallel	same third	6	511
+IT	543	all opposed	same third	0	265
+IT	543	omit M3 one	same third	11	1754
+IT	543	omit M3 parallel	same third	3	405
+IT	543	omit M3 opposed	same third	0	163
+IT	544	omit M1 M3 T1 shedy	length gap 0	11	20
+IT	544	omit M1 M3 T1 cheedy	length gap 1	5	9
+IT	544	omit M1 M3 T1	equal length	1032	1793
+IT	547	H2 all	d gain among changed	25	48
+IT	547	H2 all	same	78	126
+IT	547	H2 nonopeners	d gain among changed	24	45
+IT	547	H2 nonopeners	same	70	115
+IT	548	M H2 opening	first with d	26	40
+IT	548	M H2 other	first with d	387	589
+IT	547	H3 all	d gain among changed	28	42
+IT	547	H3 all	same	47	89
+IT	547	H3 nonopeners	d gain among changed	27	38
+IT	547	H3 nonopeners	same	38	76
+IT	548	T H3 opening	first with d	81	109
+IT	548	T H3 other	first with d	207	465
+ZLsplit	542	all	equal e length	10	16
+ZLsplit	542	omit M2 T6	equal e length	3	7
+ZLsplit	543	all one	same third	13	2391
+ZLsplit	543	all parallel	same third	3	501
+ZLsplit	543	all opposed	same third	0	251
+ZLsplit	543	omit M3 one	same third	9	1717
+ZLsplit	543	omit M3 parallel	same third	1	417
+ZLsplit	543	omit M3 opposed	same third	0	158
+ZLsplit	544	omit M1 M3 T1 shedy	length gap 0	13	24
+ZLsplit	544	omit M1 M3 T1 cheedy	length gap 1	6	9
+ZLsplit	544	omit M1 M3 T1	equal length	970	1689
+ZLsplit	547	H2 all	d gain among changed	25	50
+ZLsplit	547	H2 all	same	73	123
+ZLsplit	547	H2 nonopeners	d gain among changed	24	46
+ZLsplit	547	H2 nonopeners	same	65	111
+ZLsplit	548	M H2 opening	first with d	27	39
+ZLsplit	548	M H2 other	first with d	385	580
+ZLsplit	547	H3 all	d gain among changed	32	42
+ZLsplit	547	H3 all	same	48	90
+ZLsplit	547	H3 nonopeners	d gain among changed	30	39
+ZLsplit	547	H3 nonopeners	same	38	77
+ZLsplit	548	T H3 opening	first with d	79	105
+ZLsplit	548	T H3 other	first with d	211	471
+ZLhard	542	all	equal e length	9	14
+ZLhard	542	omit M2 T6	equal e length	3	7
+ZLhard	543	all one	same third	10	1789
+ZLhard	543	all parallel	same third	2	384
+ZLhard	543	all opposed	same third	0	195
+ZLhard	543	omit M3 one	same third	7	1261
+ZLhard	543	omit M3 parallel	same third	0	311
+ZLhard	543	omit M3 opposed	same third	0	125
+ZLhard	544	omit M1 M3 T1 shedy	length gap 0	12	22
+ZLhard	544	omit M1 M3 T1 cheedy	length gap 1	6	8
+ZLhard	544	omit M1 M3 T1	equal length	807	1432
+ZLhard	547	H2 all	d gain among changed	19	39
+ZLhard	547	H2 all	same	55	94
+ZLhard	547	H2 without crossing gaps	d gain among changed	19	38
+ZLhard	547	H2 without crossing gaps	same	55	93
+ZLhard	547	H2 nonopeners	d gain among changed	17	34
+ZLhard	547	H2 nonopeners	same	49	83
+ZLhard	548	M H2 opening	first with d	19	28
+ZLhard	548	M H2 other	first with d	342	511
+ZLhard	547	H3 all	d gain among changed	27	34
+ZLhard	547	H3 all	same	42	76
+ZLhard	547	H3 without crossing gaps	d gain among changed	27	34
+ZLhard	547	H3 without crossing gaps	same	42	76
+ZLhard	547	H3 nonopeners	d gain among changed	26	32
+ZLhard	547	H3 nonopeners	same	33	65
+ZLhard	548	T H3 opening	first with d	74	95
+ZLhard	548	T H3 other	first with d	198	420
+IThard	542	all	equal e length	11	16
+IThard	542	omit M2 T6	equal e length	3	7
+IThard	543	all one	same third	17	2464
+IThard	543	all parallel	same third	6	506
+IThard	543	all opposed	same third	0	260
+IThard	543	omit M3 one	same third	11	1722
+IThard	543	omit M3 parallel	same third	3	400
+IThard	543	omit M3 opposed	same third	0	158
+IThard	544	omit M1 M3 T1 shedy	length gap 0	11	20
+IThard	544	omit M1 M3 T1 cheedy	length gap 1	5	9
+IThard	544	omit M1 M3 T1	equal length	1010	1759
+IThard	547	H2 all	d gain among changed	25	48
+IThard	547	H2 all	same	78	126
+IThard	547	H2 without crossing gaps	d gain among changed	25	48
+IThard	547	H2 without crossing gaps	same	74	122
+IThard	547	H2 nonopeners	d gain among changed	24	45
+IThard	547	H2 nonopeners	same	70	115
+IThard	548	M H2 opening	first with d	26	40
+IThard	548	M H2 other	first with d	387	589
+IThard	547	H3 all	d gain among changed	28	42
+IThard	547	H3 all	same	47	89
+IThard	547	H3 without crossing gaps	d gain among changed	28	42
+IThard	547	H3 without crossing gaps	same	47	89
+IThard	547	H3 nonopeners	d gain among changed	27	38
+IThard	547	H3 nonopeners	same	38	76
+IThard	548	T H3 opening	first with d	81	109
+IThard	548	T H3 other	first with d	207	465

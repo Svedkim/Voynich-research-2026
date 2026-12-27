@@ -1,0 +1,238 @@
+{
+  "mode": "EXECUTION",
+  "same_manuscript_only": true,
+  "independent_replication_vote": 0,
+  "source_results": {
+    "RF1b-er.txt": {
+      "mapped_lines": 76,
+      "agreement_lines": 71,
+      "agreement_rate": 0.9342105263157895,
+      "by_currier": {
+        "A": {
+          "mapped": 13,
+          "agree": 12,
+          "agreement_rate": 0.9230769230769231,
+          "echo": 8,
+          "echo_rate": 0.6153846153846154
+        },
+        "B": {
+          "mapped": 63,
+          "agree": 59,
+          "agreement_rate": 0.9365079365079365,
+          "echo": 11,
+          "echo_rate": 0.1746031746031746
+        }
+      },
+      "D_echo_alt": 0.4407814407814408,
+      "classification_flips": [
+        {
+          "currier": "A",
+          "locus_id": "f36v.2,+P0",
+          "inherited": "EXACT_ECHO",
+          "alternate": "VARIED_MEMBER",
+          "mapped_spans": [
+            "qotar",
+            "qotor"
+          ],
+          "normalized_line_edit": 0.0425531914893617
+        },
+        {
+          "currier": "B",
+          "locus_id": "f77v.39,+P0",
+          "inherited": "VARIED_MEMBER",
+          "alternate": "EXACT_ECHO",
+          "mapped_spans": [
+            "qokal",
+            "qokal",
+            "qokal"
+          ],
+          "normalized_line_edit": 0.041666666666666664
+        },
+        {
+          "currier": "B",
+          "locus_id": "f82r.5,+P0",
+          "inherited": "EXACT_ECHO",
+          "alternate": "VARIED_MEMBER",
+          "mapped_spans": [
+            "qokal",
+            "qotal"
+          ],
+          "normalized_line_edit": 0.022727272727272728
+        },
+        {
+          "currier": "B",
+          "locus_id": "f104r.34,+P0",
+          "inherited": "EXACT_ECHO",
+          "alternate": "VARIED_MEMBER",
+          "mapped_spans": [
+            "qotal",
+            "qokal"
+          ],
+          "normalized_line_edit": 0.015151515151515152
+        },
+        {
+          "currier": "B",
+          "locus_id": "f115r.16,+P0",
+          "inherited": "VARIED_MEMBER",
+          "alternate": "EXACT_ECHO",
+          "mapped_spans": [
+            "qotor",
+            "qotor"
+          ],
+          "normalized_line_edit": 0.015384615384615385
+        }
+      ]
+    },
+    "IT2a-n.txt": {
+      "mapped_lines": 76,
+      "agreement_lines": 72,
+      "agreement_rate": 0.9473684210526315,
+      "by_currier": {
+        "A": {
+          "mapped": 13,
+          "agree": 12,
+          "agreement_rate": 0.9230769230769231,
+          "echo": 8,
+          "echo_rate": 0.6153846153846154
+        },
+        "B": {
+          "mapped": 63,
+          "agree": 60,
+          "agreement_rate": 0.9523809523809523,
+          "echo": 14,
+          "echo_rate": 0.2222222222222222
+        }
+      },
+      "D_echo_alt": 0.3931623931623932,
+      "classification_flips": [
+        {
+          "currier": "A",
+          "locus_id": "f36v.2,+P0",
+          "inherited": "EXACT_ECHO",
+          "alternate": "VARIED_MEMBER",
+          "mapped_spans": [
+            "qotar",
+            "qotor"
+          ],
+          "normalized_line_edit": 0.02127659574468085
+        },
+        {
+          "currier": "B",
+          "locus_id": "f77v.39,+P0",
+          "inherited": "VARIED_MEMBER",
+          "alternate": "EXACT_ECHO",
+          "mapped_spans": [
+            "qokal",
+            "qokal",
+            "qokal"
+          ],
+          "normalized_line_edit": 0.041666666666666664
+        },
+        {
+          "currier": "B",
+          "locus_id": "f86v6.5,+P0",
+          "inherited": "VARIED_MEMBER",
+          "alternate": "EXACT_ECHO",
+          "mapped_spans": [
+            "qokar",
+            "qokar"
+          ],
+          "normalized_line_edit": 0.018518518518518517
+        },
+        {
+          "currier": "B",
+          "locus_id": "f115r.16,+P0",
+          "inherited": "VARIED_MEMBER",
+          "alternate": "EXACT_ECHO",
+          "mapped_spans": [
+            "qotor",
+            "qotor"
+          ],
+          "normalized_line_edit": 0.015384615384615385
+        }
+      ]
+    },
+    "RF1b-e.txt": {
+      "mapped_lines": 76,
+      "agreement_lines": 71,
+      "agreement_rate": 0.9342105263157895,
+      "by_currier": {
+        "A": {
+          "mapped": 13,
+          "agree": 12,
+          "agreement_rate": 0.9230769230769231,
+          "echo": 8,
+          "echo_rate": 0.6153846153846154
+        },
+        "B": {
+          "mapped": 63,
+          "agree": 59,
+          "agreement_rate": 0.9365079365079365,
+          "echo": 11,
+          "echo_rate": 0.1746031746031746
+        }
+      },
+      "D_echo_alt": 0.4407814407814408,
+      "classification_flips": [
+        {
+          "currier": "A",
+          "locus_id": "f36v.2,+P0",
+          "inherited": "EXACT_ECHO",
+          "alternate": "VARIED_MEMBER",
+          "mapped_spans": [
+            "qotar",
+            "qotor"
+          ],
+          "normalized_line_edit": 0.0425531914893617
+        },
+        {
+          "currier": "B",
+          "locus_id": "f77v.39,+P0",
+          "inherited": "VARIED_MEMBER",
+          "alternate": "EXACT_ECHO",
+          "mapped_spans": [
+            "qokal",
+            "qokal",
+            "qokal"
+          ],
+          "normalized_line_edit": 0.041666666666666664
+        },
+        {
+          "currier": "B",
+          "locus_id": "f82r.5,+P0",
+          "inherited": "EXACT_ECHO",
+          "alternate": "VARIED_MEMBER",
+          "mapped_spans": [
+            "qokal",
+            "qotal"
+          ],
+          "normalized_line_edit": 0.06818181818181818
+        },
+        {
+          "currier": "B",
+          "locus_id": "f104r.34,+P0",
+          "inherited": "EXACT_ECHO",
+          "alternate": "VARIED_MEMBER",
+          "mapped_spans": [
+            "qotal",
+            "qokal"
+          ],
+          "normalized_line_edit": 0.045454545454545456
+        },
+        {
+          "currier": "B",
+          "locus_id": "f115r.16,+P0",
+          "inherited": "VARIED_MEMBER",
+          "alternate": "EXACT_ECHO",
+          "mapped_spans": [
+            "qotor",
+            "qotor"
+          ],
+          "normalized_line_edit": 0.03076923076923077
+        }
+      ]
+    }
+  },
+  "robustness_grade": "STRONG",
+  "claim_ceiling": "Measurement robustness/sensitivity of inherited L06 classification under named alternate transcriptions only."
+}

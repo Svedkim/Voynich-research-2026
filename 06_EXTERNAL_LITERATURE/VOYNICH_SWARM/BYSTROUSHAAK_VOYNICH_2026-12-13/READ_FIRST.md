@@ -1,0 +1,44 @@
+# Bystroushaak / RemoteFox — Let's Crack Voynich
+**Custody update · 26 December 2026.** The ZIP is present at `/Voynich Manuscript/lets_crack_voynich-ff89720e94f0ff67c9a0e892654843b65585467e.zip` (1,482,481,530 bytes, modified 14 December). The [live register](../../EXTERNAL_RESEARCH_REGISTER.md#exact-archive-locations) supersedes the dated manifest’s acquisition status. That historical acquisition covered 13 files. This edition includes 11 of them. The ZIP has not been opened, hashed or compared with the source tree.
+
+## Public edition
+
+**Copyright (c) 2026 Bystroushaak and contributors.** The 11 files reproduced here match both the [original study revision](https://github.com/Bystroushaak/lets_crack_voynich/tree/ff89720e94f0ff67c9a0e892654843b65585467e) and the [16 December MIT revision](https://github.com/Bystroushaak/lets_crack_voynich/tree/031fdf382c576094ff5491646459ba461256d9ca) by Git blob ID. Keep the [full MIT notice](SOURCE_SNAPSHOT/LICENSE) with copies. [Upstream terms](https://github.com/Bystroushaak/lets_crack_voynich/blob/031fdf382c576094ff5491646459ba461256d9ca/README.md#license) leave scans and transcriptions under their own terms.
+
+The README and change log differed between those revisions. The [source routes](#preserved-source-routes) link to the two versions studied. The [manifest](SOURCE_MANIFEST.json) retains all 13 original hashes and identifies the local files. Check the files in this folder with [public checksums](SHA256SUMS). Some links inside the preserved excerpts require the complete upstream tree.
+
+## Acquisition record · 13 December 2026
+
+Author authorized acquisition of Bystroushaak and exclusion of Buchacher. [Source repository](https://github.com/Bystroushaak/lets_crack_voynich) · [Pinned revision ff89720e](https://github.com/Bystroushaak/lets_crack_voynich/tree/ff89720e94f0ff67c9a0e892654843b65585467e). Last reported push: 12 December 2026. The tree contains 12,566 entries. Reported repository size is approximately 1.6 GB, not a measured ZIP size. **13 selected source files (942,483 bytes) copied with identical Git blob hashes.** [Manifest](SOURCE_MANIFEST.json). At the 13 December review the repository ZIP had not been located. The selected GitHub files omit original photographs, raw outputs and comparator datasets. Relative links in preserved source documents may need the upstream repository. Results are reported by their investigators, not independently verified by us.
+
+## Candidate scientific leads
+
+| Area | Reported result and limits |
+|---|---|
+| Alternative alphabet and grouping | Family a (ain, aiin, air, ar, al, am) treated as units; optional bench decompositions and r/s alternatives; alternate f57v/f66r readings. Compare with Stage 5A and Recovery 3-01. Their representation is wheel-hypothesis-motivated, not independent photographic ground truth or proof of indivisible units. |
+| Code/documentation mismatch | System documentation describes ch as ee and decomposed benched gallows; current unit_readings defaults keep ch, sh and benched gallows intact. Older to_wheel conversion also merges t/k and f/p. Current defaults preserve distinctions. Determine the executable path and options for each historical run; do not infer that all runs are invalid. |
+| Cross-word dependency | I441 (9 Dec): q prefix carries 0.135 of 0.299 bits in hand 2, 0.078 of 0.273 in hand 3 in their 12-page raw-text sample. Own core predicts prefix better than previous ending, both cues improve prediction. Related to Senior boundary/state work and Bouchard; definitions, estimators, cuts, and controls differ. Same manuscript, no independent manuscript replication. |
+| Nonsemantic generator | gen_d passes 19–21/21 tuned criteria in eight seeds. Untuned line-end y (9% vs 20%), am (2% vs 15%), class gain (0.030 vs 0.098), order asymmetry (0.083 vs 0.175) remain discrepant. Preference redraw every 1,100 words is not independently measured physical sheet identity. Candidate comparator, not a solved generator or independent benchmark victory. |
+| Historical controls | Manifest contains 12 magical/unknown-word text files; four meet 2,000-word minimum. Reported comparisons show entropy, recurrence, ending and boundary differences. Includes Ars Notoria, Liber Iuratus, Trithemius and Dee; extraction, source rights, chronology and dependency limits matter. Do not treat all ritual texts as one homogeneous class. |
+| Calibrated cipher searches | 12 Dec: small Latin syllable catalogue (128/256 most frequent words, one key per hand) reads 0/20 cells of hands 2/3; planted recovery 0.85–0.98. Full catalogue, structured form and Italian remain undecided. State-dependent models on 9 Dec also fail within tested families. These are bounded transfers, not universal cipher exclusions. |
+| f57v/f66r | Detailed alternate readings, ring unrolling and geometric observations. Rotating cipher discs and f66r instructions remain hypotheses; no validated decipherment. Positional effects and rare symbols alone do not establish the function of the wheel. |
+
+## Preserved source routes
+- README.md: [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/README.md)
+- ZMENY.md: [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/ZMENY.md)
+- docs/FAKTA.md: [local snapshot](SOURCE_SNAPSHOT/docs/FAKTA.md) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/docs/FAKTA.md)
+- docs/distributed/system.md: [local snapshot](SOURCE_SNAPSHOT/docs/distributed/system.md) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/docs/distributed/system.md)
+- docs/distributed/bruteforcer.md: [local snapshot](SOURCE_SNAPSHOT/docs/distributed/bruteforcer.md) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/docs/distributed/bruteforcer.md)
+- remotefox/remotefox_abeceda.md: [local snapshot](SOURCE_SNAPSHOT/remotefox/remotefox_abeceda.md) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/remotefox/remotefox_abeceda.md)
+- remotefox/remotefox_teorie.md: [local snapshot](SOURCE_SNAPSHOT/remotefox/remotefox_teorie.md) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/remotefox/remotefox_teorie.md)
+- remotefox/remotefox_analyza_kola.md: [local snapshot](SOURCE_SNAPSHOT/remotefox/remotefox_analyza_kola.md) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/remotefox/remotefox_analyza_kola.md)
+- scripts/canon_alphabet.py: [local snapshot](SOURCE_SNAPSHOT/scripts/canon_alphabet.py) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/scripts/canon_alphabet.py)
+- tests/test_canon_alphabet.py: [local snapshot](SOURCE_SNAPSHOT/tests/test_canon_alphabet.py) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/tests/test_canon_alphabet.py)
+- scripts/archive/gen_d.py: [local snapshot](SOURCE_SNAPSHOT/scripts/archive/gen_d.py) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/scripts/archive/gen_d.py)
+- scripts/archive/analysis/small_texts.py: [local snapshot](SOURCE_SNAPSHOT/scripts/archive/analysis/small_texts.py) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/scripts/archive/analysis/small_texts.py)
+- data/controls/magic/MANIFEST_magic.md: [local snapshot](SOURCE_SNAPSHOT/data/controls/magic/MANIFEST_magic.md) · [pinned original](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/data/controls/magic/MANIFEST_magic.md)
+
+## Scientific handling
+Prioritize representation and code lineage, then common frozen comparator tests if warranted, then historical comparator provenance. Do not adopt the wheel interpretation or alter frozen representations solely because these documents are acquired. No canonical evidence promoted, corpus or authority changed, experiment authorized, or monitoring schedule expanded. No Buchacher material copied. No source code executed. Third-party magical texts not copied; the manifest explicitly records restrictions. The licence review for the public edition is recorded above.
+
+[Full pinned ZIP endpoint](https://codeload.github.com/Bystroushaak/lets_crack_voynich/zip/ff89720e94f0ff67c9a0e892654843b65585467e) was inaccessible during the 13 December attempt because DNS failed and the Dropbox connector could not fetch arbitrary URLs. The separate Dropbox copy resolves the download request.

@@ -1,0 +1,84 @@
+{
+  "status": "PASS_SCOPED_MECHANICAL_CHECKS_ONLY",
+  "release": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "filename": "voynich_project_compendium_v8.8.49.json",
+  "sha256": "3b63899d9038edbd555e91c9f0a962bbf9516582c2f841256a18688d57b7e10b",
+  "git_blob_sha1": "2016ded188795419f63982d5db06b6e0d5676b63",
+  "bytes": 42203286,
+  "root_count": 657,
+  "parent": {
+    "version": "8.8.48",
+    "bytes": 41003704,
+    "sha256": "e624db4d9a9624c4db8d133790f0bdf165b2784ff2762cf2a75cf035faf97c5a",
+    "git_blob_sha1": "140b31c48b192ab388d94a043ea4af3990fe3149",
+    "root_count": 649
+  },
+  "unchanged_nonmetadata_roots": 648,
+  "historical_merge_history_rows_preserved": 104,
+  "new_roots": [
+    "senior_scientific_recovery_batch1_evidence_v0_1",
+    "scientific_question_reconciliation_v1_1",
+    "senior_postfreeze_current_scientific_view_v0_3",
+    "active_research_state_v1_78",
+    "integrity_v8_8_49_scientific_recovery_batch1_v0_1",
+    "v8_8_49_scientific_recovery_batch1_release_manifest_v0_1",
+    "scientific_recovery_batch1_validation_v8_8_49_v0_1",
+    "root_object_registry_v1_51"
+  ],
+  "checks": [
+    {
+      "id": "parent_exact_identity",
+      "status": "PASS"
+    },
+    {
+      "id": "five_studies_16_rows_and_existing_dependency_references",
+      "status": "PASS"
+    },
+    {
+      "id": "all_398_historical_question_fields_and_counts_preserved_16_dated_updates",
+      "status": "PASS"
+    },
+    {
+      "id": "12_downstream_notes_augmented_historical_graph_and_notes_preserved",
+      "status": "PASS"
+    },
+    {
+      "id": "all_648_inherited_nonmetadata_roots_value_identical",
+      "status": "PASS"
+    },
+    {
+      "id": "historical_merge_rows_preserved",
+      "status": "PASS"
+    },
+    {
+      "id": "registry_exact_and_live_references_resolve",
+      "status": "PASS"
+    },
+    {
+      "id": "graph_97_nodes_134_edges_unchanged",
+      "status": "PASS"
+    },
+    {
+      "id": "candidate_no_live_activation_no_new_execution",
+      "status": "PASS"
+    },
+    {
+      "id": "JSON_roundtrip",
+      "status": "PASS"
+    }
+  ],
+  "source_commit": "14f375d8f42805670b3100e258762afc13eb1c38",
+  "patch_sha256": "520cae8725f9ab674d6c7cfdafbd0172787b25c7f2381058895543f56fdc3cb2",
+  "verification_scope": {
+    "parent": "Original Library v8.8.48 ZIP extracted; local corpus SHA-256 and Git blob identity match live main.",
+    "source_checks": "Pinned GitHub tree and exact structured outputs inspected; BND6 target counts and bounds, XTR1 reported classification metrics, f76r report and comparisons, 3-01 grouping counts and 3-02 measurement and pair counts checked. The 3-01 Library evidence ZIP, its embedded report and comparison CSV match the pinned Git blobs; the BND6 Library target CSV and script match pinned Git blobs. The separately rendered BND6 Library PDF is not byte-identical to the GitHub report and is supplemental only; use matching numeric records for reconciliation. No independent full replay of all five archives, image reannotation, or general semantic-linter pass claimed.",
+    "source_archive_3_01_sha256": "2cc803278e8973f74a1075ce7db0e796ffc85e171bb379d277a12aa1c17becf6",
+    "source_archive_3_01_git_blob": "221d78877a969d6db932323075f5c7265f3ab506",
+    "new_experiments_in_reconciliation": false,
+    "new_independent_vote_from_merge": false
+  },
+  "full_semantic_linter_run": false,
+  "new_scientific_runs": 0,
+  "installed": false,
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE"
+}

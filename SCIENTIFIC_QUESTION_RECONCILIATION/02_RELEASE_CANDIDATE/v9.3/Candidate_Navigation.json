@@ -1,0 +1,68 @@
+{
+  "version": "v9.3",
+  "candidate_only": true,
+  "active": "v9.2",
+  "parent": "v9.2",
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "author_approval": false,
+  "installed": false,
+  "junior_independent": true,
+  "held": [
+    "Study 17",
+    "Another reconstruction investigation",
+    "Successive-line investigation",
+    "Separate olchedy census",
+    "Wider spacing design",
+    "Option A",
+    "Experiment 01",
+    "25,140-pair design"
+  ],
+  "closed": [
+    "Physical Boundary"
+  ],
+  "completed_after_parent": [
+    "passage-quire-m",
+    "passage-networks-12",
+    "passage-networks-13",
+    "passage-networks-14",
+    "passage-networks-15",
+    "passage-networks-16",
+    "passage-f108",
+    "passage-missing-fourth",
+    "passage-local-placement",
+    "passage-m1-f108",
+    "passage-ipr-1"
+  ],
+  "scope": "All eleven investigations are complete. Earlier holds on the character search and Quire M are historical. Archived labels do not alter external authority. No study or installation is authorised by this candidate.",
+  "source_commit": "d0c63c6713ed9441f9643a6dbae8650b55a1f6ed",
+  "authority": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.2_2026-12-20.json",
+  "active_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.2_ACTIVATION_RECEIPT_2026-12-20.json",
+  "corpus": "voynich_project_compendium_v9.3_CANDIDATE.json",
+  "roots": {
+    "view": "senior_v9_3_scientific_supplement_v0_1",
+    "studies": "senior_post_v9_2_reconciliation_v0_1",
+    "review": "senior_v9_3_independent_reassessment_v0_1",
+    "crosswalk": "senior_v9_3_question_claim_crosswalk_v0_1",
+    "dependencies": "senior_v9_3_shared_evidence_v0_1",
+    "photographs": "senior_v9_3_photographic_observations_v0_1",
+    "negatives": "senior_v9_3_negative_results_v0_1",
+    "integrity": "integrity_v9_3_v0_1",
+    "manifest": "v9_3_release_manifest_v0_1",
+    "validation": "v9_3_validation_v0_1",
+    "registry": "root_object_registry_v1_56"
+  },
+  "baseline": {
+    "supplement": "senior_v9_1_scientific_supplement_v0_1",
+    "questions": "scientific_question_reconciliation_v1_3",
+    "claims": "senior_open_scientific_reconnaissance_v1_0",
+    "view": "senior_postfreeze_current_scientific_view_v0_5",
+    "state": "active_research_state_v1_80"
+  },
+  "read_order": [
+    "senior_postfreeze_current_scientific_view_v0_5",
+    "senior_v9_1_scientific_supplement_v0_1",
+    "senior_v9_2_scientific_supplement_v0_1",
+    "senior_v9_3_scientific_supplement_v0_1"
+  ],
+  "package": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/"
+}

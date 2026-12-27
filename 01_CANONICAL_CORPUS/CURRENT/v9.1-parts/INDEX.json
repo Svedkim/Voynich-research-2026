@@ -1,0 +1,3482 @@
+{
+  "source": "../voynich_project_compendium_v9.1.json.zip",
+  "member": "voynich_project_compendium_v9.1_CANDIDATE.json",
+  "sha256": "8dfdab25d11d2ad2ac929ab5780416c69ded9788d768f1db8ba970d4833a37b0",
+  "bytes": 46078896,
+  "usage": "Read a root by [file, first line, last line], inclusive and 1-based within its part. Parts are raw UTF-8 slices. Concatenate in order without separators to recover the exact JSON. Byte offsets start at zero. start_line counts from 1 in the full JSON.",
+  "parts": [
+    {
+      "file": "01.part",
+      "start_line": 1,
+      "offset": 0,
+      "bytes": 7079959,
+      "sha256": "7d2f261f9feb6ea96b4d0f0e6236e9a0d6e75e7d265a253e3aced07f5194be4f",
+      "git_blob_sha1": "80ab1842eec6d645c3891b2fbf0ca9059a531d6e"
+    },
+    {
+      "file": "02.part",
+      "start_line": 107625,
+      "offset": 7079959,
+      "bytes": 7586504,
+      "sha256": "886195eb87c6fe473729518c2c08a48bd055f852dfb8ea6bf3fbbaadd5245191",
+      "git_blob_sha1": "7bd8054f2168e79112f571f6ffbc05aae9a12ea6"
+    },
+    {
+      "file": "03.part",
+      "start_line": 254906,
+      "offset": 14666463,
+      "bytes": 7515740,
+      "sha256": "1d152f4549f546301b8193c9fa7c1139f443a0f9b0b231032889d0fc548007ab",
+      "git_blob_sha1": "c37eb76949aca08bb464a53520cc37c90988fe0f"
+    },
+    {
+      "file": "04.part",
+      "start_line": 435365,
+      "offset": 22182203,
+      "bytes": 6444296,
+      "sha256": "ba031f7cd7ed3555a57e4a3d5a4dda9385f0fa040b620412d8e52606c2715fc1",
+      "git_blob_sha1": "4eadfddebf95aeaa3dbc5ae4dd719df9d46e16a7"
+    },
+    {
+      "file": "05.part",
+      "start_line": 652470,
+      "offset": 28626499,
+      "bytes": 7572854,
+      "sha256": "039124264e10c6aa9e212ca6472f8b1ac5997ad3d87545032627eb4cb36f1a2b",
+      "git_blob_sha1": "a92a0d5b462cfe4c8b4ae2cf61d635f81f6a4c8f"
+    },
+    {
+      "file": "06.part",
+      "start_line": 790800,
+      "offset": 36199353,
+      "bytes": 7398834,
+      "sha256": "271e241b48d88405eb0e6e6f006a89115bfa007a1c2290ed1389f2a8bd227a85",
+      "git_blob_sha1": "a34c1022e590006f4bee0416031e95eb7de044bc"
+    },
+    {
+      "file": "07.part",
+      "start_line": 929342,
+      "offset": 43598187,
+      "bytes": 2480709,
+      "sha256": "cb0e38fc30d876ebb7cac63efddafa584e745062d916095d12c4e2995f3fd7c7",
+      "git_blob_sha1": "3dc8c3820492d59552032c56514ac18eda4b39c9"
+    }
+  ],
+  "roots": {
+    "abandoned_dormant_ideas_registry_v1_0": [
+      "01.part",
+      2,
+      1619
+    ],
+    "abandoned_dormant_ideas_registry_v1_1": [
+      "01.part",
+      1620,
+      3239
+    ],
+    "active_research_state_v1_0": [
+      "01.part",
+      3240,
+      3484
+    ],
+    "active_research_state_v1_1": [
+      "01.part",
+      3485,
+      3749
+    ],
+    "active_research_state_v1_10": [
+      "01.part",
+      3750,
+      4121
+    ],
+    "active_research_state_v1_11": [
+      "01.part",
+      4122,
+      4525
+    ],
+    "active_research_state_v1_12": [
+      "01.part",
+      4526,
+      4973
+    ],
+    "active_research_state_v1_13": [
+      "01.part",
+      4974,
+      5434
+    ],
+    "active_research_state_v1_14": [
+      "01.part",
+      5435,
+      5908
+    ],
+    "active_research_state_v1_15": [
+      "01.part",
+      5909,
+      6400
+    ],
+    "active_research_state_v1_16": [
+      "01.part",
+      6401,
+      6909
+    ],
+    "active_research_state_v1_17": [
+      "01.part",
+      6910,
+      7445
+    ],
+    "active_research_state_v1_18": [
+      "01.part",
+      7446,
+      7992
+    ],
+    "active_research_state_v1_19": [
+      "01.part",
+      7993,
+      8562
+    ],
+    "active_research_state_v1_2": [
+      "01.part",
+      8563,
+      8835
+    ],
+    "active_research_state_v1_20": [
+      "01.part",
+      8836,
+      9499
+    ],
+    "active_research_state_v1_21": [
+      "01.part",
+      9500,
+      10205
+    ],
+    "active_research_state_v1_22": [
+      "01.part",
+      10206,
+      10969
+    ],
+    "active_research_state_v1_23": [
+      "01.part",
+      10970,
+      11806
+    ],
+    "active_research_state_v1_24": [
+      "01.part",
+      11807,
+      12673
+    ],
+    "active_research_state_v1_25": [
+      "01.part",
+      12674,
+      13580
+    ],
+    "active_research_state_v1_26": [
+      "01.part",
+      13581,
+      14536
+    ],
+    "active_research_state_v1_27": [
+      "01.part",
+      14537,
+      15516
+    ],
+    "active_research_state_v1_28": [
+      "01.part",
+      15517,
+      16537
+    ],
+    "active_research_state_v1_29": [
+      "01.part",
+      16538,
+      17672
+    ],
+    "active_research_state_v1_3": [
+      "01.part",
+      17673,
+      17967
+    ],
+    "active_research_state_v1_30": [
+      "01.part",
+      17968,
+      19142
+    ],
+    "active_research_state_v1_31": [
+      "01.part",
+      19143,
+      20357
+    ],
+    "active_research_state_v1_32": [
+      "01.part",
+      20358,
+      21630
+    ],
+    "active_research_state_v1_33": [
+      "01.part",
+      21631,
+      22942
+    ],
+    "active_research_state_v1_34": [
+      "01.part",
+      22943,
+      24427
+    ],
+    "active_research_state_v1_35": [
+      "01.part",
+      24428,
+      25939
+    ],
+    "active_research_state_v1_36": [
+      "01.part",
+      25940,
+      27516
+    ],
+    "active_research_state_v1_37": [
+      "01.part",
+      27517,
+      29172
+    ],
+    "active_research_state_v1_38": [
+      "01.part",
+      29173,
+      30854
+    ],
+    "active_research_state_v1_39": [
+      "01.part",
+      30855,
+      32550
+    ],
+    "active_research_state_v1_4": [
+      "01.part",
+      32551,
+      32865
+    ],
+    "active_research_state_v1_40": [
+      "01.part",
+      32866,
+      34560
+    ],
+    "active_research_state_v1_41": [
+      "01.part",
+      34561,
+      36286
+    ],
+    "active_research_state_v1_42": [
+      "01.part",
+      36287,
+      38015
+    ],
+    "active_research_state_v1_43": [
+      "01.part",
+      38016,
+      39755
+    ],
+    "active_research_state_v1_44": [
+      "01.part",
+      39756,
+      41523
+    ],
+    "active_research_state_v1_45": [
+      "01.part",
+      41524,
+      43310
+    ],
+    "active_research_state_v1_46": [
+      "01.part",
+      43311,
+      45113
+    ],
+    "active_research_state_v1_47": [
+      "01.part",
+      45114,
+      46924
+    ],
+    "active_research_state_v1_48": [
+      "01.part",
+      46925,
+      48744
+    ],
+    "active_research_state_v1_49": [
+      "01.part",
+      48745,
+      50621
+    ],
+    "active_research_state_v1_5": [
+      "01.part",
+      50622,
+      50946
+    ],
+    "active_research_state_v1_50": [
+      "01.part",
+      50947,
+      52886
+    ],
+    "active_research_state_v1_51": [
+      "01.part",
+      52887,
+      54856
+    ],
+    "active_research_state_v1_52": [
+      "01.part",
+      54857,
+      56852
+    ],
+    "active_research_state_v1_53": [
+      "01.part",
+      56853,
+      58860
+    ],
+    "active_research_state_v1_54": [
+      "01.part",
+      58861,
+      60870
+    ],
+    "active_research_state_v1_55": [
+      "01.part",
+      60871,
+      62931
+    ],
+    "active_research_state_v1_56": [
+      "01.part",
+      62932,
+      65038
+    ],
+    "active_research_state_v1_57": [
+      "01.part",
+      65039,
+      67159
+    ],
+    "active_research_state_v1_58": [
+      "01.part",
+      67160,
+      69315
+    ],
+    "active_research_state_v1_59": [
+      "01.part",
+      69316,
+      71566
+    ],
+    "active_research_state_v1_6": [
+      "01.part",
+      71567,
+      71895
+    ],
+    "active_research_state_v1_60": [
+      "01.part",
+      71896,
+      74192
+    ],
+    "active_research_state_v1_61": [
+      "01.part",
+      74193,
+      76508
+    ],
+    "active_research_state_v1_62": [
+      "01.part",
+      76509,
+      78864
+    ],
+    "active_research_state_v1_63": [
+      "01.part",
+      78865,
+      81247
+    ],
+    "active_research_state_v1_64": [
+      "01.part",
+      81248,
+      83669
+    ],
+    "active_research_state_v1_7": [
+      "01.part",
+      83670,
+      84004
+    ],
+    "active_research_state_v1_8": [
+      "01.part",
+      84005,
+      84340
+    ],
+    "active_research_state_v1_9": [
+      "01.part",
+      84341,
+      84694
+    ],
+    "architecture_search_engine_claim_boundary_extension_v0_1": [
+      "01.part",
+      84695,
+      84788
+    ],
+    "architecture_search_engine_protocol_v0_1": [
+      "01.part",
+      84789,
+      85633
+    ],
+    "architecture_search_engine_protocol_validation_v0_1": [
+      "01.part",
+      85634,
+      85680
+    ],
+    "architecture_search_engine_schema_v0_1": [
+      "01.part",
+      85681,
+      86433
+    ],
+    "artifact_identity_provenance_erratum_v0_1": [
+      "01.part",
+      86434,
+      86487
+    ],
+    "ase1_freeze_manifest_v1_0": [
+      "01.part",
+      86488,
+      86573
+    ],
+    "ase1_freeze_merge_validation_v8_8_33_v0_1": [
+      "01.part",
+      86574,
+      86799
+    ],
+    "ase1_integrated_ledger_v1_0": [
+      "01.part",
+      86800,
+      106680
+    ],
+    "ase1_integration_audit_v1_0": [
+      "01.part",
+      106681,
+      106996
+    ],
+    "ase1_residual_triage_v0_1": [
+      "01.part",
+      106997,
+      107624
+    ],
+    "ase2_6_deterministic_consolidation_audit_v0_1": [
+      "02.part",
+      1,
+      10013
+    ],
+    "ase2_7_final_ASE2_freeze_v0_1": [
+      "02.part",
+      10014,
+      10468
+    ],
+    "ase2_freeze_integration_manifest_v1_0": [
+      "02.part",
+      10469,
+      10558
+    ],
+    "ase2_freeze_merge_validation_v8_8_34_v0_1": [
+      "02.part",
+      10559,
+      10787
+    ],
+    "ase3_5_deterministic_consolidation_v0_1": [
+      "02.part",
+      10788,
+      71831
+    ],
+    "ase3_6_final_ASE3_freeze_v0_1": [
+      "02.part",
+      71832,
+      72718
+    ],
+    "ase3_freeze_integration_manifest_v1_0": [
+      "02.part",
+      72719,
+      73065
+    ],
+    "ase3_freeze_merge_validation_v8_8_35_v0_1": [
+      "02.part",
+      73066,
+      73442
+    ],
+    "bnd1_pre_drawing_stop_regime_transfer_v0_1": [
+      "02.part",
+      73443,
+      74372
+    ],
+    "bnd2_post_drawing_start_regime_transfer_v0_1": [
+      "02.part",
+      74373,
+      76634
+    ],
+    "bnd3_post_drawing_line_open_regime_transfer_v0_1": [
+      "02.part",
+      76635,
+      78651
+    ],
+    "bnd4o_later_interruption_line_open_recurrence_v0_1": [
+      "02.part",
+      78652,
+      79528
+    ],
+    "bnd4s_later_interruption_stop_regime_recurrence_v0_1": [
+      "02.part",
+      79529,
+      80496
+    ],
+    "bnd6_one_token_dual_role_collision_precedence_v0_1": [
+      "02.part",
+      80497,
+      80643
+    ],
+    "car0_provenance_merge_release_manifest_v0_1": [
+      "02.part",
+      80644,
+      80742
+    ],
+    "car0_recovered_lineage_v0_1": [
+      "02.part",
+      80743,
+      80927
+    ],
+    "car0_recovery_semantic_firewall_v0_1": [
+      "02.part",
+      80928,
+      80971
+    ],
+    "car0_recovery_semantic_firewall_v0_2": [
+      "02.part",
+      80972,
+      81016
+    ],
+    "car0_recovery_semantic_firewall_v0_3": [
+      "02.part",
+      81017,
+      81093
+    ],
+    "car0_recovery_status_v0_1": [
+      "02.part",
+      81094,
+      81128
+    ],
+    "car0_recovery_status_v0_2": [
+      "02.part",
+      81129,
+      81166
+    ],
+    "car0_recovery_status_v0_3": [
+      "02.part",
+      81167,
+      81214
+    ],
+    "car0_v0_4_count_blind_threshold_adjudication_v0_1": [
+      "02.part",
+      81215,
+      81410
+    ],
+    "car0_v0_4_fresh_br0_closeout_v0_1": [
+      "02.part",
+      81411,
+      81521
+    ],
+    "car_psalm_br0_historical_programme_provenance_v0_1": [
+      "02.part",
+      81522,
+      81591
+    ],
+    "car_r1d1_design_review_lineage_v0_1": [
+      "02.part",
+      81592,
+      81690
+    ],
+    "car_r1d1_design_review_lineage_v0_2": [
+      "02.part",
+      81691,
+      81854
+    ],
+    "car_r1d1_status_v0_1": [
+      "02.part",
+      81855,
+      81882
+    ],
+    "car_r1d1_status_v0_2": [
+      "02.part",
+      81883,
+      81920
+    ],
+    "car_r1d1_terminal_execution_closeout_v0_1": [
+      "02.part",
+      81921,
+      82050
+    ],
+    "closed_nonpromotable_recalibration_registry_v1_0": [
+      "02.part",
+      82051,
+      83009
+    ],
+    "contextual_reference_library_v0_1": [
+      "02.part",
+      83010,
+      83446
+    ],
+    "contextual_reference_library_v0_2": [
+      "02.part",
+      83447,
+      83913
+    ],
+    "contextual_reference_library_v0_3": [
+      "02.part",
+      83914,
+      84669
+    ],
+    "contextual_reference_library_v0_4": [
+      "02.part",
+      84670,
+      85458
+    ],
+    "core_research_governance_rules_v1_0": [
+      "02.part",
+      85459,
+      85677
+    ],
+    "core_revalidation_charter_v0_1": [
+      "02.part",
+      85678,
+      85821
+    ],
+    "cross_domain_medieval_notation_adaptation_audit_v0_1": [
+      "02.part",
+      85822,
+      85957
+    ],
+    "crx0_g0_shared_governance_freeze_v0_3_1": [
+      "02.part",
+      85958,
+      86857
+    ],
+    "crx0_interim_cross_branch_contamination_hold_v0_1": [
+      "02.part",
+      86858,
+      86960
+    ],
+    "crx0_joint_reconciliation_review_v0_2": [
+      "02.part",
+      86961,
+      87237
+    ],
+    "crx0_merge_release_manifest_v0_1": [
+      "02.part",
+      87238,
+      87313
+    ],
+    "crx0_v0_3_repair_requirements_v0_1": [
+      "02.part",
+      87314,
+      87404
+    ],
+    "current_schema": [
+      "02.part",
+      87405,
+      87960
+    ],
+    "currier_step3_v0_4": [
+      "02.part",
+      87961,
+      95008
+    ],
+    "currier_step3b_v0_5": [
+      "02.part",
+      95009,
+      103241
+    ],
+    "documentation": [
+      "02.part",
+      103242,
+      103247
+    ],
+    "dp1_recipe_stars_annotation_reliability_v0_1_3": [
+      "02.part",
+      103248,
+      103306
+    ],
+    "dp2_m1_compound_centre_morphology_calibration_v0_1": [
+      "02.part",
+      103307,
+      103367
+    ],
+    "ee0_correction_scarcity_negative_feasibility_v0_1": [
+      "02.part",
+      103368,
+      103747
+    ],
+    "ee0_status_v4_9": [
+      "02.part",
+      103748,
+      103774
+    ],
+    "elder_post_l06_mc1_pos1_conceptual_navigation_integration_v0_1": [
+      "02.part",
+      103775,
+      103876
+    ],
+    "entropy_zipf_step4e_v1_0": [
+      "02.part",
+      103877,
+      108343
+    ],
+    "evidence_dependency_graph_v0_1": [
+      "02.part",
+      108344,
+      109232
+    ],
+    "evidence_dependency_graph_v0_10": [
+      "02.part",
+      109233,
+      110882
+    ],
+    "evidence_dependency_graph_v0_11": [
+      "02.part",
+      110883,
+      112567
+    ],
+    "evidence_dependency_graph_v0_12": [
+      "02.part",
+      112568,
+      114256
+    ],
+    "evidence_dependency_graph_v0_13": [
+      "02.part",
+      114257,
+      115999
+    ],
+    "evidence_dependency_graph_v0_14": [
+      "02.part",
+      116000,
+      117742
+    ],
+    "evidence_dependency_graph_v0_15": [
+      "02.part",
+      117743,
+      119501
+    ],
+    "evidence_dependency_graph_v0_16": [
+      "02.part",
+      119502,
+      121322
+    ],
+    "evidence_dependency_graph_v0_17": [
+      "02.part",
+      121323,
+      123234
+    ],
+    "evidence_dependency_graph_v0_18": [
+      "02.part",
+      123235,
+      125206
+    ],
+    "evidence_dependency_graph_v0_19": [
+      "02.part",
+      125207,
+      127230
+    ],
+    "evidence_dependency_graph_v0_2": [
+      "02.part",
+      127231,
+      128243
+    ],
+    "evidence_dependency_graph_v0_20": [
+      "02.part",
+      128244,
+      130371
+    ],
+    "evidence_dependency_graph_v0_21": [
+      "02.part",
+      130372,
+      132511
+    ],
+    "evidence_dependency_graph_v0_3": [
+      "02.part",
+      132512,
+      133566
+    ],
+    "evidence_dependency_graph_v0_4": [
+      "02.part",
+      133567,
+      134784
+    ],
+    "evidence_dependency_graph_v0_5": [
+      "02.part",
+      134785,
+      136092
+    ],
+    "evidence_dependency_graph_v0_6": [
+      "02.part",
+      136093,
+      137520
+    ],
+    "evidence_dependency_graph_v0_7": [
+      "02.part",
+      137521,
+      139063
+    ],
+    "evidence_dependency_graph_v0_8": [
+      "02.part",
+      139064,
+      140658
+    ],
+    "evidence_dependency_graph_v0_9": [
+      "02.part",
+      140659,
+      142278
+    ],
+    "external_asset_availability_v0_1": [
+      "02.part",
+      142279,
+      142463
+    ],
+    "external_literature_synthesis_v0_1": [
+      "02.part",
+      142464,
+      142626
+    ],
+    "f116r_register_to_running_text_forensic_synthesis_v0_1": [
+      "02.part",
+      142627,
+      143096
+    ],
+    "f69r_ms17_f40v_external_windwheel_anchor_audit_v0_1": [
+      "02.part",
+      143097,
+      143236
+    ],
+    "fam1_rc_context_conditioned_family_member_selection_v0_1": [
+      "02.part",
+      143237,
+      144103
+    ],
+    "fam2_open_paragraph_opening_surface_routing_v0_1": [
+      "02.part",
+      144104,
+      147206
+    ],
+    "full_manuscript_spine_status_v4_8": [
+      "02.part",
+      147207,
+      147216
+    ],
+    "full_manuscript_spine_v1_0": [
+      "02.part",
+      147217,
+      147281
+    ],
+    "future_research_frontier_consolidation_v0_1": [
+      "03.part",
+      1,
+      249
+    ],
+    "generative_tournament_step4d_v0_9": [
+      "03.part",
+      250,
+      1745
+    ],
+    "global_failure_topology_audit_v0_1": [
+      "03.part",
+      1746,
+      1990
+    ],
+    "gm1_paragraph_local_state_reset_v0_1": [
+      "03.part",
+      1991,
+      2155
+    ],
+    "gm1_status_v4_5": [
+      "03.part",
+      2156,
+      2163
+    ],
+    "governance_audit_v8_1_rebase_adjudication_v0_1": [
+      "03.part",
+      2164,
+      2328
+    ],
+    "governance_outcome_registry_v1_0": [
+      "03.part",
+      2329,
+      3366
+    ],
+    "governance_outcome_registry_v1_1": [
+      "03.part",
+      3367,
+      4489
+    ],
+    "governance_release_manifest_v0_1": [
+      "03.part",
+      4490,
+      4592
+    ],
+    "gw_f69r_windwheel_closeout_v1_0": [
+      "03.part",
+      4593,
+      4798
+    ],
+    "historical_active_state_lineage_errata_v0_1": [
+      "03.part",
+      4799,
+      4923
+    ],
+    "historical_candidate_registry_duplicate_erratum_v0_1": [
+      "03.part",
+      4924,
+      4956
+    ],
+    "historical_comparator_expansion_2026_08_25_v0_1": [
+      "03.part",
+      4957,
+      5261
+    ],
+    "historical_comparator_source_intake_2026_08_25_v0_1": [
+      "03.part",
+      5262,
+      5501
+    ],
+    "image_text_coupling_step5a_v1_2": [
+      "03.part",
+      5502,
+      5727
+    ],
+    "image_text_coupling_step5b_v1_3": [
+      "03.part",
+      5728,
+      6719
+    ],
+    "integrity": [
+      "03.part",
+      6720,
+      6796
+    ],
+    "integrity_v0_3_outputs": [
+      "03.part",
+      6797,
+      6802
+    ],
+    "integrity_v0_4": [
+      "03.part",
+      6803,
+      6811
+    ],
+    "integrity_v0_5": [
+      "03.part",
+      6812,
+      6820
+    ],
+    "integrity_v0_6": [
+      "03.part",
+      6821,
+      6833
+    ],
+    "integrity_v0_7": [
+      "03.part",
+      6834,
+      6846
+    ],
+    "integrity_v0_8": [
+      "03.part",
+      6847,
+      6854
+    ],
+    "integrity_v0_8r1": [
+      "03.part",
+      6855,
+      6860
+    ],
+    "integrity_v0_9": [
+      "03.part",
+      6861,
+      6874
+    ],
+    "integrity_v1_0": [
+      "03.part",
+      6875,
+      6905
+    ],
+    "integrity_v1_1": [
+      "03.part",
+      6906,
+      6915
+    ],
+    "integrity_v1_2": [
+      "03.part",
+      6916,
+      6932
+    ],
+    "integrity_v1_4": [
+      "03.part",
+      6933,
+      6954
+    ],
+    "integrity_v1_5": [
+      "03.part",
+      6955,
+      6979
+    ],
+    "integrity_v1_7": [
+      "03.part",
+      6980,
+      7046
+    ],
+    "integrity_v1_8": [
+      "03.part",
+      7047,
+      7084
+    ],
+    "integrity_v1_9": [
+      "03.part",
+      7085,
+      7109
+    ],
+    "integrity_v2_0": [
+      "03.part",
+      7110,
+      7163
+    ],
+    "integrity_v3_7": [
+      "03.part",
+      7164,
+      7240
+    ],
+    "integrity_v3_8": [
+      "03.part",
+      7241,
+      7329
+    ],
+    "integrity_v3_9": [
+      "03.part",
+      7330,
+      7418
+    ],
+    "integrity_v4_0": [
+      "03.part",
+      7419,
+      7539
+    ],
+    "integrity_v4_1": [
+      "03.part",
+      7540,
+      7703
+    ],
+    "integrity_v4_2": [
+      "03.part",
+      7704,
+      7764
+    ],
+    "integrity_v4_3": [
+      "03.part",
+      7765,
+      7860
+    ],
+    "integrity_v4_4": [
+      "03.part",
+      7861,
+      7877
+    ],
+    "integrity_v4_5": [
+      "03.part",
+      7878,
+      7896
+    ],
+    "integrity_v4_7": [
+      "03.part",
+      7897,
+      7915
+    ],
+    "integrity_v4_8": [
+      "03.part",
+      7916,
+      7937
+    ],
+    "integrity_v4_9": [
+      "03.part",
+      7938,
+      7967
+    ],
+    "integrity_v5_1": [
+      "03.part",
+      7968,
+      8001
+    ],
+    "integrity_v5_2": [
+      "03.part",
+      8002,
+      8050
+    ],
+    "integrity_v5_3": [
+      "03.part",
+      8051,
+      8104
+    ],
+    "integrity_v5_4": [
+      "03.part",
+      8105,
+      8164
+    ],
+    "integrity_v6_5": [
+      "03.part",
+      8165,
+      8180
+    ],
+    "integrity_v6_6": [
+      "03.part",
+      8181,
+      8201
+    ],
+    "integrity_v6_7": [
+      "03.part",
+      8202,
+      8221
+    ],
+    "integrity_v6_8": [
+      "03.part",
+      8222,
+      8247
+    ],
+    "integrity_v6_9": [
+      "03.part",
+      8248,
+      8279
+    ],
+    "integrity_v7_0": [
+      "03.part",
+      8280,
+      8310
+    ],
+    "integrity_v7_2": [
+      "03.part",
+      8311,
+      8338
+    ],
+    "integrity_v7_3": [
+      "03.part",
+      8339,
+      8370
+    ],
+    "integrity_v7_4": [
+      "03.part",
+      8371,
+      8408
+    ],
+    "integrity_v7_5": [
+      "03.part",
+      8409,
+      8446
+    ],
+    "integrity_v7_6": [
+      "03.part",
+      8447,
+      8497
+    ],
+    "integrity_v7_9": [
+      "03.part",
+      8498,
+      8529
+    ],
+    "integrity_v8_0": [
+      "03.part",
+      8530,
+      8568
+    ],
+    "integrity_v8_1": [
+      "03.part",
+      8569,
+      8625
+    ],
+    "integrity_v8_2": [
+      "03.part",
+      8626,
+      8675
+    ],
+    "integrity_v8_3": [
+      "03.part",
+      8676,
+      8712
+    ],
+    "integrity_v8_4": [
+      "03.part",
+      8713,
+      8757
+    ],
+    "integrity_v8_5": [
+      "03.part",
+      8758,
+      8798
+    ],
+    "integrity_v8_6_car_provenance_merge_v0_1": [
+      "03.part",
+      8799,
+      8843
+    ],
+    "integrity_v8_7_pcal_provenance_merge_v0_1": [
+      "03.part",
+      8844,
+      8933
+    ],
+    "integrity_v8_8_10_zodiac_correspondence_closeout_merge_v0_1": [
+      "03.part",
+      8934,
+      9153
+    ],
+    "integrity_v8_8_11_zodiac_chirality_and_windwheel_external_anchor_merge_v0_1": [
+      "03.part",
+      9154,
+      9295
+    ],
+    "integrity_v8_8_12_psalm_calibration_method_transfer_merge_v0_1": [
+      "03.part",
+      9296,
+      9404
+    ],
+    "integrity_v8_8_13_contextual_reference_consolidation_merge_v0_1": [
+      "03.part",
+      9405,
+      9524
+    ],
+    "integrity_v8_8_14_ou_stt_crossbenchmark_context_merge_v0_1": [
+      "03.part",
+      9525,
+      9631
+    ],
+    "integrity_v8_8_15_external_literature_synthesis_context_merge_v0_1": [
+      "03.part",
+      9632,
+      9737
+    ],
+    "integrity_v8_8_16_future_research_frontier_consolidation_merge_v0_1": [
+      "03.part",
+      9738,
+      9831
+    ],
+    "integrity_v8_8_17_svr0_post_reconnaissance_guidance_merge_v0_1": [
+      "03.part",
+      9832,
+      9944
+    ],
+    "integrity_v8_8_18_svr0_l03_l05_marginal_closure_closeout_merge_v0_1": [
+      "03.part",
+      9945,
+      10008
+    ],
+    "integrity_v8_8_19_svr0_l06_mc1_pos1_lineage_merge_v0_1": [
+      "03.part",
+      10009,
+      10084
+    ],
+    "integrity_v8_8_1_live_control_housekeeping_v0_1": [
+      "03.part",
+      10085,
+      10107
+    ],
+    "integrity_v8_8_20_plant_studyA_merge_v0_1": [
+      "03.part",
+      10108,
+      10158
+    ],
+    "integrity_v8_8_21_housekeeping_v0_1": [
+      "03.part",
+      10159,
+      10189
+    ],
+    "integrity_v8_8_22_l06_banking_v0_1": [
+      "03.part",
+      10190,
+      10224
+    ],
+    "integrity_v8_8_23_plant_vh1_cal1_merge_v0_1": [
+      "03.part",
+      10225,
+      10279
+    ],
+    "integrity_v8_8_24_notational_architecture_merge_v0_1": [
+      "03.part",
+      10280,
+      10331
+    ],
+    "integrity_v8_8_25_plant_external_grounding_merge_v0_1": [
+      "03.part",
+      10332,
+      10387
+    ],
+    "integrity_v8_8_26_historical_comparator_expansion_merge_v0_1": [
+      "03.part",
+      10388,
+      10454
+    ],
+    "integrity_v8_8_27_governance_repair_v0_1": [
+      "03.part",
+      10455,
+      10527
+    ],
+    "integrity_v8_8_29_cross_domain_notation_adaptation_merge_v0_1": [
+      "03.part",
+      10528,
+      10578
+    ],
+    "integrity_v8_8_2_car0_fresh_br0_closeout_v0_1": [
+      "03.part",
+      10579,
+      10603
+    ],
+    "integrity_v8_8_30_architecture_search_engine_protocol_merge_v0_1": [
+      "03.part",
+      10604,
+      10663
+    ],
+    "integrity_v8_8_31_claim_boundary_profile_merge_v0_1": [
+      "03.part",
+      10664,
+      10714
+    ],
+    "integrity_v8_8_32_live_front_door_authority_repair_v0_1": [
+      "03.part",
+      10715,
+      10770
+    ],
+    "integrity_v8_8_33_ase1_freeze_merge_v0_1": [
+      "03.part",
+      10771,
+      10820
+    ],
+    "integrity_v8_8_34_ase2_freeze_merge_v0_1": [
+      "03.part",
+      10821,
+      10885
+    ],
+    "integrity_v8_8_35_ase3_freeze_merge_v0_1": [
+      "03.part",
+      10886,
+      10970
+    ],
+    "integrity_v8_8_3_pcal_br4_historical_merge_v0_1": [
+      "03.part",
+      10971,
+      10996
+    ],
+    "integrity_v8_8_4_pcal_terminal_closeout_v0_1": [
+      "03.part",
+      10997,
+      11023
+    ],
+    "integrity_v8_8_5_car_r1d1_registration_v0_1": [
+      "03.part",
+      11024,
+      11049
+    ],
+    "integrity_v8_8_6_car_r1d1_works_provenance_hardening_v0_1": [
+      "03.part",
+      11050,
+      11074
+    ],
+    "integrity_v8_8_8_gw_f69r_merge_v0_1": [
+      "03.part",
+      11075,
+      11096
+    ],
+    "integrity_v8_8_9_q1_q10_theoretical_synthesis_merge_v0_1": [
+      "03.part",
+      11097,
+      11205
+    ],
+    "l05_marginal_closure_lineage_v0_1": [
+      "03.part",
+      11206,
+      12112
+    ],
+    "l06_cross_transcription_lock_test_design_v0_1": [
+      "03.part",
+      12113,
+      12297
+    ],
+    "l06_treasure_chest_bank_v0_1": [
+      "03.part",
+      12298,
+      12577
+    ],
+    "lc1_line_completion_vs_accumulating_state_v0_1": [
+      "03.part",
+      12578,
+      13105
+    ],
+    "lc2_line_stop_trigger_discriminator_v0_1": [
+      "03.part",
+      13106,
+      13357
+    ],
+    "lc3_visual_prefix_extent_pilot_v0_1": [
+      "03.part",
+      13358,
+      13436
+    ],
+    "legacy_analysis_unit_compatibility_audit_v1_0": [
+      "03.part",
+      13437,
+      13566
+    ],
+    "legacy_analysis_unit_compatibility_status_v5_0": [
+      "03.part",
+      13567,
+      13584
+    ],
+    "line_completion_mechanism_status_v5_7": [
+      "03.part",
+      13585,
+      13597
+    ],
+    "live_front_door_authority_validation_v8_8_32_v0_1": [
+      "03.part",
+      13598,
+      13780
+    ],
+    "live_state_linter_execution_trace_v8_8_1_v0_1": [
+      "03.part",
+      13781,
+      13885
+    ],
+    "live_state_linter_execution_trace_v8_8_27_v0_1": [
+      "03.part",
+      13886,
+      14149
+    ],
+    "live_state_linter_execution_trace_v8_8_2_v0_1": [
+      "03.part",
+      14150,
+      14269
+    ],
+    "live_state_linter_execution_trace_v8_8_3_v0_1": [
+      "03.part",
+      14270,
+      14435
+    ],
+    "live_state_linter_execution_trace_v8_8_4_v0_1": [
+      "03.part",
+      14436,
+      14716
+    ],
+    "live_state_linter_execution_trace_v8_8_5_v0_1": [
+      "03.part",
+      14717,
+      14881
+    ],
+    "live_state_linter_execution_trace_v8_8_6_v0_1": [
+      "03.part",
+      14882,
+      15056
+    ],
+    "live_state_semantic_linter_v0_1": [
+      "03.part",
+      15057,
+      15119
+    ],
+    "live_state_semantic_linter_v0_10": [
+      "03.part",
+      15120,
+      15568
+    ],
+    "live_state_semantic_linter_v0_11": [
+      "03.part",
+      15569,
+      16048
+    ],
+    "live_state_semantic_linter_v0_12": [
+      "03.part",
+      16049,
+      16567
+    ],
+    "live_state_semantic_linter_v0_13": [
+      "03.part",
+      16568,
+      17134
+    ],
+    "live_state_semantic_linter_v0_14": [
+      "03.part",
+      17135,
+      17713
+    ],
+    "live_state_semantic_linter_v0_15": [
+      "03.part",
+      17714,
+      18316
+    ],
+    "live_state_semantic_linter_v0_16": [
+      "03.part",
+      18317,
+      18979
+    ],
+    "live_state_semantic_linter_v0_17": [
+      "03.part",
+      18980,
+      19674
+    ],
+    "live_state_semantic_linter_v0_18": [
+      "03.part",
+      19675,
+      20600
+    ],
+    "live_state_semantic_linter_v0_2": [
+      "03.part",
+      20601,
+      20684
+    ],
+    "live_state_semantic_linter_v0_3": [
+      "03.part",
+      20685,
+      20808
+    ],
+    "live_state_semantic_linter_v0_4": [
+      "03.part",
+      20809,
+      20983
+    ],
+    "live_state_semantic_linter_v0_5": [
+      "03.part",
+      20984,
+      21196
+    ],
+    "live_state_semantic_linter_v0_6": [
+      "03.part",
+      21197,
+      21432
+    ],
+    "live_state_semantic_linter_v0_7": [
+      "03.part",
+      21433,
+      21725
+    ],
+    "live_state_semantic_linter_v0_8": [
+      "03.part",
+      21726,
+      22078
+    ],
+    "live_state_semantic_linter_v0_9": [
+      "03.part",
+      22079,
+      22473
+    ],
+    "lo1_ordinary_line_opening_surface_regime_v0_2": [
+      "03.part",
+      22474,
+      24979
+    ],
+    "local_generation_step4c_v0_8": [
+      "03.part",
+      24980,
+      30314
+    ],
+    "mech0_constraint_signature_and_roster_v0_1": [
+      "03.part",
+      30315,
+      30956
+    ],
+    "mech0_empirical_discriminator_synthesis_v0_3": [
+      "03.part",
+      30957,
+      31052
+    ],
+    "mech0_historical_archaeology_and_pruning_v0_2": [
+      "03.part",
+      31053,
+      31702
+    ],
+    "mech0_mech1_integration_synthesis_v0_1": [
+      "03.part",
+      31703,
+      31766
+    ],
+    "mech0_t01_phrase_progress_coordinate_discriminator_v0_1": [
+      "03.part",
+      31767,
+      31955
+    ],
+    "mech0_t02_unseen_rare_form_event_compression_v0_1": [
+      "03.part",
+      31956,
+      32190
+    ],
+    "mech0_t03_nested_cadence_continuation_vs_reset_v0_1": [
+      "03.part",
+      32191,
+      32373
+    ],
+    "mech1_t1_capacity_vs_first_interruption_v0_1": [
+      "03.part",
+      32374,
+      32841
+    ],
+    "mech1_t2_unified_extent_vs_separate_closure_hazards_v0_1": [
+      "03.part",
+      32842,
+      33269
+    ],
+    "mech_merge_release_manifest_v0_1": [
+      "03.part",
+      33270,
+      33457
+    ],
+    "mensural_notation_comparator_v1": [
+      "03.part",
+      33458,
+      33666
+    ],
+    "methodological_audit_closeout_v0_1": [
+      "03.part",
+      33667,
+      33921
+    ],
+    "mgml1_phase0_5_metric_fidelity_and_nesting_preflight_v0_1": [
+      "03.part",
+      33922,
+      33975
+    ],
+    "mgml1_phase0_5_stage7c_reexecution_certification_v0_1": [
+      "03.part",
+      33976,
+      34127
+    ],
+    "mgml1_phase0_interface_preflight_v0_1": [
+      "03.part",
+      34128,
+      34269
+    ],
+    "mgml1_phase1_branch_review_v0_1": [
+      "03.part",
+      34270,
+      34476
+    ],
+    "mgml1_phase1_development_tuning_closeout_v0_1": [
+      "03.part",
+      34477,
+      35390
+    ],
+    "mgml1_phase1_pre_evaluation_addendum_v0_1": [
+      "03.part",
+      35391,
+      35451
+    ],
+    "minimal_goblin_mechanism_ladder_v0_1": [
+      "03.part",
+      35452,
+      35933
+    ],
+    "minimal_goblin_mechanism_status_v5_1": [
+      "03.part",
+      35934,
+      35952
+    ],
+    "minimal_goblin_mechanism_status_v5_2": [
+      "03.part",
+      35953,
+      35968
+    ],
+    "minimal_goblin_mechanism_status_v5_3": [
+      "03.part",
+      35969,
+      35982
+    ],
+    "minimal_goblin_mechanism_status_v5_4": [
+      "03.part",
+      35983,
+      35999
+    ],
+    "minimal_goblin_mechanism_status_v5_5": [
+      "03.part",
+      36000,
+      36016
+    ],
+    "minimal_goblin_mechanism_status_v5_6": [
+      "03.part",
+      36017,
+      36033
+    ],
+    "mu1_matched_directional_single_character_micro_update_v0_2": [
+      "03.part",
+      36034,
+      36235
+    ],
+    "notation_adaptation_collision_matrix_v0_1": [
+      "03.part",
+      36236,
+      36522
+    ],
+    "notation_adaptation_frozen_inventory_v0_1": [
+      "03.part",
+      36523,
+      36812
+    ],
+    "notation_branch_N0_N7_full_synthesis_v0_1": [
+      "03.part",
+      36813,
+      37058
+    ],
+    "notation_branch_evidence_vs_promotion_governance_v0_1": [
+      "03.part",
+      37059,
+      37161
+    ],
+    "notational_architecture_ancestry_hypothesis_v0_1": [
+      "03.part",
+      37162,
+      37199
+    ],
+    "notational_architecture_blind_experiment_and_collision_v0_1": [
+      "03.part",
+      37200,
+      37366
+    ],
+    "open03_dp2_branch_reconciliation_v6_3": [
+      "03.part",
+      37367,
+      37405
+    ],
+    "open03_p1_paragraph_vs_page_repertoire_concentration_v0_1": [
+      "03.part",
+      37406,
+      37545
+    ],
+    "open04_b0_scope_control_closeout_v0_1": [
+      "03.part",
+      37546,
+      37661
+    ],
+    "open04_programme_a_crosswalk_feasibility_closeout_v0_2_1": [
+      "03.part",
+      37662,
+      37888
+    ],
+    "ou_statistical_turing_test_method_audit_and_crossbenchmark_v0_1": [
+      "03.part",
+      37889,
+      38101
+    ],
+    "pcal_provenance_merge_release_manifest_v0_1": [
+      "03.part",
+      38102,
+      38194
+    ],
+    "pcal_syn_i0_br1_review_closeout_v0_1": [
+      "03.part",
+      38195,
+      38379
+    ],
+    "pcal_syn_i0_br2_review_closeout_v0_1": [
+      "03.part",
+      38380,
+      38566
+    ],
+    "pcal_syn_i0_br3_review_closeout_v0_1": [
+      "03.part",
+      38567,
+      38759
+    ],
+    "pcal_syn_i0_br3_terminal_repair_ledger_v0_1": [
+      "03.part",
+      38760,
+      38852
+    ],
+    "pcal_syn_i0_br4_review_closeout_v0_1": [
+      "03.part",
+      38853,
+      39108
+    ],
+    "pcal_syn_i0_br4_terminal_repair_ledger_v0_1": [
+      "03.part",
+      39109,
+      39213
+    ],
+    "pcal_syn_i0_recovered_lineage_v0_1": [
+      "03.part",
+      39214,
+      39466
+    ],
+    "pcal_syn_i0_recovery_semantic_firewall_v0_1": [
+      "03.part",
+      39467,
+      39518
+    ],
+    "pcal_syn_i0_recovery_semantic_firewall_v0_2": [
+      "03.part",
+      39519,
+      39571
+    ],
+    "pcal_syn_i0_recovery_semantic_firewall_v0_3": [
+      "03.part",
+      39572,
+      39632
+    ],
+    "pcal_syn_i0_recovery_semantic_firewall_v0_4": [
+      "03.part",
+      39633,
+      39705
+    ],
+    "pcal_syn_i0_recovery_status_v0_1": [
+      "03.part",
+      39706,
+      39736
+    ],
+    "pcal_syn_i0_recovery_status_v0_2": [
+      "03.part",
+      39737,
+      39770
+    ],
+    "pcal_syn_i0_recovery_status_v0_3": [
+      "03.part",
+      39771,
+      39811
+    ],
+    "pcal_syn_i0_recovery_status_v0_4": [
+      "03.part",
+      39812,
+      39857
+    ],
+    "pcal_syn_i0_terminal_branch_closeout_v0_1": [
+      "03.part",
+      39858,
+      39927
+    ],
+    "petersen_2017_relative_notation_prior_art_v0_1": [
+      "03.part",
+      39928,
+      39969
+    ],
+    "phaseB_core_robustness_closeout_v0_4_1": [
+      "03.part",
+      39970,
+      40019
+    ],
+    "phaseB_core_robustness_integration_synthesis_v0_1": [
+      "03.part",
+      40020,
+      40138
+    ],
+    "phaseB_core_robustness_preregistration_v0_1": [
+      "03.part",
+      40139,
+      40235
+    ],
+    "phaseB_core_robustness_results_v0_4_1": [
+      "03.part",
+      40236,
+      49509
+    ],
+    "phaseB_core_robustness_validation_v0_4_1": [
+      "03.part",
+      49510,
+      50849
+    ],
+    "phaseB_exact_parent_activation_addendum_v0_4": [
+      "03.part",
+      50850,
+      50949
+    ],
+    "phaseB_implementation_amendment_v0_4_1": [
+      "03.part",
+      50950,
+      50998
+    ],
+    "phaseB_parent_fidelity_v0_4_1": [
+      "03.part",
+      50999,
+      51108
+    ],
+    "phaseB_preflight_stop_protocol_v0_3": [
+      "03.part",
+      51109,
+      51207
+    ],
+    "phaseB_release_manifest_v0_4_1": [
+      "03.part",
+      51208,
+      51338
+    ],
+    "phaseB_reproducibility_check_v0_4_1": [
+      "03.part",
+      51339,
+      51529
+    ],
+    "phaseB_strict_json_embedding_normalization_v0_1": [
+      "03.part",
+      51530,
+      51565
+    ],
+    "phaseC_C2_R1_frozen_score_reproduced_v0_1": [
+      "03.part",
+      51566,
+      51599
+    ],
+    "phaseC_C2_v0_2_final_disposition_v0_1": [
+      "03.part",
+      51600,
+      51630
+    ],
+    "phaseC_capability_closeout_appendix_v0_1": [
+      "03.part",
+      51631,
+      51876
+    ],
+    "phaseC_capability_integration_synthesis_v0_1": [
+      "03.part",
+      51877,
+      51968
+    ],
+    "phaseC_formal_closeout_release_manifest_v0_1": [
+      "03.part",
+      51969,
+      52092
+    ],
+    "phaseC_formal_closeout_reproducibility_check_v0_1": [
+      "03.part",
+      52093,
+      52153
+    ],
+    "phaseC_formal_closeout_v0_1": [
+      "03.part",
+      52154,
+      52437
+    ],
+    "phaseC_formal_closeout_validation_v0_1": [
+      "03.part",
+      52438,
+      52625
+    ],
+    "phaseC_lineage_manifest_v0_1": [
+      "03.part",
+      52626,
+      52695
+    ],
+    "plant_direct_retrieval_study_a_lineage_v0_1": [
+      "03.part",
+      52696,
+      53695
+    ],
+    "plant_external_grounding_family20_closeout_v0_1": [
+      "03.part",
+      53696,
+      53810
+    ],
+    "plant_external_grounding_priority_v0_1": [
+      "03.part",
+      53811,
+      54589
+    ],
+    "plant_external_grounding_programme_closeout_v0_1": [
+      "03.part",
+      54590,
+      54673
+    ],
+    "plant_label_binding_geometry_closeout_v0_1": [
+      "03.part",
+      54674,
+      54775
+    ],
+    "plant_label_exact20_closeout_v0_1": [
+      "03.part",
+      54776,
+      54870
+    ],
+    "plant_txt1_whole_unit_closeout_v0_1": [
+      "03.part",
+      54871,
+      54925
+    ],
+    "plant_vh1_cal1_description_calibration_diagnostic_v0_1": [
+      "03.part",
+      54926,
+      55089
+    ],
+    "plant_visual_homology_vh1_closeout_v0_1": [
+      "03.part",
+      55090,
+      55214
+    ],
+    "plant_visual_to_text_bridge_navigation_v0_1": [
+      "03.part",
+      55215,
+      55280
+    ],
+    "positional_step4a_v0_6": [
+      "03.part",
+      55281,
+      57124
+    ],
+    "post_BND1_visible_document_state_synthesis_v0_1": [
+      "03.part",
+      57125,
+      57170
+    ],
+    "post_BND2_LO1_opening_boundary_synthesis_v0_1": [
+      "03.part",
+      57171,
+      57199
+    ],
+    "post_BND3_visible_boundary_transition_synthesis_v0_1": [
+      "03.part",
+      57200,
+      57235
+    ],
+    "post_BND4O_boundary_asymmetry_synthesis_v0_1": [
+      "03.part",
+      57236,
+      57279
+    ],
+    "post_BND4S_recurrent_boundary_state_synthesis_v0_1": [
+      "03.part",
+      57280,
+      57321
+    ],
+    "post_BND6_collision_constraint_composition_synthesis_v0_1": [
+      "03.part",
+      57322,
+      57382
+    ],
+    "post_N7_FAM1_FAM2_TC1_state_gating_synthesis_v0_1": [
+      "03.part",
+      57383,
+      57460
+    ],
+    "post_RS_f116r_document_role_repertoire_synthesis_v0_1": [
+      "03.part",
+      57461,
+      57500
+    ],
+    "post_SOB1_physical_geometry_conditioning_synthesis_v0_1": [
+      "03.part",
+      57501,
+      57529
+    ],
+    "post_stage4_synthesis_step4f_v1_1": [
+      "03.part",
+      57530,
+      57874
+    ],
+    "production_order_evidence_v0_1": [
+      "03.part",
+      57875,
+      57983
+    ],
+    "production_time_visual_state_chronology_firewall_v0_1": [
+      "03.part",
+      57984,
+      58070
+    ],
+    "project_metadata": [
+      "03.part",
+      58071,
+      62274
+    ],
+    "psalm_cal0_cal1_calibration_provenance_v0_1": [
+      "03.part",
+      62275,
+      62604
+    ],
+    "psalm_cal0_cal1_transfer_lessons_v0_1": [
+      "03.part",
+      62605,
+      62898
+    ],
+    "q13_step5c_local_network_arm_v0_3": [
+      "03.part",
+      62899,
+      64604
+    ],
+    "q1_q10_analyst_architecture_synthesis_v0_1": [
+      "03.part",
+      64605,
+      65733
+    ],
+    "representational_system_status_v4_7": [
+      "03.part",
+      65734,
+      65743
+    ],
+    "reproducibility": [
+      "03.part",
+      65744,
+      65773
+    ],
+    "reproducibility_v0_7": [
+      "03.part",
+      65774,
+      65787
+    ],
+    "reproducibility_v0_8r1": [
+      "03.part",
+      65788,
+      65829
+    ],
+    "reproducibility_v0_9": [
+      "03.part",
+      65830,
+      65844
+    ],
+    "root_object_registry_v1_0": [
+      "03.part",
+      65845,
+      68276
+    ],
+    "root_object_registry_v1_1": [
+      "03.part",
+      68277,
+      70853
+    ],
+    "root_object_registry_v1_10": [
+      "03.part",
+      70854,
+      74343
+    ],
+    "root_object_registry_v1_11": [
+      "03.part",
+      74344,
+      77871
+    ],
+    "root_object_registry_v1_12": [
+      "03.part",
+      77872,
+      81435
+    ],
+    "root_object_registry_v1_13": [
+      "03.part",
+      81436,
+      85035
+    ],
+    "root_object_registry_v1_14": [
+      "03.part",
+      85036,
+      88700
+    ],
+    "root_object_registry_v1_15": [
+      "03.part",
+      88701,
+      92410
+    ],
+    "root_object_registry_v1_16": [
+      "03.part",
+      92411,
+      96156
+    ],
+    "root_object_registry_v1_17": [
+      "03.part",
+      96157,
+      99947
+    ],
+    "root_object_registry_v1_18": [
+      "03.part",
+      99948,
+      103792
+    ],
+    "root_object_registry_v1_19": [
+      "03.part",
+      103793,
+      107673
+    ],
+    "root_object_registry_v1_2": [
+      "03.part",
+      107674,
+      110331
+    ],
+    "root_object_registry_v1_20": [
+      "03.part",
+      110332,
+      114248
+    ],
+    "root_object_registry_v1_21": [
+      "03.part",
+      114249,
+      118219
+    ],
+    "root_object_registry_v1_22": [
+      "03.part",
+      118220,
+      122244
+    ],
+    "root_object_registry_v1_23": [
+      "03.part",
+      122245,
+      126305
+    ],
+    "root_object_registry_v1_24": [
+      "03.part",
+      126306,
+      130375
+    ],
+    "root_object_registry_v1_25": [
+      "03.part",
+      130376,
+      134481
+    ],
+    "root_object_registry_v1_26": [
+      "03.part",
+      134482,
+      138623
+    ],
+    "root_object_registry_v1_27": [
+      "03.part",
+      138624,
+      142801
+    ],
+    "root_object_registry_v1_28": [
+      "03.part",
+      142802,
+      147042
+    ],
+    "root_object_registry_v1_29": [
+      "03.part",
+      147043,
+      151310
+    ],
+    "root_object_registry_v1_3": [
+      "03.part",
+      151311,
+      154067
+    ],
+    "root_object_registry_v1_30": [
+      "03.part",
+      154068,
+      160532
+    ],
+    "root_object_registry_v1_31": [
+      "03.part",
+      160533,
+      167086
+    ],
+    "root_object_registry_v1_32": [
+      "03.part",
+      167087,
+      173732
+    ],
+    "root_object_registry_v1_33": [
+      "03.part",
+      173733,
+      180459
+    ],
+    "root_object_registry_v1_34": [
+      "04.part",
+      1,
+      6779
+    ],
+    "root_object_registry_v1_35": [
+      "04.part",
+      6780,
+      13674
+    ],
+    "root_object_registry_v1_36": [
+      "04.part",
+      13675,
+      20673
+    ],
+    "root_object_registry_v1_37": [
+      "04.part",
+      20674,
+      27774
+    ],
+    "root_object_registry_v1_4": [
+      "04.part",
+      27775,
+      30648
+    ],
+    "root_object_registry_v1_5": [
+      "04.part",
+      30649,
+      33681
+    ],
+    "root_object_registry_v1_6": [
+      "04.part",
+      33682,
+      36805
+    ],
+    "root_object_registry_v1_7": [
+      "04.part",
+      36806,
+      40030
+    ],
+    "root_object_registry_v1_8": [
+      "04.part",
+      40031,
+      43346
+    ],
+    "root_object_registry_v1_9": [
+      "04.part",
+      43347,
+      46755
+    ],
+    "rrt1_f80r_label_register_to_prose_broader_analogue_v0_2": [
+      "04.part",
+      46756,
+      46917
+    ],
+    "rrt1_rrt2_f116r_integrative_discourse_synthesis_v0_1": [
+      "04.part",
+      46918,
+      46943
+    ],
+    "rrt2_f116r_narrow_local_packet_adversary_v0_1": [
+      "04.part",
+      46944,
+      47187
+    ],
+    "rs0_recipe_stars_visible_entry_paragraph_crosswalk_v0_1": [
+      "04.part",
+      47188,
+      47300
+    ],
+    "rs1_star_entry_fam2_start_transfer_v0_1": [
+      "04.part",
+      47301,
+      47382
+    ],
+    "rs2_star_entry_vs_ordinary_line_open_lo1_axis_v0_1": [
+      "04.part",
+      47383,
+      47449
+    ],
+    "rs3_star_open_third_regime_reused_data_v0_1": [
+      "04.part",
+      47450,
+      47510
+    ],
+    "sidequests": [
+      "04.part",
+      47511,
+      57562
+    ],
+    "sob1_same_obstacle_yale_geometry_stop_recurrence_v0_1": [
+      "04.part",
+      57563,
+      57758
+    ],
+    "stage4_completion_v1_0": [
+      "04.part",
+      57759,
+      57770
+    ],
+    "stage4_completion_v1_1": [
+      "04.part",
+      57771,
+      57796
+    ],
+    "stage5_full_synthesis_v1_0": [
+      "04.part",
+      57797,
+      58217
+    ],
+    "stage5_status_v1_2": [
+      "04.part",
+      58218,
+      58232
+    ],
+    "stage5_status_v1_3": [
+      "04.part",
+      58233,
+      58255
+    ],
+    "stage5_status_v1_4": [
+      "04.part",
+      58256,
+      58284
+    ],
+    "stage5_status_v1_5": [
+      "04.part",
+      58285,
+      58297
+    ],
+    "stage5_status_v1_7": [
+      "04.part",
+      58298,
+      58335
+    ],
+    "stage5_status_v1_8": [
+      "04.part",
+      58336,
+      58388
+    ],
+    "stage5_status_v1_9": [
+      "04.part",
+      58389,
+      58448
+    ],
+    "stage5_status_v2_0": [
+      "04.part",
+      58449,
+      58528
+    ],
+    "stage5_status_v2_1": [
+      "04.part",
+      58529,
+      58536
+    ],
+    "stage5_status_v2_2": [
+      "04.part",
+      58537,
+      58544
+    ],
+    "stage5_status_v2_3": [
+      "04.part",
+      58545,
+      58552
+    ],
+    "stage5_status_v2_4": [
+      "04.part",
+      58553,
+      58560
+    ],
+    "stage5_status_v2_5": [
+      "04.part",
+      58561,
+      58570
+    ],
+    "stage5_status_v2_6": [
+      "04.part",
+      58571,
+      58580
+    ],
+    "stage5_status_v2_7": [
+      "04.part",
+      58581,
+      58590
+    ],
+    "stage5_status_v2_8": [
+      "04.part",
+      58591,
+      58602
+    ],
+    "stage5_status_v2_9": [
+      "04.part",
+      58603,
+      58618
+    ],
+    "stage6_final_synthesis_v0_1": [
+      "04.part",
+      58619,
+      58784
+    ],
+    "stage6_status_v3_7": [
+      "04.part",
+      58785,
+      58797
+    ],
+    "stage7a_section_block_page_identity_v0_1": [
+      "04.part",
+      58798,
+      59064
+    ],
+    "stage7a_status_v3_8": [
+      "04.part",
+      59065,
+      59074
+    ],
+    "stage7b_bifolio_signature_mechanism_localization_v0_1": [
+      "04.part",
+      59075,
+      59373
+    ],
+    "stage7b_status_v3_9": [
+      "04.part",
+      59374,
+      59386
+    ],
+    "stage7c_length_balanced_adjacency_disambiguation_v0_1": [
+      "04.part",
+      59387,
+      59658
+    ],
+    "stage7c_status_v4_0": [
+      "04.part",
+      59659,
+      59672
+    ],
+    "stage7d_cross_leaf_repertoire_localization_v0_1": [
+      "04.part",
+      59673,
+      59965
+    ],
+    "stage7d_status_v4_1": [
+      "04.part",
+      59966,
+      59980
+    ],
+    "stage8_small_experiment_sequence_v0_1": [
+      "04.part",
+      59981,
+      60513
+    ],
+    "stage8_status_v4_4": [
+      "04.part",
+      60514,
+      60526
+    ],
+    "step5c_C_candidate_census_pass1_v0_1": [
+      "04.part",
+      60527,
+      60583
+    ],
+    "step5c_C_reversed_official_image_review_v0_2": [
+      "04.part",
+      60584,
+      60711
+    ],
+    "step5c_F_actual_text_window_pair_gate_v1_1": [
+      "04.part",
+      60712,
+      61512
+    ],
+    "step5c_F_derivative_page_register_v0_8": [
+      "04.part",
+      61513,
+      62942
+    ],
+    "step5c_F_official_yale_verification_v1_0_1": [
+      "04.part",
+      62943,
+      63970
+    ],
+    "step5c_F_polygon_review_repair_v0_8": [
+      "04.part",
+      63971,
+      64548
+    ],
+    "step5c_F_polygons_after_review_v0_8": [
+      "04.part",
+      64549,
+      96582
+    ],
+    "step5c_F_polygons_official_yale_v1_0_1": [
+      "04.part",
+      96583,
+      141595
+    ],
+    "step5c_P_image_only_pass1_v0_1": [
+      "04.part",
+      141596,
+      141681
+    ],
+    "step5c_P_reversed_official_image_review_v0_2": [
+      "04.part",
+      141682,
+      141866
+    ],
+    "step5c_R_actual_text_window_pair_gate_v1_1": [
+      "04.part",
+      141867,
+      142596
+    ],
+    "step5c_R_image_review_v0_3": [
+      "04.part",
+      142597,
+      154089
+    ],
+    "step5c_R_image_side_pair_feasibility_v1_0": [
+      "04.part",
+      154090,
+      154103
+    ],
+    "step5c_R_official_yale_verification_v1_0_1": [
+      "04.part",
+      154104,
+      154202
+    ],
+    "step5c_R_polygon_review_v0_5": [
+      "04.part",
+      154203,
+      201809
+    ],
+    "step5c_R_split_reaudit_v1_0": [
+      "04.part",
+      201810,
+      201831
+    ],
+    "step5c_master_preregistration_v0_1": [
+      "04.part",
+      201832,
+      202272
+    ],
+    "structural_map": [
+      "04.part",
+      202273,
+      205875
+    ],
+    "svr0_l03_marginal_closure_lineage_v0_1": [
+      "04.part",
+      205876,
+      205989
+    ],
+    "svr0_l06_residual_exact_echo_lineage_v0_1": [
+      "04.part",
+      205990,
+      206795
+    ],
+    "svr0_post_reconnaissance_conceptual_guidance_v0_1": [
+      "04.part",
+      206796,
+      207107
+    ],
+    "tc1_terminal_token_decomposition_v0_1": [
+      "04.part",
+      207108,
+      207877
+    ],
+    "tg_conv_authoritative_corpus_registration_v0_2": [
+      "04.part",
+      207878,
+      207914
+    ],
+    "token_grammar_step4b_v0_7": [
+      "04.part",
+      207915,
+      211741
+    ],
+    "transliteration_join_v0_3": [
+      "04.part",
+      211742,
+      211946
+    ],
+    "transliteration_reference": [
+      "04.part",
+      211947,
+      213167
+    ],
+    "v7_7_metadata_navigation_errata_v0_1": [
+      "04.part",
+      213168,
+      213250
+    ],
+    "v8_8_10_release_manifest_v0_1": [
+      "04.part",
+      213251,
+      213336
+    ],
+    "v8_8_11_release_manifest_v0_1": [
+      "04.part",
+      213337,
+      213433
+    ],
+    "v8_8_12_release_manifest_v0_1": [
+      "04.part",
+      213434,
+      213507
+    ],
+    "v8_8_13_release_manifest_v0_1": [
+      "04.part",
+      213508,
+      213583
+    ],
+    "v8_8_14_release_manifest_v0_1": [
+      "04.part",
+      213584,
+      213701
+    ],
+    "v8_8_15_release_manifest_v0_1": [
+      "04.part",
+      213702,
+      213808
+    ],
+    "v8_8_16_release_manifest_v0_1": [
+      "04.part",
+      213809,
+      213896
+    ],
+    "v8_8_17_release_manifest_v0_1": [
+      "04.part",
+      213897,
+      213993
+    ],
+    "v8_8_18_release_manifest_v0_1": [
+      "04.part",
+      213994,
+      214072
+    ],
+    "v8_8_19_release_manifest_v0_1": [
+      "04.part",
+      214073,
+      214168
+    ],
+    "v8_8_1_release_manifest_v0_1": [
+      "04.part",
+      214169,
+      214204
+    ],
+    "v8_8_20_release_manifest_v0_1": [
+      "04.part",
+      214205,
+      214272
+    ],
+    "v8_8_21_housekeeping_release_manifest_v0_1": [
+      "04.part",
+      214273,
+      214300
+    ],
+    "v8_8_22_l06_banking_release_manifest_v0_1": [
+      "04.part",
+      214301,
+      214328
+    ],
+    "v8_8_23_release_manifest_v0_1": [
+      "04.part",
+      214329,
+      214377
+    ],
+    "v8_8_24_notational_architecture_release_manifest_v0_1": [
+      "04.part",
+      214378,
+      214431
+    ],
+    "v8_8_25_plant_external_grounding_release_manifest_v0_1": [
+      "04.part",
+      214432,
+      214485
+    ],
+    "v8_8_26_historical_comparator_expansion_release_manifest_v0_1": [
+      "04.part",
+      214486,
+      214542
+    ],
+    "v8_8_27_governance_repair_release_manifest_v0_1": [
+      "04.part",
+      214543,
+      214601
+    ],
+    "v8_8_29_cross_domain_notation_adaptation_release_manifest_v0_1": [
+      "04.part",
+      214602,
+      214672
+    ],
+    "v8_8_2_release_manifest_v0_1": [
+      "04.part",
+      214673,
+      214710
+    ],
+    "v8_8_30_architecture_search_engine_protocol_release_manifest_v0_1": [
+      "04.part",
+      214711,
+      214794
+    ],
+    "v8_8_31_claim_boundary_profile_release_manifest_v0_1": [
+      "04.part",
+      214795,
+      214851
+    ],
+    "v8_8_32_live_front_door_authority_repair_release_manifest_v0_1": [
+      "04.part",
+      214852,
+      214911
+    ],
+    "v8_8_33_ase1_freeze_merge_release_manifest_v0_1": [
+      "04.part",
+      214912,
+      215015
+    ],
+    "v8_8_34_ase2_freeze_merge_release_manifest_v0_1": [
+      "04.part",
+      215016,
+      215128
+    ],
+    "v8_8_35_ase3_freeze_merge_release_manifest_v0_1": [
+      "04.part",
+      215129,
+      215242
+    ],
+    "v8_8_3_release_manifest_v0_1": [
+      "04.part",
+      215243,
+      215298
+    ],
+    "v8_8_4_release_manifest_v0_1": [
+      "04.part",
+      215299,
+      215356
+    ],
+    "v8_8_5_release_manifest_v0_1": [
+      "04.part",
+      215357,
+      215411
+    ],
+    "v8_8_6_release_manifest_v0_1": [
+      "04.part",
+      215412,
+      215460
+    ],
+    "v8_8_8_release_manifest_v0_1": [
+      "04.part",
+      215461,
+      215487
+    ],
+    "v8_8_9_release_manifest_v0_1": [
+      "04.part",
+      215488,
+      215540
+    ],
+    "version_reconciliation_v4_9": [
+      "04.part",
+      215541,
+      215607
+    ],
+    "voynich_literature_master_index_v0_1": [
+      "04.part",
+      215608,
+      216447
+    ],
+    "zodiac_correspondence_identifiability_closeout_v0_1": [
+      "04.part",
+      216448,
+      216801
+    ],
+    "zodiac_external_anchor_and_f73_chirality_closeout_v0_1": [
+      "04.part",
+      216802,
+      217105
+    ],
+    "ase4_7_deterministic_consolidation_v0_1": [
+      "05.part",
+      1,
+      49431
+    ],
+    "ase4_8_final_ASE4_freeze_v0_1": [
+      "05.part",
+      49432,
+      50624
+    ],
+    "ase4_freeze_integration_manifest_v1_0": [
+      "05.part",
+      50625,
+      50716
+    ],
+    "active_research_state_v1_65": [
+      "05.part",
+      50717,
+      53180
+    ],
+    "ase4_freeze_merge_validation_v8_8_36_v0_1": [
+      "05.part",
+      53181,
+      53597
+    ],
+    "integrity_v8_8_36_ase4_freeze_merge_v0_1": [
+      "05.part",
+      53598,
+      53699
+    ],
+    "v8_8_36_ase4_freeze_merge_release_manifest_v0_1": [
+      "05.part",
+      53700,
+      53826
+    ],
+    "root_object_registry_v1_38": [
+      "05.part",
+      53827,
+      61036
+    ],
+    "active_research_state_v1_66": [
+      "05.part",
+      61037,
+      63522
+    ],
+    "navigation_consistency_repair_validation_v8_8_37_v0_1": [
+      "05.part",
+      63523,
+      63640
+    ],
+    "integrity_v8_8_37_navigation_consistency_repair_v0_1": [
+      "05.part",
+      63641,
+      63717
+    ],
+    "v8_8_37_navigation_consistency_repair_release_manifest_v0_1": [
+      "05.part",
+      63718,
+      63798
+    ],
+    "root_object_registry_v1_39": [
+      "05.part",
+      63799,
+      71073
+    ],
+    "ase5_0_scope_authority_denominator_interpretation_firewall_freeze_v0_1": [
+      "05.part",
+      71074,
+      73352
+    ],
+    "ase5_1_prospective_evidence_availability_and_provenance_audit_v0_1": [
+      "05.part",
+      73353,
+      76393
+    ],
+    "ase5_2_measurement_method_preflight_and_freeze_v0_1": [
+      "05.part",
+      76394,
+      78271
+    ],
+    "ase5_3_immutable_collision_packet_construction_v0_1": [
+      "05.part",
+      78272,
+      78562
+    ],
+    "ase5_4_frozen_collision_execution_v0_1": [
+      "05.part",
+      78563,
+      78728
+    ],
+    "ase5_5_kill_reclassification_and_claim_boundary_propagation_v0_1": [
+      "05.part",
+      78729,
+      79194
+    ],
+    "ase5_6_frozen_descendant_collision_closeouts_v0_1": [
+      "05.part",
+      79195,
+      80171
+    ],
+    "ase5_7_cross_donor_fairness_dependency_interpretation_audit_v0_1": [
+      "05.part",
+      80172,
+      80900
+    ],
+    "ase5_8_deterministic_collision_consolidation_and_final_freeze_v0_1": [
+      "05.part",
+      80901,
+      82810
+    ],
+    "ase5_4_result_M01_f6_04_manuscript_v0_1": [
+      "05.part",
+      82811,
+      83133
+    ],
+    "ase5_4_result_H01_f6_01_historical_v0_1": [
+      "05.part",
+      83134,
+      83201
+    ],
+    "ase5_4_result_H02_f6_04_historical_v0_1": [
+      "05.part",
+      83202,
+      83277
+    ],
+    "ase5_4_result_H03_f6_05_historical_v0_1": [
+      "05.part",
+      83278,
+      83363
+    ],
+    "ase5_3_engineering_erratum_0001_f6_04_engine_v0_1_1": [
+      "05.part",
+      83364,
+      83433
+    ],
+    "ase5_freeze_integration_manifest_v1_0": [
+      "05.part",
+      83434,
+      83660
+    ],
+    "active_research_state_v1_67": [
+      "05.part",
+      83661,
+      86218
+    ],
+    "ase5_freeze_merge_validation_v8_8_38_v0_1": [
+      "05.part",
+      86219,
+      86456
+    ],
+    "integrity_v8_8_38_ase5_freeze_merge_v0_1": [
+      "05.part",
+      86457,
+      86500
+    ],
+    "v8_8_38_ase5_freeze_merge_release_manifest_v0_1": [
+      "05.part",
+      86501,
+      86582
+    ],
+    "root_object_registry_v1_40": [
+      "05.part",
+      86583,
+      94092
+    ],
+    "ase_programme_terminal_closeout_v0_1": [
+      "05.part",
+      94093,
+      94184
+    ],
+    "active_research_state_v1_68": [
+      "05.part",
+      94185,
+      96768
+    ],
+    "ase_terminal_closeout_validation_v8_8_39_v0_1": [
+      "05.part",
+      96769,
+      96940
+    ],
+    "integrity_v8_8_39_ase_terminal_closeout_v0_1": [
+      "05.part",
+      96941,
+      96971
+    ],
+    "v8_8_39_ase_terminal_closeout_release_manifest_v0_1": [
+      "05.part",
+      96972,
+      97017
+    ],
+    "root_object_registry_v1_41": [
+      "05.part",
+      97018,
+      104604
+    ],
+    "unit_ontology_navigation_integration_v0_1": [
+      "05.part",
+      104605,
+      104741
+    ],
+    "active_research_state_v1_69": [
+      "05.part",
+      104742,
+      107347
+    ],
+    "unit_ontology_navigation_merge_validation_v8_8_40_v0_1": [
+      "05.part",
+      107348,
+      107554
+    ],
+    "integrity_v8_8_40_unit_ontology_navigation_merge_v0_1": [
+      "05.part",
+      107555,
+      107591
+    ],
+    "v8_8_40_unit_ontology_navigation_release_manifest_v0_1": [
+      "05.part",
+      107592,
+      107649
+    ],
+    "root_object_registry_v1_42": [
+      "05.part",
+      107650,
+      115334
+    ],
+    "urt0_final_scientific_closeout_v0_1": [
+      "05.part",
+      115335,
+      115532
+    ],
+    "urt0_u1_non_scientific_consistency_audit_v0_1": [
+      "05.part",
+      115533,
+      115644
+    ],
+    "active_research_state_v1_70": [
+      "05.part",
+      115645,
+      118339
+    ],
+    "urt0_closeout_merge_validation_v8_8_41_v0_1": [
+      "05.part",
+      118340,
+      118550
+    ],
+    "integrity_v8_8_41_urt0_closeout_merge_v0_1": [
+      "05.part",
+      118551,
+      118611
+    ],
+    "v8_8_41_urt0_closeout_release_manifest_v0_1": [
+      "05.part",
+      118612,
+      118674
+    ],
+    "root_object_registry_v1_43": [
+      "05.part",
+      118675,
+      126448
+    ],
+    "frontier_pause_missing_carrier_synthesis_v0_1": [
+      "05.part",
+      126449,
+      126950
+    ],
+    "active_research_state_v1_71": [
+      "05.part",
+      126951,
+      129658
+    ],
+    "frontier_pause_missing_carrier_merge_validation_v8_8_42_v0_1": [
+      "05.part",
+      129659,
+      129915
+    ],
+    "integrity_v8_8_42_frontier_pause_missing_carrier_merge_v0_1": [
+      "05.part",
+      129916,
+      130021
+    ],
+    "v8_8_42_frontier_pause_missing_carrier_release_manifest_v0_1": [
+      "05.part",
+      130022,
+      130096
+    ],
+    "root_object_registry_v1_44": [
+      "05.part",
+      130097,
+      138114
+    ],
+    "historical_equivalence_red_thread_synthesis_v0_1": [
+      "05.part",
+      138115,
+      138330
+    ],
+    "active_research_state_v1_72": [
+      "06.part",
+      1,
+      2713
+    ],
+    "historical_equivalence_red_thread_merge_validation_v8_8_43_v0_1": [
+      "06.part",
+      2714,
+      2900
+    ],
+    "integrity_v8_8_43_historical_equivalence_red_thread_merge_v0_1": [
+      "06.part",
+      2901,
+      2956
+    ],
+    "v8_8_43_historical_equivalence_red_thread_release_manifest_v0_1": [
+      "06.part",
+      2957,
+      3017
+    ],
+    "root_object_registry_v1_45": [
+      "06.part",
+      3018,
+      11133
+    ],
+    "frontier_historical_equivalence_red_thread_discussion_v0_1": [
+      "06.part",
+      11134,
+      11415
+    ],
+    "active_research_state_v1_73": [
+      "06.part",
+      11416,
+      14138
+    ],
+    "frontier_historical_equivalence_red_thread_merge_validation_v8_8_44_v0_1": [
+      "06.part",
+      14139,
+      14450
+    ],
+    "integrity_v8_8_44_frontier_historical_equivalence_red_thread_merge_v0_1": [
+      "06.part",
+      14451,
+      14686
+    ],
+    "v8_8_44_frontier_historical_equivalence_red_thread_release_manifest_v0_1": [
+      "06.part",
+      14687,
+      14823
+    ],
+    "root_object_registry_v1_46": [
+      "06.part",
+      14824,
+      23042
+    ],
+    "senior_postfreeze_october_evidence_v0_1": [
+      "06.part",
+      23043,
+      24226
+    ],
+    "senior_november_reconciliation_evidence_v0_1": [
+      "06.part",
+      24227,
+      27880
+    ],
+    "senior_late_november_december_research_v0_1": [
+      "06.part",
+      27881,
+      29717
+    ],
+    "senior_postfreeze_current_scientific_view_v0_1": [
+      "06.part",
+      29718,
+      29819
+    ],
+    "active_research_state_v1_74": [
+      "06.part",
+      29820,
+      32555
+    ],
+    "integrity_v8_8_45_postfreeze_integration_v0_1": [
+      "06.part",
+      32556,
+      33464
+    ],
+    "v8_8_45_postfreeze_integration_release_manifest_v0_1": [
+      "06.part",
+      33465,
+      33521
+    ],
+    "postfreeze_integration_validation_v8_8_45_v0_1": [
+      "06.part",
+      33522,
+      33805
+    ],
+    "root_object_registry_v1_47": [
+      "06.part",
+      33806,
+      42158
+    ],
+    "senior_external_evidence_reconciliation_eer1_v0_1": [
+      "06.part",
+      42159,
+      42605
+    ],
+    "active_research_state_v1_75": [
+      "06.part",
+      42606,
+      45343
+    ],
+    "integrity_v8_8_46_eer1_integration_v0_1": [
+      "06.part",
+      45344,
+      45427
+    ],
+    "v8_8_46_eer1_integration_release_manifest_v0_1": [
+      "06.part",
+      45428,
+      45476
+    ],
+    "eer1_integration_validation_v8_8_46_v0_1": [
+      "06.part",
+      45477,
+      45729
+    ],
+    "root_object_registry_v1_48": [
+      "06.part",
+      45730,
+      54180
+    ],
+    "senior_december_08_research_evidence_v0_1": [
+      "06.part",
+      54181,
+      54547
+    ],
+    "active_research_state_v1_76": [
+      "06.part",
+      54548,
+      57299
+    ],
+    "integrity_v8_8_47_dec08_integration_v0_1": [
+      "06.part",
+      57300,
+      57442
+    ],
+    "v8_8_47_dec08_integration_release_manifest_v0_1": [
+      "06.part",
+      57443,
+      57492
+    ],
+    "dec08_integration_validation_v8_8_47_v0_1": [
+      "06.part",
+      57493,
+      57580
+    ],
+    "root_object_registry_v1_49": [
+      "06.part",
+      57581,
+      66129
+    ],
+    "scientific_question_reconciliation_v1_0": [
+      "06.part",
+      66130,
+      77001
+    ],
+    "senior_postfreeze_current_scientific_view_v0_2": [
+      "06.part",
+      77002,
+      77214
+    ],
+    "active_research_state_v1_77": [
+      "06.part",
+      77215,
+      80165
+    ],
+    "integrity_v8_8_48_question_reconciliation_v0_1": [
+      "06.part",
+      80166,
+      80216
+    ],
+    "v8_8_48_scientific_question_reconciliation_release_manifest_v0_1": [
+      "06.part",
+      80217,
+      80269
+    ],
+    "scientific_question_reconciliation_validation_v8_8_48_v0_1": [
+      "06.part",
+      80270,
+      80329
+    ],
+    "root_object_registry_v1_50": [
+      "06.part",
+      80330,
+      88993
+    ],
+    "senior_scientific_recovery_batch1_evidence_v0_1": [
+      "06.part",
+      88994,
+      89476
+    ],
+    "scientific_question_reconciliation_v1_1": [
+      "06.part",
+      89477,
+      100665
+    ],
+    "senior_postfreeze_current_scientific_view_v0_3": [
+      "06.part",
+      100666,
+      100897
+    ],
+    "active_research_state_v1_78": [
+      "06.part",
+      100898,
+      103869
+    ],
+    "integrity_v8_8_49_scientific_recovery_batch1_v0_1": [
+      "06.part",
+      103870,
+      103920
+    ],
+    "v8_8_49_scientific_recovery_batch1_release_manifest_v0_1": [
+      "06.part",
+      103921,
+      103974
+    ],
+    "scientific_recovery_batch1_validation_v8_8_49_v0_1": [
+      "06.part",
+      103975,
+      104034
+    ],
+    "root_object_registry_v1_51": [
+      "06.part",
+      104035,
+      112830
+    ],
+    "senior_scientific_recovery_batch2_evidence_v0_1": [
+      "06.part",
+      112831,
+      113696
+    ],
+    "scientific_question_reconciliation_v1_2": [
+      "06.part",
+      113697,
+      125934
+    ],
+    "senior_postfreeze_current_scientific_view_v0_4": [
+      "06.part",
+      125935,
+      126282
+    ],
+    "active_research_state_v1_79": [
+      "06.part",
+      126283,
+      129451
+    ],
+    "integrity_v8_8_50_scientific_recovery_batch2_v0_1": [
+      "06.part",
+      129452,
+      129497
+    ],
+    "v8_8_50_scientific_recovery_batch2_release_manifest_v0_1": [
+      "06.part",
+      129498,
+      129554
+    ],
+    "scientific_recovery_batch2_validation_v8_8_50_v0_1": [
+      "06.part",
+      129555,
+      129614
+    ],
+    "root_object_registry_v1_52": [
+      "06.part",
+      129615,
+      138542
+    ],
+    "senior_open_scientific_reconnaissance_v1_0": [
+      "07.part",
+      1,
+      2828
+    ],
+    "senior_independent_reassessment_before_v9_0_v1_0": [
+      "07.part",
+      2829,
+      4496
+    ],
+    "senior_historical_equivalence_by_task_v0_1": [
+      "07.part",
+      4497,
+      4703
+    ],
+    "scientific_question_reconciliation_v1_3": [
+      "07.part",
+      4704,
+      17482
+    ],
+    "senior_postfreeze_current_scientific_view_v0_5": [
+      "07.part",
+      17483,
+      18046
+    ],
+    "active_research_state_v1_80": [
+      "07.part",
+      18047,
+      21232
+    ],
+    "integrity_v9_0_reconnaissance_v0_1": [
+      "07.part",
+      21233,
+      21284
+    ],
+    "v9_0_reconnaissance_release_manifest_v0_1": [
+      "07.part",
+      21285,
+      21334
+    ],
+    "reconnaissance_validation_v9_0_v0_1": [
+      "07.part",
+      21335,
+      21369
+    ],
+    "root_object_registry_v1_53": [
+      "07.part",
+      21370,
+      30453
+    ],
+    "senior_v9_1_scientific_supplement_v0_1": [
+      "07.part",
+      30454,
+      30481
+    ],
+    "senior_post_v9_0_reconciliation_v0_1": [
+      "07.part",
+      30482,
+      31154
+    ],
+    "senior_v9_1_independent_review_v0_1": [
+      "07.part",
+      31155,
+      31176
+    ],
+    "senior_v9_1_shared_evidence_v0_1": [
+      "07.part",
+      31177,
+      31289
+    ],
+    "integrity_v9_1_v0_1": [
+      "07.part",
+      31290,
+      35465
+    ],
+    "v9_1_release_manifest_v0_1": [
+      "07.part",
+      35466,
+      35524
+    ],
+    "v9_1_validation_v0_1": [
+      "07.part",
+      35525,
+      35543
+    ],
+    "root_object_registry_v1_54": [
+      "07.part",
+      35544,
+      44753
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+pieces 138 59
+A 138 [('qokeedy', 38), ('qokedy', 26), ('qokeey', 20), ('qokey', 8), ('okeey', 7), ('okeedy', 5), ('oteedy', 4), ('okedy', 3), ('qoteedy', 3), ('qoteey', 2), ('ol', 2), ('qokeeey', 1)]
+B 59 [('chedy', 24), ('shedy', 11), ('lchedy', 4), ('chdy', 4), ('shey', 3), ('chey', 2), ('sheey', 2), ('cheol', 1), ('lcheey', 1), ('kchdy', 1), ('shdy', 1), ('lshedy', 1)]
+('ch', 'sh') marked in A 0 marked in B 59
+('hd', 'he') marked in A 0 marked in B 59
+component (ch|sh present, hd|he present): {(False, False): 139, (True, True): 59}

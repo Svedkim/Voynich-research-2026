@@ -1,0 +1,20 @@
+{
+ "overall": "CONFIRMED",
+ "axes": {
+  "transcription": "CONFIRMED",
+  "currier": "CONFIRMED",
+  "section": "CONFIRMED"
+ },
+ "specificity": "UNDERPOWERED",
+ "gate": {
+  "label": "UNDERPOWERED",
+  "reasons": [
+   "specificity cannot be evaluated"
+  ],
+  "notes": [
+   "robustness CONFIRMED; specificity closed for now",
+   "no natural-language gating control evaluable",
+   "no message-free/cipher gating control evaluable"
+  ]
+ }
+}

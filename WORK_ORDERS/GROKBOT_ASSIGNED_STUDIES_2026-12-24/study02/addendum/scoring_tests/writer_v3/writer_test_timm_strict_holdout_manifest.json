@@ -1,0 +1,419 @@
+{
+ "note": "comparator corpora only; no Study #2 target computed",
+ "scope": "full",
+ "families": {
+  "timm": {
+   "text_kind": "generator",
+   "zero_shot": false,
+   "pools": {
+    "currierB_strict_holdout": {
+     "K_eff": 20,
+     "files": [
+      {
+       "k": 0,
+       "path": "timm/currierB_strict_holdout/0.jsonl",
+       "sha256": "69a2ea5fa74004f01f4bb11d84e86759a50371fcaf708874a1c57849e47d299e",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1181,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13233,
+        "raw_output_sha256": "99239d0dece7c1230b4f58491dc282300fb57c21ef4488f5286fc6e00c31c7e0",
+        "seed": 20261224
+       }
+      },
+      {
+       "k": 1,
+       "path": "timm/currierB_strict_holdout/1.jsonl",
+       "sha256": "b9d765aa7f0fe4e2d7f7ac97abbff09e26970ddccbcb1a4c5b43813e240572a5",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 983,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13705,
+        "raw_output_sha256": "f5062f7c44e79ef287781ddc2d8c5cbe4182d45d08d3f50909f996f99fdccfec",
+        "seed": 20261225
+       }
+      },
+      {
+       "k": 2,
+       "path": "timm/currierB_strict_holdout/2.jsonl",
+       "sha256": "153fb9f93b5c1e920549b78c3ff67545056582cff76f176d4a4c3cd629669d98",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1134,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13296,
+        "raw_output_sha256": "5e8dbec40391c8616e0e3682533436005c482d63923b434478ee63aa9a2d5bf7",
+        "seed": 20261226
+       }
+      },
+      {
+       "k": 3,
+       "path": "timm/currierB_strict_holdout/3.jsonl",
+       "sha256": "cee6adac339202525992050fa7d17edc05d6d62814a63274725dfffb6b4e8d5b",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1156,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13734,
+        "raw_output_sha256": "967893811d17f694f7f3969b530a23c8d7276d958f771469a2d5e7f7c0b9450f",
+        "seed": 20261227
+       }
+      },
+      {
+       "k": 4,
+       "path": "timm/currierB_strict_holdout/4.jsonl",
+       "sha256": "7520d7426d8c7c7f2791fbfbee1c1d5a5f2962d5fad38cd80f5ca235d370aded",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1026,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13627,
+        "raw_output_sha256": "2f731552545ec2fa0b431b2165fb0739b13b5f5c91a116599f341d55d8349aa1",
+        "seed": 20261228
+       }
+      },
+      {
+       "k": 5,
+       "path": "timm/currierB_strict_holdout/5.jsonl",
+       "sha256": "298672682aeb013cc2e5e548d10b4f10a380a2a54a5676810f5aac98c0d6c683",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1047,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13418,
+        "raw_output_sha256": "a09a11be2dea38086d68c5d6ac6ad4841fd2ff7c75e8c3a7311be0443988df44",
+        "seed": 20261229
+       }
+      },
+      {
+       "k": 6,
+       "path": "timm/currierB_strict_holdout/6.jsonl",
+       "sha256": "dcc360175a6b43a349b46184e808b1e9afacf12e45f566c708f6fd825efb2fd1",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1175,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13083,
+        "raw_output_sha256": "533b081a83c5cd1bffb71dcf61b2462a486a76c058d9d814b8d4e6796ad9a051",
+        "seed": 20261230
+       }
+      },
+      {
+       "k": 7,
+       "path": "timm/currierB_strict_holdout/7.jsonl",
+       "sha256": "0ab51b312266e467b72383ea5096dbc6086250140b427fbeb4b9bdcd8f571169",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1049,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13454,
+        "raw_output_sha256": "49286ee4581edff1d3bab6f95086886c9163d1b5868525edf4d82fcf5f9cc6b0",
+        "seed": 20261231
+       }
+      },
+      {
+       "k": 8,
+       "path": "timm/currierB_strict_holdout/8.jsonl",
+       "sha256": "807575180d4b8a1ec613803da95ebf35a105f3155c92886475adf711e7041979",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1196,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13798,
+        "raw_output_sha256": "b7179c1eab28965dffbe98a1fcd92fa37232d64b3b466ce443e4a1287141a7ac",
+        "seed": 20261232
+       }
+      },
+      {
+       "k": 9,
+       "path": "timm/currierB_strict_holdout/9.jsonl",
+       "sha256": "aaefc986f248447e0fa4bb1eaacb00cfaa786bd005c0e16dc61148c8e73ab33c",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1033,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13556,
+        "raw_output_sha256": "cf580bcb2cc71ec578d2545a326b51f74f7a6b97bf4d784ccd66fa8cef96aa3f",
+        "seed": 20261233
+       }
+      },
+      {
+       "k": 10,
+       "path": "timm/currierB_strict_holdout/10.jsonl",
+       "sha256": "a90afe319220851bd35cca3035d63aa86f3b8c5746af6b5d2e4a5731ba66f25b",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1063,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 12693,
+        "raw_output_sha256": "bc124a41af42634a9818a601ab85ff399affb5ac0c72e03048d019f5f9381e8b",
+        "seed": 20261234
+       }
+      },
+      {
+       "k": 11,
+       "path": "timm/currierB_strict_holdout/11.jsonl",
+       "sha256": "9dae5e4782628a0c053c46a200ab6621b80a328ea49e12ade3f023d4b839ae6e",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1199,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13785,
+        "raw_output_sha256": "4c63ea90865bdb5b0f11a2fb8b220080092a0348fa1dce2d2f5e4d2f05fa98b7",
+        "seed": 20261235
+       }
+      },
+      {
+       "k": 12,
+       "path": "timm/currierB_strict_holdout/12.jsonl",
+       "sha256": "28df81d3242f6f9c62a2b107dd4bbe81b3ecfaa52e16ae32f0b82eb2b31ad6fd",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1282,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 14201,
+        "raw_output_sha256": "1fe3822fec61fa7527cc109c90af1f55e86e6f763c7c5a7ec178688b353609d8",
+        "seed": 20261236
+       }
+      },
+      {
+       "k": 13,
+       "path": "timm/currierB_strict_holdout/13.jsonl",
+       "sha256": "14ae5be88dc4116b9843c46a1aa982c81be64e1a9c32f44fad3e2df3c22d0900",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1140,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13158,
+        "raw_output_sha256": "c0d1ed322f09c40c4d40d7c340812fef9d1eee4b6944c2ed61636e9a514069ac",
+        "seed": 20261237
+       }
+      },
+      {
+       "k": 14,
+       "path": "timm/currierB_strict_holdout/14.jsonl",
+       "sha256": "9c5a9fb5a754f4a68ee15ab4344509f4a1a695c93c773c398967e2aa69fbf2cb",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1162,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13362,
+        "raw_output_sha256": "883eb347f78908358e8effae85734ea25751721412a434ab115febc1546a4510",
+        "seed": 20261238
+       }
+      },
+      {
+       "k": 15,
+       "path": "timm/currierB_strict_holdout/15.jsonl",
+       "sha256": "092f0e6dfe158221ec5a5df75870d20d66fcfeea93ae1266dbcbe1c50eed7db6",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1084,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13368,
+        "raw_output_sha256": "1ceff372caddde7d6a5f1ee6f58809f46b74838645c9448f8cfd97a0311342f2",
+        "seed": 20261239
+       }
+      },
+      {
+       "k": 16,
+       "path": "timm/currierB_strict_holdout/16.jsonl",
+       "sha256": "48eb91773b94978f42250213666c42128c68c89cc3145b5fe9c7ad3b49f09c1b",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1200,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13414,
+        "raw_output_sha256": "46dc023e1462dcc8c56c5686d49c23ba78985f589a298c4bd3d3e491c90c5512",
+        "seed": 20261240
+       }
+      },
+      {
+       "k": 17,
+       "path": "timm/currierB_strict_holdout/17.jsonl",
+       "sha256": "4d44fe9bb41bfd7779582605eff5346b0dd8ce0b86b7e42fe5b729f6c334d5c1",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1118,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13618,
+        "raw_output_sha256": "fed7da9e29cdcef8d29d590ad9a4c167e5e3a83ade8e45210fb8dc8a5331e8c7",
+        "seed": 20261241
+       }
+      },
+      {
+       "k": 18,
+       "path": "timm/currierB_strict_holdout/18.jsonl",
+       "sha256": "cf95be00a04e3a33e20a9b3ee9ab4d856911f047af80ce558d2f801f2aa4f609",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1155,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13932,
+        "raw_output_sha256": "e3c00e1e2f2dc123b269472f9b8ea6bcf66b5fd2540b91366a78a3107ae8b4c8",
+        "seed": 20261242
+       }
+      },
+      {
+       "k": 19,
+       "path": "timm/currierB_strict_holdout/19.jsonl",
+       "sha256": "a2175551e5f64ab2226b3760573a7a59c533e9fb2c8033fbd286d10e53a7392b",
+       "counts": {
+        "lines": 540,
+        "tokens": 4763,
+        "types": 1157,
+        "paragraphs": 92,
+        "bifolios": 9
+       },
+       "info": {
+        "template_tokens": 4763,
+        "stream_tokens_used": 4763,
+        "cyclic_repeats": 0,
+        "stream_tokens_available": 13769,
+        "raw_output_sha256": "35d2af95b19ad526c168ba999394541983be2dfc6b15b34605e79ab17cf10660",
+        "seed": 20261243
+       }
+      }
+     ],
+     "unavailable": [],
+     "seconds": 9.9
+    }
+   }
+  }
+ }
+}

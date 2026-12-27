@@ -1,0 +1,2023 @@
+{
+ "phase": "B",
+ "families": {
+  "markov_char3": {
+   "text_kind": "generator",
+   "strata": {
+    "currierB_primary": {
+     "aggregate": {
+      "K_eff": 20,
+      "T1_whole": {
+       "K_eff": 20,
+       "median": 51.783637398762664,
+       "p2.5": 49.94219203546861,
+       "p97.5": 53.940508564641156,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T1_facing": {
+       "K_eff": 20,
+       "median": 75.10777286591836,
+       "p2.5": 72.84169750486629,
+       "p97.5": 76.648309396157,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T2_ordinary": {
+       "K_eff": 20,
+       "median": 66.75259529139392,
+       "p2.5": 65.69924251723998,
+       "p97.5": 67.40218065858788,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T2_turn": {
+       "K_eff": 20,
+       "median": 66.90402746143158,
+       "p2.5": 64.47730414816112,
+       "p97.5": 69.95596718759644,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_h2": {
+       "K_eff": 20,
+       "median": 2.9556174560014363,
+       "p2.5": 2.930294197390963,
+       "p97.5": 3.00659149900844,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_sd": {
+       "K_eff": 20,
+       "median": 4.476507280556264,
+       "p2.5": 4.315409037468067,
+       "p97.5": 4.660536592353025,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_ttr": {
+       "K_eff": 20,
+       "median": 0.49775647562716707,
+       "p2.5": 0.49122476035080564,
+       "p97.5": 0.5104884764429941,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_V": {
+       "K_eff": 20,
+       "median": 20.0,
+       "p2.5": 20.0,
+       "p97.5": 20.0,
+       "range_is_uncertainty": true,
+       "note": null
+      }
+     },
+     "bands": {
+      "T1": {
+       "abs_whole_diff_pp": 2.972688749316063,
+       "abs_facing_diff_pp": 5.5201439999389805,
+       "facing_minus_whole_pp": 23.3241354671557,
+       "clause1_whole_within_3pp": true,
+       "clause2_facing_within_4pp": false,
+       "clause3_gap_at_least_10pp": true,
+       "pass": false
+      },
+      "T2": {
+       "abs_ordinary_diff_pp": 4.623428206909189,
+       "abs_turn_diff_pp": 15.797073421910525,
+       "drop_pp": -0.15143217003766551,
+       "abs_drop_diff_pp": 11.173645215001336,
+       "clause1_ordinary_within_3pp": false,
+       "clause2_turn_within_3pp": false,
+       "clause3_drop_at_least_6pp": false,
+       "clause4_drop_within_3pp_of_voynich": false,
+       "pass": false
+      },
+      "T4": {
+       "abs_h2_diff_bits": 1.0216290588151304,
+       "abs_sd_diff": 2.6645024478777155,
+       "rel_ttr_diff": 0.4330593071051087,
+       "V_C": 20,
+       "V_V": 21,
+       "text_kind": "generator",
+       "v_clause": "applied: V_C in [20, 30]",
+       "v_clause_ok": true,
+       "clause1_h2_and_V": false,
+       "clause2_sd_within_0.20": false,
+       "clause3_ttr_within_25pct": false,
+       "pass": false
+      }
+     },
+     "status": {
+      "T1": "FAIL",
+      "T2": "FAIL",
+      "T3": "UNDERPOWERED",
+      "T4": "FAIL"
+     },
+     "verdict": {
+      "verdict": "FAIL",
+      "targets_passed": 0,
+      "powered_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "breaking_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "target3": "UNDERPOWERED"
+     },
+     "per_k": [
+      {
+       "T1": {
+        "whole": 51.55378486055777,
+        "facing": 75.13944223107569
+       },
+       "T2": {
+        "ordinary": 67.51269057946271,
+        "turn": 67.36648278881152
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.0125459231148923,
+        "h2_with_space_line_stream": 2.935847480264832,
+        "h2_with_boundaries_vcc": 2.9410327986618006,
+        "word_length_sd": 4.677480826611177,
+        "ttr_N": 4903,
+        "ttr": 0.5086681623495819,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.26382306477093,
+        "facing": 73.45971563981043
+       },
+       "T2": {
+        "ordinary": 66.1196910398442,
+        "turn": 65.62298275068193
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.985809299257812,
+        "h2_with_space_line_stream": 2.9019079993474977,
+        "h2_with_boundaries_vcc": 2.9074940393329074,
+        "word_length_sd": 4.501087496986387,
+        "ttr_N": 4903,
+        "ttr": 0.5031613297980828,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 52.84584980237154,
+        "facing": 76.00790513833992
+       },
+       "T2": {
+        "ordinary": 66.7983003363926,
+        "turn": 66.37040271440866
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+ee"
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.940748379828098,
+        "h2_with_space_line_stream": 2.8577896264285734,
+        "h2_with_boundaries_vcc": 2.866008220855078,
+        "word_length_sd": 4.382873297894951,
+        "ttr_N": 4903,
+        "ttr": 0.4986742810524169,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 52.19869706840391,
+        "facing": 75.1628664495114
+       },
+       "T2": {
+        "ordinary": 67.28003811446307,
+        "turn": 65.2464336771857
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.9909399051169787,
+        "h2_with_space_line_stream": 2.9099127836739864,
+        "h2_with_boundaries_vcc": 2.9146293981570786,
+        "word_length_sd": 4.559004465951194,
+        "ttr_N": 4903,
+        "ttr": 0.5121354272894146,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.562248995983936,
+        "facing": 73.21285140562249
+       },
+       "T2": {
+        "ordinary": 66.79675456527352,
+        "turn": 66.74594071815774
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.983519838224355,
+        "h2_with_space_line_stream": 2.899889487622332,
+        "h2_with_boundaries_vcc": 2.905506702533642,
+        "word_length_sd": 4.641808754488752,
+        "ttr_N": 4903,
+        "ttr": 0.5039771568427494,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.744514106583075,
+        "facing": 75.47021943573668
+       },
+       "T2": {
+        "ordinary": 67.13028990033962,
+        "turn": 69.84168601420089
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+ed"
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.951161447718028,
+        "h2_with_space_line_stream": 2.872717420121619,
+        "h2_with_boundaries_vcc": 2.8797340066153874,
+        "word_length_sd": 4.418757008865972,
+        "ttr_N": 4903,
+        "ttr": 0.4929634917397512,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 52.53651037663336,
+        "facing": 75.05764796310531
+       },
+       "T2": {
+        "ordinary": 65.92882497216179,
+        "turn": 67.53302326482702
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+al"
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.9260456633759415,
+        "h2_with_space_line_stream": 2.8501878607277478,
+        "h2_with_boundaries_vcc": 2.8578223502132483,
+        "word_length_sd": 4.346412633359709,
+        "ttr_N": 4903,
+        "ttr": 0.495818886396084,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.592851592851595,
+        "facing": 75.21367521367522
+       },
+       "T2": {
+        "ordinary": 67.01883276188327,
+        "turn": 65.52425550098667
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+ar"
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.9412064913597415,
+        "h2_with_space_line_stream": 2.864910729361447,
+        "h2_with_boundaries_vcc": 2.872743123135507,
+        "word_length_sd": 4.293993214064221,
+        "ttr_N": 4903,
+        "ttr": 0.4970426269630838,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 52.857142857142854,
+        "facing": 75.7915057915058
+       },
+       "T2": {
+        "ordinary": 66.18437884786968,
+        "turn": 65.86540622514187
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.95204215097446,
+        "h2_with_space_line_stream": 2.8686356293663673,
+        "h2_with_boundaries_vcc": 2.875994711193,
+        "word_length_sd": 4.377905407080038,
+        "ttr_N": 4903,
+        "ttr": 0.49459514582908426,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.199040767386094,
+        "facing": 74.02078337330136
+       },
+       "T2": {
+        "ordinary": 66.36113245028004,
+        "turn": 68.38186417323608
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+dy"
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.9523570276438473,
+        "h2_with_space_line_stream": 2.8729389052395478,
+        "h2_with_boundaries_vcc": 2.878719193823178,
+        "word_length_sd": 4.376508559151014,
+        "ttr_N": 4903,
+        "ttr": 0.49785845400775036,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 53.15243415802075,
+        "facing": 75.17956903431764
+       },
+       "T2": {
+        "ordinary": 66.54531640043841,
+        "turn": 67.82703158889866
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.977684143127158,
+        "h2_with_space_line_stream": 2.8936713652275854,
+        "h2_with_boundaries_vcc": 2.900496719131776,
+        "word_length_sd": 4.524819528813837,
+        "ttr_N": 4903,
+        "ttr": 0.5072404650214155,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 54.314516129032256,
+        "facing": 74.23387096774194
+       },
+       "T2": {
+        "ordinary": 66.200364901164,
+        "turn": 65.4787664023051
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.0000102934170982,
+        "h2_with_space_line_stream": 2.9091046262260205,
+        "h2_with_boundaries_vcc": 2.9148710975673344,
+        "word_length_sd": 4.5669502732369285,
+        "ttr_N": 4903,
+        "ttr": 0.491943707933918,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.989345509893454,
+        "facing": 75.07610350076104
+       },
+       "T2": {
+        "ordinary": 66.70843601751432,
+        "turn": 64.55835412415829
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+ch"
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.934989945512829,
+        "h2_with_space_line_stream": 2.8553481465937134,
+        "h2_with_boundaries_vcc": 2.861873711480947,
+        "word_length_sd": 4.4093401748423595,
+        "ttr_N": 4903,
+        "ttr": 0.4947991025902509,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.44270403957131,
+        "facing": 75.63891178895301
+       },
+       "T2": {
+        "ordinary": 67.10638425639766,
+        "turn": 67.1188033736898
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.965409658527359,
+        "h2_with_space_line_stream": 2.88330846413312,
+        "h2_with_boundaries_vcc": 2.888762733421215,
+        "word_length_sd": 4.495316207424169,
+        "ttr_N": 4903,
+        "ttr": 0.49398327554558435,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.7585931254996,
+        "facing": 75.41966426858514
+       },
+       "T2": {
+        "ordinary": 66.84254562128474,
+        "turn": 66.7271415293567
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+ka"
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.941293974422554,
+        "h2_with_space_line_stream": 2.8584659687531175,
+        "h2_with_boundaries_vcc": 2.86641372200811,
+        "word_length_sd": 4.339079158072318,
+        "ttr_N": 4903,
+        "ttr": 0.4913318376504181,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 49.381188118811885,
+        "facing": 77.22772277227723
+       },
+       "T2": {
+        "ordinary": 66.61759748857222,
+        "turn": 67.81259163914598
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.962957212884712,
+        "h2_with_space_line_stream": 2.8829794046023984,
+        "h2_with_boundaries_vcc": 2.8901223758751904,
+        "word_length_sd": 4.390771748251902,
+        "ttr_N": 4903,
+        "ttr": 0.4976544972465837,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 53.41712490180676,
+        "facing": 72.5058915946583
+       },
+       "T2": {
+        "ordinary": 66.40678974212476,
+        "turn": 64.40397321749703
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.955000263799726,
+        "h2_with_space_line_stream": 2.871999489038143,
+        "h2_with_boundaries_vcc": 2.879004190539942,
+        "word_length_sd": 4.572225668495453,
+        "ttr_N": 4903,
+        "ttr": 0.49112788088925147,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 52.836879432624116,
+        "facing": 74.31048069345941
+       },
+       "T2": {
+        "ordinary": 65.491525058025,
+        "turn": 70.05936443971623
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.961990712187462,
+        "h2_with_space_line_stream": 2.879846645113215,
+        "h2_with_boundaries_vcc": 2.886609403580917,
+        "word_length_sd": 4.502680178294003,
+        "ttr_N": 4903,
+        "ttr": 0.5078523353049154,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.80868167202572,
+        "facing": 73.63344051446946
+       },
+       "T2": {
+        "ordinary": 66.9383073052816,
+        "turn": 67.06211420470541
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.9562346482031465,
+        "h2_with_space_line_stream": 2.8660088829343247,
+        "h2_with_boundaries_vcc": 2.8733291554652727,
+        "word_length_sd": 4.457698353688359,
+        "ttr_N": 4903,
+        "ttr": 0.5001019783805833,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 53.52713178294574,
+        "facing": 74.18604651162791
+       },
+       "T2": {
+        "ordinary": 67.13244501460981,
+        "turn": 67.88924672580663
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4903,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 2.9518333673103383,
+        "h2_with_space_line_stream": 2.866300586506278,
+        "h2_with_boundaries_vcc": 2.8717639233457968,
+        "word_length_sd": 4.5471399588039505,
+        "ttr_N": 4903,
+        "ttr": 0.49949010809708344,
+        "is_fixed_text": false
+       }
+      }
+     ]
+    },
+    "currierB_strict_holdout": {
+     "aggregate": {
+      "K_eff": 20,
+      "T1_whole": {
+       "K_eff": 20,
+       "median": 50.641051982740905,
+       "p2.5": 49.23687888198758,
+       "p97.5": 52.057000749188376,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T1_facing": {
+       "K_eff": 20,
+       "median": 73.18240864901107,
+       "p2.5": 71.44567690557452,
+       "p97.5": 75.80522378677395,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T2_ordinary": {
+       "K_eff": 20,
+       "median": 66.33449791147319,
+       "p2.5": 64.2140619021068,
+       "p97.5": 67.53655691722024,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T2_turn": {
+       "K_eff": 20,
+       "median": 66.27649244099713,
+       "p2.5": 63.43210589201153,
+       "p97.5": 67.37730716283188,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_h2": {
+       "K_eff": 20,
+       "median": 3.551414308143348,
+       "p2.5": 3.5190186399612013,
+       "p97.5": 3.6076554807614807,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_sd": {
+       "K_eff": 20,
+       "median": 6.390328552582492,
+       "p2.5": 6.135605969583788,
+       "p97.5": 6.636674553055417,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_ttr": {
+       "K_eff": 20,
+       "median": 0.6564256275758711,
+       "p2.5": 0.6418508804795804,
+       "p97.5": 0.675571375046834,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_V": {
+       "K_eff": 20,
+       "median": 20.0,
+       "p2.5": 20.0,
+       "p97.5": 20.0,
+       "range_is_uncertainty": true,
+       "note": null
+      }
+     },
+     "bands": {
+      "T1": {
+       "abs_whole_diff_pp": 1.2150965091384478,
+       "abs_facing_diff_pp": 8.410560234471234,
+       "facing_minus_whole_pp": 22.54135666627016,
+       "clause1_whole_within_3pp": true,
+       "clause2_facing_within_4pp": false,
+       "clause3_gap_at_least_10pp": true,
+       "pass": false
+      },
+      "T2": {
+       "abs_ordinary_diff_pp": 5.194661365321565,
+       "abs_turn_diff_pp": 17.491974417092315,
+       "drop_pp": 0.058005470476061305,
+       "abs_drop_diff_pp": 12.29731305177075,
+       "clause1_ordinary_within_3pp": false,
+       "clause2_turn_within_3pp": false,
+       "clause3_drop_at_least_6pp": false,
+       "clause4_drop_within_3pp_of_voynich": false,
+       "pass": false
+      },
+      "T4": {
+       "abs_h2_diff_bits": 1.5067768013926535,
+       "abs_sd_diff": 4.554917617902506,
+       "rel_ttr_diff": 0.4467382328654005,
+       "V_C": 20,
+       "V_V": 21,
+       "text_kind": "generator",
+       "v_clause": "applied: V_C in [20, 30]",
+       "v_clause_ok": true,
+       "clause1_h2_and_V": false,
+       "clause2_sd_within_0.20": false,
+       "clause3_ttr_within_25pct": false,
+       "pass": false
+      }
+     },
+     "status": {
+      "T1": "FAIL",
+      "T2": "FAIL",
+      "T3": "UNDERPOWERED",
+      "T4": "FAIL"
+     },
+     "verdict": {
+      "verdict": "FAIL",
+      "targets_passed": 0,
+      "powered_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "breaking_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "target3": "UNDERPOWERED"
+     },
+     "per_k": [
+      {
+       "T1": {
+        "whole": 50.63694267515923,
+        "facing": 73.00955414012739
+       },
+       "T2": {
+        "ordinary": 67.55030936237753,
+        "turn": 66.42774089118426
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.520180744610875,
+        "h2_with_space_line_stream": 3.4433182000422056,
+        "h2_with_boundaries_vcc": 3.4434180725403154,
+        "word_length_sd": 6.352271430801647,
+        "ttr_N": 2669,
+        "ttr": 0.6620457100037467,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.645161290322584,
+        "facing": 73.70967741935483
+       },
+       "T2": {
+        "ordinary": 64.05744294227745,
+        "turn": 63.88600786006444
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.5231000472588434,
+        "h2_with_space_line_stream": 3.4233301710916644,
+        "h2_with_boundaries_vcc": 3.423864750009118,
+        "word_length_sd": 6.26559840160276,
+        "ttr_N": 2669,
+        "ttr": 0.658298988385163,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.31118881118881,
+        "facing": 72.55244755244755
+       },
+       "T2": {
+        "ordinary": 66.38262704284257,
+        "turn": 65.82701300272052
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.53824978401439,
+        "h2_with_space_line_stream": 3.4573161057193866,
+        "h2_with_boundaries_vcc": 3.458049362232509,
+        "word_length_sd": 6.282927846367811,
+        "ttr_N": 2669,
+        "ttr": 0.6620457100037467,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.25773195876289,
+        "facing": 76.20274914089347
+       },
+       "T2": {
+        "ordinary": 66.90548759457944,
+        "turn": 66.4879008570046
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.5685583879859477,
+        "h2_with_space_line_stream": 3.478307946119643,
+        "h2_with_boundaries_vcc": 3.478540708414643,
+        "word_length_sd": 6.278805242342415,
+        "ttr_N": 2669,
+        "ttr": 0.6564256275758711,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.335559265442406,
+        "facing": 73.53923205342237
+       },
+       "T2": {
+        "ordinary": 67.52135684625691,
+        "turn": 63.151123640510406
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.550411492637533,
+        "h2_with_space_line_stream": 3.4586857377660847,
+        "h2_with_boundaries_vcc": 3.45801731029779,
+        "word_length_sd": 6.593801858788837,
+        "ttr_N": 2669,
+        "ttr": 0.6564256275758711,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 49.673202614379086,
+        "facing": 72.38562091503267
+       },
+       "T2": {
+        "ordinary": 65.71022863247522,
+        "turn": 66.77502398021261
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.560588014694299,
+        "h2_with_space_line_stream": 3.462268848753979,
+        "h2_with_boundaries_vcc": 3.461791917723657,
+        "word_length_sd": 6.260289590918758,
+        "ttr_N": 2669,
+        "ttr": 0.6519295616335706,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 49.642857142857146,
+        "facing": 74.46428571428571
+       },
+       "T2": {
+        "ordinary": 64.96140023870771,
+        "turn": 64.37436384370342
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.555736601522325,
+        "h2_with_space_line_stream": 3.4756569740892056,
+        "h2_with_boundaries_vcc": 3.4775176683323554,
+        "word_length_sd": 6.14626107386731,
+        "ttr_N": 2669,
+        "ttr": 0.6526789059572874,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.1844331641286,
+        "facing": 74.78849407783417
+       },
+       "T2": {
+        "ordinary": 66.2863687801038,
+        "turn": 67.49540226544939
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.5646731421384974,
+        "h2_with_space_line_stream": 3.4802764990951154,
+        "h2_with_boundaries_vcc": 3.481060523428696,
+        "word_length_sd": 6.638594179984417,
+        "ttr_N": 2669,
+        "ttr": 0.6500562008242787,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 52.68292682926829,
+        "facing": 75.36585365853658
+       },
+       "T2": {
+        "ordinary": 66.66731038393709,
+        "turn": 63.74266522261803
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.5652824426639578,
+        "h2_with_space_line_stream": 3.481605412692139,
+        "h2_with_boundaries_vcc": 3.4809262144555575,
+        "word_length_sd": 6.559331373645674,
+        "ttr_N": 2669,
+        "ttr": 0.6571749718995878,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.411184210526315,
+        "facing": 72.86184210526316
+       },
+       "T2": {
+        "ordinary": 66.84266084732266,
+        "turn": 64.8703268691476
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.549202339839579,
+        "h2_with_space_line_stream": 3.4629198275417092,
+        "h2_with_boundaries_vcc": 3.464159311782634,
+        "word_length_sd": 6.234558455150868,
+        "ttr_N": 2669,
+        "ttr": 0.6526789059572874,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.9046052631579,
+        "facing": 71.79276315789474
+       },
+       "T2": {
+        "ordinary": 66.1989956451271,
+        "turn": 65.52571118608851
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.54077738658345,
+        "h2_with_space_line_stream": 3.4559584709068067,
+        "h2_with_boundaries_vcc": 3.4565002201200627,
+        "word_length_sd": 6.4483359898983394,
+        "ttr_N": 2669,
+        "ttr": 0.6508055451479955,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.165837479270316,
+        "facing": 72.88557213930348
+       },
+       "T2": {
+        "ordinary": 65.46206708189223,
+        "turn": 64.17109358147091
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.5296636244590873,
+        "h2_with_space_line_stream": 3.440752060517231,
+        "h2_with_boundaries_vcc": 3.440210093102624,
+        "word_length_sd": 6.125965637136793,
+        "ttr_N": 2669,
+        "ttr": 0.6489321843387036,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 48.869565217391305,
+        "facing": 71.73913043478261
+       },
+       "T2": {
+        "ordinary": 64.95603963383009,
+        "turn": 67.24678099678096
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.5513999856213676,
+        "h2_with_space_line_stream": 3.4672959626348767,
+        "h2_with_boundaries_vcc": 3.4681745063230043,
+        "word_length_sd": 6.414614837578407,
+        "ttr_N": 2669,
+        "ttr": 0.667291120269764,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.0,
+        "facing": 73.44632768361582
+       },
+       "T2": {
+        "ordinary": 64.38716706823399,
+        "turn": 67.18161751770239
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.6072626746344456,
+        "h2_with_space_line_stream": 3.526027419084407,
+        "h2_with_boundaries_vcc": 3.5257027035350594,
+        "word_length_sd": 6.63455286013389,
+        "ttr_N": 2669,
+        "ttr": 0.6762832521543649,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.17006802721088,
+        "facing": 74.82993197278911
+       },
+       "T2": {
+        "ordinary": 66.51450380821473,
+        "turn": 66.12524399081
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+ai"
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.5514286306653284,
+        "h2_with_space_line_stream": 3.4699730954328434,
+        "h2_with_boundaries_vcc": 3.4705840524614926,
+        "word_length_sd": 6.496035231626923,
+        "ttr_N": 2669,
+        "ttr": 0.6526789059572874,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.847457627118644,
+        "facing": 74.83050847457628
+       },
+       "T2": {
+        "ordinary": 66.74092552106814,
+        "turn": 66.77967669123326
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.6080108767811794,
+        "h2_with_space_line_stream": 3.5262441264743307,
+        "h2_with_boundaries_vcc": 3.5261191092350286,
+        "word_length_sd": 6.4902901277706775,
+        "ttr_N": 2669,
+        "ttr": 0.6747845635069314,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.36518771331058,
+        "facing": 71.24573378839591
+       },
+       "T2": {
+        "ordinary": 66.22561524969541,
+        "turn": 67.0054251304251
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.51796721194483,
+        "h2_with_space_line_stream": 3.4323762534478153,
+        "h2_with_boundaries_vcc": 3.4322816183705545,
+        "word_length_sd": 6.559117746419721,
+        "ttr_N": 2669,
+        "ttr": 0.6354439865118022,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.87719298245614,
+        "facing": 71.66666666666667
+       },
+       "T2": {
+        "ordinary": 66.9950114964325,
+        "turn": 65.76494522249236
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.5592419788234837,
+        "h2_with_space_line_stream": 3.4672004454177543,
+        "h2_with_boundaries_vcc": 3.4669725638623534,
+        "word_length_sd": 6.5716828816006565,
+        "ttr_N": 2669,
+        "ttr": 0.6579243162233046,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.49342105263158,
+        "facing": 73.35526315789474
+       },
+       "T2": {
+        "ordinary": 66.65266322524757,
+        "turn": 66.71850489657089
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.543841928742964,
+        "h2_with_space_line_stream": 3.4501459092354647,
+        "h2_with_boundaries_vcc": 3.4524518872845773,
+        "word_length_sd": 6.338405826423507,
+        "ttr_N": 2669,
+        "ttr": 0.6549269389284376,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.01851851851852,
+        "facing": 72.87037037037037
+       },
+       "T2": {
+        "ordinary": 66.04628834001491,
+        "turn": 67.16394258257462
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 2669,
+        "V": 20,
+        "alphabet": "acdefghiklmnopqrstxy",
+        "h2_within_word": 3.551582596867094,
+        "h2_with_space_line_stream": 3.471068255329693,
+        "h2_with_boundaries_vcc": 3.471699833423574,
+        "word_length_sd": 6.366042267586577,
+        "ttr_N": 2669,
+        "ttr": 0.6736605470213564,
+        "is_fixed_text": false
+       }
+      }
+     ]
+    },
+    "currierA_secondary": {
+     "aggregate": {
+      "K_eff": 20,
+      "T1_whole": {
+       "K_eff": 20,
+       "median": 50.60929615916927,
+       "p2.5": 49.07769492191889,
+       "p97.5": 53.0345449174105,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T1_facing": {
+       "K_eff": 20,
+       "median": 68.27379071588521,
+       "p2.5": 65.31056466302368,
+       "p97.5": 71.67067526308952,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T2_ordinary": {
+       "K_eff": 20,
+       "median": 63.464780347914214,
+       "p2.5": 62.38162374381122,
+       "p97.5": 64.42285619070789,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T2_turn": {
+       "K_eff": 20,
+       "median": 62.97967329982984,
+       "p2.5": 59.8422872697362,
+       "p97.5": 66.15249430238389,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_h2": {
+       "K_eff": 20,
+       "median": 3.6015102008612607,
+       "p2.5": 3.557510604168655,
+       "p97.5": 3.640833381668164,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_sd": {
+       "K_eff": 20,
+       "median": 6.442098214074317,
+       "p2.5": 6.082546207616502,
+       "p97.5": 6.750093652550712,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_ttr": {
+       "K_eff": 20,
+       "median": 0.573947313835304,
+       "p2.5": 0.5612735946898983,
+       "p97.5": 0.5865173200580792,
+       "range_is_uncertainty": true,
+       "note": null
+      },
+      "T4_V": {
+       "K_eff": 20,
+       "median": 25.0,
+       "p2.5": 25.0,
+       "p97.5": 25.0,
+       "range_is_uncertainty": true,
+       "note": null
+      }
+     },
+     "bands": {
+      "T1": {
+       "abs_whole_diff_pp": 3.212542921290499,
+       "abs_facing_diff_pp": 4.135859681402451,
+       "facing_minus_whole_pp": 17.664494556715944,
+       "clause1_whole_within_3pp": false,
+       "clause2_facing_within_4pp": false,
+       "clause3_gap_at_least_10pp": true,
+       "pass": false
+      },
+      "T2": {
+       "abs_ordinary_diff_pp": 4.8404087969132235,
+       "abs_turn_diff_pp": 9.833615176557828,
+       "drop_pp": 0.4851070480843731,
+       "abs_drop_diff_pp": 4.9932063796446045,
+       "clause1_ordinary_within_3pp": false,
+       "clause2_turn_within_3pp": false,
+       "clause3_drop_at_least_6pp": false,
+       "clause4_drop_within_3pp_of_voynich": false,
+       "pass": false
+      },
+      "T4": {
+       "abs_h2_diff_bits": 1.475115013295179,
+       "abs_sd_diff": 4.576872828169993,
+       "rel_ttr_diff": 0.39747474747474776,
+       "V_C": 25,
+       "V_V": 24,
+       "text_kind": "generator",
+       "v_clause": "applied: V_C in [20, 30]",
+       "v_clause_ok": true,
+       "clause1_h2_and_V": false,
+       "clause2_sd_within_0.20": false,
+       "clause3_ttr_within_25pct": false,
+       "pass": false
+      }
+     },
+     "status": {
+      "T1": "FAIL",
+      "T2": "FAIL",
+      "T3": "UNDERPOWERED",
+      "T4": "FAIL"
+     },
+     "verdict": {
+      "verdict": "FAIL",
+      "targets_passed": 0,
+      "powered_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "breaking_targets": [
+       "T1",
+       "T2",
+       "T4"
+      ],
+      "target3": "UNDERPOWERED"
+     },
+     "per_k": [
+      {
+       "T1": {
+        "whole": 49.88974641675854,
+        "facing": 67.64057331863286
+       },
+       "T2": {
+        "ordinary": 63.07321740092299,
+        "turn": 62.30275287566399
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.602548175103437,
+        "h2_with_space_line_stream": 3.4642059837719534,
+        "h2_with_boundaries_vcc": 3.4611754270670154,
+        "word_length_sd": 6.589324234112374,
+        "ttr_N": 4821,
+        "ttr": 0.5762289981331674,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.86199342825849,
+        "facing": 69.27710843373494
+       },
+       "T2": {
+        "ordinary": 62.86631478077626,
+        "turn": 66.00753795173034
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.6242437092799937,
+        "h2_with_space_line_stream": 3.4824542035989925,
+        "h2_with_boundaries_vcc": 3.479580709111066,
+        "word_length_sd": 6.718361484029331,
+        "ttr_N": 4821,
+        "ttr": 0.5685542418585355,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 52.649379932356254,
+        "facing": 69.16572717023675
+       },
+       "T2": {
+        "ordinary": 62.22892410887556,
+        "turn": 62.69261413651294
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.554278246159189,
+        "h2_with_space_line_stream": 3.4155799146472203,
+        "h2_with_boundaries_vcc": 3.4139648407012793,
+        "word_length_sd": 6.2657580899744625,
+        "ttr_N": 4821,
+        "ttr": 0.576643849823688,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 53.38302752293578,
+        "facing": 69.95412844036697
+       },
+       "T2": {
+        "ordinary": 63.594219858401736,
+        "turn": 63.266732463146745
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.5610832103896435,
+        "h2_with_space_line_stream": 3.423890646017628,
+        "h2_with_boundaries_vcc": 3.4227596647863887,
+        "word_length_sd": 6.173583981715922,
+        "ttr_N": 4821,
+        "ttr": 0.5608794855839038,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.264550264550266,
+        "facing": 64.97354497354497
+       },
+       "T2": {
+        "ordinary": 62.55039702452957,
+        "turn": 62.58913243581272
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+sy"
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.564272207193712,
+        "h2_with_space_line_stream": 3.4193112989874015,
+        "h2_with_boundaries_vcc": 3.4186325167840685,
+        "word_length_sd": 6.329857140273465,
+        "ttr_N": 4821,
+        "ttr": 0.5619166148102054,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.05422993492408,
+        "facing": 69.14316702819957
+       },
+       "T2": {
+        "ordinary": 62.82159045291017,
+        "turn": 63.66550988069129
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.64392800600858,
+        "h2_with_space_line_stream": 3.504236460242577,
+        "h2_with_boundaries_vcc": 3.5024887807508387,
+        "word_length_sd": 6.433234847779962,
+        "ttr_N": 4821,
+        "ttr": 0.5888819746940469,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.109170305676855,
+        "facing": 69.1593886462882
+       },
+       "T2": {
+        "ordinary": 64.52670292035688,
+        "turn": 66.16095939729885
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.626831086203012,
+        "h2_with_space_line_stream": 3.488276572362646,
+        "h2_with_boundaries_vcc": 3.4866343044525614,
+        "word_length_sd": 6.515288904497796,
+        "ttr_N": 4821,
+        "ttr": 0.5737398879900436,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 49.21497584541063,
+        "facing": 67.8743961352657
+       },
+       "T2": {
+        "ordinary": 63.61290830682547,
+        "turn": 60.75444805478879
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.5970623788267693,
+        "h2_with_space_line_stream": 3.461671808245229,
+        "h2_with_boundaries_vcc": 3.459143356829,
+        "word_length_sd": 6.450961580368672,
+        "ttr_N": 4821,
+        "ttr": 0.5783032565857706,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.68415051311288,
+        "facing": 68.41505131128848
+       },
+       "T2": {
+        "ordinary": 63.33680167940505,
+        "turn": 59.67518601817648
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.6134283931083253,
+        "h2_with_space_line_stream": 3.471143840707298,
+        "h2_with_boundaries_vcc": 3.4701541067349115,
+        "word_length_sd": 6.778803709784341,
+        "ttr_N": 4821,
+        "ttr": 0.5695913710848372,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 49.71098265895954,
+        "facing": 69.88439306358381
+       },
+       "T2": {
+        "ordinary": 63.65282585731002,
+        "turn": 62.00259068734613
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.566465698162345,
+        "h2_with_space_line_stream": 3.4253052094145016,
+        "h2_with_boundaries_vcc": 3.4214807956094377,
+        "word_length_sd": 6.000178697717027,
+        "ttr_N": 4821,
+        "ttr": 0.5776809790499896,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.89873417721519,
+        "facing": 66.7433831990794
+       },
+       "T2": {
+        "ordinary": 63.9404936745545,
+        "turn": 63.967557844243736
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.6106109890645186,
+        "h2_with_space_line_stream": 3.4740235367369907,
+        "h2_with_boundaries_vcc": 3.471541545528064,
+        "word_length_sd": 6.479871763209099,
+        "ttr_N": 4821,
+        "ttr": 0.5756067205973865,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.805585392051555,
+        "facing": 67.72287862513427
+       },
+       "T2": {
+        "ordinary": 63.46036838166883,
+        "turn": 65.06404456679803
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.600454564598782,
+        "h2_with_space_line_stream": 3.456175125326184,
+        "h2_with_boundaries_vcc": 3.4540935844027194,
+        "word_length_sd": 6.494209700288067,
+        "ttr_N": 4821,
+        "ttr": 0.566894835096453,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 52.027748132337244,
+        "facing": 66.64887940234792
+       },
+       "T2": {
+        "ordinary": 63.717127429637856,
+        "turn": 66.14313814484628
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.583043781951867,
+        "h2_with_space_line_stream": 3.4384486622472608,
+        "h2_with_boundaries_vcc": 3.434633993657683,
+        "word_length_sd": 6.476570403400911,
+        "ttr_N": 4821,
+        "ttr": 0.5652354283343705,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.0,
+        "facing": 71.39664804469274
+       },
+       "T2": {
+        "ordinary": 63.6547283191442,
+        "turn": 65.1084425296086
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+ho"
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.6064517963490665,
+        "h2_with_space_line_stream": 3.4660207782644985,
+        "h2_with_boundaries_vcc": 3.4637411027872265,
+        "word_length_sd": 6.2755530971667834,
+        "ttr_N": 4821,
+        "ttr": 0.5749844430616055,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 48.95348837209303,
+        "facing": 71.9186046511628
+       },
+       "T2": {
+        "ordinary": 63.913746056175086,
+        "turn": 63.488621288221395
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.6374130073971775,
+        "h2_with_space_line_stream": 3.495297476563069,
+        "h2_with_boundaries_vcc": 3.4936511675370596,
+        "word_length_sd": 6.590846711632825,
+        "ttr_N": 4821,
+        "ttr": 0.5805849408836341,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 52.42494226327945,
+        "facing": 66.91685912240185
+       },
+       "T2": {
+        "ordinary": 63.46919231415959,
+        "turn": 61.24244722022604
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.606511323709028,
+        "h2_with_space_line_stream": 3.4676434224087016,
+        "h2_with_boundaries_vcc": 3.467224668877244,
+        "word_length_sd": 6.392490382724503,
+        "ttr_N": 4821,
+        "ttr": 0.5839037544077992,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 51.967213114754095,
+        "facing": 65.68306010928961
+       },
+       "T2": {
+        "ordinary": 63.328791051166085,
+        "turn": 64.81230596129755
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.5891365887665643,
+        "h2_with_space_line_stream": 3.449092289044213,
+        "h2_with_boundaries_vcc": 3.4467453026055637,
+        "word_length_sd": 6.3588592419195,
+        "ttr_N": 4821,
+        "ttr": 0.5695913710848372,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 50.534441805225654,
+        "facing": 66.270783847981
+       },
+       "T2": {
+        "ordinary": 62.77308397607801,
+        "turn": 60.02697812672325
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": "aa+lo"
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.6004722266190843,
+        "h2_with_space_line_stream": 3.451600346712385,
+        "h2_with_boundaries_vcc": 3.4508860294064236,
+        "word_length_sd": 6.32998550405731,
+        "ttr_N": 4821,
+        "ttr": 0.5662725575606721,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 52.55102040816327,
+        "facing": 69.84126984126983
+       },
+       "T2": {
+        "ordinary": 64.30807822635902,
+        "turn": 60.25252788876637
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.5639423399228427,
+        "h2_with_space_line_stream": 3.4258188188096277,
+        "h2_with_boundaries_vcc": 3.4228030467752797,
+        "word_length_sd": 6.217211706256148,
+        "ttr_N": 4821,
+        "ttr": 0.561709188964945,
+        "is_fixed_text": false
+       }
+      },
+      {
+       "T1": {
+        "whole": 49.69879518072289,
+        "facing": 68.13253012048193
+       },
+       "T2": {
+        "ordinary": 62.89035014965157,
+        "turn": 60.59779117893154
+       },
+       "T3": {
+        "shows_split": false,
+        "status": "UNDERPOWERED (closed for now)",
+        "selected_digraph": null
+       },
+       "T4": {
+        "tokens": 4821,
+        "V": 25,
+        "alphabet": "abcdefghijklmnopqrstuvxyz",
+        "h2_within_word": 3.607139124532324,
+        "h2_with_space_line_stream": 3.4679467483179316,
+        "h2_with_boundaries_vcc": 3.4664975220526157,
+        "word_length_sd": 6.512300310461846,
+        "ttr_N": 4821,
+        "ttr": 0.5741547396805642,
+        "is_fixed_text": false
+       }
+      }
+     ]
+    }
+   },
+   "cross_arm": {
+    "label": "CONSISTENT",
+    "primary": "FAIL",
+    "currierA": "FAIL"
+   }
+  }
+ },
+ "full_pool_descriptive_5_5": {
+  "note": "DESCRIPTIVE (prereg 5.5): zero-shot families scored on the full 13-bifolio primary Currier B pool; T1/T2 tables trained on the 7 imposed calibration bifolios only; never used for any verdict."
+ },
+ "t3_workers": 6
+}

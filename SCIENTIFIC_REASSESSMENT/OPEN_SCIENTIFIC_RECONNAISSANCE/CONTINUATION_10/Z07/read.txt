@@ -1,0 +1,7 @@
+Use only A.jpg and B.jpg in this folder. Each image shows four consecutive strips of one circle. The narrow strip beneath each broad strip continues the same figures across a full-width white mask. Number figures by head from left to right in each strip. A1,A2,A3,A4 have 4 each. B1,B2,B3,B4 have 5,3,4,4. Row boundaries join, so e.g. x=1430 in previous strip is x=-10 in current strip. Continue beyond edges when needed.
+
+For each figure read the x coordinates at which visible outlines enter the white band at the two rulers. At the upper ruler, mark outer left and right body contours (torso or neck, ignore extended arms, hair, objects). At the lower ruler, mark outer left and right edges of the visible legs taken together. Use approximate integer x, ticks every 25. Mark only defensible edges, including reasonable near-edge continuations. Leave uncertain coordinates blank, independently by side. The concealed shape itself cannot be read. We will interpolate mechanically. If a visible edge is unassignable, don't guess. Mention any issues briefly.
+
+Return one CSV (32 rows sorted by strip then figure) with header
+strip,figure,upperL,upperR,lowerL,lowerR,note
+Use no commas in notes. Report if you see lettering from the concealed band. Work independently, no outside sources.

@@ -1,0 +1,458 @@
+top,bottom,raw_distance,top_resumptions,bottom_resumptions,distinct_shared
+f1v.1,f1v.2,1,oltchey,dcho,0
+f1v.2,f1v.3,1,dcho,dksheey,0
+f1v.3,f1v.4,1,dksheey,sochey,0
+f1v.5,f1v.6,1,dar,dolchey,0
+f1v.6,f1v.7,1,dolchey,ykol,0
+f1v.7,f1v.8,1,ykol,chol,0
+f1v.8,f1v.9,1,chol,shol,0
+f1v.9,f1v.10,1,shol,schody,0
+f2r.1,f2r.2,1,ypchaiin,chkar shor,0
+f2r.2,f2r.3,1,chkar shor,cthey chor chaiin,0
+f2r.3,f2r.4,1,cthey chor chaiin,chtoddy cphy chokaiin,0
+f2r.4,f2r.5,1,chtoddy cphy chokaiin,shodaiin choldan ytchaiin,0
+f2r.5,f2r.6,1,shodaiin choldan ytchaiin,dkol ytoldy dchol,0
+f2r.6,f2r.7,1,dkol ytoldy dchol,choldan,0
+f2r.8,f2r.9,1,yksh,cholyky,0
+f2r.9,f2r.10,1,cholyky,cthey,0
+f2r.10,f2r.11,1,cthey,olsaiin,0
+f2r.11,f2r.12,1,olsaiin,saiin,0
+f2v.1,f2v.2,1,dair,chor,0
+f2v.2,f2v.3,1,chor,chcthy,0
+f2v.5,f2v.6,1,sshey,daiin,0
+f2v.6,f2v.7,1,daiin,chees,0
+f3r.15,f3r.16,1,oporar,soleeg,0
+f3r.18,f3r.19,1,otolom,chor,0
+f4r.1,f4r.2,1,doiin,choraiin,0
+f4r.2,f4r.3,1,choraiin,daiin,0
+f4v.1,f4v.2,1,dlod,choldy,0
+f4v.2,f4v.3,1,choldy,oaram,0
+f4v.3,f4v.4,1,oaram,choaiin,0
+f4v.4,f4v.5,1,choaiin,chodain,0
+f6r.1,f6r.2,1,chopchol,cthor,0
+f6r.2,f6r.3,1,cthor,ykeor,0
+f6r.3,f6r.4,1,ykeor,yaiir,0
+f6r.4,f6r.5,1,yaiir,odam,0
+f6r.5,f6r.6,1,odam,ydaiin,0
+f6v.3,f6v.4,1,rychos,ytody,0
+f6v.4,f6v.5,1,ytody,doldom,0
+f7r.1,f7r.2,1,shey,dchey,0
+f7r.2,f7r.3,1,dchey,ytcheey,0
+f7r.3,f7r.4,1,ytcheey,ychey,0
+f7r.4,f7r.5,1,ychey,otaiin,0
+f7r.6,f7r.7,1,otchor,shody,0
+f7r.7,f7r.8,1,shody,shol,0
+f7r.8,f7r.9,1,shol,shckhy,0
+f7v.7,f7v.8,1,dol,okchor,0
+f7v.8,f7v.9,1,okchor,doldaiin,0
+f8r.1,f8r.2,1,cphol,okche,0
+f8r.2,f8r.3,1,okche,chodaiin,0
+f8r.3,f8r.4,1,chodaiin,dchol,0
+f8r.4,f8r.5,1,dchol,scho,0
+f8r.5,f8r.6,1,scho,shy,0
+f8r.9,f8r.10,1,ofchey,cheocthy,0
+f8r.10,f8r.11,1,cheocthy,ytchody,0
+f8r.11,f8r.12,1,ytchody,chotol,0
+f8r.14,f8r.15,1,sho,chy,0
+f8r.15,f8r.16,1,chy,scheaiin,0
+f8r.16,f8r.17,1,scheaiin,aiin,0
+f8r.17,f8r.18,1,aiin,daiin,0
+f8r.18,f8r.19,1,daiin,shol,0
+f8r.19,f8r.20,1,shol,chal,0
+f8v.1,f8v.2,1,sol,chor,0
+f8v.2,f8v.3,1,chor,chory chear,0
+f8v.3,f8v.4,1,chory chear,dol chean,0
+f8v.4,f8v.5,1,dol chean,otchar,0
+f8v.5,f8v.6,1,otchar,ytchy,0
+f8v.6,f8v.7,1,ytchy,dar,0
+f8v.7,f8v.8,1,dar,chol,0
+f8v.8,f8v.9,1,chol,chokchy,0
+f8v.9,f8v.10,1,chokchy,oeesody,0
+f8v.12,f8v.13,1,shear,chokain,0
+f8v.13,f8v.14,1,chokain,shol,0
+f8v.14,f8v.15,1,shol,chor,0
+f8v.15,f8v.16,1,chor,oteey,0
+f9r.1,f9r.2,1,shor,or,0
+f9r.2,f9r.3,1,or,cthod,0
+f9r.3,f9r.4,1,cthod,ytol,0
+f9r.4,f9r.5,1,ytol,otchol,0
+f9r.6,f9r.7,1,sy shydal,chodar,0
+f9r.7,f9r.8,1,chodar,dal s,0
+f9r.8,f9r.9,1,dal s,daiin,0
+f9v.2,f9v.3,1,oty,oeees,0
+f9v.5,f9v.6,1,ar chty,dain otchy yko,0
+f9v.6,f9v.7,1,dain otchy yko,otal dor daim,0
+f9v.7,f9v.8,1,otal dor daim,daly,0
+f9v.8,f9v.9,1,daly,ytoldy,0
+f10r.6,f10r.7,1,chy,dain,0
+f10r.7,f10r.8,1,dain,chol,0
+f10r.8,f10r.9,1,chol,chodaiin,0
+f10r.9,f10r.10,1,chodaiin,ytoiin,0
+f10r.10,f10r.11,1,ytoiin,otar,0
+f11v.1,f11v.2,1,shol,ykchy,0
+f11v.2,f11v.3,1,ykchy,oky,0
+f11v.3,f11v.4,1,oky,ctho,0
+f11v.4,f11v.6,2,ctho,cthor,0
+f13r.7,f13r.8,1,okchor,s,0
+f13r.8,f13r.9,1,s,okchal,0
+f13v.6,f13v.7,1,oty dairod,dchy shon,0
+f13v.7,f13v.8,1,dchy shon,okchy dytaiin,0
+f13v.8,f13v.9,1,okchy dytaiin,y sho,0
+f14r.9,f14r.10,1,sho,okchydy,0
+f14r.10,f14r.11,1,okchydy,ykeeyky,0
+f14r.11,f14r.12,1,ykeeyky,chodalg,0
+f14v.8,f14v.9,1,okshody dol,dchckhy,0
+f15r.1,f15r.2,1,shy,okor,0
+f15r.2,f15r.3,1,okor,daiin,0
+f15r.3,f15r.4,1,daiin,sol,0
+f15r.4,f15r.5,1,sol,daiin,0
+f15r.5,f15r.6,1,daiin,saiin,0
+f15r.6,f15r.7,1,saiin,sho,0
+f15r.7,f15r.8,1,sho,dain,0
+f15r.8,f15r.9,1,dain,odaiin,0
+f15r.9,f15r.10,1,odaiin,saiiin,0
+f15r.10,f15r.11,1,saiiin,chor,0
+f15r.11,f15r.12,1,chor,cthaiin shan,0
+f15r.12,f15r.13,1,cthaiin shan,sky shorshoty,0
+f15r.13,f15r.14,1,sky shorshoty,ytol,0
+f16r.1,f16r.2,1,daiin chor,oeesordy,0
+f17r.4,f17r.5,1,som,dair,0
+f18r.1,f18r.2,1,octhor,chol,0
+f18r.2,f18r.3,1,chol,ytcharg,0
+f18r.7,f18r.8,1,doldaiin,dary,0
+f22r.4,f22r.5,1,schor,ycholdchy,0
+f22r.7,f22r.8,1,otchy,doxiin,0
+f22r.10,f22r.11,1,opchol,dchchy,0
+f22r.11,f22r.12,1,dchchy,ydaiin,0
+f22v.1,f22v.2,1,sor,dshor,0
+f22v.2,f22v.3,1,dshor,ytchol,0
+f22v.3,f22v.4,1,ytchol,saiin odaiin,0
+f23r.8,f23r.9,1,dal,dal daiin,1
+f23r.9,f23r.10,1,dal daiin,yteain dar,0
+f23v.2,f23v.3,1,otchol,daiin,0
+f23v.3,f23v.4,1,daiin,otchordar,0
+f23v.6,f23v.7,1,otshor,sol,0
+f23v.7,f23v.8,1,sol,chor,0
+f23v.8,f23v.9,1,chor,qoto,0
+f23v.9,f23v.10,1,qoto,otol,0
+f23v.10,f23v.11,1,otol,ol,0
+f25v.6,f25v.7,1,cho,orchaiin,0
+f26r.1,f26r.2,1,ofshod chofochephdy,ykecthey checthedy,0
+f26r.2,f26r.3,1,ykecthey checthedy,ykeedy y,0
+f26r.3,f26r.4,1,ykeedy y,ytedy daiin,0
+f26r.4,f26r.5,1,ytedy daiin,daiin qokeedy,1
+f26r.7,f26r.8,1,aiin shapchedyfchy,ok ol ytedy,0
+f26r.8,f26r.9,1,ok ol ytedy,dy dy ykeechy,0
+f26r.9,f26r.10,1,dy dy ykeechy,otal,0
+f27r.1,f27r.2,1,shod,dchol,0
+f27r.2,f27r.3,1,dchol,daiin,0
+f27r.3,f27r.4,1,daiin,chos,0
+f27r.4,f27r.5,1,chos,daiin,0
+f27r.5,f27r.6,1,daiin,shy,0
+f27r.7,f27r.8,1,chals,chol,0
+f27r.8,f27r.9,1,chol,chytolg,0
+f27v.4,f27v.5,1,o,chotchy,0
+f27v.5,f27v.6,1,chotchy,dchschy sotchdy,0
+f27v.6,f27v.7,1,dchschy sotchdy,dchd chschsy otchdy,0
+f28r.1,f28r.2,1,otchol,dchar,0
+f28r.2,f28r.3,1,dchar,chotchy,0
+f28r.3,f28r.4,1,chotchy,otol,0
+f28r.4,f28r.5,1,otol,shocthody,0
+f28r.5,f28r.6,1,shocthody,cho,0
+f28r.6,f28r.7,1,cho,dshor,0
+f28r.7,f28r.8,1,dshor,shol,0
+f28v.7,f28v.8,1,tco chy,yk chy daiin,1
+f29r.5,f29r.6,1,shos,qokaiiin,0
+f29r.6,f29r.7,1,qokaiiin,choty,0
+f29r.7,f29r.8,1,choty,daiin,0
+f29v.1,f29v.2,1,cho,ytchor,0
+f29v.2,f29v.3,1,ytchor,s,0
+f29v.3,f29v.4,1,s,shot,0
+f29v.5,f29v.6,1,chshy shy,dar chs shody,0
+f29v.6,f29v.7,1,dar chs shody,shdy chocthy,0
+f29v.7,f29v.8,1,shdy chocthy,chcti chy,0
+f29v.8,f29v.9,1,chcti chy,ykeeb oaiin,0
+f29v.10,f29v.11,1,cti chyd chykar,dar chyt otody,0
+f30r.8,f30r.9,1,dcheorchey,chor,0
+f30r.9,f30r.10,1,chor,chctho,0
+f30r.10,f30r.11,1,chctho,ydey sor,0
+f30r.11,f30r.12,1,ydey sor,chor ychdain,0
+f32r.1,f32r.2,1,sho,dshodar,0
+f32r.2,f32r.3,1,dshodar,dcheodain,0
+f32r.3,f32r.4,1,dcheodain,daiin,0
+f32v.1,f32v.2,1,ochofchody,dain,0
+f32v.2,f32v.3,1,dain,shokey,0
+f32v.3,f32v.4,1,shokey,dcho,0
+f32v.4,f32v.5,1,dcho,dchol,0
+f32v.7,f32v.8,1,shckhy,otchy shan,0
+f32v.8,f32v.9,1,otchy shan,daiin,0
+f32v.9,f32v.10,1,daiin,ar,0
+f33v.1,f33v.2,1,ydain sheky,oky otal ytam,0
+f33v.2,f33v.3,1,oky otal ytam,dyky ckhdy okardy,0
+f33v.3,f33v.4,1,dyky ckhdy okardy,qokar otody ykedy,0
+f33v.4,f33v.5,1,qokar otody ykedy,chckhy cthy ykar,0
+f33v.5,f33v.6,1,chckhy cthy ykar,okar,0
+f33v.7,f33v.8,1,cheol chdyshdy,daiin dar,0
+f33v.8,f33v.9,1,daiin dar,araiin okain,0
+f34r.1,f34r.2,1,yfody,octhedy,0
+f34r.2,f34r.3,1,octhedy,dar,0
+f34r.3,f34r.4,1,dar,shy oltchedy,0
+f34r.4,f34r.5,1,shy oltchedy,okes ykeedl,0
+f34r.5,f34r.6,1,okes ykeedl,chesy daiin,0
+f34r.6,f34r.7,1,chesy daiin,olchy ykchy ykedy,0
+f34r.7,f34r.8,1,olchy ykchy ykedy,olk checkhy ysair,0
+f34r.8,f34r.9,1,olk checkhy ysair,ar chct aikhy or,0
+f34r.10,f34r.11,1,otchdy,cheky otchedy,0
+f34r.11,f34r.12,1,cheky otchedy,qokar,0
+f34r.12,f34r.13,1,qokar,okaly,0
+f34r.13,f34r.14,1,okaly,chody,0
+f34r.14,f34r.15,1,chody,cholchedy,0
+f35r.11,f35r.12,1,dairaldy,chetchaiin,0
+f35r.12,f35r.13,1,chetchaiin,oteey,0
+f35r.13,f35r.14,1,oteey,shol,0
+f36r.4,f36r.5,1,cy chy,o r chy chytaroiin,1
+f36r.5,f36r.6,1,o r chy chytaroiin,dain dan,0
+f36r.6,f36r.7,1,dain dan,ytorory sold,0
+f36v.3,f36v.4,1,otaiin,daiin,0
+f37r.8,f37r.9,1,shor,otcho,0
+f37r.9,f37r.10,1,otcho,ychey,0
+f38r.1,f38r.2,1,oky,ytoiin,0
+f38r.2,f38r.3,1,ytoiin,otaiin,0
+f38r.3,f38r.4,1,otaiin,chy,0
+f38r.4,f38r.5,1,chy,chor,0
+f38r.5,f38r.6,1,chor,daiin,0
+f38v.1,f38v.2,1,chor,okeaiin,0
+f38v.2,f38v.3,1,okeaiin,dair,0
+f38v.3,f38v.4,1,dair,oky,0
+f38v.4,f38v.5,1,oky,cheod,0
+f38v.5,f38v.6,1,cheod,dain,0
+f38v.6,f38v.7,1,dain,dain,1
+f39v.7,f39v.8,1,olaiir,shek,0
+f39v.8,f39v.9,1,shek,shody,0
+f39v.9,f39v.10,1,shody,qokain,0
+f39v.10,f39v.11,1,qokain,ykeedy,0
+f39v.11,f39v.12,1,ykeedy,okar,0
+f39v.12,f39v.13,1,okar,lchdy,0
+f40r.1,f40r.2,1,qoky,ykchey,0
+f40r.2,f40r.3,1,ykchey,otor,0
+f40r.3,f40r.4,1,otor,qokol,0
+f40r.4,f40r.5,1,qokol,okol,0
+f40r.5,f40r.6,1,okol,olshedy,0
+f40r.6,f40r.7,1,olshedy,ycheey,0
+f40r.8,f40r.9,1,kcheo,dain,0
+f40r.9,f40r.10,1,dain,ychey,0
+f40v.13,f40v.14,1,daiin,qokees,0
+f40v.14,f40v.15,1,qokees,sheod,0
+f40v.15,f40v.16,1,sheod,yteey,0
+f40v.16,f40v.17,1,yteey,okees,0
+f40v.17,f40v.18,1,okees,qokey,0
+f41r.1,f41r.2,1,opshes,dor,0
+f41r.2,f41r.3,1,dor,qokedy,0
+f41r.3,f41r.4,1,qokedy,ytedy,0
+f41r.4,f41r.5,1,ytedy,dchedy,0
+f41r.6,f41r.7,1,chkeeod ypchedpy,okedy,0
+f41r.7,f41r.8,1,okedy,qokedy,0
+f41r.8,f41r.9,1,qokedy,chckheody,0
+f41r.9,f41r.10,1,chckheody,ykedy,0
+f41v.2,f41v.3,1,ypchedy,daiin,0
+f41v.3,f41v.4,1,daiin,lkeeody,0
+f41v.4,f41v.5,1,lkeeody,oteedy,0
+f41v.5,f41v.6,1,oteedy,oteol,0
+f41v.6,f41v.7,1,oteol,ykeoaiin,0
+f42r.10,f42r.11,1,sholdain,chy,0
+f42r.11,f42r.12,1,chy,dain,0
+f42r.12,f42r.13,1,dain,cheam,0
+f42r.13,f42r.14,1,cheam,dam,0
+f42v.1,f42v.2,1,chol,dain,0
+f42v.2,f42v.3,1,dain,dl,0
+f42v.3,f42v.4,1,dl,odaiil ykchy,0
+f42v.4,f42v.5,1,odaiil ykchy,sary okol,0
+f42v.5,f42v.6,1,sary okol,sy saiin,0
+f42v.6,f42v.7,1,sy saiin,chekeesshy,0
+f42v.9,f42v.10,1,sho,ctchy,0
+f42v.10,f42v.11,1,ctchy,shey,0
+f42v.11,f42v.12,1,shey,chkchy,0
+f42v.12,f42v.13,1,chkchy,chokeey,0
+f42v.13,f42v.14,1,chokeey,sarar,0
+f45v.2,f45v.3,1,okchol,ykaryd,0
+f45v.5,f45v.6,1,shoto otytam,ytchdy dy,0
+f45v.6,f45v.7,1,ytchdy dy,ytchom,0
+f45v.7,f45v.8,1,ytchom,otor,0
+f45v.8,f45v.9,1,otor,saykchom,0
+f45v.9,f45v.10,1,saykchom,ytchord,0
+f47v.1,f47v.2,1,sary,daiiy,0
+f47v.2,f47v.3,1,daiiy,daiin,0
+f47v.3,f47v.4,1,daiin,cthy,0
+f47v.4,f47v.5,1,cthy,sary,0
+f47v.5,f47v.6,1,sary,chol,0
+f47v.10,f47v.11,1,chol,dchy,0
+f47v.11,f47v.12,1,dchy,chochy,0
+f47v.12,f47v.13,1,chochy,dcheey,0
+f48v.2,f48v.3,1,okain,okeeor,0
+f48v.3,f48v.4,1,okeeor,yteedy,0
+f48v.4,f48v.5,1,yteedy,dain,0
+f48v.5,f48v.6,1,dain,otal,0
+f48v.7,f48v.8,1,ypchedy shedy,okedy otoly,0
+f48v.8,f48v.9,1,okedy otoly,otchedy otchdy,0
+f48v.9,f48v.10,1,otchedy otchdy,ykeol ytchedal,0
+f48v.10,f48v.11,1,ykeol ytchedal,ykal,0
+f49v.28,f49v.30,2,chotchy,okchokol,0
+f49v.30,f49v.32,2,okchokol,dcho,0
+f49v.36,f49v.38,2,chotchody,daiin,0
+f49v.38,f49v.40,2,daiin,chokchy,0
+f49v.40,f49v.42,2,chokchy,cho,0
+f49v.42,f49v.44,2,cho,chetcho,0
+f49v.44,f49v.46,2,chetcho,chctho,0
+f49v.46,f49v.48,2,chctho,chaiind,0
+f49v.48,f49v.50,2,chaiind,chokoran,0
+f50r.9,f50r.10,1,ykeey,opalkechckhy,0
+f50v.9,f50v.10,1,otaiin,ykeeodar,0
+f51r.14,f51r.15,1,cphodal s,otal,0
+f51v.1,f51v.2,1,dscheey,qokey,0
+f51v.2,f51v.3,1,qokey,dchol,0
+f51v.3,f51v.4,1,dchol,oteodaiin,0
+f51v.4,f51v.5,1,oteodaiin,ykol,0
+f51v.5,f51v.6,1,ykol,otykol,0
+f51v.6,f51v.7,1,otykol,ycthol,0
+f52r.2,f52r.3,1,otardl,ytoldy,0
+f52r.3,f52r.4,1,ytoldy,ychcthod,0
+f52r.4,f52r.5,1,ychcthod,ytchdam,0
+f52r.5,f52r.6,1,ytchdam,okchol,0
+f52r.6,f52r.7,1,okchol,ykeey,0
+f53r.5,f53r.6,1,otcho,ykchdy,0
+f53r.6,f53r.7,1,ykchdy,ykchody,0
+f53r.7,f53r.8,1,ykchody,ykeeod,0
+f54r.1,f54r.2,1,opcheol,sockhody,0
+f54r.2,f54r.3,1,sockhody,ytchey,0
+f54r.3,f54r.4,1,ytchey,chey ctheotol,0
+f54r.6,f54r.7,1,she,sol,0
+f54r.7,f54r.8,1,sol,okeam,0
+f54r.8,f54r.9,1,okeam,ssho,0
+f54r.9,f54r.10,1,ssho,ytchor,0
+f54r.10,f54r.11,1,ytchor,or,0
+f55v.1,f55v.2,1,otoldaiin,okeody,0
+f55v.2,f55v.3,1,okeody,saraiin,0
+f55v.3,f55v.4,1,saraiin,ochedy,0
+f55v.4,f55v.5,1,ochedy,daiin,0
+f55v.7,f55v.8,1,ch,otarchoxar,0
+f55v.8,f55v.9,1,otarchoxar,oraiin,0
+f55v.9,f55v.10,1,oraiin,ytaiin,0
+f55v.10,f55v.11,1,ytaiin,aiin,0
+f55v.11,f55v.12,1,aiin,ar,0
+f57r.7,f57r.8,1,oteeod,okchy,0
+f57r.8,f57r.9,1,okchy,dcheckhey,0
+f57r.9,f57r.10,1,dcheckhey,scheos,0
+f65v.1,f65v.2,1,dchepain,yteo,0
+f65v.2,f65v.3,1,yteo,sas,0
+f65v.4,f65v.5,1,yteey,shckhy,0
+f65v.5,f65v.6,1,shckhy,ykchedy,0
+f75r.1,f75r.2,1,okeey,ssheol,0
+f75r.2,f75r.3,1,ssheol,orchey,0
+f75r.3,f75r.4,1,orchey,ykeey,0
+f75r.4,f75r.5,1,ykeey,ckhey,0
+f75r.5,f75r.6,1,ckhey,dar,0
+f75r.6,f75r.7,1,dar,ytain,0
+f75r.7,f75r.8,1,ytain,dsheckhy,0
+f75r.8,f75r.9,1,dsheckhy,qokedy,0
+f75r.9,f75r.10,1,qokedy,shey,0
+f75r.10,f75r.11,1,shey,qokeedy,0
+f75r.11,f75r.12,1,qokeedy,shey,0
+f75r.12,f75r.13,1,shey,qokedy,0
+f75r.13,f75r.14,1,qokedy,olshedy,0
+f75r.14,f75r.15,1,olshedy,saiin sol,0
+f75r.15,f75r.16,1,saiin sol,shokain okshedy,0
+f75r.16,f75r.17,1,shokain okshedy,dal shal shykol,0
+f75r.17,f75r.18,1,dal shal shykol,otain,0
+f75r.18,f75r.19,1,otain,shey,0
+f75r.19,f75r.20,1,shey,ydain,0
+f75r.20,f75r.21,1,ydain,ysheor,0
+f75r.21,f75r.22,1,ysheor,orshey,0
+f75r.22,f75r.23,1,orshey,sshey,0
+f75r.23,f75r.24,1,sshey,sain,0
+f75r.24,f75r.25,1,sain,qokeedy,0
+f75r.25,f75r.26,1,qokeedy,darajy,0
+f75r.27,f75r.28,1,dar,l,0
+f75v.1,f75v.3,2,dain,daiin,0
+f75v.3,f75v.5,2,daiin,dlshedy,0
+f75v.5,f75v.7,2,dlshedy,shedy,0
+f75v.7,f75v.10,3,shedy,dchedy,0
+f75v.10,f75v.12,2,dchedy,sol,0
+f75v.12,f75v.13,1,sol,sshedy,0
+f75v.13,f75v.14,1,sshedy,sorchedy,0
+f75v.14,f75v.15,1,sorchedy,qokar,0
+f75v.15,f75v.16,1,qokar,or,0
+f75v.16,f75v.17,1,or,saiin,0
+f76v.1,f76v.2,1,opakorols,shey,0
+f76v.2,f76v.3,1,shey,oteedy,0
+f76v.3,f76v.4,1,oteedy,otchy,0
+f76v.4,f76v.5,1,otchy,otedy,0
+f76v.5,f76v.6,1,otedy,cheedy,0
+f82r.1,f82r.2,1,okeeor,qokeedy,0
+f82r.2,f82r.3,1,qokeedy,solkaiin,0
+f82r.3,f82r.4,1,solkaiin,oteey,0
+f82r.4,f82r.5,1,oteey,cthol,0
+f86v3.15,f86v3.16,1,chedaly,saraldy,0
+f87v.1,f87v.2,1,oldar,dcheoky,0
+f87v.2,f87v.3,1,dcheoky,yteeor,0
+f87v.3,f87v.4,1,yteeor,ykeeor,0
+f87v.4,f87v.5,1,ykeeor,eoiin,0
+f87v.5,f87v.6,1,eoiin,oteos,0
+f87v.6,f87v.7,1,oteos,qokeod,0
+f87v.7,f87v.8,1,qokeod,yteodaiin,0
+f87v.10,f87v.11,1,cheorchepcheol,lseeey,0
+f87v.11,f87v.12,1,lseeey,scheol,0
+f87v.12,f87v.13,1,scheol,saral,0
+f87v.13,f87v.14,1,saral,ain,0
+f87v.14,f87v.15,1,ain,arolor al,0
+f89r1.9,f89r1.10,1,oiiin,chol,0
+f90r2.1,f90r2.2,1,soeeol,scheey,0
+f90r2.2,f90r2.3,1,scheey,saiin,0
+f90r2.3,f90r2.4,1,saiin,al,0
+f90r2.4,f90r2.5,1,al,olcheo,0
+f90v2.1,f90v2.2,1,shese,qokchas,0
+f90v2.2,f90v2.3,1,qokchas,shy,0
+f90v2.5,f90v2.6,1,dshcheal,ykeeoldarchody,0
+f90v2.6,f90v2.7,1,ykeeoldarchody,oteey,0
+f90v1.1,f90v1.2,1,shckheo otol cheor,oraiin ykeeol octheody,0
+f90v1.2,f90v1.3,1,oraiin ykeeol octheody,sals sol yteey,0
+f90v1.3,f90v1.4,1,sals sol yteey,sy s olcheey,0
+f90v1.4,f90v1.5,1,sy s olcheey,okeeody sy olcheey,2
+f90v1.7,f90v1.8,1,shokol yteody,cheol,0
+f90v1.8,f90v1.9,1,cheol,sor,0
+f90v1.9,f90v1.10,1,sor,oeey,0
+f93r.2,f93r.3,1,ofchoshy,schodchy,0
+f93r.3,f93r.4,1,schodchy,otol,0
+f93r.4,f93r.5,1,otol,chodain,0
+f93v.1,f93v.2,1,opchy otchdal,oky daiin dar,0
+f93v.2,f93v.3,1,oky daiin dar,daiin otal dair,1
+f93v.3,f93v.4,1,daiin otal dair,chol cty ykchy,0
+f93v.4,f93v.5,1,chol cty ykchy,olo,0
+f93v.5,f93v.6,1,olo,dar,0
+f93v.6,f93v.7,1,dar,shodain,0
+f93v.7,f93v.8,1,shodain,dsheog,0
+f93v.8,f93v.9,1,dsheog,ytchol sar dar,0
+f94r.7,f94r.8,1,oxockhhy,osain,0
+f94v.1,f94v.2,1,opchackhy,ykeedy,0
+f94v.2,f94v.3,1,ykeedy,chdy,0
+f94v.3,f94v.4,1,chdy,okchy,0
+f94v.5,f94v.6,1,chorchor,otor,0
+f94v.8,f94v.9,1,otchy,ypchdair,0
+f94v.9,f94v.10,1,ypchdair,otody,0
+f94v.10,f94v.11,1,otody,ykol,0
+f95v2.4,f95v2.5,1,okalaiin,okaiinar,0
+f95v2.5,f95v2.6,1,okaiinar,shedain okain,0
+f95v2.6,f95v2.7,1,shedain okain,ytasal,0
+f96r.11,f96r.12,1,s aiin,dy d chs archeody,0
+f96v.1,f96v.2,1,opar,saro qochesycheom,0
+f96v.2,f96v.3,1,saro qochesycheom,cth ytchey,0
+f99v.10,f99v.11,1,ok,qkholdy,0
+f99v.11,f99v.12,1,qkholdy,otockey,0
+f99v.12,f99v.13,1,otockey,qokor,0
+f99v.37,f99v.38,1,okoly,ykey,0
+f99v.38,f99v.39,1,ykey,okeol,0
+f99v.39,f99v.40,1,okeol,olaldy,0
+f99v.40,f99v.41,1,olaldy,aiidaiim,0
+f99v.41,f99v.42,1,aiidaiim,ykeol,0
+f101v.19,f101v.20,1,dorar okoraiin,okeeody chodaiin,0
+f102r1.8,f102r1.9,1,chofol,oteeody,0
+f102r1.16,f102r1.17,1,soraiin s,oldaiin,0

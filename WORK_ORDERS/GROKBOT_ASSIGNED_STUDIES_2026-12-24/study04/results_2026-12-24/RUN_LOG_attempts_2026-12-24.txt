@@ -1,0 +1,14 @@
+Study #4 authorized run attempt log (GBBC-196)
+Attempt 1: started 2026-12-24 20:17:37 Oslo, runner s4_run_study04.py --out run_2026-12-24 (STUDY04_AUTHORIZED=1, PYTHONDONTWRITEBYTECODE=1).
+  It wrote sanity.json (S1b/S2 exact, ok) and partial control_corpora for the included_all stratum, then stopped:
+  no s4 process was alive at 20:17:48 and no further files were written after 20:17:39. The launching tool call returned "Aborted".
+  The kernel OOM event is timestamped 20:17:25 Oslo, before this attempt started, so OOM is not confirmed as the cause; the process
+  most likely died when the launching call was aborted. No scoring output (no robustness_arms/controls/study04_result) was produced.
+  Partial folder run_2026-12-24/ kept untouched.
+Attempt 2: see below.
+Attempt 2: started 20:18:28 Oslo in fresh folder run_2026-12-24b/, detached with setsid; locked parameters unchanged.
+Attempt 2 outcome: finished 20:30:55 Oslo with status STOPPED_PRESCORING_CHECK, gate NOT_RUN. Nothing was scored.
+  All 16 failures are "<generator>/<stratum>: empty stream" for cardan_rugg, markov_char2/3, markov_word2 (remaining_not_fitting)
+  and naibbe, timm (all six strata). Cause read from code: s4_prescoring.py l.44 tests top-level info['stream_len'], which
+  generator controls do not record (they record stream_len per corpus in per_corpus). The generator corpus files are non-empty
+  and every per-corpus stream_len is > 0 and complete. No code was changed and nothing was rerun.

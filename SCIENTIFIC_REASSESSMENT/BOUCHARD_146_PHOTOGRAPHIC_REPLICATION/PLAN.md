@@ -1,0 +1,19 @@
+# Study 146 · Plan before joining the photographic readings
+
+15 December 2026 · Standalone author-commissioned check. Senior v8.8.50 stays paused. No change to prior records or Junior.
+
+**Question.** Within interior paragraph-opening lines, does the end of the preceding line predict (a) whether a tall glyph has one main leg, and (b) how high a glyph of the same type is drawn? Neither contrast identifies what a glyph meant or whether glyphs were interchangeable.
+
+## Dependencies and timing
+
+The coordinator knows [the published results](https://github.com/alxbouchard/voynich-research/blob/60f94b7a95dd80cea1a5ba2f0c4f37c50a3feabe/research/2026-12-15-blanc-au-dessus/RAPPORT.md), inspected the source tables in the earlier review and looked at a line and a sample plate for orientation. Image preparation and separate readings have started. This plan is recorded before the coordinator has viewed the returned measurements or computed any new contrast. It is a replication on the same material.
+
+Use all 21 Yale page sides from the project's canonical TIFF parts 12 and 13. Inherit Bouchard's 186-line frame and 949 locations from the Ryan Allen map, using line anchors, horizontal centres and lower box edges for cropping. Do not use the old heights, endpoint positions or outcomes as substitutes for new readings. The sample selection, positions and some implied geometry remain shared. Readers are separate AI contexts of the same model, without prior answers or exposure labels. The upper line may be partly visible on glyph crops. The line reader sees the surrounding text. This is partial masking.
+
+## Frozen comparisons
+
+1. Read the upper endpoint from the page independently. Include numeric high and low readings, exclude rejects and missing. Drop their lines from the endpoint pool. Retain all other endpoints even for lines with no measured tall glyphs. Use the signed zone −1 at least 60 pixels before the endpoint, +1 at least 60 beyond, 0 in between. This models the span, including internal gaps.
+2. Two readers classify shuffled TIFF crops. Use their agreed single/double stem counts. For total height use visual top-to-bottom measurements on separate ruler plates with positive values, both readers agreeing on legs and a specific k/t/p/f from reader A. Remove the mean log height within glyph and page side. For both outcomes centre within the lower line. Keep every valid target, including zeros in the buffer. Report exclusions, agreement, raw rates and height ratios.
+3. For each target subtract the average zone it would have under every eligible endpoint on its page. Sum products of this weight and centred outcome. Randomly permute whole endpoints without replacement within page, jointly for all signs of a line. Use 19,999 draws, seed 146261215, one-sided add-one tail. For each endpoint of inference use Bouchard's rule of p ≤ .005, positive contributions on at least five of six bifolios and a positive total leaving out any one. Report results separately. Less than 80% coverage of intended lines for endpoints or targets for either primary outcome warrants a qualified result for the affected test.
+4. Secondary crossbar check with an independent pixel detector on TIFFs. For agreed double stems with reader A identifying k/t, compare medians within sign and line across the two outer zones. Report counts, ratios and detector limitations. Inspect overlaid locations. Also check alternative buffer widths (40 and 80), high confidence endpoints, individual readers for leg count, displacement by one line on the same side, and sensitivity to excluding f104r and f113r. Verify the analysis on source data separately. Additional checks are exploratory.
+5. Preserve the raw decisions and code. Do not manually repair cases based on their contribution. Check for concentrated effects, contamination from other lines, masking limitations and page gradients. No generalization to unseen hands or manuscripts.

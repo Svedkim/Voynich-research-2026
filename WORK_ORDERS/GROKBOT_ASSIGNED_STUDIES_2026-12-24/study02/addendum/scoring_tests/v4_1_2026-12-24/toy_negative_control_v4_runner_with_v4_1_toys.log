@@ -1,0 +1,107 @@
+PASS T1 toy swap count = 6 
+PASS T1 toy whole = (5 wins + 0.5*1 tie)/6 = 91.666..% 
+PASS T1 toy facing = (5 wins + 0.5*1 tie)/6 = 91.666..% 
+PASS T1 toy facing-specific training lowers facing score below whole? (records signs) 
+PASS T1 identical interior groups and unequal lengths skipped -> 0 swaps 
+PASS T1 line of 3 tokens has no interior pair 
+PASS T1 exit ramp: whole 66% -> abort 
+PASS T1 exit ramp: whole 55 >= facing 54 -> abort 
+PASS T1 exit ramp: whole 55 < facing 71 -> no abort 
+PASS T1 band pass (diff 2, 1, gap 13) 
+PASS T1 band fail gap 9 
+PASS T2 training counts at ordinary spaces 
+PASS T2 ordinary: 3 joins eligible, 3 choices, all ties -> 50% 
+PASS T2 adjacent turns share a line -> no eligible turn pair 
+PASS T2 four-line paragraph: exactly one disjoint turn pair 
+PASS T2 hand case: recorded pair preferred -> 100% 
+PASS T2 hand case 2 -> 100% 
+PASS T2 hand case 3: crossed preferred -> 0% 
+PASS T2 marked join separated 
+PASS T2 band pass 
+PASS T2 band fail drop < 6 
+PASS T2 band fail drop differs from Voynich by > 3 
+PASS T3 Levenshtein 
+PASS T3 planted toy: largest component 45 (24 A + 20 B + 1 bridge) 
+PASS T3 planted toy: one candidate junction (the bridge), clean split 24/20 
+PASS T3 planted toy: class search selects 'ch+he' (tie with 'he' on the same 24/20 split; lexicographic tie-break) 
+PASS T3 planted toy: single-digraph diagnostic is 'he' (in both chedy and shedy; 'ch' covers only half of B) 
+PASS T3 planted toy: prereg-as-written single-digraph mode still selects 'he' 
+PASS T3 default marker search is digraph_classes_up_to_2 
+PASS T3 planted toy: routes 25 < scaled minimum 78 -> joint thresholds not met -> S = 0 
+PASS T3 planted toy: size floors met (45 >= 30, 20 >= 10, 20 >= ceil(59/198*45) = 14) 
+PASS T3 toy without bridge: largest component 24 < 30 and no clean split -> UNDERPOWERED 
+PASS T3 UNDERPOWERED arm: status logged, nulls not run, shows_split False 
+PASS T3 scaled thresholds 
+PASS T3 p-value formula 
+PASS T3 articulation points of a path 
+PASS T3 star centre (3 pieces) is not a candidate junction 
+PASS T3 variable-length nulls preserve directed pairs, fragment starts and fragment count per page 
+PASS T3 fixed-length nulls preserve directed pairs and fragment lengths per page 
+PASS T3 nulls deterministic for fixed seeds 
+PASS T3 null changes something 
+PASS T4 h2 within-word hand value 
+PASS T4 h2 within-word = 1 bit for a->b/c equal 
+PASS T4 V 
+PASS T4 sample SD (n-1) 
+PASS T4 TTR at N 
+PASS T4 with-space reported 
+PASS T4 band generator V=19 fails 
+PASS T4 band fixed natural text V=19 -> V clause not applicable -> pass 
+PASS T4 band TTR 30% off fails 
+PASS T4 band h2 0.16 off fails 
+PASS bootstrap identical clusters -> CI = point 
+PASS bootstrap deterministic with seed 20261224 
+PASS verdict JOINT PASS 
+PASS verdict PARTIAL 3 
+PASS verdict PARTIAL 2 
+PASS verdict FAIL 1 
+PASS verdict T3 underpowered, others pass 
+PASS verdict T3 underpowered, 2 of 3 
+PASS cross arm MIXED 
+PASS cross arm SPLIT-ARM 
+PASS across_k K_eff<20 flagged 
+PASS phase A exit ramp stops Phase B 
+PASS reading IT2a toy: comma joined (ckharory) 
+PASS reading IT2a toy: single-token line f1r.6 dropped 
+PASS reading IT2a toy: locus absent from reading f2r.1 dropped as absent 
+PASS reading IT2a toy: turn_ok follows roster consecutiveness (2 after 1 yes; 5 after dropped 3 no) 
+PASS reading IT2a toy: kept 4 lines (f1r.1, .2, .3, .5) 
+PASS reading RF expanded toy: @152; -> x 
+PASS reading RF expanded toy: <-> drawing break -> marked index 3 
+PASS reading RF expanded toy: braces/apostrophe removed, ? -> x 
+PASS reading STA1 toy: each 2-symbol STA unit is one character 
+PASS reading STA1 toy: absent locus f2r.1 not in X-1 roster; f1r.6 single dropped 
+PASS reading STA1 toy: <-> marked index 3 
+PASS reading toy: non-alphanumeric group drops the line 
+PASS reading toy injection refused for non-toy source label 
+PASS runner lists IT2a, RF expanded, RF reduced, STA1 sensitivity readings 
+PASS T4 classification: Naibbe and algorithmic generators -> generator 
+PASS T4 classification: CREMMA diplomatic/perturbed/stripped and prose -> fixed natural text 
+PASS T4 classification: unknown family refused 
+PASS corpus writer family labels equal the locked Target 4 classification 
+PASS corpus writer zero-shot set = F1 prose (+perturbed/stripped CREMMA) and Naibbe 
+PASS corpus writer refuses an existing output directory 
+PASS runner LOCKED_NULLS = 1999 = T3.N_NULL 
+PASS runner refuses --nulls other than 1999 even when authorized (nothing written) 
+PASS 5.5 toy: full-pool descriptive scoring returns T1-T4 and uses all lines for T4 
+PASS 5.5 toy: full-pool scoring differs in scope from evaluation-only scoring 
+PASS runner refuses without STUDY02_AUTHORIZED=1 
+PASS loader gate refuses Study #2 source without flag 
+PASS loader gate allows toy source 
+PASS v4 tie toy: label selected by lexicographic tie-break is 'aa' (sorts before 'ch') 
+PASS v4 tie toy: 'ch+sh' is among the classes tied at the selected split 
+PASS v4 tie toy: recovered = TRUE although the selected label is not ch/sh 
+PASS v4 planted toy: 'ch+sh' is tied with the selected 'ch+he' -> recovered = TRUE (v3 label rule also TRUE) 
+PASS v4 toy without bridge: no selected split -> tied classes empty, recovered = FALSE 
+PASS v4 toy nulls: 2 workers give S lists identical to serial (variable and fixed, 12 each) 
+PASS v4 toy score_target3: workers=2 output identical to workers=1 (serial) 
+PASS v4 worker cap: 1 <= cap <= nproc-1 and cap <= floor(10 GB / 1.6 GB) 
+PASS v4 worker cap: workers above the cap are refused 
+PASS v4 runner: sensitivity readings call run_nulls=False (source check) 
+PASS v4 runner: phase_a_decision is computed before, and without, the sensitivity readings 
+FAIL v4.1 toy: score_comparator runs end to end on a toy comparator and returns T1-T4 NameError: name 'workers' is not defined
+FAIL v4.1 toy: score_comparator on the powered planted toy runs 3 Target 3 nulls and matches direct score_target3 NameError: name 'workers' is not defined
+FAIL v4.1 toy: score_comparator output identical with _WORKERS 1 and 2 NameError: name 'workers' is not defined
+FAIL v4.1 toy: phase_b runs end to end on toy comparator files (2 families x 2 k) incl. the 5.5 descriptive path NameError: name 'workers' is not defined
+PASS v4.1 toy: STUDY02_AUTHORIZED restored after the phase_b toy 
+102 / 106

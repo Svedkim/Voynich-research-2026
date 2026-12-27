@@ -1,0 +1,117 @@
+--- scripts_v4/s2_toy_tests.py	2026-12-24 22:44:43.193141657 +0100
++++ scripts_v4_1/s2_toy_tests.py	2026-12-24 23:50:50.052125864 +0100
+@@ -442,6 +442,114 @@
+       _src.index("res['decision'] = VD.phase_a_decision(") < _src.index("res['sensitivity_readings'] = {}")
+       and 'sensitivity' not in _src[_src.index("res['decision'] = VD.phase_a_decision("):_src.index("res['voynich_evaluation_V']")])
+ 
++# ---------------- v4.1: Phase B comparator path (score_comparator) on TOY comparators only ----------------
++# v4 bug (Voynich Checker, 24 Dec 2026, 23:49 Oslo): score_comparator passed workers=workers, a name not
++# defined in its scope, so the first Phase B comparator would raise NameError. No toy called
++# score_comparator, so the suite did not catch it. These checks call it directly and through phase_b.
++def _v41_call(fn, *a, **kw):
++    try:
++        return fn(*a, **kw), None
++    except Exception as e:          # a crash is a failed check, not a crashed suite
++        return None, f'{type(e).__name__}: {e}'
++
++def _v41_toy(n, pre, per_par=4):
++    recs = []
++    for i in range(n):
++        recs.append({'bifolio': f'{pre}{i // 6}', 'arm': 'calibration' if i < n // 2 else 'evaluation',
++                     'page': f'{pre}p{i // 6}', 'paragraph': f'{pre}p{i // 6}#{i // per_par}', 'locus_no': None,
++                     'turn_ok': True, 'tokens': ['chedy', 'qokain', 'shedy', 'okal', 'daiin', 'qokeedy'][i % 3:] + ['chol', 'or'],
++                     'marked': [], 'order': i, 'hand': None, 'section': None})
++    return recs
++
++# (1) direct call, underpowered toy comparator (as in the 5.5 toy), n_null=0
++_v41_tr = _v41_toy(24, 'Z')
++_v41_cal = SC.select_arm(_v41_tr, 'calibration'); _v41_ev = SC.select_arm(_v41_tr, 'evaluation')
++_v41_r1 = T1.score_target1(_v41_ev, training_lines=[r['tokens'] for r in _v41_cal], training='calibration')
++_v41_r2 = T2.score_target2(_v41_ev, training_records=_v41_cal, training='calibration')
++_v41_v = {'T1': {'pooled': {k: _v41_r1['pooled'][k] for k in ('whole', 'facing')}},
++          'T2': {'kinds': _v41_r2['kinds']}, 'T3': T3.score_target3(_v41_ev, run_nulls=False),
++          'T4': T4.score_target4(_v41_ev)}
++_v41_sc, _v41_err = _v41_call(RUN.score_comparator, _v41_tr, 'currierB_primary', 'fixed_natural_text', _v41_v, n_null=0)
++check('v4.1 toy: score_comparator runs end to end on a toy comparator and returns T1-T4',
++      _v41_sc is not None and set(_v41_sc) == {'T1', 'T2', 'T3', 'T4'}
++      and _v41_sc['T4']['tokens'] == sum(len(r['tokens']) for r in _v41_ev)
++      and _v41_sc['T4']['is_fixed_text'] is True,
++      _v41_err or {k: _v41_sc[k] for k in ('T1', 'T2', 'T3')})
++
++# (2) direct call, powered planted toy comparator, 3 nulls, workers 1 and 2 give identical output,
++#     and its T3 equals a direct score_target3 on the same evaluation lines
++_v41_pl = ([dict(r, arm='calibration', paragraph=r['page'] + '#0', turn_ok=True) for r in _v41_toy(12, 'K')]
++           + [dict(r, arm='evaluation', paragraph=r['page'] + '#0', turn_ok=True) for r in planted()])
++_v41_plev = SC.select_arm(_v41_pl, 'evaluation')
++_v41_direct = T3.score_target3(_v41_plev, n_null=3, workers=1)
++_v41_saved_w = RUN._WORKERS
++try:
++    RUN._WORKERS = 1
++    _v41_p1, _v41_e1 = _v41_call(RUN.score_comparator, _v41_pl, 'currierB_primary', 'generator',
++                                 {'T4': T4.score_target4(_v41_plev)}, n_null=3)
++    RUN._WORKERS = 2
++    _v41_p2, _v41_e2 = _v41_call(RUN.score_comparator, _v41_pl, 'currierB_primary', 'generator',
++                                 {'T4': T4.score_target4(_v41_plev)}, n_null=3)
++finally:
++    RUN._WORKERS = _v41_saved_w
++check('v4.1 toy: score_comparator on the powered planted toy runs 3 Target 3 nulls and matches direct score_target3',
++      _v41_p1 is not None and not _v41_direct['observed']['floor']['underpowered'] and 'nulls' in _v41_direct
++      and _v41_p1['T3'] == {'shows_split': _v41_direct.get('shows_split'),
++                            'status': _v41_direct.get('status', 'powered'),
++                            'selected_digraph': _v41_direct.get('selected_digraph')}
++      and _v41_p1['T4']['is_fixed_text'] is False,
++      _v41_e1 or {'comparator_T3': _v41_p1['T3'], 'direct_selected': _v41_direct.get('selected_digraph')})
++check('v4.1 toy: score_comparator output identical with _WORKERS 1 and 2',
++      _v41_p1 is not None and _v41_p2 is not None
++      and json.dumps(str_keys(_v41_p1), sort_keys=True) == json.dumps(str_keys(_v41_p2), sort_keys=True),
++      _v41_e1 or _v41_e2)
++
++# (3) phase_b end to end on a temporary directory of TOY comparator JSONL files (two toy families,
++#     two k each, primary pool only), with a toy stand-in for the Phase A result. The comparator
++#     loader gate labels its source 'study02_comparator_<family>', so STUDY02_AUTHORIZED is set for
++#     this call only and restored afterwards; only the toy files written here are read.
++_v41_root = Path(tempfile.mkdtemp(prefix='s2_toy_phase_b_'))
++for _fam in ('kalevala', 'timm'):
++    for _k in range(2):
++        _p = _v41_root / _fam / 'currierB_primary' / f'{_k}.jsonl'
++        _p.parent.mkdir(parents=True, exist_ok=True)
++        _p.write_text(''.join(json.dumps({'bifolio': r['bifolio'], 'arm': r['arm'], 'page': r['page'],
++                                          'paragraph': int(r['paragraph'].split('#')[1]), 'line_in_paragraph': 1,
++                                          'turn_ok': True, 'tokens': r['tokens']}) + '\n' for r in _v41_tr))
++_v41_pa = {'decision': {'proceed_phase_B': True, 'primary_exit_ramp': {'abort': False},
++                        'currierA_exit_ramp': {'abort': False}},
++           'strata': {p: {'evaluation': _v41_v} for p in RUN.STRATA}}
++_v41_pa['strata'][RUN.PRIMARY]['full_pool_descriptive'] = _v41_v
++_v41_env_saved = os.environ.get('STUDY02_AUTHORIZED')
++os.environ['STUDY02_AUTHORIZED'] = '1'
++try:
++    _v41_pb, _v41_pberr = _v41_call(RUN.phase_b, _v41_root, _v41_pa, n_null=0)
++finally:
++    if _v41_env_saved is None:
++        os.environ.pop('STUDY02_AUTHORIZED', None)
++    else:
++        os.environ['STUDY02_AUTHORIZED'] = _v41_env_saved
++_v41_ok = False
++_v41_detail = _v41_pberr
++if _v41_pb is not None:
++    try:
++        _fams = _v41_pb['families']
++        _v41_ok = (set(_fams) == {'kalevala', 'timm'}
++                   and all(set(_fams[f]['strata']) == {'currierB_primary'} for f in _fams)
++                   and all(_fams[f]['strata']['currierB_primary']['aggregate']['K_eff'] == 2 for f in _fams)
++                   and all(len(_fams[f]['strata']['currierB_primary']['per_k']) == 2 for f in _fams)
++                   and all(set(x) == {'T1', 'T2', 'T3', 'T4'}
++                           for f in _fams for x in _fams[f]['strata']['currierB_primary']['per_k'])
++                   and 'kalevala' in _v41_pb['full_pool_descriptive_5_5']
++                   and 'timm' not in _v41_pb['full_pool_descriptive_5_5'])
++        _v41_detail = {f: {s: d['verdict']['verdict'] for s, d in _fams[f]['strata'].items()} for f in _fams}
++    except Exception as e:
++        _v41_detail = f'{type(e).__name__}: {e}'
++check('v4.1 toy: phase_b runs end to end on toy comparator files (2 families x 2 k) incl. the 5.5 descriptive path',
++      _v41_ok, _v41_detail)
++check('v4.1 toy: STUDY02_AUTHORIZED restored after the phase_b toy',
++      os.environ.get('STUDY02_AUTHORIZED') == _v41_env_saved)
++
+ out = {'n': len(RESULTS), 'passed': sum(r['pass'] for r in RESULTS), 'failed': sum(not r['pass'] for r in RESULTS),
+        'results': RESULTS}
+ dest = HERE.parent / 'scoring_tests' / 'toy_test_results.json'

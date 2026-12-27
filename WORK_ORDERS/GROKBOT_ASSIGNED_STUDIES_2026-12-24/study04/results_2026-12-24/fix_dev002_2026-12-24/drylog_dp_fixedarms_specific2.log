@@ -1,0 +1,16 @@
+{
+ "overall": "CONFIRMED",
+ "axes": {
+  "transcription": "CONFIRMED",
+  "currier": "CONFIRMED",
+  "section": "CONFIRMED"
+ },
+ "specificity": "SPECIFIC",
+ "gate": {
+  "label": "PASS",
+  "reasons": [],
+  "notes": [
+   "within-manuscript robustness plus specificity against the tested controls"
+  ]
+ }
+}

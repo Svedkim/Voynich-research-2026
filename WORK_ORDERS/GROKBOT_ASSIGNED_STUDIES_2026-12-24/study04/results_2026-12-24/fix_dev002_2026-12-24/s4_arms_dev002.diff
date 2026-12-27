@@ -1,0 +1,11 @@
+--- _superseded/s4_arms_pre_dev002.py	2026-12-24 19:23:30.107903242 +0100
++++ s4_arms.py	2026-12-24 21:23:17.853158078 +0100
+@@ -39,7 +39,7 @@
+     recs = S.included(recs_zl)
+     if bifolio_set is not None:
+         recs = [d for d in recs if d['physical_bifolio'] in bifolio_set]
+-    keep = S.ARM_LINE_FILTER.get(stratum)
++    keep = S.ARM_LINE_FILTER.get(stratum, lambda d: True)   # included_all has no entry: keep all included lines (fix dev 002)
+     if stratum == 'B_strict9':
+         b9 = set(S.strata()['B_strict_9'])
+         keep = lambda d: d['physical_bifolio'] in b9 and d['currier_language'] == 'B'

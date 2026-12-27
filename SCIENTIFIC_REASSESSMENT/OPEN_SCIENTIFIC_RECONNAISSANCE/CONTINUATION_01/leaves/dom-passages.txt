@@ -1,0 +1,25 @@
+ZL3b-n.txt
+797:<f18v.10,+P0>     yk[o:a].dshy.dair.ykol.dom<!spots near dom><$>
+834:<f19v.8,+P0>      <%>toy.tchey,qo.dchol.qokchs.dom
+927:<f22r.2,+P0>      ol.oiin.shol.o.kor.qokchol.daiin.okaiin.cthor.dain.ckhy.dom
+974:<f23r.1,@P0>      <%>pydchdom.chy.fcholdy.oty.otchol,shy.opyaiin.y',yfchy.daiin.ololdy.dal
+RF1b-e.txt
+9002:<f18v.10,+P0>     yko.dshy.dair.ykol.dom
+9025:<f19v.8,+P0>      toy.tchey.qo.@152;chol.qokchs.dom
+9082:<f22r.2,+P0>      ol.oiin.shol.o.kor.qokchol.daiin.otaiin.cthor.dain.ckhy,dom
+9112:<f23r.1,@P0>      pydchdom.chy.fcholdy.oty.otcholshy.opy@221;iin.y'yfchy.daiin.ololdy.dal
+RF1b-er.txt
+14624:<f18v.10,+P0>     yko.dshy.dair.ykol.dom
+14647:<f19v.8,+P0>      toy.tchey.qo.dchol.qokchs.dom
+14704:<f22r.2,+P0>      ol.oiin.shol.o.kor.qokchol.daiin.otaiin.cthor.dain.ckhy,dom
+14734:<f23r.1,@P0>      pydchdom.chy.fcholdy.oty.otcholshy.opyaiin.yyfchy.daiin.ololdy.dal
+GC2a-n.txt
+20278:<f18v.10,+P0>     9ho.829.8az.9hoe.8op<$>
+20303:<f19v.8,+P0>      <%>ko9.k1c9.4o.71oe.4oh1s.8op
+20365:<f22r.2,+P0>      oe.om.2oe,o,hoy.4oh1oe.8am.okam.Koy.8an.H98op
+20397:<f23r.1,@P0>      <%>g9818op.19.f1oe89.ok9.ok1oe,29.og9Am.@190;9f19.8am.oeoe89.8ae
+IT2a-n.txt
+26076:<f18v.10,+P0>     yka.dshy.dair.ykol.dom<$>
+26099:<f19v.8,+P0>      <%>toy.tchey.qo.dchol.qokchs.dom
+26156:<f22r.2,+P0>      ol.oiin.shol.o.kor.qokchol.daiin.otaiin.cthor.dain.ckhydom
+26186:<f23r.1,@P0>      <%>pydchdom.chy.fcholdy.oty.otchol.shy.opyaiin.y.yfchy.daiin.ololdy.dal

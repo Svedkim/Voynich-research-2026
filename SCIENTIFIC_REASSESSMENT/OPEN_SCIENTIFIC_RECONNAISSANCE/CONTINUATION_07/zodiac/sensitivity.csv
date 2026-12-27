@@ -1,0 +1,31 @@
+file,comma,wrap,distinct_pairs,target_panels,best_other_panels,best_other_pairs
+ZL3b-n.txt,join,0,778,3,2,al.oteey ar.al oteos.alar
+ZL3b-n.txt,join,1,810,3,2,aiin.oteey al.oteey ar.al oteos.alar
+ZL3b-n.txt,split,0,871,4,3,r.aiin
+ZL3b-n.txt,split,1,903,4,3,r.aiin
+ZL3b-n.txt,exclude,0,622,3,2,al.oteey ar.al oteos.alar
+ZL3b-n.txt,exclude,1,645,3,2,aiin.oteey al.oteey ar.al oteos.alar
+RF1b-e.txt,join,0,645,5,3,ar.aly
+RF1b-e.txt,join,1,669,5,3,ar.aly
+RF1b-e.txt,split,0,660,4,3,ar.aly
+RF1b-e.txt,split,1,684,4,3,ar.aly
+RF1b-e.txt,exclude,0,626,4,3,ar.aly
+RF1b-e.txt,exclude,1,649,4,3,ar.aly
+RF1b-er.txt,join,0,851,5,3,ar.aly
+RF1b-er.txt,join,1,884,5,3,ar.aly
+RF1b-er.txt,split,0,866,4,3,ar.aly
+RF1b-er.txt,split,1,899,4,3,ar.aly
+RF1b-er.txt,exclude,0,831,4,3,ar.aly
+RF1b-er.txt,exclude,1,863,4,3,ar.aly
+GC2a-n.txt,join,0,792,4,3,ay.ae9
+GC2a-n.txt,join,1,820,4,3,ay.ae9
+GC2a-n.txt,split,0,868,4,3,ay.ae9 ay.am s.am s.ay y.am
+GC2a-n.txt,split,1,898,4,3,ay.ae9 ay.am s.am s.ay y.am
+GC2a-n.txt,exclude,0,667,4,3,ay.ae9
+GC2a-n.txt,exclude,1,692,4,3,ay.ae9
+IT2a-n.txt,join,0,850,6,3,dal.al
+IT2a-n.txt,join,1,881,6,3,dal.al
+IT2a-n.txt,split,0,850,6,3,dal.al
+IT2a-n.txt,split,1,881,6,3,dal.al
+IT2a-n.txt,exclude,0,850,6,3,dal.al
+IT2a-n.txt,exclude,1,881,6,3,dal.al

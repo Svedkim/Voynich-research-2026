@@ -1,0 +1,33 @@
+strip,figure,upperL,upperR,lowerL,lowerR,note
+A1,1,17,117,36,153,Left torso edge faint
+A1,2,402,480,445,524,Left torso at shoulder
+A1,3,690,802,698,777,Faint lower left
+A1,4,1131,1203,1081,1267,Wide separation below
+A2,1,44,101,58,145,Left shoulder indistinct
+A2,2,434,541,474,607,Shoulder junction faint
+A2,3,848,925,824,965,Left edge near shoulder
+A2,4,1274,1346,1162,1308,Faint lower left
+A3,1,216,298,200,356,Left contour continued from arm junction
+A3,2,612,653,,646,Several faint lower strokes
+A3,3,851,930,812,975,Left side near hair
+A3,4,1285,1340,1197,1347,Outer leg edges light
+A4,1,273,335,201,344,Left shoulder faint
+A4,2,587,628,548,697,Outer left leg faint
+A4,3,,989,869,1004,Left shoulder unclear
+A4,4,1203,1267,1198,,Right leg contour hard to assign
+B1,1,,187,,151,Arm crosses left and legs meet
+B1,2,431,484,347,501,Left shoulder continuation
+B1,3,731,768,620,700,Lower left at oblique line
+B1,4,970,1026,889,1048,Faint left side
+B1,5,,1360,1232,1347,Hair hides left contour
+B2,1,,251,110,263,Left shoulder unclear
+B2,2,553,628,477,597,Faint left side
+B2,3,976,1050,923,,Lower right unclear
+B3,1,-14,58,-78,29,Contours continue on preceding strip
+B3,2,,477,374,477,Left contour indistinct
+B3,3,,960,774,898,Left extended arm
+B3,4,,1219,1082,1186,Left shoulder unclear
+B4,1,,173,4,133,Only chin and hair at top
+B4,2,,516,453,628,Left extended arm
+B4,3,835,901,824,997,Left edge faint beside hair
+B4,4,1276,1361,1239,1366,Left side by arm junction

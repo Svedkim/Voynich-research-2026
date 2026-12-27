@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-20",
+  "version": "v9.2",
+  "status": "VERIFIED_FOR_INSTALLATION",
+  "filename": "voynich_project_compendium_v9.2_CANDIDATE.json",
+  "bytes": 48568762,
+  "sha256": "ac9a194331fba24a95d0d48c6a21b279e01954d68cf8ff47155f7185e395d52e",
+  "git_blob_sha1": "13accffa3654e4e9b0f144eb122bd520b1d9cbf5",
+  "container": {
+    "format": "ZIP",
+    "bytes": 7504315,
+    "sha256": "020a8b642b90a1975e4f04da21942fe2575549664a0fc39538fa90e407d1e891",
+    "git_blob_sha1": "99f984488c0a7db7a107a1749f5c65f6b4b4ca6d"
+  },
+  "root_count": 693,
+  "authority": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.2_2026-12-20.json",
+  "activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.2_ACTIVATION_RECEIPT_2026-12-20.json",
+  "build_validation": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Validation.json",
+  "parent_sha256": "8dfdab25d11d2ad2ac929ab5780416c69ded9788d768f1db8ba970d4833a37b0",
+  "part_count": 7,
+  "root_line_index": "01_CANONICAL_CORPUS/CURRENT/v9.2-parts/INDEX.json",
+  "checks": {
+    "candidate_manifest": "20/20 SHA-256 checks passed. All 21 files match the reviewed Git tree. Independent clean rebuild identical.",
+    "corpus": "One JSON member. SHA-256, Git blob ID, byte count, parent reconstruction and 693 registry rows checked.",
+    "indexed_slices": "Seven parts reconstruct the approved bytes. Each of the 693 indexed root ranges parses to its original record.",
+    "scope": "Installation and navigation. No new scientific vote, simulation, whole-corpus semantic lint or new manuscript study."
+  },
+  "full_semantic_linter_run": false,
+  "scientific_rerun": false,
+  "source_provenance": {
+    "pinned_candidate_commit": "494cfeaff23e53c06f8dd3d94c658dbf6ea7993e",
+    "candidate_directory_tree": "7ea929c2f0e3eb74b0185a4e417285082db5d6c4",
+    "archived_corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/voynich_project_compendium_v9.2_CANDIDATE.json.zip",
+    "archive_git_blob_sha1": "99f984488c0a7db7a107a1749f5c65f6b4b4ca6d",
+    "uncompressed_member": "voynich_project_compendium_v9.2_CANDIDATE.json",
+    "scientific_source_commit": "0e14905264aab000aaf72d5f087cb6120fdf00ac"
+  }
+}

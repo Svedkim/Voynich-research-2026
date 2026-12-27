@@ -1,0 +1,475 @@
+{
+ "ok": true,
+ "failures": [],
+ "checks": [
+  {
+   "control": "caesar",
+   "stratum": "B_strict9",
+   "stream_len": 15770,
+   "K_eff": 3,
+   "corpora": 3,
+   "blocks_in_corpora": 27,
+   "blocks_per_corpus": 9
+  },
+  {
+   "control": "caesar",
+   "stratum": "L_A",
+   "stream_len": 15770,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 27,
+   "blocks_per_corpus": 27
+  },
+  {
+   "control": "caesar",
+   "stratum": "L_B",
+   "stream_len": 15770,
+   "K_eff": 2,
+   "corpora": 2,
+   "blocks_in_corpora": 26,
+   "blocks_per_corpus": 13
+  },
+  {
+   "control": "caesar",
+   "stratum": "S_H",
+   "stream_len": 15770,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 32,
+   "blocks_per_corpus": 32
+  },
+  {
+   "control": "caesar",
+   "stratum": "S_NONH",
+   "stream_len": 15770,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 12,
+   "blocks_per_corpus": 12
+  },
+  {
+   "control": "caesar",
+   "stratum": "included_all",
+   "stream_len": 15770,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 42,
+   "blocks_per_corpus": 42
+  },
+  {
+   "control": "cardan_rugg",
+   "stratum": "remaining_not_fitting",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 420,
+   "blocks_per_corpus": 21
+  },
+  {
+   "control": "cremma",
+   "stratum": "B_strict9",
+   "stream_len": 57887,
+   "K_eff": 14,
+   "corpora": 14,
+   "blocks_in_corpora": 126,
+   "blocks_per_corpus": 9
+  },
+  {
+   "control": "cremma",
+   "stratum": "L_A",
+   "stream_len": 57887,
+   "K_eff": 7,
+   "corpora": 7,
+   "blocks_in_corpora": 189,
+   "blocks_per_corpus": 27
+  },
+  {
+   "control": "cremma",
+   "stratum": "L_B",
+   "stream_len": 57887,
+   "K_eff": 9,
+   "corpora": 9,
+   "blocks_in_corpora": 117,
+   "blocks_per_corpus": 13
+  },
+  {
+   "control": "cremma",
+   "stratum": "S_H",
+   "stream_len": 57887,
+   "K_eff": 6,
+   "corpora": 6,
+   "blocks_in_corpora": 192,
+   "blocks_per_corpus": 32
+  },
+  {
+   "control": "cremma",
+   "stratum": "S_NONH",
+   "stream_len": 57887,
+   "K_eff": 6,
+   "corpora": 6,
+   "blocks_in_corpora": 72,
+   "blocks_per_corpus": 12
+  },
+  {
+   "control": "cremma",
+   "stratum": "included_all",
+   "stream_len": 57887,
+   "K_eff": 3,
+   "corpora": 3,
+   "blocks_in_corpora": 126,
+   "blocks_per_corpus": 42
+  },
+  {
+   "control": "faust",
+   "stratum": "B_strict9",
+   "stream_len": 30892,
+   "K_eff": 7,
+   "corpora": 7,
+   "blocks_in_corpora": 63,
+   "blocks_per_corpus": 9
+  },
+  {
+   "control": "faust",
+   "stratum": "L_A",
+   "stream_len": 30892,
+   "K_eff": 3,
+   "corpora": 3,
+   "blocks_in_corpora": 81,
+   "blocks_per_corpus": 27
+  },
+  {
+   "control": "faust",
+   "stratum": "L_B",
+   "stream_len": 30892,
+   "K_eff": 4,
+   "corpora": 4,
+   "blocks_in_corpora": 52,
+   "blocks_per_corpus": 13
+  },
+  {
+   "control": "faust",
+   "stratum": "S_H",
+   "stream_len": 30892,
+   "K_eff": 3,
+   "corpora": 3,
+   "blocks_in_corpora": 96,
+   "blocks_per_corpus": 32
+  },
+  {
+   "control": "faust",
+   "stratum": "S_NONH",
+   "stream_len": 30892,
+   "K_eff": 3,
+   "corpora": 3,
+   "blocks_in_corpora": 36,
+   "blocks_per_corpus": 12
+  },
+  {
+   "control": "faust",
+   "stratum": "included_all",
+   "stream_len": 30892,
+   "K_eff": 2,
+   "corpora": 2,
+   "blocks_in_corpora": 84,
+   "blocks_per_corpus": 42
+  },
+  {
+   "control": "forme_of_cury",
+   "stratum": "B_strict9",
+   "stream_len": 10921,
+   "K_eff": 2,
+   "corpora": 2,
+   "blocks_in_corpora": 18,
+   "blocks_per_corpus": 9
+  },
+  {
+   "control": "forme_of_cury",
+   "stratum": "L_A",
+   "stream_len": 10921,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 27,
+   "blocks_per_corpus": 27
+  },
+  {
+   "control": "forme_of_cury",
+   "stratum": "L_B",
+   "stream_len": 10921,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 13,
+   "blocks_per_corpus": 13
+  },
+  {
+   "control": "forme_of_cury",
+   "stratum": "S_H",
+   "stream_len": 10921,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 32,
+   "blocks_per_corpus": 32
+  },
+  {
+   "control": "forme_of_cury",
+   "stratum": "S_NONH",
+   "stream_len": 10921,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 12,
+   "blocks_per_corpus": 12
+  },
+  {
+   "control": "forme_of_cury",
+   "stratum": "included_all",
+   "stream_len": 10921,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 29,
+   "blocks_per_corpus": 42
+  },
+  {
+   "control": "kalevala",
+   "stratum": "B_strict9",
+   "stream_len": 68287,
+   "K_eff": 17,
+   "corpora": 17,
+   "blocks_in_corpora": 153,
+   "blocks_per_corpus": 9
+  },
+  {
+   "control": "kalevala",
+   "stratum": "L_A",
+   "stream_len": 68287,
+   "K_eff": 8,
+   "corpora": 8,
+   "blocks_in_corpora": 216,
+   "blocks_per_corpus": 27
+  },
+  {
+   "control": "kalevala",
+   "stratum": "L_B",
+   "stream_len": 68287,
+   "K_eff": 10,
+   "corpora": 10,
+   "blocks_in_corpora": 130,
+   "blocks_per_corpus": 13
+  },
+  {
+   "control": "kalevala",
+   "stratum": "S_H",
+   "stream_len": 68287,
+   "K_eff": 7,
+   "corpora": 7,
+   "blocks_in_corpora": 224,
+   "blocks_per_corpus": 32
+  },
+  {
+   "control": "kalevala",
+   "stratum": "S_NONH",
+   "stream_len": 68287,
+   "K_eff": 7,
+   "corpora": 7,
+   "blocks_in_corpora": 84,
+   "blocks_per_corpus": 12
+  },
+  {
+   "control": "kalevala",
+   "stratum": "included_all",
+   "stream_len": 68287,
+   "K_eff": 4,
+   "corpora": 4,
+   "blocks_in_corpora": 168,
+   "blocks_per_corpus": 42
+  },
+  {
+   "control": "markov_char2",
+   "stratum": "remaining_not_fitting",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 420,
+   "blocks_per_corpus": 21
+  },
+  {
+   "control": "markov_char3",
+   "stratum": "remaining_not_fitting",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 420,
+   "blocks_per_corpus": 21
+  },
+  {
+   "control": "markov_word2",
+   "stratum": "remaining_not_fitting",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 420,
+   "blocks_per_corpus": 21
+  },
+  {
+   "control": "naibbe",
+   "stratum": "B_strict9",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 180,
+   "blocks_per_corpus": 9
+  },
+  {
+   "control": "naibbe",
+   "stratum": "L_A",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 540,
+   "blocks_per_corpus": 27
+  },
+  {
+   "control": "naibbe",
+   "stratum": "L_B",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 260,
+   "blocks_per_corpus": 13
+  },
+  {
+   "control": "naibbe",
+   "stratum": "S_H",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 640,
+   "blocks_per_corpus": 32
+  },
+  {
+   "control": "naibbe",
+   "stratum": "S_NONH",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 240,
+   "blocks_per_corpus": 12
+  },
+  {
+   "control": "naibbe",
+   "stratum": "included_all",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 840,
+   "blocks_per_corpus": 42
+  },
+  {
+   "control": "timm",
+   "stratum": "B_strict9",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 180,
+   "blocks_per_corpus": 9
+  },
+  {
+   "control": "timm",
+   "stratum": "L_A",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 540,
+   "blocks_per_corpus": 27
+  },
+  {
+   "control": "timm",
+   "stratum": "L_B",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 260,
+   "blocks_per_corpus": 13
+  },
+  {
+   "control": "timm",
+   "stratum": "S_H",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 640,
+   "blocks_per_corpus": 32
+  },
+  {
+   "control": "timm",
+   "stratum": "S_NONH",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 240,
+   "blocks_per_corpus": 12
+  },
+  {
+   "control": "timm",
+   "stratum": "included_all",
+   "stream_len": null,
+   "K_eff": 20,
+   "corpora": 20,
+   "blocks_in_corpora": 840,
+   "blocks_per_corpus": 42
+  },
+  {
+   "control": "viandier",
+   "stratum": "B_strict9",
+   "stream_len": 12905,
+   "K_eff": 3,
+   "corpora": 3,
+   "blocks_in_corpora": 27,
+   "blocks_per_corpus": 9
+  },
+  {
+   "control": "viandier",
+   "stratum": "L_A",
+   "stream_len": 12905,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 27,
+   "blocks_per_corpus": 27
+  },
+  {
+   "control": "viandier",
+   "stratum": "L_B",
+   "stream_len": 12905,
+   "K_eff": 2,
+   "corpora": 2,
+   "blocks_in_corpora": 26,
+   "blocks_per_corpus": 13
+  },
+  {
+   "control": "viandier",
+   "stratum": "S_H",
+   "stream_len": 12905,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 32,
+   "blocks_per_corpus": 32
+  },
+  {
+   "control": "viandier",
+   "stratum": "S_NONH",
+   "stream_len": 12905,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 12,
+   "blocks_per_corpus": 12
+  },
+  {
+   "control": "viandier",
+   "stratum": "included_all",
+   "stream_len": 12905,
+   "K_eff": 1,
+   "corpora": 1,
+   "blocks_in_corpora": 35,
+   "blocks_per_corpus": 42
+  }
+ ],
+ "note": "pre-scoring check: generator lengths, corpus files, Timm/Naibbe output; no scoring"
+}

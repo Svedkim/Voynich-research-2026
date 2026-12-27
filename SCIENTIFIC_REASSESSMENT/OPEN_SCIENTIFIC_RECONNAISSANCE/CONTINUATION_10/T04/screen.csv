@@ -1,0 +1,72 @@
+id,A,B,ZL,RFexp,RFred,GC,IT,known_reuse,decision
+1,f1r.15,f29v.3,chol.chol.kor,chol.chol.kor,chol.chol.kor,,chol.chol.kor,,discordant or absent
+2,f3r.3,f15v.11,chol.daiin.cthy,chol.daiin.cthy,chol.daiin.cthy,1oe.8am.K9,chol.daiin.cthy,,screen
+3,f4r.3,f47r.3,chol.chy.chaiin,chol.chy.chaiin,chol.chy.chaiin,1oe.19.1am,chol.chy.chaiin,,screen
+4,f6r.7,f93r.6,cho.s.chol,cho.s.chol,cho.s.chol,1o.s.1oe,cho.s.chol,,single unit
+5,f8v.8,f47r.7,chol.chol.chol,chol.chol.chol,chol.chol.chol,1oe.1oe.1oe,chol.chol.chol,,screen
+6,f9v.2,f15v.12,cthor.chol.chor,cthor.chol.chor,cthor.chol.chor,Koy.1oe.1oy,cthor.chol.chor,05 contexts,screen
+7,f10v.5,f36v.2,qotor.chol.daiin,,,,,,discordant or absent
+8,f15v.12,f19r.10,daiin.cthor.chol,daiin.cthor.chol,daiin.cthor.chol,8am.Koy.1oe,daiin.cthor.chol,05 contexts,screen
+9,f21r.12,f32v.10,chor.chol.daiin,chor.chol.daiin,chor.chol.daiin,1oy.1oe.8am,chor.chol.daiin,08 flanks,already measured
+10,f21r.12,f28v.5,chol.daiin.chkaiin,chol.daiin.chkaiin,chol.daiin.chkaiin,1oe.8am.1ham,chol.daiin.chkaiin,08 flanks,already measured
+11,f24r.18,f89r2.13,chol.daiin.chol,chol.daiin.chol,chol.daiin.chol,,,,discordant or absent
+12,f31r.10,f84v.14,okedy.okedy.qokedy,,okedy.okedy.qokedy,,okedy.okedy.qokedy,,discordant or absent
+13,f33r.5,f58r.18,aiin.okal.otal,aiin.okal.otal,aiin.okal.otal,am.ohae.okae,aiin.okal.otal,08 space same row,screen
+14,f39r.7,f115r.8,dar.ar.al,dar.ar.al,dar.ar.al,8ay.ay.ae,dar.ar.al,,screen
+15,f55r.2,f86v5.32,or.aiin.chody,,,,or.aiin.chody,,discordant or absent
+16,f55v.10,f78r.37,ol.s.aiin,ol.s.aiin,ol.s.aiin,,ol.s.aiin,,discordant or absent
+17,f55v.10,f94v.9,ol.s.aiin,ol.s.aiin,ol.s.aiin,oe.s.am,ol.s.aiin,,single unit
+18,f78r.37,f94v.9,ol.s.aiin,ol.s.aiin,ol.s.aiin,,ol.s.aiin,,discordant or absent
+19,f58r.32,f116r.15,qoky.dar.al,,qoky.dar.al,,qoky.dar.al,,discordant or absent
+20,f75r.13,f79v.19,qokedy.qokedy.qokedy,,qokedy.qokedy.qokedy,4ohc89.4ohc89.4ohc89,qokedy.qokedy.qokedy,,discordant or absent
+21,f75r.32,f76r.29,shedy.qokain.dar,,shedy.qokain.dar|shedy.qokar.shedy,,shedy.qokar.shedy,,discordant or absent
+22,f75v.3,f78v.5,okal.dal.olchedy,,,,okal.dal.olchedy,,discordant or absent
+23,f75v.41,f80r.35,shedy.qokain.shey,,shedy.qokain.shey,,,08 quartet same row,discordant or absent
+24,f75v.47,f80v.31,qokain.olshey.qokain,qokain.olshey.qokain,qokain.olshey.qokain,,qokain.olshey.qokain,02 gaps and 08 middle,discordant or absent
+25,f75v.47,f81v.18,ol.shedy.qokedy,,ol.shedy.qokedy,,ol.shedy.qokedy,08 middle one site,discordant or absent
+26,f81v.18,f84r.22,ol.shedy.qokedy,,ol.shedy.qokedy,,ol.shedy.qokedy,08 middle one site,discordant or absent
+27,f76r.52,f84r.15,qokedy.qokeedy.qokedy,,qokedy.qokeedy.qokedy,,qokedy.qokeedy.qokedy,,discordant or absent
+28,f76r.53,f84r.23,qol.shedy.ol,,qol.shedy.ol,,qol.shedy.ol,,discordant or absent
+29,f76r.55,f112v.3,sheey.or.ar,,,,,,discordant or absent
+30,f76r.56,f84v.36,ol.shedy.qokeey,,ol.shedy.qokeey,,ol.shedy.qokeey,,discordant or absent
+31,f77r.21,f78v.7,shedy.qokeedy.qokedy,shedy.qokeedy.qokedy,shedy.qokeedy.qokedy,2c89.4ohC89.4ohc89,shedy.qokeedy.qokedy,,screen
+32,f77v.36,f83r.23,qokal.shedy.qokedy,,,,qokal.shedy.qokedy,,discordant or absent
+33,f77v.36,f106r.10,qokedy.lchedy.qokedy,,qokedy.lchedy.qokedy,,qokedy.lchedy.qokedy,,discordant or absent
+34,f78r.7,f108r.31,otedy.qokedy.qokedy,,otedy.qokedy.qokedy,,otedy.qokedy.qokedy,,discordant or absent
+35,f78r.38,f104v.25,ol.aiin.chedy,ol.aiin.chedy,ol.aiin.chedy,oe.am.1c89,ol.aiin.chedy,,screen
+36,f78r.40,f80r.35,shedy.qol.shedy,,shedy.qol.shedy,,shedy.qol.shedy|qol.shedy.qokaiin,08 quartet,discordant or absent
+37,f78v.5,f89v2.16,dar.okal.dal,,dar.okal.dal,,dar.okal.dal,,discordant or absent
+38,f79r.14,f103r.50,qol.cheey.chey,qol.cheey.chey,qol.cheey.chey,4oe.1C9.1c9,qol.cheey.chey,,screen
+39,f79r.41,f108v.30,shedy.qotain.oteedy,,shedy.qotain.oteedy,,shedy.qotain.oteedy,,discordant or absent
+40,f80r.44,f83r.16,chedy.qokain.checthy,,chedy.qokain.checthy,,chedy.qokain.checthy,,discordant or absent
+41,f80v.12,f111v.39,shey.qokain.chedy,,shey.qokain.chedy,,,,discordant or absent
+42,f80v.20,f84v.11,ol.cheey.daiin,ol.cheey.daiin,ol.cheey.daiin,,ol.cheey.daiin,,discordant or absent
+43,f80v.20,f82r.1,cheey.daiin.shey,cheey.daiin.shey,cheey.daiin.shey,1cc9.8am.2c9,cheey.daiin.shey,,screen
+44,f81r.15,f108r.38,cheedy.qokeedy.otedy,,cheedy.qokeedy.otedy,,cheedy.qokeedy.otedy,,discordant or absent
+45,f81r.20,f82r.21,qol.chedy.qokeey,qol.chedy.qokeey,qol.chedy.qokeey,4oe.1c89.4ohC9,qol.chedy.qokeey,f82r.21 T09 text,screen
+46,f81v.4,f84v.11,dain.dy.daiin,,dain.dy.daiin,,dain.dy.daiin,,discordant or absent
+47,f81v.6,f104r.45,l.s.aiin,l.s.aiin,l.s.aiin,,,,discordant or absent
+48,f82r.16,f101r.2,r.or.ol,,,,,,discordant or absent
+49,f82r.21,f104v.4,chey.qol.chedy,chey.qol.chedy,chey.qol.chedy,1c9.4oe.1c89,chey.qol.chedy,f82r.21 T09 text,screen
+50,f82r.21,f111v.32,chey.qol.chedy,chey.qol.chedy,chey.qol.chedy,1c9.4oe.1c89,chey.qol.chedy,f82r.21 T09 text,screen
+51,f104v.4,f111v.32,chey.qol.chedy,chey.qol.chedy,chey.qol.chedy,1c9.4oe.1c89,chey.qol.chedy,,screen
+52,f82v.29,f103v.6,qoky.shedy.qokaiin,qoky.shedy.qokaiin,qoky.shedy.qokaiin,4oh9.2c89.4oham,qoky.shedy.qokaiin,,screen
+53,f83r.6,f107v.35,qokaiin.chedy.qokeedy,,qokaiin.chedy.qokeedy,,qokaiin.chedy.qokeedy,,discordant or absent
+54,f83v.2,f84v.28,shedy.qokedy.shedy,,shedy.qokedy.shedy,,shedy.qokedy.shedy,,discordant or absent
+55,f83v.18,f116r.38,okaiin.chedy.qokeedy,,okaiin.chedy.qokeedy,,,,discordant or absent
+56,f84r.15,f111v.32,chedy.okain.chey,,chedy.okain.chey,,chedy.okain.chey,,discordant or absent
+57,f84r.22,f108r.48,qokedy.qokeedy.qokeedy,,qokedy.qokeedy.qokeedy,,qokedy.qokeedy.qokeedy,08 middle overlaps,discordant or absent
+58,f84r.22,f108v.52,qokeedy.qokeedy.chedy,,qokeedy.qokeedy.chedy,,qokeedy.qokeedy.chedy,08 middle one row,discordant or absent
+59,f86v6.9,f89v1.6,sheey.qokol.cheol,sheey.qokol.cheol,sheey.qokol.cheol,2C9.4ohoe.1coe,sheey.qokol.cheol,,screen
+60,f99r.48,f104v.3,okeol.ockhey.chol,,,,,,discordant or absent
+61,f101r.5,f102v2.22,or.aiin.cheol,or.aiin.cheol,or.aiin.cheol,oy.am.1coe,,,discordant or absent
+62,f101r.5,f112r.20,or.aiin.cheol,or.aiin.cheol,or.aiin.cheol,,or.aiin.cheol,,discordant or absent
+63,f102v2.22,f112r.20,or.aiin.cheol,or.aiin.cheol,or.aiin.cheol,,,,discordant or absent
+64,f103r.50,f108r.15,cheey.chey.qokeey,cheey.chey.qokeey,cheey.chey.qokeey,,cheey.chey.qokeey,,discordant or absent
+65,f103r.53,f108v.46,chedy.qokeey.qokeey,chedy.qokeey.qokeey,chedy.qokeey.qokeey,,chedy.qokeey.qokeey,,discordant or absent
+66,f103r.53,f112v.16,chedy.qokeey.qokeey,chedy.qokeey.qokeey,chedy.qokeey.qokeey,,chedy.qokeey.qokeey,,discordant or absent
+67,f108v.46,f112v.16,chedy.qokeey.qokeey,chedy.qokeey.qokeey,chedy.qokeey.qokeey,1c89.4ohC9.4ohC9,chedy.qokeey.qokeey,,screen
+68,f103v.6,f107v.35,shedy.qokaiin.chedy,,shedy.qokaiin.chedy,,shedy.qokaiin.chedy,,discordant or absent
+69,f105r.8,f108v.38,chey.qokeedy.qokedy,,chey.qokeedy.qokedy,,chey.qokeedy.qokedy,,discordant or absent
+70,f106v.12,f107r.41,qokal.otal.otam,qokal.otal.otam,qokal.otal.otam,4ohae.okae.okap,qokal.otal.otam,,screen
+71,f111v.18,f115v.38,o.l.r,o.l.r,o.l.r,o.e.y,,,discordant or absent

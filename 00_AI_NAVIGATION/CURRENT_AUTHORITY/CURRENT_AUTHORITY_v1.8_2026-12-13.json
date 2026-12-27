@@ -1,0 +1,182 @@
+{
+  "artifact_metadata": {
+    "title": "Senior v8.8.49 author approval and activation — Scientific Recovery Batch I",
+    "created": "2026-12-13",
+    "version": "1.8",
+    "status": "AUTHOR_APPROVED_RELEASE_ACTIVATION",
+    "project": "Voynich Manuscript Research Project",
+    "supersedes": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.7_2026-12-12.json"
+  },
+  "author_decision": "I approve!",
+  "approval": {
+    "author_approval": true,
+    "installed": true,
+    "status": "AUTHOR_APPROVED_ACTIVE",
+    "approval_date": "2026-12-13",
+    "scope": "Activate the exact reviewed v8.8.49 candidate only; no additional experiments or successor.",
+    "candidate_archive_unchanged": true,
+    "candidate_internal_flags": "Historical build provenance; the detached live authority controls lifecycle and supersedes candidate-only routing/approval fields, including those inside corpus roots."
+  },
+  "current_authority": {
+    "version": "v8.8.49",
+    "title": "Scientific Recovery Batch I",
+    "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.49.json",
+    "repository": "Svedkim/Voynich-Research",
+    "branch": "main",
+    "bytes": 42203286,
+    "root_count": 657,
+    "sha256": "3b63899d9038edbd555e91c9f0a962bbf9516582c2f841256a18688d57b7e10b",
+    "git_blob_sha1": "2016ded188795419f63982d5db06b6e0d5676b63",
+    "identity_basis": "Local original release ZIP: CRC test passed, 9/9 manifest SHA-256 entries verified, 10/10 package Git blob IDs and sizes match pinned candidate tree; exact corpus blob reused without rebuilding. No independent full remote byte download.",
+    "validation": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.49_validation.json",
+    "checksum": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.49.json.sha256",
+    "source_provenance": {
+      "original_library_archive": "Voynich_v8.8.49_Release_Candidate.zip",
+      "pinned_candidate_commit": "0917f87f90b8196186368ff713e774d0609d62d6",
+      "scientific_source_commit": "14f375d8f42805670b3100e258762afc13eb1c38",
+      "archived_corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.49/voynich_project_compendium_v8.8.49.json"
+    },
+    "activation_rule": "Explicit author approval, verified source identity, and live navigation readback. Detached authority governs lifecycle status; candidate-time metadata and original package bytes remain unchanged."
+  },
+  "previous_authority": {
+    "record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.7_2026-12-12.json",
+    "snapshot_commit": "0917f87f90b8196186368ff713e774d0609d62d6",
+    "release": {
+      "version": "v8.8.48",
+      "title": "Scientific Question Reconciliation",
+      "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.48.json",
+      "repository": "Svedkim/Voynich-Research",
+      "branch": "main",
+      "bytes": 41003704,
+      "root_count": 649,
+      "sha256": "e624db4d9a9624c4db8d133790f0bdf165b2784ff2762cf2a75cf035faf97c5a",
+      "git_blob_sha1": "140b31c48b192ab388d94a043ea4af3990fe3149",
+      "identity_basis": "Original Library release ZIP: 11/11 manifest SHA-256 checks and 12/12 package Git blob ID and size matches to pinned Git tree. Exact existing blob reused; no independent full remote-byte download.",
+      "validation": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.48_validation.json",
+      "checksum": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.48.json.sha256",
+      "source_provenance": {
+        "original_library_archive": "Voynich_v8.8.48_Release_Candidate.zip",
+        "pinned_candidate_commit": "1f88e4f78a471f49dac9c19ff7c51b268e80a725",
+        "archived_corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/voynich_project_compendium_v8.8.48.json"
+      },
+      "activation_rule": "Explicit author approval, verified source identity and live navigation readback. Detached live authority controls lifecycle status; original candidate bytes and candidate-time flags remain immutable."
+    },
+    "archive": {
+      "version": "v8.8.48",
+      "status": "AUTHOR_APPROVED_ACTIVE_ARCHIVE_PRESERVED",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48",
+      "entry": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/START_HERE_CANDIDATE.json",
+      "corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/voynich_project_compendium_v8.8.48.json",
+      "declared_sha256": "e624db4d9a9624c4db8d133790f0bdf165b2784ff2762cf2a75cf035faf97c5a",
+      "git_blob_sha1": "140b31c48b192ab388d94a043ea4af3990fe3149",
+      "bytes": 41003704,
+      "recovery_list": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/Scientific_Recovery_List.json",
+      "release_approved": true,
+      "installed": true,
+      "authority_record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.7_2026-12-12.json"
+    },
+    "role": "Superseded; original corpus and candidate archive preserved at existing paths."
+  },
+  "verification": {
+    "local_archive": "Voynich_v8.8.49_Release_Candidate.zip",
+    "archive_crc": "PASS",
+    "manifest_sha256_passed": 9,
+    "manifest_sha256_total": 9,
+    "git_blob_and_size_matches": 10,
+    "package_files_total": 10,
+    "package_files": [
+      {
+        "path": "Candidate_Scientific_View.json",
+        "bytes": 16622,
+        "git_blob_sha1": "91742d98a604f6ced736cb06396f8a8371fa2ef5"
+      },
+      {
+        "path": "Question_Recovery_Updates.json",
+        "bytes": 13256,
+        "git_blob_sha1": "478ff02bd30a7bbc2bec6b11a1390f78b16661dd"
+      },
+      {
+        "path": "README.md",
+        "bytes": 4725,
+        "git_blob_sha1": "a7a7ec1ef6c95727a0d91b0ca41234f002259391"
+      },
+      {
+        "path": "Recovery_Batch_I.json",
+        "bytes": 25781,
+        "git_blob_sha1": "ac79c895204bb3ab58ac4726e75d51326a319b55"
+      },
+      {
+        "path": "SHA256SUMS.txt",
+        "bytes": 867,
+        "git_blob_sha1": "f3b906cf82f7d57ac65d5b98df9611444d9c27f6"
+      },
+      {
+        "path": "START_HERE_CANDIDATE.json",
+        "bytes": 1019,
+        "git_blob_sha1": "07709a7c404254c9c1fee7e7d23eca34487401f6"
+      },
+      {
+        "path": "build_v8849.py",
+        "bytes": 19049,
+        "git_blob_sha1": "431beb76df389465ceef26b6356d808a89472e89"
+      },
+      {
+        "path": "voynich_project_compendium_v8.8.49.json",
+        "bytes": 42203286,
+        "git_blob_sha1": "2016ded188795419f63982d5db06b6e0d5676b63"
+      },
+      {
+        "path": "voynich_project_compendium_v8.8.49.json.sha256",
+        "bytes": 106,
+        "git_blob_sha1": "47a4ea95eb146c22b0e4a5d0cb7502e0f4687544"
+      },
+      {
+        "path": "voynich_project_compendium_v8.8.49_validation.json",
+        "bytes": 3458,
+        "git_blob_sha1": "e5e18d36eb2e9aa19daeddd4ca4d9fbaf21ee0fc"
+      }
+    ],
+    "full_remote_byte_download": false,
+    "prior_scoped_validation_preserved": true,
+    "scientific_reanalysis_performed": false,
+    "readback_scope": "After committing, verify live main head, current corpus, authority, bootstrap routes, package and unchanged historical blob identities."
+  },
+  "scientific_navigation": {
+    "current_view": "senior_postfreeze_current_scientific_view_v0_3",
+    "active_state": "active_research_state_v1_78",
+    "root_registry": "root_object_registry_v1_51",
+    "question_register": "scientific_question_reconciliation_v1_1",
+    "recovery_evidence": "senior_scientific_recovery_batch1_evidence_v0_1",
+    "recovery": "scientific_question_reconciliation_v1_1.recovery",
+    "downstream": "scientific_question_reconciliation_v1_1.dependency_review",
+    "dependency_graph": "evidence_dependency_graph_v0_21",
+    "question_updates": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.49/Question_Recovery_Updates.json",
+    "batch_record": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.49/Recovery_Batch_I.json",
+    "current_view_extract": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.49/Candidate_Scientific_View.json",
+    "historical_register": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/Voynich_v8.8.48_Question_Register.html",
+    "historical_recovery_list": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/Scientific_Recovery_List.json",
+    "historical_downstream": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/Downstream_Conclusions.json"
+  },
+  "integration": {
+    "studies": 5,
+    "dated_question_updates": 16,
+    "downstream_treatments": 12,
+    "inherited_nonmetadata_roots_preserved": 648,
+    "new_roots": 8,
+    "historical_merge_history_entries_preserved": 104,
+    "historical_question_assessments_preserved": 398,
+    "dependency_nodes_preserved": 97,
+    "dependency_edges_preserved": 134,
+    "scope": "Three bounded recoveries/completions and two inconclusive photographic pilots. Original experimental verdicts preserved; no new independent vote, no general transcription validation or historical unit identification. No double-counting graphical evidence."
+  },
+  "project_status": {
+    "senior": "PAUSED_PENDING_NEW_EVIDENCE",
+    "junior": "INDEPENDENT_UNCHANGED",
+    "graphical_research": "SEPARATE_UNCHANGED",
+    "new_experiment": false,
+    "scientific_evidential_vote": "NONE",
+    "automatic_successor_authorized": false,
+    "recovery_execution_authorized": false
+  },
+  "limitations": "Identity verification and activation only. Existing scoped 10/10 mechanical validation remains controlling; no full scientific replay, image reannotation, independent full remote-byte download, or general semantic-linter pass in this activation."
+}

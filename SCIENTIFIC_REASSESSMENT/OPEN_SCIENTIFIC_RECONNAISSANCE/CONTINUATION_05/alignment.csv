@@ -1,0 +1,4 @@
+start,x,y,angle,signed_from_label,min_signed,max_signed
+Label    /    otaiin.otain,3406,2124,166.69,0.0,0.0,0.0
+Inner    /    oteos.aiin,3286,1649,168.24,1.55,-5.69,6.96
+Inner    /    otaiin,2999,1510,240.63,73.94,63.73,82.79

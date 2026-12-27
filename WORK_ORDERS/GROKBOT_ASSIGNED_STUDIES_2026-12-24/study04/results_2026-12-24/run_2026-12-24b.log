@@ -1,0 +1,2 @@
+Total ambiguity retries: 0
+STOP: pre-scoring check failed; nothing is scored or interpreted: ['cardan_rugg/remaining_not_fitting: empty stream', 'markov_char2/remaining_not_fitting: empty stream', 'markov_char3/remaining_not_fitting: empty stream', 'markov_word2/remaining_not_fitting: empty stream', 'naibbe/B_strict9: empty stream', 'naibbe/L_A: empty stream', 'naibbe/L_B: empty stream', 'naibbe/S_H: empty stream', 'naibbe/S_NONH: empty stream', 'naibbe/included_all: empty stream']

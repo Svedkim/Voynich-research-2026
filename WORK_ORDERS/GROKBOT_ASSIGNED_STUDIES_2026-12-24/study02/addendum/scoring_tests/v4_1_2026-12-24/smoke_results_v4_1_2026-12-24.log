@@ -1,0 +1,102 @@
+PASS pinned Step 4A and split hashes match
+PASS layout template currierB_primary/evaluation matches prereg counts :: {'bifolios': 6, 'pages': 25, 'lines': 568, 'tokens': 4903, 'paragraphs': 69}
+PASS layout template currierB_primary/full matches prereg counts :: {'bifolios': 13, 'pages': 54, 'lines': 1150, 'tokens': 9762, 'paragraphs': 161}
+PASS layout template currierB_strict_holdout/evaluation matches prereg counts :: {'bifolios': 4, 'pages': 17, 'lines': 283, 'tokens': 2669, 'paragraphs': 48}
+PASS layout template currierB_strict_holdout/full matches prereg counts :: {'bifolios': 9, 'pages': 38, 'lines': 540, 'tokens': 4763, 'paragraphs': 92}
+PASS layout template currierA_secondary/evaluation matches prereg counts :: {'bifolios': 13, 'pages': 54, 'lines': 709, 'tokens': 4821, 'paragraphs': 108}
+PASS layout template currierA_secondary/full matches prereg counts :: {'bifolios': 27, 'pages': 111, 'lines': 1482, 'tokens': 10017, 'paragraphs': 225}
+PASS evaluation scope refused for fitting
+PASS calibration loader returns only primary-B calibration bifolios :: 582 lines
+PASS F1 loader cremma emits tokens, alphabet within a-z :: 54512 tokens, alphabet size 26
+PASS F1 loader forme_of_cury emits tokens, alphabet within a-z :: 10921 tokens, alphabet size 26
+PASS F1 loader viandier emits tokens, alphabet within a-z :: 12905 tokens, alphabet size 23
+PASS F1 loader kalevala emits tokens, alphabet within a-z :: 68287 tokens, alphabet size 19
+PASS F1 loader faust emits tokens, alphabet within a-z :: 30892 tokens, alphabet size 26
+PASS F1 cremma laid out to primary-B full template :: {"template_tokens": 9762, "stream_tokens_used": 9762, "cyclic_repeats": 0, "stream_tokens_available": 54512}
+PASS F1 forme_of_cury laid out to primary-B full template :: {"template_tokens": 9762, "stream_tokens_used": 9762, "cyclic_repeats": 0, "stream_tokens_available": 10921}
+PASS F1 viandier laid out to primary-B full template :: {"template_tokens": 9762, "stream_tokens_used": 9762, "cyclic_repeats": 0, "stream_tokens_available": 12905}
+PASS F1 kalevala laid out to primary-B full template :: {"template_tokens": 9762, "stream_tokens_used": 9762, "cyclic_repeats": 0, "stream_tokens_available": 68287}
+PASS F1 faust laid out to primary-B full template :: {"template_tokens": 9762, "stream_tokens_used": 9762, "cyclic_repeats": 0, "stream_tokens_available": 30892}
+PASS CREMMA perturbation deterministic for fixed seed
+PASS CREMMA perturbation differs for different seed
+PASS CREMMA perturbation p_space within [0.10, 0.25]
+PASS CREMMA perturbation merges/splits balanced (merges - splits in {0, 1}, half rounded up) :: example {'seed': 20261224, 'p_space': 0.1171763401033967, 'spaces': 399, 'changed_spaces': 48, 'merges': 24, 'splits_requested': 24, 'splits_done': 24, 'tokens_in': 400, 'tokens_after_space_ops': 400, 'tokens_respellable_changed': 59}
+PASS variant rule applicability: single e -> ee not offered inside ee
+PASS variant map has the 12 directed rules of prereg 11.4
+PASS perturbed CREMMA laid out to primary-B full template :: {"seed": 20261224, "p_space": 0.1171763401033967, "spaces": 57886, "changed_spaces": 6889, "merges": 3445, "splits_requested": 3444, "splits_done": 3444, "tokens_in": 57887, "tokens_after_space_ops": 57886, "tokens_respellable_changed": 7070}
+PASS rugg_cardan currierB_primary: deterministic for fixed seed :: a3cd6d93562dc8db
+PASS rugg_cardan currierB_primary: different seed gives different corpus
+PASS rugg_cardan currierB_primary: layout matches template line by line :: {"lines": 1150, "tokens": 9762, "types": 3187, "paragraphs": 161, "bifolios": 13}
+PASS rugg_cardan currierB_primary: tokens non-empty strings
+PASS markov_char2 currierB_primary: deterministic for fixed seed :: 2f2562996f62569f
+PASS markov_char2 currierB_primary: different seed gives different corpus
+PASS markov_char2 currierB_primary: layout matches template line by line :: {"lines": 1150, "tokens": 9762, "types": 3978, "paragraphs": 161, "bifolios": 13}
+PASS markov_char2 currierB_primary: tokens non-empty strings
+PASS markov_char3 currierB_primary: deterministic for fixed seed :: 0da97e1dfe9d82c4
+PASS markov_char3 currierB_primary: different seed gives different corpus
+PASS markov_char3 currierB_primary: layout matches template line by line :: {"lines": 1150, "tokens": 9762, "types": 4531, "paragraphs": 161, "bifolios": 13}
+PASS markov_char3 currierB_primary: tokens non-empty strings
+PASS markov_word2 currierB_primary: deterministic for fixed seed :: 525bd3ecbb9de31a
+PASS markov_word2 currierB_primary: different seed gives different corpus
+PASS markov_word2 currierB_primary: layout matches template line by line :: {"lines": 1150, "tokens": 9762, "types": 1740, "paragraphs": 161, "bifolios": 13}
+PASS markov_word2 currierB_primary: tokens non-empty strings
+PASS slot_grammar_f3 currierB_primary: deterministic for fixed seed :: 08dccc0e5b78424a
+PASS slot_grammar_f3 currierB_primary: different seed gives different corpus
+PASS slot_grammar_f3 currierB_primary: layout matches template line by line :: {"lines": 1150, "tokens": 9762, "types": 3665, "paragraphs": 161, "bifolios": 13}
+PASS slot_grammar_f3 currierB_primary: tokens non-empty strings
+PASS rugg_cardan currierB_strict_holdout: deterministic for fixed seed :: 399a0a9a6c562907
+PASS rugg_cardan currierB_strict_holdout: different seed gives different corpus
+PASS rugg_cardan currierB_strict_holdout: layout matches template line by line :: {"lines": 540, "tokens": 4763, "types": 2016, "paragraphs": 92, "bifolios": 9}
+PASS rugg_cardan currierB_strict_holdout: tokens non-empty strings
+PASS markov_char2 currierB_strict_holdout: deterministic for fixed seed :: 6f133edf53e95c2b
+PASS markov_char2 currierB_strict_holdout: different seed gives different corpus
+PASS markov_char2 currierB_strict_holdout: layout matches template line by line :: {"lines": 540, "tokens": 4763, "types": 2388, "paragraphs": 92, "bifolios": 9}
+PASS markov_char2 currierB_strict_holdout: tokens non-empty strings
+PASS markov_char3 currierB_strict_holdout: deterministic for fixed seed :: 0ff5cdcb5ae2cae0
+PASS markov_char3 currierB_strict_holdout: different seed gives different corpus
+PASS markov_char3 currierB_strict_holdout: layout matches template line by line :: {"lines": 540, "tokens": 4763, "types": 2985, "paragraphs": 92, "bifolios": 9}
+PASS markov_char3 currierB_strict_holdout: tokens non-empty strings
+PASS markov_word2 currierB_strict_holdout: deterministic for fixed seed :: 23e27ff754713e16
+PASS markov_word2 currierB_strict_holdout: different seed gives different corpus
+PASS markov_word2 currierB_strict_holdout: layout matches template line by line :: {"lines": 540, "tokens": 4763, "types": 1011, "paragraphs": 92, "bifolios": 9}
+PASS markov_word2 currierB_strict_holdout: tokens non-empty strings
+PASS slot_grammar_f3 currierB_strict_holdout: deterministic for fixed seed :: 3b765ca6a93cb341
+PASS slot_grammar_f3 currierB_strict_holdout: different seed gives different corpus
+PASS slot_grammar_f3 currierB_strict_holdout: layout matches template line by line :: {"lines": 540, "tokens": 4763, "types": 2372, "paragraphs": 92, "bifolios": 9}
+PASS slot_grammar_f3 currierB_strict_holdout: tokens non-empty strings
+PASS rugg_cardan currierA_secondary: deterministic for fixed seed :: 9675b7f38da6b91d
+PASS rugg_cardan currierA_secondary: different seed gives different corpus
+PASS rugg_cardan currierA_secondary: layout matches template line by line :: {"lines": 1482, "tokens": 10017, "types": 3697, "paragraphs": 225, "bifolios": 27}
+PASS rugg_cardan currierA_secondary: tokens non-empty strings
+PASS markov_char2 currierA_secondary: deterministic for fixed seed :: a4dea9231c1b9122
+PASS markov_char2 currierA_secondary: different seed gives different corpus
+PASS markov_char2 currierA_secondary: layout matches template line by line :: {"lines": 1482, "tokens": 10017, "types": 4510, "paragraphs": 225, "bifolios": 27}
+PASS markov_char2 currierA_secondary: tokens non-empty strings
+PASS markov_char3 currierA_secondary: deterministic for fixed seed :: 1b3fcf8f496abcf6
+PASS markov_char3 currierA_secondary: different seed gives different corpus
+PASS markov_char3 currierA_secondary: layout matches template line by line :: {"lines": 1482, "tokens": 10017, "types": 5375, "paragraphs": 225, "bifolios": 27}
+PASS markov_char3 currierA_secondary: tokens non-empty strings
+PASS markov_word2 currierA_secondary: deterministic for fixed seed :: f9fcf57b74971cc0
+PASS markov_word2 currierA_secondary: different seed gives different corpus
+PASS markov_word2 currierA_secondary: layout matches template line by line :: {"lines": 1482, "tokens": 10017, "types": 2168, "paragraphs": 225, "bifolios": 27}
+PASS markov_word2 currierA_secondary: tokens non-empty strings
+PASS slot_grammar_f3 currierA_secondary: deterministic for fixed seed :: 731b0777edfba8f6
+PASS slot_grammar_f3 currierA_secondary: different seed gives different corpus
+PASS slot_grammar_f3 currierA_secondary: layout matches template line by line :: {"lines": 1482, "tokens": 10017, "types": 3627, "paragraphs": 225, "bifolios": 27}
+PASS slot_grammar_f3 currierA_secondary: tokens non-empty strings
+Total ambiguity retries: 0
+PASS naibbe currierB_primary: deterministic :: 8275f219c07da919
+PASS naibbe currierB_primary: different seed differs
+PASS naibbe currierB_primary: layout matches template; no cyclic repeat :: {"template_tokens": 9762, "stream_tokens_used": 9762, "cyclic_repeats": 0, "stream_tokens_available": 34645}
+PASS timm currierB_primary: deterministic :: 99239d0dece7c1230b4f58491dc282300fb57c21ef4488f5286fc6e00c31c7e0
+PASS timm currierB_primary: different seed differs
+PASS timm currierB_primary: layout matches template; no cyclic repeat :: {"template_tokens": 9762, "stream_tokens_used": 9762, "cyclic_repeats": 0, "stream_tokens_available": 13233, "raw_output_sha256": "99239d0dece7c1230b4f58491dc282300fb57c21ef4488f5286fc6e00c31c7e0"}
+PASS naibbe currierA_secondary: deterministic :: e5658c638e54dc7b
+PASS naibbe currierA_secondary: different seed differs
+PASS naibbe currierA_secondary: layout matches template; no cyclic repeat :: {"template_tokens": 10017, "stream_tokens_used": 10017, "cyclic_repeats": 0, "stream_tokens_available": 34645}
+PASS timm currierA_secondary: deterministic :: 99239d0dece7c1230b4f58491dc282300fb57c21ef4488f5286fc6e00c31c7e0
+PASS timm currierA_secondary: different seed differs
+PASS timm currierA_secondary: layout matches template; no cyclic repeat :: {"template_tokens": 10017, "stream_tokens_used": 10017, "cyclic_repeats": 0, "stream_tokens_available": 13233, "raw_output_sha256": "99239d0dece7c1230b4f58491dc282300fb57c21ef4488f5286fc6e00c31c7e0"}
+PASS timm jar reproduces frozen seed-19 output byte for byte :: 1e954a17b157e83f04ea21353ba877f70084b828b812fab3944347ac2888dc11
+PASS timm K=20 fresh seeds generated, all reproducible on rerun, all distinct :: min tokens 12693
+100 passed, 0 failed

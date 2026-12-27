@@ -1,0 +1,15 @@
+ordinal,target,answer,side,support,triple,pair_id,RFexp,RFred,GC,IT,measurement
+582,f15v.12,cthor,left,f19r.10,daiin.cthor.chol,8,daiin.cthor.chol,daiin.cthor.chol,8am.Koy.1oe,daiin.cthor.chol,screen
+582,f15v.12,cthor,right,f9v.2,cthor.chol.chor,6,cthor.chol.chor,cthor.chol.chor,Koy.1oe.1oy,cthor.chol.chor,screen
+881,f21r.12,chol,left,f32v.10,chor.chol.daiin,9,chor.chol.daiin,chor.chol.daiin,1oy.1oe.8am,chor.chol.daiin,already measured
+881,f21r.12,chol,right,f28v.5,chol.daiin.chkaiin,10,chol.daiin.chkaiin,chol.daiin.chkaiin,1oe.8am.1ham,chol.daiin.chkaiin,already measured
+4442,f78v.5,okal,left,f89v2.16,dar.okal.dal,37,,dar.okal.dal,,dar.okal.dal,discordant or absent
+4442,f78v.5,okal,right,f75v.3,okal.dal.olchedy,22,,,,okal.dal.olchedy,discordant or absent
+5121,f80v.20,cheey,left,f84v.11,ol.cheey.daiin,42,ol.cheey.daiin,ol.cheey.daiin,,ol.cheey.daiin,discordant or absent
+5121,f80v.20,cheey,right,f82r.1,cheey.daiin.shey,43,cheey.daiin.shey,cheey.daiin.shey,1cc9.8am.2c9,cheey.daiin.shey,screen
+8329,f103r.50,cheey,left,f79r.14,qol.cheey.chey,38,qol.cheey.chey,qol.cheey.chey,4oe.1C9.1c9,qol.cheey.chey,screen
+8329,f103r.50,cheey,right,f108r.15,cheey.chey.qokeey,64,cheey.chey.qokeey,cheey.chey.qokeey,,cheey.chey.qokeey,discordant or absent
+8379,f103v.6,shedy,left,f82v.29,qoky.shedy.qokaiin,52,qoky.shedy.qokaiin,qoky.shedy.qokaiin,4oh9.2c89.4oham,qoky.shedy.qokaiin,screen
+8379,f103v.6,shedy,right,f107v.35,shedy.qokaiin.chedy,68,,shedy.qokaiin.chedy,,shedy.qokaiin.chedy,discordant or absent
+10059,f107v.35,qokaiin,left,f103v.6,shedy.qokaiin.chedy,68,,shedy.qokaiin.chedy,,shedy.qokaiin.chedy,discordant or absent
+10059,f107v.35,qokaiin,right,f83r.6,qokaiin.chedy.qokeedy,53,,qokaiin.chedy.qokeedy,,qokaiin.chedy.qokeedy,discordant or absent

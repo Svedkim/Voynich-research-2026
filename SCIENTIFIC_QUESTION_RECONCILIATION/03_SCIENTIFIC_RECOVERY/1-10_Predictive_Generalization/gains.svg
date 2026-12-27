@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" role="img">
+<title>Profile gains are positive. Incremental gains from sharing remain unresolved.</title>
+<desc>In three versions the bifolio intervals favor C over B, while the intervals comparing C to C-minus include zero.</desc>
+<rect width="1120" height="560" fill="#F8FAFC"/>
+<text x="30" y="40" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#132E43" font-weight="700" text-anchor="start">What improved the next-character forecast?</text>
+<text x="30" y="71" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#435D70" font-weight="400" text-anchor="start">Equal weight per bifolio   ·   Original paired 95% bifolio intervals   ·   Positive values favor C</text>
+<text x="30" y="118" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#006E75" font-weight="700" text-anchor="start">C over B</text>
+<text x="282" y="118" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435D70" font-weight="700" text-anchor="end">Loci</text>
+<text x="1080" y="118" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435D70" font-weight="700" text-anchor="end">Gain</text>
+<line x1="355" y1="128" x2="355" y2="269" stroke="#435D70" stroke-width="2" stroke-dasharray="none"/>
+<line x1="481.5" y1="128" x2="481.5" y2="269" stroke="#CEDAE2" stroke-width="1" stroke-dasharray="none"/>
+<line x1="608.0" y1="128" x2="608.0" y2="269" stroke="#CEDAE2" stroke-width="1" stroke-dasharray="none"/>
+<line x1="734.5" y1="128" x2="734.5" y2="269" stroke="#CEDAE2" stroke-width="1" stroke-dasharray="none"/>
+<line x1="861.0" y1="128" x2="861.0" y2="269" stroke="#CEDAE2" stroke-width="1" stroke-dasharray="none"/>
+<text x="861.0" y="118" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#A25311" font-weight="700" text-anchor="middle">0.020 practical threshold</text>
+<line x1="861.0" y1="128" x2="861.0" y2="269" stroke="#A25311" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="30" y="160" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132E43" font-weight="400" text-anchor="start">Normalized ZL</text>
+<text x="282" y="160" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435D70" font-weight="400" text-anchor="end">1,337</text>
+<line x1="546.58" y1="154" x2="870.84" y2="154" stroke="#006E75" stroke-width="4" stroke-dasharray="none"/>
+<line x1="546.58" y1="146" x2="546.58" y2="162" stroke="#006E75" stroke-width="2" stroke-dasharray="none"/>
+<line x1="870.84" y1="146" x2="870.84" y2="162" stroke="#006E75" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="712.78" cy="154" r="8" stroke="white" stroke-width="2" fill="#006E75"/>
+<text x="1080" y="160" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#006E75" font-weight="700" text-anchor="end">+0.014141</text>
+<text x="30" y="208" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132E43" font-weight="400" text-anchor="start">Clean raw ZL</text>
+<text x="282" y="208" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435D70" font-weight="400" text-anchor="end">594</text>
+<line x1="633.93" y1="202" x2="729.53" y2="202" stroke="#006E75" stroke-width="4" stroke-dasharray="none"/>
+<line x1="633.93" y1="194" x2="633.93" y2="210" stroke="#006E75" stroke-width="2" stroke-dasharray="none"/>
+<line x1="729.53" y1="194" x2="729.53" y2="210" stroke="#006E75" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="682.12" cy="202" r="8" stroke="white" stroke-width="2" fill="#006E75"/>
+<text x="1080" y="208" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#006E75" font-weight="700" text-anchor="end">+0.012930</text>
+<text x="30" y="256" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132E43" font-weight="400" text-anchor="start">Matched IT</text>
+<text x="282" y="256" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435D70" font-weight="400" text-anchor="end">1,316</text>
+<line x1="555.9" y1="250" x2="861.81" y2="250" stroke="#006E75" stroke-width="4" stroke-dasharray="none"/>
+<line x1="555.9" y1="242" x2="555.9" y2="258" stroke="#006E75" stroke-width="2" stroke-dasharray="none"/>
+<line x1="861.81" y1="242" x2="861.81" y2="258" stroke="#006E75" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="710.69" cy="250" r="8" stroke="white" stroke-width="2" fill="#006E75"/>
+<text x="1080" y="256" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#006E75" font-weight="700" text-anchor="end">+0.014059</text>
+<text x="30" y="320" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#78468A" font-weight="700" text-anchor="start">C over C-minus</text>
+<text x="282" y="320" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435D70" font-weight="700" text-anchor="end">Loci</text>
+<text x="1080" y="320" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435D70" font-weight="700" text-anchor="end">Gain</text>
+<line x1="355" y1="330" x2="355" y2="471" stroke="#435D70" stroke-width="2" stroke-dasharray="none"/>
+<text x="355" y="496" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435D70" font-weight="400" text-anchor="middle">0</text>
+<line x1="481.5" y1="330" x2="481.5" y2="471" stroke="#CEDAE2" stroke-width="1" stroke-dasharray="none"/>
+<text x="481.5" y="496" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435D70" font-weight="400" text-anchor="middle">0.005</text>
+<line x1="608.0" y1="330" x2="608.0" y2="471" stroke="#CEDAE2" stroke-width="1" stroke-dasharray="none"/>
+<text x="608.0" y="496" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435D70" font-weight="400" text-anchor="middle">0.010</text>
+<line x1="734.5" y1="330" x2="734.5" y2="471" stroke="#CEDAE2" stroke-width="1" stroke-dasharray="none"/>
+<text x="734.5" y="496" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435D70" font-weight="400" text-anchor="middle">0.015</text>
+<line x1="861.0" y1="330" x2="861.0" y2="471" stroke="#CEDAE2" stroke-width="1" stroke-dasharray="none"/>
+<text x="861.0" y="496" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435D70" font-weight="400" text-anchor="middle">0.020</text>
+<text x="30" y="362" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132E43" font-weight="400" text-anchor="start">Normalized ZL</text>
+<text x="282" y="362" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435D70" font-weight="400" text-anchor="end">1,337</text>
+<line x1="334.91" y1="356" x2="404.33" y2="356" stroke="#78468A" stroke-width="4" stroke-dasharray="none"/>
+<line x1="334.91" y1="348" x2="334.91" y2="364" stroke="#78468A" stroke-width="2" stroke-dasharray="none"/>
+<line x1="404.33" y1="348" x2="404.33" y2="364" stroke="#78468A" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="368.86" cy="356" r="8" stroke="white" stroke-width="2" fill="#78468A"/>
+<text x="1080" y="362" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#78468A" font-weight="700" text-anchor="end">+0.000548</text>
+<text x="30" y="410" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132E43" font-weight="400" text-anchor="start">Clean raw ZL</text>
+<text x="282" y="410" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435D70" font-weight="400" text-anchor="end">594</text>
+<line x1="334.88" y1="404" x2="382.52" y2="404" stroke="#78468A" stroke-width="4" stroke-dasharray="none"/>
+<line x1="334.88" y1="396" x2="334.88" y2="412" stroke="#78468A" stroke-width="2" stroke-dasharray="none"/>
+<line x1="382.52" y1="396" x2="382.52" y2="412" stroke="#78468A" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="358.33" cy="404" r="8" stroke="white" stroke-width="2" fill="#78468A"/>
+<text x="1080" y="410" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#78468A" font-weight="700" text-anchor="end">+0.000132</text>
+<text x="30" y="458" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132E43" font-weight="400" text-anchor="start">Matched IT</text>
+<text x="282" y="458" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435D70" font-weight="400" text-anchor="end">1,316</text>
+<line x1="332.15" y1="452" x2="397.1" y2="452" stroke="#78468A" stroke-width="4" stroke-dasharray="none"/>
+<line x1="332.15" y1="444" x2="332.15" y2="460" stroke="#78468A" stroke-width="2" stroke-dasharray="none"/>
+<line x1="397.1" y1="444" x2="397.1" y2="460" stroke="#78468A" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="365.43" cy="452" r="8" stroke="white" stroke-width="2" fill="#78468A"/>
+<text x="1080" y="458" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#78468A" font-weight="700" text-anchor="end">+0.000412</text>
+<text x="30" y="529" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435D70" font-weight="400" text-anchor="start">Bits per scored character. All rows reuse 15 sheets. Clean raw ZL falls below 50% locus coverage.</text>
+</svg>

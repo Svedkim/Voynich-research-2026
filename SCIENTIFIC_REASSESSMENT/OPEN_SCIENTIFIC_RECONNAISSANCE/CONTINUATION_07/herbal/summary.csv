@@ -1,0 +1,31 @@
+source,scope,policy,pages,cross_sheet_pairs,focal_LCS,longer,tied,have_three_distinct,rarity_limit,rare_shared,rare_start_three,rare_start_pairs
+ZL3b-n.txt,Q3,strict,16,96,3,29,19,37,3,2,1,f18v/f21v
+ZL3b-n.txt,Q3,multi,16,96,2,44,34,32,3,2,0,
+ZL3b-n.txt,Q3_full,strict,16,96,3,86,10,95,3,4,3,f18v/f21v f19v/f20r f19v/f23v
+ZL3b-n.txt,Q3_full,multi,16,96,2,93,3,91,3,4,2,f19v/f20r f19v/f23v
+ZL3b-n.txt,Herbal_A,strict,80,3058,3,793,742,1240,3,29,6,f16v/f20r f16v/f87r f18v/f21v f22r/f32r f29v/f45v f45r/f51v
+ZL3b-n.txt,Herbal_A,multi,80,3058,2,1386,873,1093,3,29,5,f16v/f20r f16v/f87r f22r/f32r f29v/f45v f45r/f51v
+RF1b-e.txt,Q3,strict,16,96,3,24,24,40,4,2,1,f18v/f21v
+RF1b-e.txt,Q3,multi,16,96,2,43,33,35,4,2,0,
+RF1b-e.txt,Q3_full,strict,16,96,3,86,9,95,4,4,3,f18v/f21v f19v/f20r f19v/f23v
+RF1b-e.txt,Q3_full,multi,16,96,2,94,2,94,4,4,2,f19v/f20r f19v/f23v
+RF1b-e.txt,Herbal_A,strict,80,3058,3,839,777,1412,4,61,13,f9r/f29v f9r/f45v f15v/f30v f16v/f20r f16v/f35v f16v/f87r f18v/f21v f21v/f28r f22r/f32r f28r/f30r f29v/f45r f29v/f45v f45r/f51v
+RF1b-e.txt,Herbal_A,multi,80,3058,2,1434,915,1230,4,60,12,f9r/f29v f9r/f45v f15v/f30v f16v/f20r f16v/f35v f16v/f87r f21v/f28r f22r/f32r f28r/f30r f29v/f45r f29v/f45v f45r/f51v
+RF1b-er.txt,Q3,strict,16,96,3,29,25,45,4,2,1,f18v/f21v
+RF1b-er.txt,Q3,multi,16,96,2,51,30,40,4,2,0,
+RF1b-er.txt,Q3_full,strict,16,96,3,86,9,95,4,4,3,f18v/f21v f19v/f20r f19v/f23v
+RF1b-er.txt,Q3_full,multi,16,96,2,94,2,94,4,4,2,f19v/f20r f19v/f23v
+RF1b-er.txt,Herbal_A,strict,80,3058,3,977,771,1517,4,62,13,f9r/f29v f9r/f45v f15v/f30v f16v/f20r f16v/f35v f16v/f87r f18v/f21v f21v/f28r f22r/f32r f28r/f30r f29v/f45r f29v/f45v f45r/f51v
+RF1b-er.txt,Herbal_A,multi,80,3058,2,1578,860,1336,4,61,12,f9r/f29v f9r/f45v f15v/f30v f16v/f20r f16v/f35v f16v/f87r f21v/f28r f22r/f32r f28r/f30r f29v/f45r f29v/f45v f45r/f51v
+GC2a-n.txt,Q3,strict,16,96,3,21,23,35,4,2,1,f18v/f21v
+GC2a-n.txt,Q3,multi,16,96,2,39,33,29,4,2,0,
+GC2a-n.txt,Q3_full,strict,16,96,3,80,13,91,4,4,3,f18v/f21v f19v/f20r f19v/f23v
+GC2a-n.txt,Q3_full,multi,16,96,2,92,4,90,4,4,2,f19v/f20r f19v/f23v
+GC2a-n.txt,Herbal_A,strict,80,3058,3,712,801,1302,4,58,10,f9r/f23r f16v/f20r f16v/f35v f16v/f87r f18v/f21v f18v/f52r f20v/f29r f21v/f28r f22r/f32r f29v/f45r
+GC2a-n.txt,Herbal_A,multi,80,3058,2,1342,915,1127,4,57,8,f9r/f23r f16v/f20r f16v/f35v f16v/f87r f20v/f29r f21v/f28r f22r/f32r f29v/f45r
+IT2a-n.txt,Q3,strict,16,96,3,34,26,54,6,6,3,f18v/f21v f20v/f23r f20v/f23v
+IT2a-n.txt,Q3,multi,16,96,2,55,29,46,6,6,2,f20v/f23r f20v/f23v
+IT2a-n.txt,Q3_full,strict,16,96,3,90,5,95,6,10,6,f18v/f21v f19v/f20r f19v/f23v f20v/f22r f20v/f23r f20v/f23v
+IT2a-n.txt,Q3_full,multi,16,96,2,94,2,94,6,10,5,f19v/f20r f19v/f23v f20v/f22r f20v/f23r f20v/f23v
+IT2a-n.txt,Herbal_A,strict,80,3058,3,1181,793,1712,6,122,34,f2r/f52r f2r/f53v f3r/f27r f3v/f24r f3v/f29r f4r/f15r f8v/f45r f9r/f23r f9r/f29v f9v/f13r f10r/f96v f13r/f37r f13r/f93r f13v/f23r f14r/f17v f14v/f18r f16v/f20r f16v/f35v f16v/f42v f16v/f87r f18v/f21v f18v/f42v f18v/f47v f20v/f23r f20v/f23v f21r/f44v f21v/f28r f22r/f32r f22r/f53r f22v/f44r f28r/f30r f29v/f45r f37r/f93r f45r/f51v
+IT2a-n.txt,Herbal_A,multi,80,3058,2,1809,765,1516,6,122,26,f2r/f53v f3r/f27r f3v/f29r f4r/f15r f8v/f45r f9r/f29v f9v/f13r f10r/f96v f13r/f37r f13v/f23r f14v/f18r f16v/f20r f16v/f35v f16v/f42v f16v/f87r f18v/f47v f20v/f23r f20v/f23v f21v/f28r f22r/f32r f22r/f53r f22v/f44r f28r/f30r f29v/f45r f37r/f93r f45r/f51v

@@ -1,0 +1,6 @@
+study	node1	text1	node2	text2	common_routes
+542	f76v.11:6	qokedy oteedy shedy qokedy	f84v.12:2	qokedy otedy shedy qokedy	241
+542_shift	f76v.11:5	qokeey qokedy oteedy shedy	f84v.12:1	qokees qokedy otedy shedy	235,252
+568_recto	f84r.22:6	qokedy qokeedy qokeedy chedy	f108r.48:9	qokedy qokeedy qokeedy lchdy	116,238,287,299,310,312
+568_verso	f84r.22:6	qokedy qokeedy qokeedy chedy	f108v.52:3	qokeedy qokeedy chedy qokeey	
+503	f112v.16:5	qokey chedy qokeey qokeey	f103r.53:5	qokeey chedy qokeey qokeey	139,140,172,176,318,321,333

@@ -1,0 +1,300 @@
+panel,locus,normalized,n_tokens,n_hits
+Pisces,f70v2.2,otalalg,1,0
+Pisces,f70v2.3,ykary,1,0
+Pisces,f70v2.4,otar?,1,0
+Pisces,f70v2.5,oty,1,0
+Pisces,f70v2.6,oky.ody,2,0
+Pisces,f70v2.7,oty.ar,2,0
+Pisces,f70v2.8,okala,1,0
+Pisces,f70v2.9,otody,1,0
+Pisces,f70v2.10,otald,1,0
+Pisces,f70v2.11,otaldar,1,0
+Pisces,f70v2.12,okody,1,0
+Pisces,f70v2.13,opysam,1,0
+Pisces,f70v2.14,ch{ckhh}y,1,0
+Pisces,f70v2.15,otaly,1,0
+Pisces,f70v2.16,otal.arar,2,0
+Pisces,f70v2.17,otaldy,1,0
+Pisces,f70v2.18,okeoly,1,0
+Pisces,f70v2.19,okydy,1,0
+Pisces,f70v2.20,okees,1,0
+Pisces,f70v2.22,otar.am,2,0
+Pisces,f70v2.23,otaral,1,0
+Pisces,f70v2.24,otalar,1,0
+Pisces,f70v2.25,otalam,1,0
+Pisces,f70v2.26,dolaram,1,0
+Pisces,f70v2.27,okaram,1,0
+Pisces,f70v2.28,oteosal,1,0
+Pisces,f70v2.29,salols,1,0
+Pisces,f70v2.30,okaldal,1,0
+Pisces,f70v2.31,ykolaiin,1,0
+Pisces,f70v2.33,otolal,1,0
+Dark Aries,f70v1.2,otalchy.tar.am.dy,4,0
+Dark Aries,f70v1.3,opchey.sal,2,0
+Dark Aries,f70v1.4,otakaizan,1,0
+Dark Aries,f70v1.5,okalal,1,0
+Dark Aries,f70v1.6,otaly,1,0
+Dark Aries,f70v1.7,oalcheg,1,0
+Dark Aries,f70v1.8,otchodals,1,0
+Dark Aries,f70v1.9,okolshy,1,0
+Dark Aries,f70v1.10,otshshdy,1,0
+Dark Aries,f70v1.11,otal.ypsharal,2,0
+Dark Aries,f70v1.13,okoly,1,0
+Dark Aries,f70v1.14,otalaiin,1,0
+Dark Aries,f70v1.15,oteo.alals.araly,3,0
+Dark Aries,f70v1.16,oteoeey.otal.okealar,3,0
+Dark Aries,f70v1.17,otear.araydy,2,0
+Light Aries,f71r.2,oteos.arar,2,1
+Light Aries,f71r.3,okldam,1,0
+Light Aries,f71r.4,oteoaldy,1,0
+Light Aries,f71r.5,oteolar,1,0
+Light Aries,f71r.6,okeoaly,1,0
+Light Aries,f71r.7,otaleky,1,0
+Light Aries,f71r.8,otalsar,1,0
+Light Aries,f71r.9,cheary,1,0
+Light Aries,f71r.10,oteotey.rary,2,0
+Light Aries,f71r.11,otalaly,1,0
+Light Aries,f71r.13,otolchdy,1,0
+Light Aries,f71r.14,otoloaram,1,0
+Light Aries,f71r.15,oteeol,1,0
+Light Aries,f71r.16,otolchd,1,0
+Light Aries,f71r.17,otaldar,1,0
+Light Taurus,f71v.2,char.arom,2,0
+Light Taurus,f71v.3,chfaly,1,0
+Light Taurus,f71v.4,okolar,1,0
+Light Taurus,f71v.5,otchody,1,0
+Light Taurus,f71v.6,alcphy,1,0
+Light Taurus,f71v.7,otaiin,1,0
+Light Taurus,f71v.8,okaraiin,1,0
+Light Taurus,f71v.9,otar.araly,2,0
+Light Taurus,f71v.10,opalar.am.dan,3,0
+Light Taurus,f71v.11,opalor.ar,2,0
+Light Taurus,f71v.13,ofa{if}om,1,0
+Light Taurus,f71v.14,otalody,1,0
+Light Taurus,f71v.15,otalaiin,1,0
+Light Taurus,f71v.16,otar.shar,2,0
+Light Taurus,f71v.17,sholshdy,1,0
+Dark Taurus,f72r1.2,oshodady,1,0
+Dark Taurus,f72r1.3,chdaiirdainy,1,0
+Dark Taurus,f72r1.4,oaiinarary,1,0
+Dark Taurus,f72r1.5,okalam,1,0
+Dark Taurus,f72r1.6,ytalshdy,1,0
+Dark Taurus,f72r1.7,char.alif,2,0
+Dark Taurus,f72r1.8,otaraldy,1,0
+Dark Taurus,f72r1.9,otaiin.otain,2,0
+Dark Taurus,f72r1.10,otalefys.ainam,2,0
+Dark Taurus,f72r1.11,ocholsharam,1,0
+Dark Taurus,f72r1.13,ofaralar,1,0
+Dark Taurus,f72r1.14,otchoshy,1,0
+Dark Taurus,f72r1.15,otchdal,1,0
+Dark Taurus,f72r1.16,okeey.ary,2,0
+Dark Taurus,f72r1.17,otainy,1,0
+Gemini,f72r2.1,ofchdamy,1,0
+Gemini,f72r2.2,oklairdy,1,0
+Gemini,f72r2.3,okaram,1,0
+Gemini,f72r2.4,okairy,1,0
+Gemini,f72r2.5,okealar,1,0
+Gemini,f72r2.7,otaraldy,1,0
+Gemini,f72r2.8,okalar,1,0
+Gemini,f72r2.9,okal,1,0
+Gemini,f72r2.10,okaly,1,0
+Gemini,f72r2.11,okal,1,0
+Gemini,f72r2.12,okeey.ary,2,0
+Gemini,f72r2.13,oteeary,1,0
+Gemini,f72r2.14,otairdy,1,0
+Gemini,f72r2.15,okaircham,1,0
+Gemini,f72r2.16,okeal,1,0
+Gemini,f72r2.17,otar{cr},1,0
+Gemini,f72r2.18,okaly,1,0
+Gemini,f72r2.19,orary,1,0
+Gemini,f72r2.20,okyd,1,0
+Gemini,f72r2.21,otolam,1,0
+Gemini,f72r2.23,otal,1,0
+Gemini,f72r2.24,ralal,1,0
+Gemini,f72r2.25,okam,1,0
+Gemini,f72r2.26,otalshy,1,0
+Gemini,f72r2.27,okaldy,1,0
+Gemini,f72r2.28,chosar,1,0
+Gemini,f72r2.29,otam,1,0
+Gemini,f72r2.30,ainaly,1,0
+Gemini,f72r2.31,okarcham,1,0
+Cancer,f72r3.2,olkalaiin,1,0
+Cancer,f72r3.3,olalsy,1,0
+Cancer,f72r3.4,oraiinam,1,0
+Cancer,f72r3.5,osarsheeeo,1,0
+Cancer,f72r3.6,oto@192;aiin,1,0
+Cancer,f72r3.7,opoiiinoin.alches,2,0
+Cancer,f72r3.8,ypaiin.alaly,2,0
+Cancer,f72r3.9,oteeydaiin,1,0
+Cancer,f72r3.10,oeeodaiin,1,0
+Cancer,f72r3.11,ofsholdy,1,0
+Cancer,f72r3.12,opoeey.okaiin,2,0
+Cancer,f72r3.13,ykolairol,1,0
+Cancer,f72r3.15,oralkam,1,0
+Cancer,f72r3.16,ytairal,1,0
+Cancer,f72r3.17,oeeesaiin,1,0
+Cancer,f72r3.18,ory,1,0
+Cancer,f72r3.19,ocheyfydy,1,0
+Cancer,f72r3.20,of???.o.eeesaly,3,0
+Cancer,f72r3.21,ykaraiin.airal,2,0
+Cancer,f72r3.22,okalar,1,0
+Cancer,f72r3.23,orara,1,0
+Cancer,f72r3.24,olaiin.ola{ikh}y,2,0
+Cancer,f72r3.25,olfsheoral,1,0
+Cancer,f72r3.27,opalal,1,0
+Cancer,f72r3.28,yfary,1,0
+Cancer,f72r3.29,oraiiral,1,0
+Cancer,f72r3.30,ytoar.shar,2,0
+Cancer,f72r3.31,octho,1,0
+Cancer,f72r3.32,aral,1,0
+Cancer,f72r3.33,oletal,1,0
+Leo,f72v3.2,ocham,1,0
+Leo,f72v3.3,orchey,1,0
+Leo,f72v3.4,okam,1,0
+Leo,f72v3.5,okey,1,0
+Leo,f72v3.6,otcheody,1,0
+Leo,f72v3.7,okyeeshy,1,0
+Leo,f72v3.8,{c'y}ofaiin,1,0
+Leo,f72v3.9,okaly,1,0
+Leo,f72v3.10,otoly,1,0
+Leo,f72v3.11,ofalals,1,0
+Leo,f72v3.12,sheeos.o{cfhh}y,2,0
+Leo,f72v3.13,daiinchepy,1,0
+Leo,f72v3.14,oteey.deeal,2,0
+Leo,f72v3.15,chealpy,1,0
+Leo,f72v3.16,okeeol,1,0
+Leo,f72v3.17,okaly,1,0
+Leo,f72v3.18,okaldy,1,0
+Leo,f72v3.19,okeolyd,1,0
+Leo,f72v3.21,choleey,1,0
+Leo,f72v3.22,oky,1,0
+Leo,f72v3.23,ch{cthh}y,1,0
+Leo,f72v3.24,laly,1,0
+Leo,f72v3.25,oeedy,1,0
+Leo,f72v3.26,odairan,1,0
+Leo,f72v3.27,okary,1,0
+Leo,f72v3.28,oeesaiin,1,0
+Leo,f72v3.29,oteesed,1,0
+Leo,f72v3.30,opal,1,0
+Leo,f72v3.31,otaly,1,0
+Leo,f72v3.32,otalyyty,1,0
+Virgo,f72v2.2,oeedey,1,0
+Virgo,f72v2.3,oeeodaiin,1,0
+Virgo,f72v2.4,okeoram,1,0
+Virgo,f72v2.5,airaim,1,0
+Virgo,f72v2.6,oshesy,1,0
+Virgo,f72v2.7,okeary,1,0
+Virgo,f72v2.8,cheoetey,1,0
+Virgo,f72v2.9,cheoldy,1,0
+Virgo,f72v2.10,sheoeky,1,0
+Virgo,f72v2.11,oteodar,1,0
+Virgo,f72v2.12,ofchdysd,1,0
+Virgo,f72v2.13,oteoyd,1,0
+Virgo,f72v2.14,yteody,1,0
+Virgo,f72v2.15,okeody,1,0
+Virgo,f72v2.16,okeoldy,1,0
+Virgo,f72v2.17,ykeeor,1,0
+Virgo,f72v2.18,opaiinam,1,0
+Virgo,f72v2.19,cheoldy,1,0
+Virgo,f72v2.21,okaiin[:y],1,0
+Virgo,f72v2.22,ockhol,1,0
+Virgo,f72v2.23,oeedy,1,0
+Virgo,f72v2.24,opalg,1,0
+Virgo,f72v2.25,okeeom,1,0
+Virgo,f72v2.26,olkar,1,0
+Virgo,f72v2.27,oeedaly,1,0
+Virgo,f72v2.28,cheosy,1,0
+Virgo,f72v2.29,ofcheay,1,0
+Virgo,f72v2.30,yteedy,1,0
+Virgo,f72v2.31,onaiin,1,0
+Virgo,f72v2.32,okeorar,1,0
+Libra,f72v1.2,oeeoty,1,0
+Libra,f72v1.3,octhy,1,0
+Libra,f72v1.4,oteoly,1,0
+Libra,f72v1.5,okeoly,1,0
+Libra,f72v1.6,oeees,1,0
+Libra,f72v1.7,o{cfh'h}y,1,0
+Libra,f72v1.8,oees,1,0
+Libra,f72v1.9,okeeoly,1,0
+Libra,f72v1.10,odal,1,0
+Libra,f72v1.11,aiinod,1,0
+Libra,f72v1.12,od?dy,1,0
+Libra,f72v1.13,oteod,1,0
+Libra,f72v1.14,yteod,1,0
+Libra,f72v1.15,ok?ody,1,0
+Libra,f72v1.16,okal,1,0
+Libra,f72v1.17,ytaly,1,0
+Libra,f72v1.18,oeeeos,1,0
+Libra,f72v1.19,oteofy,1,0
+Libra,f72v1.20,cheoepy,1,0
+Libra,f72v1.21,ykeedy,1,0
+Libra,f72v1.23,oeeoly,1,0
+Libra,f72v1.24,okydy,1,0
+Libra,f72v1.25,okeey,1,0
+Libra,f72v1.26,oiiny,1,0
+Libra,f72v1.27,oeey,1,0
+Libra,f72v1.28,okedy,1,0
+Libra,f72v1.29,ypaim,1,0
+Libra,f72v1.30,okalair,1,0
+Libra,f72v1.31,oeeody,1,0
+Libra,f72v1.32,okeol,1,0
+Scorpio,f73r.1,otaly,1,0
+Scorpio,f73r.2,chockhy,1,0
+Scorpio,f73r.3,otedy,1,0
+Scorpio,f73r.4,yteeody,1,0
+Scorpio,f73r.6,otaly,1,0
+Scorpio,f73r.7,okeody,1,0
+Scorpio,f73r.8,oteedyl,1,0
+Scorpio,f73r.9,ykeedy,1,0
+Scorpio,f73r.10,okeey,1,0
+Scorpio,f73r.11,okeedy,1,0
+Scorpio,f73r.12,ykeeory,1,0
+Scorpio,f73r.13,oteeosy,1,0
+Scorpio,f73r.14,shekal,1,0
+Scorpio,f73r.15,oteedyy,1,0
+Scorpio,f73r.16,okedal,1,0
+Scorpio,f73r.17,chdy,1,0
+Scorpio,f73r.18,dalshey,1,0
+Scorpio,f73r.19,opaiin,1,0
+Scorpio,f73r.20,okeos,1,0
+Scorpio,f73r.21,otey,1,0
+Scorpio,f73r.23,okary,1,0
+Scorpio,f73r.24,okeeody,1,0
+Scorpio,f73r.25,oyteedy,1,0
+Scorpio,f73r.26,oky,1,0
+Scorpio,f73r.27,chefy,1,0
+Scorpio,f73r.28,otal,1,0
+Scorpio,f73r.29,chek,1,0
+Scorpio,f73r.30,ar,1,0
+Scorpio,f73r.31,kar,1,0
+Scorpio,f73r.32,okeeos,1,0
+Sagittarius,f73v.1,okol,1,0
+Sagittarius,f73v.2,oteody,1,0
+Sagittarius,f73v.3,oteedy,1,0
+Sagittarius,f73v.4,eeeody,1,0
+Sagittarius,f73v.6,okeody,1,0
+Sagittarius,f73v.7,sheol,1,0
+Sagittarius,f73v.8,odees,1,0
+Sagittarius,f73v.9,eery,1,0
+Sagittarius,f73v.10,okeor,1,0
+Sagittarius,f73v.11,ofals,1,0
+Sagittarius,f73v.12,ykeody,1,0
+Sagittarius,f73v.13,oteody,1,0
+Sagittarius,f73v.14,ypaiin,1,0
+Sagittarius,f73v.15,yfaiiny,1,0
+Sagittarius,f73v.16,ofcheesy,1,0
+Sagittarius,f73v.17,oraiiny,1,0
+Sagittarius,f73v.18,ykeeody,1,0
+Sagittarius,f73v.19,okeos,1,0
+Sagittarius,f73v.20,ykeear,1,0
+Sagittarius,f73v.21,qokeoly,1,0
+Sagittarius,f73v.23,otedy,1,0
+Sagittarius,f73v.24,eeed,1,0
+Sagittarius,f73v.25,oky,1,0
+Sagittarius,f73v.26,oia?,1,0
+Sagittarius,f73v.27,okal,1,0
+Sagittarius,f73v.28,ykey,1,0
+Sagittarius,f73v.29,ykeee,1,0
+Sagittarius,f73v.30,okeod,1,0
+Sagittarius,f73v.31,ykey,1,0
+Sagittarius,f73v.32,ypal,1,0

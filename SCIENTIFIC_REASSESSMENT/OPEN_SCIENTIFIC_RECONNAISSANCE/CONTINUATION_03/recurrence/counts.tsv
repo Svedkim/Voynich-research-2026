@@ -1,0 +1,6 @@
+Source	P0	Distinct keys	Repeated keys	Occurrence count	Different divisions	Includes multi-group interior
+ZL3b-n.txt	3885	58052	88	182	0	1
+RF1b-e.txt	3885	50656	76	163	0	0
+RF1b-er.txt	3885	92114	134	283	0	1
+GC2a-n.txt	3885	73352	72	153	0	0
+IT2a-n.txt	3884	100982	126	266	0	2

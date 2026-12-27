@@ -1,0 +1,7 @@
+code,xL,loL,hiL,xR,loR,hiR,base80,base200,yL,yR,note
+A,106,105,107,147,146,149,86,86,79,79,Right edge of gap slopes down to band floor
+B,133,131,135,177,176,178,91,74,73,73,Faint right stroke of left sign
+C,93,88,96,151,148,154,78,80,79,74,Very faint lower sweep and following curved sign
+D,128,127,129,174,174,175,74,73,67,67,Distinct edges
+E,100,98,101,149,148,150,86,85,55,79,Left rising stroke intersects upper band limit
+F,114,113,115,166,165,167,84,79,56,71,Excluded upward stroke from lower row

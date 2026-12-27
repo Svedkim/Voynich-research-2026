@@ -1,0 +1,22 @@
+pyflakes 4.1.0 (uv tool run pyflakes)
+=== scripts_v4
+scripts_v4/s2_common.py:13:1: 'os' imported but unused
+scripts_v4/s2_common.py:13:1: 'random' imported but unused
+scripts_v4/s2_comparators_f1.py:84:5: local variable 't' is assigned to but never used
+scripts_v4/s2_reproduce_published.py:16:1: 're' imported but unused
+scripts_v4/s2_run_study02.py:168:54: undefined name 'workers'
+scripts_v4/s2_run_study02.py:206:5: local variable 'workers' is assigned to but never used
+scripts_v4/s2_score_common.py:175:9: 'hashlib as _h' imported but unused
+scripts_v4/s2_smoke_tests.py:9:1: 'random' imported but unused
+scripts_v4/s2_target3_network.py:237:5: local variable 'full' is assigned to but never used
+scripts_v4/s2_timm_wrapper.py:16:1: 'os' imported but unused
+=== scripts_v4_1
+scripts_v4_1/s2_common.py:13:1: 'os' imported but unused
+scripts_v4_1/s2_common.py:13:1: 'random' imported but unused
+scripts_v4_1/s2_comparators_f1.py:84:5: local variable 't' is assigned to but never used
+scripts_v4_1/s2_reproduce_published.py:16:1: 're' imported but unused
+scripts_v4_1/s2_run_study02.py:206:5: local variable 'workers' is assigned to but never used
+scripts_v4_1/s2_score_common.py:175:9: 'hashlib as _h' imported but unused
+scripts_v4_1/s2_smoke_tests.py:9:1: 'random' imported but unused
+scripts_v4_1/s2_target3_network.py:237:5: local variable 'full' is assigned to but never used
+scripts_v4_1/s2_timm_wrapper.py:16:1: 'os' imported but unused

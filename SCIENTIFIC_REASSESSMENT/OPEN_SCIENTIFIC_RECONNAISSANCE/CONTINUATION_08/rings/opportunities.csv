@@ -1,0 +1,219 @@
+reading,earlier,later,from_outer,to_innermost,opening,earlier_continuations,later_continuations
+ZL3b-n,f70v2.1,f70v2.21,1,0,oteody,chol,chot
+ZL3b-n,f70v2.1,f70v2.21,1,0,oteotey,shey,otee
+ZL3b-n,f70v2.1,f70v2.21,1,0,shey,shec,ykai
+ZL3b-n,f70v2.1,f70v2.32,1,1,aiin,chol,daim
+ZL3b-n,f70v2.1,f70v2.32,1,1,al,shee,otai teod
+ZL3b-n,f70v2.21,f70v2.32,0,1,oteey,dair teey,shal
+ZL3b-n,f70v1.1,f70v1.12,1,1,daiin,otee,okey
+ZL3b-n,f70v1.1,f70v1.12,1,1,sheo,daii,qoke
+ZL3b-n,f71r.1,f71r.12,1,0,al,otol shck,okee
+ZL3b-n,f71r.1,f71r.12,1,0,okody,okee,eeed
+ZL3b-n,f71r.1,f71r.12,1,0,oteody,otoo otol,oteo
+ZL3b-n,f71r.12,f71r.18,0,1,oteey,otec,chek
+ZL3b-n,f71v.1,f71v.12,1,0,al,otee aiin,shek shld
+ZL3b-n,f72r1.1,f72r1.12,1,0,al,otee,aloc
+ZL3b-n,f72r1.1,f72r1.18,1,1,aiin,ydal otam otee,chal
+ZL3b-n,f72r1.1,f72r1.18,1,1,chol,chok,oote
+ZL3b-n,f72r1.12,f72r1.18,0,1,otaiin,sheo chet,atch
+ZL3b-n,f72r2.6,f72r2.22,1,0,aiin,okeo alyc,oteo
+ZL3b-n,f72r2.6,f72r2.22,1,0,otaiin,chyd,otal
+ZL3b-n,f72r2.6,f72r2.22,1,0,tey,okal,teod
+ZL3b-n,f72r2.6,f72r2.32,1,1,otchey,qoee,okai
+ZL3b-n,f72r3.1,f72r3.14,1,0,okeeol,chee,chyo
+ZL3b-n,f72r3.1,f72r3.14,1,0,oteody,otee,ocke
+ZL3b-n,f72r3.1,f72r3.26,1,0,oteey,okar,arar
+ZL3b-n,f72r3.1,f72r3.26,1,0,sheol,alal,shyc
+ZL3b-n,f72r3.1,f72r3.34,1,1,okeos,alai,aiin
+ZL3b-n,f72r3.14,f72r3.26,0,0,oteol,shol,shes
+ZL3b-n,f72r3.14,f72r3.34,0,1,oteos,cheo,aiin
+ZL3b-n,f72v3.1,f72v3.20,1,0,okeey,shed,okee
+ZL3b-n,f72v3.20,f72v3.33,0,1,oteor,aiin,cheo
+ZL3b-n,f72v1.1,f72v1.22,1,0,otey,okch,tean
+ZL3b-n,f73r.22,f73r.33,0,1,oteey,dara,ched
+ZL3b-n,f73v.5,f73v.22,1,0,oteody,shed,chey
+ZL3b-n,f73v.5,f73v.22,1,0,shedy,otes,chdy
+RF1b-e,f70v2.1,f70v2.21,1,0,oteody,chol,chot
+RF1b-e,f70v2.1,f70v2.21,1,0,oteotey,shey,otee
+RF1b-e,f70v2.1,f70v2.21,1,0,shey,shec,ykai
+RF1b-e,f70v2.1,f70v2.32,1,1,aiin,chol,daim
+RF1b-e,f70v2.21,f70v2.32,0,1,oteey,dair teey,shal
+RF1b-e,f70v1.1,f70v1.12,1,1,daiin,otee,okey
+RF1b-e,f70v1.1,f70v1.12,1,1,sheo,daii,qoke
+RF1b-e,f71r.1,f71r.12,1,0,al,otol shck,okee
+RF1b-e,f71r.1,f71r.12,1,0,okody,okee,eeed
+RF1b-e,f71r.12,f71r.18,0,1,oteey,otec,chek
+RF1b-e,f71v.1,f71v.12,1,0,al,otee aiin,shet shld
+RF1b-e,f71v.12,f71v.18,0,1,dar,otyo,otee
+RF1b-e,f71v.12,f71v.18,0,1,okal,alsh,chee
+RF1b-e,f72r1.1,f72r1.12,1,0,al,otee,aloc
+RF1b-e,f72r1.1,f72r1.18,1,1,aiin,otam otee,chal
+RF1b-e,f72r1.1,f72r1.18,1,1,chol,chok,oote
+RF1b-e,f72r1.12,f72r1.18,0,1,otaiin,sheo chet,otch
+RF1b-e,f72r2.6,f72r2.32,1,1,oteeey,qoee,okai
+RF1b-e,f72r3.1,f72r3.14,1,0,okeeol,chee,chyo
+RF1b-e,f72r3.1,f72r3.14,1,0,oteody,otee chea,ocke
+RF1b-e,f72r3.1,f72r3.26,1,0,olaiin,okor,oted
+RF1b-e,f72r3.1,f72r3.26,1,0,oteey,okar,arar
+RF1b-e,f72r3.1,f72r3.26,1,0,sheol,alal,shyc
+RF1b-e,f72r3.1,f72r3.34,1,1,aiin,chek,olai koly
+RF1b-e,f72r3.1,f72r3.34,1,1,okeos,olai,aiin
+RF1b-e,f72r3.1,f72r3.34,1,1,olaiin,okor,orai
+RF1b-e,f72r3.14,f72r3.26,0,0,oteol,shol,shes
+RF1b-e,f72r3.14,f72r3.34,0,1,oteos,cheo,aiin
+RF1b-e,f72r3.26,f72r3.34,0,1,olaiin,oted,orai
+RF1b-e,f72v3.1,f72v3.20,1,0,oteos,oteo,aiin
+RF1b-e,f72v3.1,f72v3.20,1,0,otey,shos,aldy
+RF1b-e,f72v3.1,f72v3.33,1,1,shedy,otey,sola
+RF1b-e,f72v3.20,f72v3.33,0,1,aldy,chdy,oteo
+RF1b-e,f72v2.1,f72v2.20,1,0,oteeos,alyo,sheo
+RF1b-e,f72v1.1,f72v1.22,1,0,otar,airc chee,arot
+RF1b-e,f73r.5,f73r.22,1,0,al,chee,opai
+RF1b-e,f73r.22,f73r.33,0,1,oteey,dara,ched
+RF1b-e,f73v.5,f73v.22,1,0,oteody,shed,chey
+RF1b-er,f70v2.1,f70v2.21,1,0,oteody,chol,chot
+RF1b-er,f70v2.1,f70v2.21,1,0,oteotey,shey,otee
+RF1b-er,f70v2.1,f70v2.21,1,0,shey,shec,ykai
+RF1b-er,f70v2.1,f70v2.32,1,1,aiin,chol,daim
+RF1b-er,f70v2.1,f70v2.32,1,1,al,shee,otai teod
+RF1b-er,f70v2.21,f70v2.32,0,1,ar,alod,otee alot
+RF1b-er,f70v2.21,f70v2.32,0,1,oteey,dair teey,shal
+RF1b-er,f70v1.1,f70v1.12,1,1,daiin,otee,okey
+RF1b-er,f70v1.1,f70v1.12,1,1,sheo,daii,qoke
+RF1b-er,f71r.1,f71r.12,1,0,al,otol shck,okee
+RF1b-er,f71r.1,f71r.12,1,0,okody,okee,eeed
+RF1b-er,f71r.1,f71r.12,1,0,oteody,otoo otol,oteo
+RF1b-er,f71r.12,f71r.18,0,1,oteey,otec,chek
+RF1b-er,f71v.1,f71v.12,1,0,al,otee aiin,shet shld
+RF1b-er,f71v.1,f71v.12,1,0,otar,okam,sheo
+RF1b-er,f71v.1,f71v.18,1,1,okeey,keor,okeo
+RF1b-er,f71v.12,f71v.18,0,1,dar,otyo,otee
+RF1b-er,f71v.12,f71v.18,0,1,okal,alsh,chee
+RF1b-er,f72r1.1,f72r1.12,1,0,al,otee,aloc
+RF1b-er,f72r1.1,f72r1.18,1,1,aiin,ydal otam otee,chal
+RF1b-er,f72r1.1,f72r1.18,1,1,chol,chok,oote
+RF1b-er,f72r1.12,f72r1.18,0,1,otaiin,sheo chet,otch
+RF1b-er,f72r2.6,f72r2.22,1,0,otaiin,chyd,otal
+RF1b-er,f72r2.6,f72r2.22,1,0,tey,okal,teod
+RF1b-er,f72r2.6,f72r2.32,1,1,oteeey,qoee,okai
+RF1b-er,f72r3.1,f72r3.14,1,0,okeeol,chee,chyo
+RF1b-er,f72r3.1,f72r3.14,1,0,oteody,otee chea,ocke
+RF1b-er,f72r3.1,f72r3.14,1,0,sheol,alal,shey
+RF1b-er,f72r3.1,f72r3.26,1,0,olaiin,okor,oted
+RF1b-er,f72r3.1,f72r3.26,1,0,oteey,okar,arar
+RF1b-er,f72r3.1,f72r3.26,1,0,sheol,alal,shyc
+RF1b-er,f72r3.1,f72r3.34,1,1,aiin,chek,olai koly
+RF1b-er,f72r3.1,f72r3.34,1,1,okeos,olai,aiin
+RF1b-er,f72r3.1,f72r3.34,1,1,olaiin,okor,orai
+RF1b-er,f72r3.14,f72r3.26,0,0,oteol,shol,shes
+RF1b-er,f72r3.14,f72r3.26,0,0,sheol,shey,shyc
+RF1b-er,f72r3.14,f72r3.34,0,1,oteos,cheo,aiin
+RF1b-er,f72r3.26,f72r3.34,0,1,olaiin,oted,orai
+RF1b-er,f72v3.1,f72v3.20,1,0,oteos,oteo,aiin
+RF1b-er,f72v3.1,f72v3.20,1,0,otey,shos,aldy
+RF1b-er,f72v3.1,f72v3.33,1,1,shedy,otey,sola
+RF1b-er,f72v3.20,f72v3.33,0,1,aldy,chdy,oteo
+RF1b-er,f72v2.1,f72v2.20,1,0,oteeos,alyo,sheo
+RF1b-er,f72v1.1,f72v1.22,1,0,otar,airc chee,arot
+RF1b-er,f72v1.1,f72v1.22,1,0,otey,okch,tean
+RF1b-er,f73r.5,f73r.22,1,0,al,chee,opai
+RF1b-er,f73r.22,f73r.33,0,1,oteey,dara,ched
+RF1b-er,f73v.5,f73v.22,1,0,oteody,shed,chey
+RF1b-er,f73v.5,f73v.22,1,0,shedy,qoke otes,chdy
+GC2a-n,f70v2.1,f70v2.21,1,0,2c9,2c,9h
+GC2a-n,f70v2.1,f70v2.21,1,0,okco89,1o,1o
+GC2a-n,f70v2.1,f70v2.21,1,0,okcokc9,2c,ok
+GC2a-n,f70v2.21,f70v2.32,0,1,ay,ae,ok ae
+GC2a-n,f70v2.21,f70v2.32,0,1,okC9,8a,2a
+GC2a-n,f70v1.1,f70v1.12,1,1,8am,ok,oh
+GC2a-n,f71r.1,f71r.12,1,0,ae,ok 2H,oh
+GC2a-n,f71r.1,f71r.12,1,0,oho89,oh,d8
+GC2a-n,f71r.12,f71r.18,0,1,okcc9,ok,1c
+GC2a-n,f71v.1,f71v.12,1,0,ae,ok am,2e
+GC2a-n,f71v.1,f71v.12,1,0,okay,oh,1k
+GC2a-n,f71v.12,f71v.18,0,1,8ay,ok,ok
+GC2a-n,f71v.12,f71v.18,0,1,ohae,ae,1c
+GC2a-n,f72r1.1,f72r1.12,1,0,ae,ok,ae
+GC2a-n,f72r1.1,f72r1.18,1,1,1oe,1o,oo
+GC2a-n,f72r1.1,f72r1.18,1,1,am,ok ok,1a
+GC2a-n,f72r1.1,f72r1.18,1,1,o,ha,ok kc
+GC2a-n,f72r1.12,f72r1.18,0,1,okam,1c,ok
+GC2a-n,f72r2.6,f72r2.22,1,0,kc9,oh,kc
+GC2a-n,f72r2.6,f72r2.22,1,0,okam,19,ok
+GC2a-n,f72r2.6,f72r2.32,1,1,okd9,4o,oh
+GC2a-n,f72r3.1,f72r3.14,1,0,o,hc,WC
+GC2a-n,f72r3.1,f72r3.14,1,0,okco89,ok 1c,oc
+GC2a-n,f72r3.1,f72r3.26,1,0,oeam,oh,ok
+GC2a-n,f72r3.1,f72r3.34,1,1,am,1c,oe ho
+GC2a-n,f72r3.1,f72r3.34,1,1,oeam,oh,oy
+GC2a-n,f72r3.1,f72r3.34,1,1,ohcos,oe,am
+GC2a-n,f72r3.14,f72r3.26,0,0,okcoe,2o,2c
+GC2a-n,f72r3.14,f72r3.34,0,1,okcos,1c,am
+GC2a-n,f72r3.26,f72r3.34,0,1,oeam,ok,oy
+GC2a-n,f72v3.1,f72v3.20,1,0,okc9,2o,ae
+GC2a-n,f72v3.1,f72v3.20,1,0,okcos,ok,am
+GC2a-n,f72v3.1,f72v3.33,1,1,2c89,ok,so
+GC2a-n,f72v3.20,f72v3.33,0,1,ae89,a8,ok
+GC2a-n,f72v1.1,f72v1.22,1,0,okay,ai,ay
+GC2a-n,f72v1.1,f72v1.22,1,0,okc9,oW,kc
+GC2a-n,f73r.5,f73r.22,1,0,ae,1c,oj
+IT2a-n,f70v2.1,f70v2.21,1,0,al,olsh,otar cheo
+IT2a-n,f70v2.1,f70v2.21,1,0,ar,otoa,alot alod aral alos
+IT2a-n,f70v2.1,f70v2.21,1,0,dair,date,shch
+IT2a-n,f70v2.1,f70v2.21,1,0,oteody,chol,chot
+IT2a-n,f70v2.1,f70v2.21,1,0,shey,shec,okea
+IT2a-n,f70v2.1,f70v2.21,1,0,tchy,otsh,dala
+IT2a-n,f70v2.1,f70v2.32,1,1,al,olsh,otai teod
+IT2a-n,f70v2.1,f70v2.32,1,1,ar,otoa,otee alot
+IT2a-n,f70v2.21,f70v2.32,0,1,al,otar cheo,otai teod
+IT2a-n,f70v2.21,f70v2.32,0,1,ar,alot alod aral alos,otee alot
+IT2a-n,f70v2.21,f70v2.32,0,1,dal,alch,aild
+IT2a-n,f70v1.1,f70v1.12,1,1,daiin,otee,okey
+IT2a-n,f70v1.1,f70v1.12,1,1,dal,cheo,also
+IT2a-n,f70v1.1,f70v1.12,1,1,sheo,daii,qoke
+IT2a-n,f71r.1,f71r.12,1,0,al,otol shck aldc,okch
+IT2a-n,f71r.1,f71r.12,1,0,okody,okch,eeed
+IT2a-n,f71r.1,f71r.12,1,0,oteey,aryk,otec
+IT2a-n,f71r.1,f71r.12,1,0,oteody,otoo otol,oteo
+IT2a-n,f71r.1,f71r.18,1,1,oteey,aryk,chek
+IT2a-n,f71r.12,f71r.18,0,1,oteey,otec,chek
+IT2a-n,f71v.1,f71v.12,1,0,al,otee aiin,shsk shld
+IT2a-n,f71v.1,f71v.18,1,1,okeey,keor,okeo
+IT2a-n,f71v.12,f71v.18,0,1,dar,otyo,otee
+IT2a-n,f72r1.1,f72r1.12,1,0,aiin,ydal otar otee,otai
+IT2a-n,f72r1.1,f72r1.12,1,0,al,otee,aloc oqok
+IT2a-n,f72r1.1,f72r1.18,1,1,aiin,ydal otar otee,okeo chal
+IT2a-n,f72r1.1,f72r1.18,1,1,al,otee,aiin
+IT2a-n,f72r1.12,f72r1.18,0,1,aiin,otai,okeo chal
+IT2a-n,f72r1.12,f72r1.18,0,1,al,aloc oqok,aiin
+IT2a-n,f72r1.12,f72r1.18,0,1,otaiin,sheo chet,otch
+IT2a-n,f72r2.6,f72r2.22,1,0,cheol,okeo,yaii
+IT2a-n,f72r2.6,f72r2.22,1,0,otaiin,chyd,otal
+IT2a-n,f72r2.6,f72r2.22,1,0,tey,okal,teod
+IT2a-n,f72r2.6,f72r2.22,1,0,y,shoc,dalo
+IT2a-n,f72r3.1,f72r3.14,1,0,oteody,otee chea,oeke
+IT2a-n,f72r3.1,f72r3.26,1,0,ar,oteo,amol
+IT2a-n,f72r3.1,f72r3.26,1,0,dy,shoc,shes
+IT2a-n,f72r3.1,f72r3.26,1,0,olaiin,okos,oted
+IT2a-n,f72r3.1,f72r3.26,1,0,oteey,okar,arar
+IT2a-n,f72r3.1,f72r3.34,1,1,aiin,chek,olai koly
+IT2a-n,f72r3.1,f72r3.34,1,1,okeos,olai,aiin
+IT2a-n,f72r3.1,f72r3.34,1,1,olaiin,okos,orai
+IT2a-n,f72r3.14,f72r3.26,0,0,chy,okee,ckho
+IT2a-n,f72r3.14,f72r3.26,0,0,oteol,shol,shes
+IT2a-n,f72r3.14,f72r3.26,0,0,sheol,shey,chyc
+IT2a-n,f72r3.14,f72r3.34,0,1,oteos,cheo,aiin
+IT2a-n,f72r3.26,f72r3.34,0,1,olaiin,oted,orai
+IT2a-n,f72v3.1,f72v3.20,1,0,otey,shos,aldy
+IT2a-n,f72v3.1,f72v3.33,1,1,shedy,otey,soea
+IT2a-n,f72v3.20,f72v3.33,0,1,aldy,chdy,oteo
+IT2a-n,f72v2.1,f72v2.20,1,0,shey,tcho,qoke
+IT2a-n,f72v2.20,f72v2.33,0,1,al,okal,alar arch
+IT2a-n,f72v1.1,f72v1.33,1,1,oteos,alar alal,aiin
+IT2a-n,f72v1.22,f72v1.33,0,1,aiin,ofas okal,yoto
+IT2a-n,f73r.5,f73r.22,1,0,al,chee,opai
+IT2a-n,f73r.5,f73r.22,1,0,ar,oteo chet aira,chop
+IT2a-n,f73r.22,f73r.33,0,1,oteey,dara,ched
+IT2a-n,f73v.5,f73v.22,1,0,dy,toly,okec
+IT2a-n,f73v.5,f73v.22,1,0,oteody,shed,chey
+IT2a-n,f73v.5,f73v.22,1,0,shedy,otes,chdy

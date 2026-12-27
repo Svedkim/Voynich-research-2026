@@ -1,0 +1,29 @@
+ID,status,x,low,high,feature,note
+C01,OK,717,714,721,slender ochre upright stem,Left outline slopes slightly left going down.
+C02,OK,1024,1016,1032,green stem at rightward leaf fork,Outer left line above and below the fork aligns fairly well.
+C03,UNCERTAIN,929,892,964,curled left end near red and green blades,Several hooks enter the mask and their connections are hidden.
+C04,OK,1153,1135,1174,left shoulder of lobed green crown,Interpolated inward turn toward narrow lower stalk.
+C05,OK,615,611,619,thin vertical stem with pale green streak,Used fine brown outline outside green.
+C06,OK,1006,1001,1013,dark green blade narrowing to stalk,Left rim trends gently right going down.
+C07,OK,1195,1187,1204,blue green left arm of narrow fork,Faint text body overlaps lower band and arm continues into stem below.
+C08,UNCERTAIN,583,554,668,ochre shape below slanting green blade,Upper end of ochre outline is hidden and may precede green blade.
+C09,OK,720,713,728,broad dark green blade widening downward,Thin left outline partly covered by wash.
+C10,UNCERTAIN,929,881,956,hooked left end beside red blade,Hidden turn between several curved outlines.
+C11,OK,837,833,841,unfilled thick vertical stalk,Two fine parallel lines visible on both sides of mask.
+C12,OK,873,861,884,pale stem sloping left downward,Faint left edge diverges slightly from green stripe.
+C13,OK,397,386,411,blue striped blade narrowing to slanted stalk,Projected left edge from blue blade to pale stem.
+C14,OK,1038,1034,1043,left stalk of red striped pair,Text overlaps lower part of band and near stem edge is nearly vertical.
+C15,REJECT,,,,no visible plant outline,Field clipped just beyond 300 with no readable obstacle.
+C16,REJECT,1044,1040,1048,left red striped stalk at fork,Only tall strokes in band and text bodies lie outside.
+C17,UNCERTAIN,749,725,985,lower corner of green blade left of stem,Blade may end above band leaving upright stem first.
+C18,UNCERTAIN,550,515,739,underside of left pointing teal leaf,Hidden lower margin could end before band leaving central stalk.
+C19,OK,1150,1143,1161,wide dark blue flaring stalk,Left edge shifts slightly left going down.
+C20,UNCERTAIN,1093,1068,1441,lower margin of broad left leaf,Leaf may end within mask above band leaving thin upright stalk.
+C21,OK,1224,1216,1232,broad dark blue plant with pale right area,Upper arcs of text bodies overlap lower band and left plant edge is upright.
+C22,UNCERTAIN,1089,1066,1175,downward left green ray of tuft,Several narrow tips enter mask and their lengths are unclear.
+C23,OK,734,731,738,fine ochre vertical stalk,Thin paired outlines align above and below mask.
+C24,REJECT,916,872,960,curled blade tips beside green arch,Projected band lies between bodies and crosses tall strokes.
+C25,REJECT,,,,no visible plant outline,Clipped field ends without identifiable plant.
+C26,UNCERTAIN,180,148,210,left fringe of spiky flower,Individual projecting petal tips are hidden.
+C27,OK,969,960,978,broad green upright blade with thin outer rim,Followed fine line to left of green pigment.
+C28,OK,416,397,443,slanting green blade left of striped flower,Projected descending diagonal from blade to thin lower outlines.

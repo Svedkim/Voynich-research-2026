@@ -1,0 +1,9 @@
+passage-networks-06	Networks and gradual routes	Keep 177 routes with a maximum of 20 disjoint. Distinguish direct extensions from whole routes.	passage-networks-09
+passage-networks-06-return-windows	Linked observation	Original queue entry retained as history. The return study was completed in 09.	passage-networks-06,passage-networks-09
+passage-networks-07	Page reach	Three lines reach 13 destinations. Ordering gives little support to an ordered summary.	passage-networks-06,passage-networks-08
+passage-networks-08	Overlapping passages	Only one of 57 longer central spans has a full approximate partner. Preserve the line-turn distinction.	passage-networks-07,passage-midpoints
+passage-networks-09	Opposite returns	Keep the two focal returns with their threshold and bridge sensitivities.	passage-networks-06-return-windows,passage-networks-10
+passage-networks-10	Selected photographs	Short forms favoured locally at f80r.35 groups 7 and 10. Group 7 remains less secure.	passage-networks-09,passage-networks-11
+passage-networks-11	Transcription sensitivity	839 of 1,196 main four-group links survive. Two alternative single divisions can join members of the 198 and 43.	passage-networks-09,passage-networks-10
+passage-midpoints	Exact midpoints	Retain both routes between the f103 triples. Repeated modifications also arise under adjacent-pair controls.	passage-networks-08,passage-t6-bifolios
+passage-t6-bifolios	Physical assignments	T-6 participates in selecting both long examples. Keep the filter-sensitive M count exploratory.	passage-midpoints,passage-networks-11

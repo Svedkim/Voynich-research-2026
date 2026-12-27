@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-21",
+  "status": "AUTHOR_APPROVED_ACTIVE",
+  "repository": "Svedkim/Voynich-Research",
+  "branch": "main",
+  "authority_record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.3_2026-12-21.json",
+  "bootstrap": "00_AI_NAVIGATION/START_HERE.json",
+  "activation_commit_locator": "First commit adding this receipt on main",
+  "previous_version": "v9.2",
+  "previous_authority": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.2_2026-12-20.json",
+  "release": {
+    "version": "v9.3",
+    "title": "Recurring passages and shared evidence",
+    "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.3.json.zip",
+    "member": "voynich_project_compendium_v9.3_CANDIDATE.json",
+    "repository": "Svedkim/Voynich-Research",
+    "branch": "main",
+    "root_count": 704,
+    "bytes": 53068794,
+    "sha256": "680bac8a6d00cb8eaf0921c19c1862eb4d74d1043f9ef9c5dd5bf62cb8e40e79",
+    "git_blob_sha1": "3dbf0990f6866959afb31596243a9c8b0a5dc187",
+    "identity_basis": "Member fields describe the uncompressed JSON. The approved ZIP keeps its original Git object and member name.",
+    "container": {
+      "format": "ZIP",
+      "bytes": 7924496,
+      "sha256": "9b83c2852ac0e8452f36925eb85473d494b3049660095732b9983665c428654d",
+      "git_blob_sha1": "19ccec050ff615967193693237ef640ca0c512ce"
+    },
+    "root_line_index": "01_CANONICAL_CORPUS/CURRENT/v9.3-parts/INDEX.json",
+    "validation": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.3_validation.json",
+    "checksum": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.3.json.sha256",
+    "activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.3_ACTIVATION_RECEIPT_2026-12-21.json",
+    "source_provenance": {
+      "pinned_candidate_commit": "1331c76f38af90d3ec3e683440bc9c9c9b643cde",
+      "candidate_directory_tree": "9956475ddf2a51cc9372629f1f67961131a63a98",
+      "archived_corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/voynich_project_compendium_v9.3_CANDIDATE.json.zip",
+      "archive_git_blob_sha1": "19ccec050ff615967193693237ef640ca0c512ce",
+      "uncompressed_member": "voynich_project_compendium_v9.3_CANDIDATE.json",
+      "scientific_source_commit": "d0c63c6713ed9441f9643a6dbae8650b55a1f6ed"
+    },
+    "activation_rule": "Authority v2.3 and the v9.3 receipt govern approval, installation, retrieval and programme status. The archive keeps its exact ZIP bytes and _CANDIDATE.json member. Earlier authority, validation, pause, pending and proposed next steps inside frozen material describe their original context only. No further work is authorized."
+  },
+  "approval": {
+    "author_approval": true,
+    "installed": true,
+    "status": "AUTHOR_APPROVED_ACTIVE",
+    "approval_date": "2026-12-21",
+    "scope": "Senior v9.3 is active. Read the v9.0 baseline through Continuation 10, then the v9.1, v9.2 and v9.3 supplements in order. The latest supplement covers Quire M, Studies 12–16, f108, The Missing Fourth, Local Placement, M-1–f108 and IPR-1. Junior remains independent. Research is paused for discussion.",
+    "candidate_archive_unchanged": true,
+    "candidate_internal_flags": "Authority v2.3 and the v9.3 receipt govern approval, installation, retrieval and programme status. The archive keeps its exact ZIP bytes and _CANDIDATE.json member. Earlier authority, validation, pause, pending and proposed next steps inside frozen material describe their original context only. No further work is authorized."
+  },
+  "project_status": {
+    "senior": "ACTIVE",
+    "programme": "Open Scientific Reconnaissance",
+    "programme_owner": "SENIOR",
+    "author_confirmation_date": "2026-12-21",
+    "scope": "Senior v9.3 is active. Read the v9.0 baseline through Continuation 10, then the v9.1, v9.2 and v9.3 supplements in order. The latest supplement covers Quire M, Studies 12–16, f108, The Missing Fourth, Local Placement, M-1–f108 and IPR-1. Junior remains independent. Research is paused for discussion.",
+    "junior": "INDEPENDENT_UNCHANGED",
+    "graphical_research": "UNIFIED_CUSTODY_LINEAGE_PRESERVED",
+    "new_experiment_started": false,
+    "held": [
+      "Study 17",
+      "Another reconstruction investigation",
+      "Successive-line investigation",
+      "Separate olchedy census",
+      "Wider spacing design",
+      "Option A",
+      "Experiment 01",
+      "25,140-pair design"
+    ],
+    "closed": [
+      "Physical Boundary"
+    ],
+    "experiment_flag_scope": "This activation only.",
+    "completed_in_release": [
+      "passage-quire-m",
+      "passage-networks-12",
+      "passage-networks-13",
+      "passage-networks-14",
+      "passage-networks-15",
+      "passage-networks-16",
+      "passage-f108",
+      "passage-missing-fourth",
+      "passage-local-placement",
+      "passage-m1-f108",
+      "passage-ipr-1"
+    ],
+    "superseded_queue": "Study 06, the return-window follow-up, the character search and Quire M are complete. Their earlier holds and queues are historical. All eleven post-v9.2 investigations are consolidated.",
+    "completed_after_release": [],
+    "latest_research_status": "21 December 2026. Senior v9.3 incorporates Quire M, Studies 12–16, f108, The Missing Fourth, Local Placement, M-1–f108 and IPR-1. IPR-1 remains inconclusive. Research is paused for discussion. Study 17, another reconstruction investigation, the successive-line investigation, the separate olchedy census, the wider spacing design, Option A, Experiment 01 and the 25,140-pair design remain on hold. Physical Boundary stays closed.",
+    "research_activity": "PAUSED_FOR_DISCUSSION"
+  },
+  "verification": {
+    "candidate_manifest": "52 of 52 SHA-256 checks passed. All 53 files match the reviewed Git tree.",
+    "corpus": "One JSON member. ZIP and JSON byte counts, SHA-256, Git object identities, exact parent recovery, 704 roots, 68 live pointers and 257 edges checked.",
+    "indexed_slices": "Eight parts reconstruct the exact JSON. All 704 indexed ranges parse to the original records.",
+    "scope": "Installation and navigation only. No new experiment, scientific vote or whole-corpus semantic lint."
+  },
+  "integration": {
+    "reconnaissance_through": 10,
+    "new_roots": [
+      "senior_v9_3_scientific_supplement_v0_1",
+      "senior_post_v9_2_reconciliation_v0_1",
+      "senior_v9_3_independent_reassessment_v0_1",
+      "senior_v9_3_question_claim_crosswalk_v0_1",
+      "senior_v9_3_shared_evidence_v0_1",
+      "senior_v9_3_photographic_observations_v0_1",
+      "senior_v9_3_negative_results_v0_1",
+      "integrity_v9_3_v0_1",
+      "v9_3_release_manifest_v0_1",
+      "v9_3_validation_v0_1",
+      "root_object_registry_v1_56"
+    ],
+    "questions": 398,
+    "claims": 56,
+    "question_reclassifications": 0,
+    "claim_reclassifications": 0,
+    "investigations": [
+      "passage-quire-m",
+      "passage-networks-12",
+      "passage-networks-13",
+      "passage-networks-14",
+      "passage-networks-15",
+      "passage-networks-16",
+      "passage-f108",
+      "passage-missing-fourth",
+      "passage-local-placement",
+      "passage-m1-f108",
+      "passage-ipr-1"
+    ],
+    "unchanged_parent_roots": 692,
+    "changed_parent_root": "project_metadata",
+    "post_v9_2_evidence_through": "IPR-1",
+    "photographic_observations": 1572,
+    "negative_results": 17,
+    "held": [
+      "Study 17",
+      "Another reconstruction investigation",
+      "Successive-line investigation",
+      "Separate olchedy census",
+      "Wider spacing design",
+      "Option A",
+      "Experiment 01",
+      "25,140-pair design"
+    ],
+    "closed": [
+      "Physical Boundary"
+    ],
+    "scientific_vote": "NONE",
+    "proposals": 5,
+    "proposals_status": "UNCOMMISSIONED",
+    "evidence_rule": "Count shared evidence once. Preserve negative results, selection limits and unresolved findings."
+  },
+  "review": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.3_Independent_Activation_Review_2026-12-21.md",
+  "read_together": [
+    "senior_postfreeze_current_scientific_view_v0_5",
+    "senior_v9_1_scientific_supplement_v0_1",
+    "senior_v9_2_scientific_supplement_v0_1",
+    "senior_v9_3_scientific_supplement_v0_1"
+  ],
+  "access": [
+    "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.3.md",
+    "01_CANONICAL_CORPUS/CURRENT/Scientific_View_v9.3.json",
+    "01_CANONICAL_CORPUS/CURRENT/v9.3-parts/INDEX.json",
+    "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.3.html",
+    "00_AI_NAVIGATION/RESEARCH_REGISTER.json",
+    "00_AI_NAVIGATION/RESEARCH_INDEX.md",
+    "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/README.md",
+    "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/reconcile/Crosswalk.json"
+  ]
+}

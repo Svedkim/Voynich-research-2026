@@ -1,0 +1,495 @@
+{
+  "commit": "179c1c944a743a20b356b8e464c832ea2bea3453",
+  "tree": "cc052de2543fb2e533d5f3a3c151b869840ff8ad",
+  "register_blob": "27cca92155bbec23f575404462e43a263f563b20",
+  "coverage_blob": "fed0ece50e263d2b428df291265fa6327a1101c8",
+  "authority": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.0_2026-12-16.json",
+  "authority_blob": "6d9686e3885dd48327af038a59881ad5e2dabdd9",
+  "records": {
+    "goblin": {
+      "entry": {
+        "id": "goblin",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Senior Goblin Review · illustrated findings",
+        "status": "Exploratory. Line position and placement between stems can disagree. Start with the results, then consult the plan.",
+        "path": "SCIENTIFIC_REASSESSMENT/SENIOR_GOBLIN_REVIEW_v9.0/Results_2026-12-16/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/SENIOR_GOBLIN_REVIEW_v9.0/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/SENIOR_GOBLIN_REVIEW_v9.0/README.md",
+          "SCIENTIFIC_REASSESSMENT/SENIOR_GOBLIN_REVIEW_v9.0/Results_2026-12-16/Audit.md",
+          "SCIENTIFIC_REASSESSMENT/SENIOR_GOBLIN_REVIEW_v9.0/Results_2026-12-16/photography/Exchange.md"
+        ],
+        "revision": "3cf81bfb16c96a48c334079f4cd289bc125b4b21"
+      },
+      "entry_blob": "afc083f4e58ff218068ce2f33c2a5024737c17f4",
+      "coverage": {
+        "files": 83,
+        "sha256": "81666a9d75dfff7dd9dfe08e2c70a4e00b949fb2a54a42ebab98b216f907ce6c"
+      }
+    },
+    "combined": {
+      "entry": {
+        "id": "combined",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Combined Scientific Synthesis",
+        "status": "Exploratory. Includes an order analysis beyond the earlier claim reviews. Check the constrained rearrangements.",
+        "path": "SCIENTIFIC_REASSESSMENT/COMBINED_SCIENTIFIC_SYNTHESIS_v9.0/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/COMBINED_SCIENTIFIC_SYNTHESIS_v9.0/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/COMBINED_SCIENTIFIC_SYNTHESIS_v9.0/Order.md",
+          "SCIENTIFIC_REASSESSMENT/COMBINED_SCIENTIFIC_SYNTHESIS_v9.0/Claims56.csv",
+          "SCIENTIFIC_REASSESSMENT/COMBINED_SCIENTIFIC_SYNTHESIS_v9.0/Relationships.md"
+        ],
+        "revision": "119049b8c7d6d1b6dac76c87f9cb9d7b17b35702"
+      },
+      "entry_blob": "53c41d3077110a12379c045a6c7e6d32da07d54b",
+      "coverage": {
+        "files": 29,
+        "sha256": "422328818cade85efbce9940e4e7e889e20f73fcf332e12db08665bed667f905"
+      }
+    },
+    "grey": {
+      "entry": {
+        "id": "grey",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Grey Mass",
+        "status": "Completed study. Sparse exact phrase reuse coexists with strong short-range order on the star pages.",
+        "path": "SCIENTIFIC_REASSESSMENT/GREY_MASS_INVESTIGATION_v9.0/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/GREY_MASS_INVESTIGATION_v9.0/",
+        "revision": "534123882380afba9116794107c6d063dccaf914"
+      },
+      "entry_blob": "360e0e92fd7d9a308ccb3f348e6e725f9b96ed6c",
+      "coverage": {
+        "files": 57,
+        "sha256": "a1e05e59180c8553ea1b0f6207119c9de8d22ae3a2d5eab35bad42ef5e2784e0"
+      }
+    },
+    "interior": {
+      "entry": {
+        "id": "interior",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Boundary and Interior",
+        "status": "Exploratory. Facing characters and nearby spelling recurrence operate over different distances. Separate from Physical Boundary.",
+        "path": "SCIENTIFIC_REASSESSMENT/BOUNDARY_AND_INTERIOR_INVESTIGATION_v9.0/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/BOUNDARY_AND_INTERIOR_INVESTIGATION_v9.0/",
+        "revision": "13eef9bd1f7fd9dfff2cf1d1a1c641173206c4e9"
+      },
+      "entry_blob": "c14d132eb939721a3eeebbdf124f3a3e6b36e70f",
+      "coverage": {
+        "files": 56,
+        "sha256": "bd3bb4b19167fe932be5a926ff9535a124499db888a11c13e567669fbd83cf21"
+      }
+    },
+    "atlas": {
+      "entry": {
+        "id": "atlas",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Pattern Atlas",
+        "status": "For review. Forecasts and motifs. The previous ending helped predict the next initial. Exact spellings remained difficult.",
+        "path": "SCIENTIFIC_REASSESSMENT/PATTERN_ATLAS_v9.0/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PATTERN_ATLAS_v9.0/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PATTERN_ATLAS_v9.0/Voynich_Pattern_Atlas_Report.pdf",
+          "SCIENTIFIC_REASSESSMENT/PATTERN_ATLAS_v9.0/Voynich_Pattern_Atlas_Table.csv"
+        ],
+        "revision": "a00482a711279ca1252e03a95a597605822ac037"
+      },
+      "entry_blob": "530aeac81a14e879f272f5192714977f558d21aa",
+      "coverage": {
+        "files": 22,
+        "sha256": "e4623f716911e40456f8742dca5b395d33daa0583f2181eb38b3862698a5a084"
+      }
+    },
+    "physical": {
+      "entry": {
+        "id": "physical",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Physical Boundary",
+        "status": "Closed by author. Feasibility and calibration stopped before behavioural scoring. Preserve the stop.",
+        "path": "SCIENTIFIC_REASSESSMENT/PHYSICAL_BOUNDARY_INVESTIGATION_v9.0/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PHYSICAL_BOUNDARY_INVESTIGATION_v9.0/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PHYSICAL_BOUNDARY_INVESTIGATION_v9.0/custody/README.md"
+        ],
+        "revision": "57d4892c2eb766917aeafbacf947a675d0caa9c6"
+      },
+      "entry_blob": "980ebb3d9061fb72c8805fe4dbe639fbc289194a",
+      "coverage": {
+        "files": 31,
+        "sha256": "8c727c49f718b7451b5af398d2f9b333f51ce881bdee40d9160b23c1e09d29b2"
+      }
+    },
+    "identity": {
+      "entry": {
+        "id": "identity",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Underlying Identity Investigation",
+        "status": "Completed, unresolved. The identical-form control was inconclusive. Preserve both forms. The primary record is in the author’s Library only.",
+        "storage": "ChatGPT Library / Voynich",
+        "files": [
+          "Voynich_Underlying_Identity_Evidence_v1.0.zip",
+          "Voynich_Underlying_Identity_Report.pdf",
+          "Voynich_Underlying_Identity_Inventory.html"
+        ],
+        "evidence_sha256": "fe74271b00aec84e47ce722a5d5fdedf6cd6d887e50e0177af7f00a7ba41b15d"
+      },
+      "entry_blob": null,
+      "coverage": null
+    },
+    "synthesis": {
+      "entry": {
+        "id": "synthesis",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Pattern Synthesis · four studies together",
+        "status": "For review. Compares the same spelling choices under different conditions. See the separate identity archive below.",
+        "path": "SCIENTIFIC_REASSESSMENT/PATTERN_SYNTHESIS_v9.0/Voynich_Pattern_Synthesis_v1.0.pdf",
+        "scope": "SCIENTIFIC_REASSESSMENT/PATTERN_SYNTHESIS_v9.0/",
+        "revision": "ea55df95d10e5dca644fca2402717e8d53cb8a24"
+      },
+      "entry_blob": "57c071c6bf3a6dd7f5d6e7444a30aa9fb6371c38",
+      "coverage": {
+        "files": 1,
+        "sha256": "16052af0af1bad78266362c61b92f570cf4830eedeb96f24d8a8e8ae5e4f2727"
+      }
+    },
+    "reassessment-2026-12-20": {
+      "entry": {
+        "id": "reassessment-2026-12-20",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Comprehensive scientific reassessment · 20 December 2026",
+        "status": "For author review. From v8.8.50 through Underlying Identity, including Study 146 and Bouchard Rounds 7–8. Order cues weaken across line turns. Continuation and historical identity remain unresolved.",
+        "path": "SCIENTIFIC_REASSESSMENT/2026-12-20_COMPREHENSIVE_REASSESSMENT/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/2026-12-20_COMPREHENSIVE_REASSESSMENT/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/2026-12-20_COMPREHENSIVE_REASSESSMENT/Voynich_Reassessment_2026-12-20.pdf",
+          "SCIENTIFIC_REASSESSMENT/2026-12-20_COMPREHENSIVE_REASSESSMENT/Voynich_Reassessment_Verification_2026-12-20.zip",
+          "SCIENTIFIC_REASSESSMENT/2026-12-20_COMPREHENSIVE_REASSESSMENT/Voynich_First_Readings_Checkpoint_2026-12-20.zip"
+        ]
+      },
+      "entry_blob": "167773f99ebf6e75ad762bc0d87e95b4b6ee942f",
+      "coverage": {
+        "files": 4,
+        "sha256": "fc718c89f1662277ae2dfbb3bc93f9af1adda3c75da080962907a53614aa54ef"
+      }
+    },
+    "option-b-full-v0.2": {
+      "entry": {
+        "id": "option-b-full-v0.2",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Option B v0.2 · Full synthetic experiment · T09, Grey Mass and Round 8",
+        "status": "Completed. The detector caught 40/200 outer and 0/200 inner edited-reuse books despite adequate plain support. Spelling tested separately. Evidence ZIP in 12 parts. No manuscript test.",
+        "path": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.2/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.2/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.2/Voynich_Option_B_Full_Experiment_v0.2.pdf",
+          "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.2/Voynich_Option_B_Explorer_v0.2.html"
+        ]
+      },
+      "entry_blob": "4e17eaddd96070b167cc692a32ad2ee3125c9cc7",
+      "coverage": {
+        "files": 17,
+        "sha256": "52eb4d664c8f28b8c46ec6627973f870c457a0bb829e1e217ee972ce215b2024"
+      }
+    },
+    "option-b-design-v0.3": {
+      "entry": {
+        "id": "option-b-design-v0.3",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Option B v0.3 · Edit position and size with a fixed producer and vocabulary",
+        "status": "Original design preserved as proposed. Execution was subsequently authorised and is reported separately in the completed v0.3 study.",
+        "path": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/Voynich_Option_B_Design_v0.3.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/"
+      },
+      "entry_blob": "038f0da0e3a38b4c5f5897c428b45e0726d087e4",
+      "coverage": {
+        "files": 1,
+        "sha256": "cd062b96a50884a607478c95d91442aafbdfb279a09e6d3a9898b84372b8d506"
+      }
+    },
+    "option-b-full-v0.3": {
+      "entry": {
+        "id": "option-b-full-v0.3",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Option B v0.3 · Edit size and position with a fixed producer · T09, Grey Mass and Round 8",
+        "status": "Completed synthetic test, for review. One-sign edits improved ranking by 25.42 points over two. Position unresolved. All four failed the fixed cutoff. Separate spelling tests. Evidence in 12 parts. No manuscript test.",
+        "path": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/RESULTS/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/RESULTS/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/RESULTS/Voynich_Option_B_Full_Experiment_v0.3.pdf",
+          "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/RESULTS/Voynich_Option_B_Explorer_v0.3.html"
+        ]
+      },
+      "entry_blob": "0e297a20c409d6a7e80c804dba7ec8f34c453537",
+      "coverage": {
+        "files": 17,
+        "sha256": "09182062963a4c85f6f67201c1079a55a715d740c034e3cbf30af24fb737e02b"
+      }
+    },
+    "small-changes-v0.1": {
+      "entry": {
+        "id": "small-changes-v0.1",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Small Changes v0.1 · One extra character in the manuscript",
+        "status": "Completed exploratory study for review. Supplied o/qo choices scored 70.1%, e/ee 50.7%. An artificial spelling rule broke 32 of 77 exact triple pairs. Shared meaning unresolved.",
+        "path": "SCIENTIFIC_REASSESSMENT/SMALL_CHANGES_v0.1/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/SMALL_CHANGES_v0.1/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/SMALL_CHANGES_v0.1/Voynich_Small_Changes_v0.1.html",
+          "SCIENTIFIC_REASSESSMENT/SMALL_CHANGES_v0.1/Voynich_Small_Changes_Evidence_v0.1.zip"
+        ]
+      },
+      "entry_blob": "fe7942a3ef1ea7d16c2a660289cfc073df5823ac",
+      "coverage": {
+        "files": 4,
+        "sha256": "7afa9ae099f7851cad1e53de8c0d836f2a92b6ea21d3b9ae510e4fd10e5c9335"
+      }
+    },
+    "one-edit-design-v0.1": {
+      "entry": {
+        "id": "one-edit-design-v0.1",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "One-character differences · 25,140 pairs and known writing systems · Design v0.1",
+        "status": "Proposal only. Distinguish spelling, inflection and unrelated lookalikes on readable controls first. No pilot or manuscript run. Option A separate.",
+        "path": "SCIENTIFIC_REASSESSMENT/ONE_EDIT_STUDY_v0.1/Voynich_One_Edit_Design_v0.1.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/ONE_EDIT_STUDY_v0.1/"
+      },
+      "entry_blob": "63cca181cd35e5f69c0860542cd18c1d9cd9b6ea",
+      "coverage": {
+        "files": 1,
+        "sha256": "ef823b11aebb1cf0154d47858088f5a311fe7d3ab2eed3cced55e0639524caab"
+      }
+    },
+    "sequence-recovery-v0.2": {
+      "entry": {
+        "id": "sequence-recovery-v0.2",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Recurring sequences v0.2 · Manuscript atlas and spelling variation",
+        "status": "Descriptive catalogue for review. Across sheets, 59 within-line four-group pairs at up to two edits and no exact fours. No six-group matches. Counts depend on the reading. Frequency calibration deferred.",
+        "path": "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_v0.2/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_v0.2/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_v0.2/Voynich_Recurrence_Report_v0.2.pdf",
+          "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_v0.2/Voynich_Recurrence_Atlas_v0.2.html",
+          "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_v0.2/Voynich_Recurrence_Evidence_v0.2.zip"
+        ]
+      },
+      "entry_blob": "da1d6afe3cd80611083ad0e5f92ad575e9b83968",
+      "coverage": {
+        "files": 9,
+        "sha256": "f4c90a69f92e634542b508da899013ab3e5f48c276754b1b0f9cbf3a182e14ee"
+      }
+    },
+    "sequence-recovery-88-pairs-v0.1": {
+      "entry": {
+        "id": "sequence-recovery-88-pairs-v0.1",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "The 88 recovered four- and five-group pairs v0.1 · Structural patterns and character variation",
+        "status": "Descriptive follow-up to sequence recovery v0.2, for review. Among maximal fours, 23 of 28 differing positions fall at an end when one group differs, versus 46 of 88 when two differ. Overlap checked. Statistical rarity untested.",
+        "path": "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_88_PAIRS_v0.1/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_88_PAIRS_v0.1/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_88_PAIRS_v0.1/Voynich_88_Patterns_v0.1.pdf",
+          "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_88_PAIRS_v0.1/Voynich_88_Explorer_v0.1.html",
+          "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_88_PAIRS_v0.1/Voynich_88_Evidence_v0.1.zip"
+        ]
+      },
+      "entry_blob": "04316f673a8dfcc63f6f5ee4483ec411c509edc2",
+      "coverage": {
+        "files": 5,
+        "sha256": "d2f3a4151b94c61622b5c8a7ea8744db4dccb55179017a9c3a20a5910cf32da4"
+      }
+    },
+    "methods-history-2026-12-20": {
+      "entry": {
+        "id": "methods-history-2026-12-20",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Methods history · Option B, sequence recovery and Experiment 01",
+        "status": "Selected evidence from eleven design, pilot and validation stages. Blind recovery within the rule succeeded. Inference about production remains unresolved. Experiment 01 is held. Raw replay packages omitted.",
+        "path": "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/recovery/README.md",
+          "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/experiment01/README.md",
+          "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/recovery/Recovery_methods.zip",
+          "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/experiment01/Experiment_01_Methods.zip"
+        ]
+      },
+      "entry_blob": "8748917752bafda29739f99697a0a7e6bbd0f9b4",
+      "coverage": {
+        "files": 8,
+        "sha256": "00cf18e10114d0f40872f717fa5ec2e0106eef6ba2e75efb47e9ec9732b3863c"
+      }
+    },
+    "passage-networks-01": {
+      "entry": {
+        "id": "passage-networks-01",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Passage networks · Structural discovery 01 · Recurring sequences, variable spellings and spacing",
+        "status": "Descriptive manuscript search for review. At one edit per group, f103r.53 groups 5–8 lead with five direct partners. The wider rule finds 1,196 four-group pairs within prose lines. Connected locations need not match directly. Reuses the v0.2 transcription. Rarity untested.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_01/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_01/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_01/Voynich_Passage_Findings.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_01/Voynich_Passage_Networks.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_01/Voynich_Passage_Evidence.zip"
+        ]
+      },
+      "entry_blob": "00ddaf1c717834bd36cfb4912c86ef5beba1de5e",
+      "coverage": {
+        "files": 5,
+        "sha256": "4a5e9baf2d30d922c1d413f7af9f13727f3e30e776771f946d7c9db2add6b5e8"
+      }
+    },
+    "passage-networks-02": {
+      "entry": {
+        "id": "passage-networks-02",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Passage networks 02 · Inside the 198 passages · Central passages, branches, bridges and gradual variation",
+        "status": "Exploratory structural analysis for review. Removing f84v.14 groups 5–8 splits 138 from 59 by ch/sh in group three. One more allowed edit creates a bypass. Reuses Passage Networks 01. Overlapping windows and edit limits affect connectivity.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_02/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_02/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_02/Voynich_Network_198.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_02/Voynich_Network_198.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_02/Voynich_Network_198_Evidence.zip"
+        ]
+      },
+      "entry_blob": "5f8c86f317c8b3e9523fc9ef0190085bccc96235",
+      "coverage": {
+        "files": 5,
+        "sha256": "2595742654c270a65c76858a1d825b385bed75e28a77dcf75c6f8a1050c9a4e1"
+      }
+    },
+    "passage-networks-03": {
+      "entry": {
+        "id": "passage-networks-03",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Passage networks 03 · Gradual variations, recurring character modifications and longer passages",
+        "status": "Structural follow-up for review. The 317 pairs yield 341 routes, of which at most 31 can avoid group reuse together. Four distinct five-group chains survive, none reaches six within prose lines. Reuses Passage Networks 02. Results depend on edit limits and shared text.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_03/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_03/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_03/Voynich_Gradual_Variations.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_03/Voynich_Gradual_Explorer.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_03/Voynich_Gradual_Evidence.zip"
+        ]
+      },
+      "entry_blob": "c2cf9381041ea4cb00e24fe66b825b04b5eccc1c",
+      "coverage": {
+        "files": 5,
+        "sha256": "d6e8e4df4da07c7ef09f95d84ce2fe18ba33a9b8adfa2eb059bc750267be7520"
+      }
+    },
+    "ALXBOUCHARD_VOYNICH_2026-12-20": {
+      "entry": {
+        "id": "ALXBOUCHARD_VOYNICH_2026-12-20",
+        "section": "Graphical research, external sources and custody",
+        "title": "Alex Bouchard · Round 8B and Passage Networks 03, route 323",
+        "status": "Comparison note. None of the six pairs shares an exact triple. Round 8B pairs f76r.52 with a different line, f84r.15. Reuses route 323, with no claim about copying.",
+        "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/ALXBOUCHARD_VOYNICH_2026-12-20/README.md",
+        "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/ALXBOUCHARD_VOYNICH_2026-12-20/",
+        "related": [
+          "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/ALXBOUCHARD_VOYNICH_2026-12-20/Voynich_Four_Passages_Round_8B.png"
+        ]
+      },
+      "entry_blob": "3fc00242ab2c9fd26b51b4109eff56d869d0ed55",
+      "coverage": {
+        "files": 2,
+        "sha256": "987c5fa59f623936590d3b5a608234fa4bd784daf4ece42364ad2bb936877abd"
+      }
+    },
+    "BTTP1605_VOYNICH_2026-12-20": {
+      "entry": {
+        "id": "BTTP1605_VOYNICH_2026-12-20",
+        "section": "Graphical research, external sources and custody",
+        "title": "@BTTP1605 on X · Repetitions, folded sheets and drawing gaps",
+        "status": "External review of supplied posts. The f8v/f47r reversal, two four-face pairs and the initial-letter zeros reproduce. Secondary gap counts and the starred-paragraph denominator differ. No semantic conclusion.",
+        "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/BTTP1605_VOYNICH_2026-12-20/@BTTP1605_Voynich_Observations.md",
+        "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/BTTP1605_VOYNICH_2026-12-20/"
+      },
+      "entry_blob": "dec942a304228c1d48a5d6a3bfef427bf5f7bd9d",
+      "coverage": {
+        "files": 1,
+        "sha256": "3adee27cd9d9899ba0cd472698cd0d01867df8c815f08ee399f87d55d5cb1822"
+      }
+    },
+    "VALERY35_ASTRA_2026-12-20": {
+      "entry": {
+        "id": "VALERY35_ASTRA_2026-12-20",
+        "section": "Graphical research, external sources and custody",
+        "title": "Valery35 · ASTRA · Complete source snapshot at 859b7628",
+        "status": "All 1,271 tracked files in 14 ZIPs. Original MIT licence and third-party notices retained. Link to the structural comparison in the source guide.",
+        "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/VALERY35_ASTRA_2026-12-20/README.md",
+        "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/VALERY35_ASTRA_2026-12-20/",
+        "related": [
+          "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/VALERY35_ASTRA_2026-12-20/FILES.tsv",
+          "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/VALERY35_ASTRA_2026-12-20/SHA256SUMS"
+        ]
+      },
+      "entry_blob": "312e58f81ed14b51c8a3462dab0b37103447c587",
+      "coverage": {
+        "files": 20,
+        "sha256": "e829a1450f598eaea1386d74ffad365b1b4755a524339ee7bacd50251debb73e"
+      }
+    },
+    "astra-comparison-01": {
+      "entry": {
+        "id": "astra-comparison-01",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "ASTRA comparison 01 · Coordinated changes, reversals and passage networks",
+        "status": "Structural comparison for review. One f84r span overlaps both faces of f108. Local pairs account for the skip over one group in the d comparison. Hand 3 e prediction gains concentrate on T6. Reuses ZL, IT and Passage Networks 03.",
+        "path": "SCIENTIFIC_REASSESSMENT/ASTRA_COMPARISON_01/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/ASTRA_COMPARISON_01/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/ASTRA_COMPARISON_01/ASTRA_comparison_replay.zip",
+          "SCIENTIFIC_REASSESSMENT/ASTRA_COMPARISON_01/coord/README.md"
+        ]
+      },
+      "entry_blob": "07e6e90199a1140c801c81500431da21c0c1a37f",
+      "coverage": {
+        "files": 55,
+        "sha256": "de4d21bd84a52958f8669b6accc816f937768e3f4fd8a82eb6f0d8f72b593a53"
+      }
+    },
+    "passage-networks-04": {
+      "entry": {
+        "id": "passage-networks-04",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Passage networks 04 · Adjacent pairs and the architecture of the 198 passages",
+        "status": "Structural comparison for review. Similar-sized reconstructions recover typical gradual route counts. A clean third-group split of at least 59 appears in 2 of 9,999 variable-length and 11 of 9,999 fixed-length page-pair draws. Exploratory and sensitive to edit limits. Reuses Passage Networks 02–03 and follows ASTRA comparison 01.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/Voynich_198_Pair_Test.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/Voynich_198_Comparison.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/Voynich_198_Pair_Evidence.zip"
+        ]
+      },
+      "entry_blob": "e035cfa6c942a9f1dbd6f30e0fc9f970cb1352ff",
+      "coverage": {
+        "files": 5,
+        "sha256": "62da736580578759304aab6c1aa0e4fca036d6f83a52e8f3d2643edb591f5991"
+      }
+    },
+    "passage-networks-05": {
+      "entry": {
+        "id": "passage-networks-05",
+        "section": "After v9.0 · read alongside the approved corpus",
+        "title": "Passage networks 05 · Character Combinations",
+        "status": "Structural inventory for review. All four forms occur in 23,348 sets. Four set and context combinations share two exact neighbours. The f108v.52 witness overlaps ASTRA. Results depend on the edit rule.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/Voynich_Character_Combinations.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/Voynich_Combination_Explorer.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/Voynich_Combination_Evidence.zip"
+        ]
+      },
+      "entry_blob": "96245df354298a7c26434b1235ff94c1ecfe1c03",
+      "coverage": {
+        "files": 5,
+        "sha256": "5fa82292b861f8de895f5eca0e2debcf87dbf79cc737827d1ab809d1336d4691"
+      }
+    }
+  }
+}

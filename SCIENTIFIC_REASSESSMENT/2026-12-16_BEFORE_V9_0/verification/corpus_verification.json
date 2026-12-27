@@ -1,0 +1,9 @@
+{
+  "path": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.50.json",
+  "source_commit": "da36ea1733c8feff3648964f757c43af9b47c6c5",
+  "bytes": 43594351,
+  "sha256": "9ad1c31c2a4c1bcc567c865dfb2b78fb8b3da3d8e3517cd33f0c13783d773ce6",
+  "git_blob_sha1": "530b42f3a2e6f5f0e28cfdfdfd94d6c4b9766563",
+  "roots": 665,
+  "download_method": "Pinned UTF-8 line chunks reassembled; canonical byte hash matched"
+}

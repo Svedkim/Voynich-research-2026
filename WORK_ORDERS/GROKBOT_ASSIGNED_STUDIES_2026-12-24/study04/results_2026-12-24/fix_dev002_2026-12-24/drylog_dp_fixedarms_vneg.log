@@ -1,0 +1,19 @@
+{
+ "overall": "CONFIRMED",
+ "axes": {
+  "transcription": "CONFIRMED",
+  "currier": "CONFIRMED",
+  "section": "CONFIRMED"
+ },
+ "specificity": "NOT_EVALUABLE",
+ "gate": {
+  "label": "UNDERPOWERED",
+  "reasons": [
+   "specificity NOT_EVALUABLE"
+  ],
+  "notes": [
+   "robustness CONFIRMED; specificity closed for now",
+   "Voynich generic-family delta <= 0 or LB <= 0 on the compared stratum"
+  ]
+ }
+}

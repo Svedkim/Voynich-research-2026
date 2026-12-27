@@ -1,0 +1,32 @@
+file,pair,occurrences,panels,faces,leaves,loci
+ZL3b-n.txt,al.oteey,2,2,2,2,f71v.1 f72r1.1
+ZL3b-n.txt,ar.al,2,2,2,2,f70v2.32 f71r.1
+ZL3b-n.txt,oteos.aiin,3,3,2,2,f70v2.32 f72r1.18 f72r2.6
+ZL3b-n.txt,oteos.alar,2,2,2,2,f72v1.1 f73r.5
+RF1b-e.txt,al.oteey,2,2,2,2,f71v.1 f72r1.1
+RF1b-e.txt,ar.al,2,2,2,2,f70v2.32 f71r.1
+RF1b-e.txt,ar.aly,3,3,3,3,f70v1.1 f71v.12 f72r2.32
+RF1b-e.txt,okeo.dar,2,2,2,2,f71v.12 f72r1.1
+RF1b-e.txt,oteey.teey,2,2,2,2,f70v2.21 f71v.1
+RF1b-e.txt,oteos.aiin,5,5,3,2,f70v2.32 f72r1.18 f72r2.6 f72r3.34 f72v3.20
+RF1b-er.txt,al.oteey,2,2,2,2,f71v.1 f72r1.1
+RF1b-er.txt,ar.al,2,2,2,2,f70v2.32 f71r.1
+RF1b-er.txt,ar.aly,3,3,3,3,f70v1.1 f71v.12 f72r2.32
+RF1b-er.txt,o.keey,2,2,1,1,f72r2.6 f72r3.14
+RF1b-er.txt,okeo.dar,2,2,2,2,f71v.12 f72r1.1
+RF1b-er.txt,oteey.teey,2,2,2,2,f70v2.21 f71v.1
+RF1b-er.txt,oteos.aiin,5,5,3,2,f70v2.32 f72r1.18 f72r2.6 f72r3.34 f72v3.20
+GC2a-n.txt,ae.okC9,2,2,2,2,f71v.1 f72r1.1
+GC2a-n.txt,ay.ae,2,2,2,2,f70v2.32 f71r.1
+GC2a-n.txt,ay.ae9,3,3,3,3,f70v1.1 f71v.12 f72r2.32
+GC2a-n.txt,ohco.8ay,2,2,2,2,f71v.12 f72r1.1
+GC2a-n.txt,okcos.aeay,2,2,2,2,f72v1.1 f73r.5
+GC2a-n.txt,okcos.am,4,4,3,2,f70v2.32 f72r2.6 f72r3.34 f72v3.20
+IT2a-n.txt,al.aiin,2,2,2,2,f71v.1 f72r1.18
+IT2a-n.txt,al.oteey,2,2,2,2,f71v.1 f72r1.1
+IT2a-n.txt,ar.al,3,2,2,2,f70v2.21 f70v2.32 f71r.1
+IT2a-n.txt,dal.al,3,3,2,2,f70v1.12 f70v2.21 f71v.1
+IT2a-n.txt,okeo.dar,2,2,2,2,f71v.12 f72r1.1
+IT2a-n.txt,otar.otam,2,2,2,2,f71v.1 f72r1.1
+IT2a-n.txt,oteos.aiin,6,6,3,2,f70v2.32 f72r1.18 f72r2.6 f72r3.34 f72v1.33 f72v3.20
+IT2a-n.txt,oteos.alar,2,2,2,2,f72v1.1 f73r.5

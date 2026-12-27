@@ -1,0 +1,1011 @@
+rule,locus,sheet,currier,lag,left_no,right_no,left,right,one,expected,left_pool,right_pool
+length_first,"f3r.4,+P0",A-3,A,1,2,3,chor,chal,0,0.5,chor chal chag cham,chor chal chag cham
+length_first,"f3r.4,+P0",A-3,A,1,3,4,chal,chag,1,0.5,chor chal chag cham,chor chal chag cham
+length_first,"f3r.4,+P0",A-3,A,1,4,5,chag,cham,1,0.5,chor chal chag cham,chor chal chag cham
+length_first,"f3r.4,+P0",A-3,A,2,2,4,chor,chag,0,0.5,chor chal chag cham,chor chal chag cham
+length_first,"f3r.4,+P0",A-3,A,2,3,5,chal,cham,1,0.5,chor chal chag cham,chor chal chag cham
+length_first,"f3v.3,+P0",A-3,A,1,2,3,chol,shol,1,0.5,chol chom,shol
+length_first,"f3v.3,+P0",A-3,A,2,3,5,shol,chom,0,0.5,shol,chol chom
+length_first,"f5r.2,+P0",A-4,A,1,6,7,cthey,chey,1,0.5,ckhoy cthey,chey
+length_first,"f5r.2,+P0",A-4,A,2,5,7,ckhoy,chey,0,0.5,ckhoy cthey,chey
+length_first,"f13r.3,+P0",B-4,A,1,8,9,ykchy,kchy,1,0.5,ytshy ykchy,kchy
+length_first,"f13r.3,+P0",B-4,A,2,7,9,ytshy,kchy,0,0.5,ytshy ykchy,kchy
+length_first,"f16v.9,+P0",B-1,A,1,5,6,chor,cthor,1,0.5,chol chor,cthor
+length_first,"f16v.9,+P0",B-1,A,2,4,6,chol,cthor,0,0.5,chol chor,cthor
+length_first,"f17v.13,+P0",C-1,A,1,3,4,chol,cthol,1,0.5,chol chol,cthol chkor
+length_first,"f17v.13,+P0",C-1,A,2,2,4,chol,cthol,1,0.5,chol chol,cthol chkor
+length_first,"f17v.13,+P0",C-1,A,2,3,5,chol,chkor,0,0.5,chol chol,cthol chkor
+length_first,"f19r.1,@P0",C-3,A,1,2,3,qodchy,qotshy,0,0.666667,qodchy qotshy qotchy,qodchy qotshy qotchy
+length_first,"f20v.9,+P0",C-4,A,1,3,4,cho,cthy,0,0.5,cho,cthy chol
+length_first,"f20v.9,+P0",C-4,A,2,3,5,cho,chol,1,0.5,cho,cthy chol
+length_first,"f21r.11,+P0",C-4,A,1,2,3,chol,shol,1,0.5,chol,shol shey
+length_first,"f21r.12,+P0",C-4,A,1,5,6,chor,chol,1,0.666667,chor chor chol,chor chor chol
+length_first,"f21v.2,+P0",C-4,A,1,4,5,qotchy,qokchy,1,0.666667,qokchy qotchy qokchy,qokchy qotchy qokchy
+length_first,"f21v.2,+P0",C-4,A,2,2,4,qokchy,qotchy,1,0.666667,qokchy qotchy qokchy,qokchy qotchy qokchy
+length_first,"f24r.5,+P0",C-1,A,1,4,5,chey,cthy,0,0.333333,chey cthy cthe,chey cthy cthe
+length_first,"f24r.5,+P0",C-1,A,1,5,6,cthy,cthe,1,0.333333,chey cthy cthe,chey cthy cthe
+length_first,"f24r.5,+P0",C-1,A,2,4,6,chey,cthe,0,0.333333,chey cthy cthe,chey cthy cthe
+length_first,"f25v.2,+P0",D-1,A,1,2,3,cthor,chor,1,0.5,cthor ckhey,chor
+length_first,"f26v.3,+P0",D-2,B,1,2,3,opar,dar,0,0.5,opar odar,dar
+length_first,"f26v.5,+P0",D-2,B,1,3,4,qoteedy,qokody,0,0.666667,qoteedy,qokody qotedy qotedy
+length_first,"f26v.5,+P0",D-2,B,2,3,5,qoteedy,qotedy,1,0.666667,qoteedy,qokody qotedy qotedy
+length_first,"f26v.6,+P0",D-2,B,1,5,6,chedy,sches,0,0.25,chedy cheky,shedy sches
+length_first,"f26v.6,+P0",D-2,B,2,3,5,shedy,chedy,1,0.25,shedy sches,chedy cheky
+length_first,"f27v.1,@P0",D-3,A,1,4,5,sho,soly,0,0.5,sho,soly shol
+length_first,"f27v.1,@P0",D-3,A,2,4,6,sho,shol,1,0.5,sho,soly shol
+length_first,"f27v.2,+P0",D-3,A,1,5,6,shy,dchy,0,0.5,shy shy,dchy dshy
+length_first,"f27v.2,+P0",D-3,A,1,7,8,dshy,kchy,0,0.5,dchy dshy,kchy
+length_first,"f27v.2,+P0",D-3,A,2,4,6,shy,dchy,0,0.5,shy shy,dchy dshy
+length_first,"f27v.2,+P0",D-3,A,2,5,7,shy,dshy,1,0.5,shy shy,dchy dshy
+length_first,"f27v.2,+P0",D-3,A,2,6,8,dchy,kchy,1,0.5,dchy dshy,kchy
+length_first,"f28v.2,+P0",D-4,A,2,3,5,chydy,chor,0,0.5,chydy cheor,chor
+length_first,"f28v.4,+P0",D-4,A,1,2,3,cheor,chor,1,0.5,cheor,chor chty
+length_first,"f30r.1,@P0",D-3,A,2,5,7,shey,ches,0,0.5,shey,chey ches
+length_first,"f30v.3,+P0",D-3,A,1,4,5,doiin,daiin,1,0.666667,daiin doiin daiin,daiin doiin daiin
+length_first,"f30v.3,+P0",D-3,A,2,2,4,daiin,doiin,1,0.666667,daiin doiin daiin,daiin doiin daiin
+length_first,"f31r.8,+P0",D-2,B,1,3,4,cheol,cheod,1,0.666667,cheol cheod cheol,cheol cheod cheol
+length_first,"f31r.8,+P0",D-2,B,2,4,6,cheod,cheol,1,0.666667,cheol cheod cheol,cheol cheod cheol
+length_first,"f31r.11,+P0",D-2,B,1,4,5,deey,kchy,0,0.5,deey,kchy keey
+length_first,"f31r.11,+P0",D-2,B,2,4,6,deey,keey,1,0.5,deey,kchy keey
+length_first,"f33r.2,+P0",E-1,B,1,8,9,qotar,otar,1,0.25,qokar qotar,otor otar
+length_first,"f33r.2,+P0",E-1,B,2,6,8,otor,qotar,0,0.25,otor otar,qokar qotar
+length_first,"f34v.9,+P0",E-2,B,2,2,4,cphy,keedy,0,0.25,cphy chdy,keedy kchdy
+length_first,"f34v.9,+P0",E-2,B,2,6,8,chedy,chdy,1,0.5,chedy,cphy chdy
+length_first,"f39r.4,+P0",E-2,B,2,2,4,chdy,chedy,1,0.25,chdy chol,chedy chees
+length_first,"f39r.4,+P0",E-2,B,2,4,6,chedy,chol,0,0.25,chedy chees,chdy chol
+length_first,"f39r.7,+P0",E-2,B,1,7,8,dar,ar,1,0.5,dar,ar al
+length_first,"f39r.7,+P0",E-2,B,2,7,9,dar,al,0,0.5,dar,ar al
+length_first,"f39r.15,+P0",E-2,B,1,6,7,dld,ar,0,0.5,dar dld,ar
+length_first,"f39v.2,+P0",E-2,B,2,4,6,chol,kchdy,0,0.5,chol chdy,kchdy
+length_first,"f39v.5,+P0",E-2,B,1,10,11,ol,kor,0,0.666667,or or ol,kor
+length_first,"f43r.3,+P0",F-3,B,1,2,3,yty,oty,1,0.5,yty,oty ody
+length_first,"f43r.11,+P0",F-3,B,2,3,5,shol,shody,0,0.5,shol shdy,shody
+length_first,"f43r.11,+P0",F-3,B,2,5,7,shody,shdy,1,0.5,shody,shol shdy
+length_first,"f43r.11,+P0",F-3,B,2,7,9,shdy,shd,1,0.5,shol shdy,shd
+length_first,"f43r.12,+P0",F-3,B,2,6,8,qokody,otedy,0,0.5,qotedy qokody,otedy
+length_first,"f43v.8,+P0",F-3,B,1,3,4,oteody,chedy,0,0.25,ochedy oteody,chedy chody
+length_first,"f43v.8,+P0",F-3,B,2,2,4,ochedy,chedy,1,0.25,ochedy oteody,chedy chody
+length_first,"f43v.8,+P0",F-3,B,2,3,5,oteody,chody,0,0.25,ochedy oteody,chedy chody
+length_first,"f44v.4,+P0",F-4,A,1,5,6,shky,sho,0,0.5,shor shky,sho
+length_first,"f46r.5,+P0",F-3,B,1,8,9,ytedy,ytey,1,0.5,ytedy,ykey ytey
+length_first,"f46r.7,+P0",F-3,B,2,8,10,cthy,chedy,0,0.5,chdy cthy,chedy
+length_first,"f46v.4,+P0",F-3,B,1,5,6,chckhdy,chdody,0,0.5,chckhdy,chckhy chdody
+length_first,"f47r.6,+P0",F-2,A,1,6,7,shol,chdy,0,0.5,shol shol,chol chdy
+length_first,"f47r.6,+P0",F-2,A,2,3,5,chol,shol,1,0.5,chol chdy,shol shol
+length_first,"f47r.6,+P0",F-2,A,2,5,7,shol,chdy,0,0.5,shol shol,chol chdy
+length_first,"f47r.7,+P0",F-2,A,1,4,5,chol,chol,0,0.5,chol chol chol chor,chol chol chol chor
+length_first,"f47r.7,+P0",F-2,A,1,5,6,chol,chol,0,0.5,chol chol chol chor,chol chol chol chor
+length_first,"f47r.7,+P0",F-2,A,1,6,7,chol,chor,1,0.5,chol chol chol chor,chol chol chol chor
+length_first,"f47r.7,+P0",F-2,A,2,2,4,kchor,chol,0,0.25,kchor,chol chol chol chor
+length_first,"f47r.7,+P0",F-2,A,2,4,6,chol,chol,0,0.5,chol chol chol chor,chol chol chol chor
+length_first,"f47r.7,+P0",F-2,A,2,5,7,chol,chor,1,0.5,chol chol chol chor,chol chol chol chor
+length_first,"f50v.5,+P0",G-2,B,1,7,8,chedy,chkedy,1,0.5,chedy,chckhy chkedy
+length_first,"f50v.7,+P0",G-2,B,2,4,6,okaiin,daiin,0,0.5,odaiin okaiin,daiin
+length_first,"f52v.4,+P0",G-4,A,1,2,3,ctheor,ctheol,1,0.333333,ctheor ctheol cheeor,ctheor ctheol cheeor
+length_first,"f52v.4,+P0",G-4,A,1,3,4,ctheol,cheeor,0,0.333333,ctheor ctheol cheeor,ctheor ctheol cheeor
+length_first,"f52v.4,+P0",G-4,A,1,4,5,cheeor,cheol,0,0.333333,ctheor ctheol cheeor,cheol
+length_first,"f52v.4,+P0",G-4,A,2,2,4,ctheor,cheeor,0,0.333333,ctheor ctheol cheeor,ctheor ctheol cheeor
+length_first,"f52v.4,+P0",G-4,A,2,3,5,ctheol,cheol,1,0.333333,ctheor ctheol cheeor,cheol
+length_first,"f53v.3,+P0",G-4,A,1,2,3,cphom,chol,0,0.5,cphom cthol,chol
+length_first,"f53v.3,+P0",G-4,A,2,3,5,chol,cthol,1,0.5,chol,cphom cthol
+length_first,"f55r.2,+P0",G-2,B,2,9,11,ol,ar,0,0.5,or ol,ar
+length_first,"f55r.3,+P0",G-2,B,1,2,3,chol,chky,0,0.333333,chol chky chky chdy,chol chky chky chdy
+length_first,"f55r.3,+P0",G-2,B,1,5,6,chky,chdy,1,0.333333,chol chky chky chdy,chol chky chky chdy
+length_first,"f55r.3,+P0",G-2,B,2,3,5,chky,chky,0,0.333333,chol chky chky chdy,chol chky chky chdy
+length_first,"f55r.9,+P0",G-2,B,2,3,5,dar,dal,1,0.666667,dar dal dar,dar dal dar
+length_first,"f55r.12,+P0",G-2,B,2,4,6,oiiin,okaiin,0,0.5,oiiin okain,okaiin
+length_first,"f56r.2,+P0",G-1,A,1,2,3,chol,choly,1,0.5,chol,choly choty
+length_first,"f57r.2,+P0",H-1,B,1,4,5,cheockhy,chockhy,1,0.5,cheockhy,chockhy cheotey
+length_first,"f57r.2,+P0",H-1,B,2,4,6,cheockhy,cheotey,0,0.5,cheockhy,chockhy cheotey
+length_first,"f57r.3,+P0",H-1,B,1,6,7,cheody,cheeody,1,0.5,cheody,cheooky cheeody
+length_first,"f58r.2,+P0",H-2,A,1,6,7,tal,ytal,1,0.5,tal,ytal ytar
+length_first,"f58r.2,+P0",H-2,A,2,6,8,tal,ytar,0,0.5,tal,ytal ytar
+length_first,"f58r.19,+P0",H-2,A,1,8,9,chees,chal,0,0.5,chaly chees,chal
+length_first,"f58r.29,+P0",H-2,A,1,7,8,chal,cheal,1,0.333333,chal,cheor cheom cheal
+length_first,"f58r.29,+P0",H-2,A,2,5,7,cheom,chal,0,0.333333,cheor cheom cheal,chal
+length_first,"f58r.30,+P0",H-2,A,2,5,7,chdy,chody,1,0.5,chdy,chody cheol
+length_first,"f58v.1,@P0",H-2,A,1,7,8,ypal,opal,1,0.5,ypar ypal,opal
+length_first,"f58v.1,@P0",H-2,A,2,6,8,ypar,opal,0,0.5,ypar ypal,opal
+length_first,"f58v.26,+P0",H-2,A,2,6,8,ar,al,1,0.666667,al ar al,al ar al
+length_first,"f58v.35,+P0",H-2,A,1,2,3,otain,okain,1,0.333333,otain okain okeey,otain okain okeey
+length_first,"f58v.35,+P0",H-2,A,2,3,5,okain,okeey,0,0.333333,otain okain okeey,otain okain okeey
+length_first,"f66r.52,+P0",H-1,B,1,2,3,chady,cthdy,0,0.166667,chady cthdy cheeo chedy,chady cthdy cheeo chedy
+length_first,"f66r.52,+P0",H-1,B,2,3,5,cthdy,cheeo,0,0.166667,chady cthdy cheeo chedy,chady cthdy cheeo chedy
+length_first,"f66r.70,+P0",H-1,B,1,8,9,sheol,shol,1,0.5,shedy sheol,shol
+length_first,"f66v.12,+P0",H-1,B,1,8,9,kal,dar,0,0.5,kal kal,dal dar
+length_first,"f66v.12,+P0",H-1,B,2,7,9,kal,dar,0,0.5,kal kal,dal dar
+length_first,"f67r2.74,+P0",I-1,,1,8,9,okeeody,qokoaiin,0,0.5,okeeody,qokeeody qokoaiin
+length_first,"f68v2.3,+P0",I-1,,1,2,3,shekeey,shkeey,1,0.5,shekeey shteody,shkeey
+length_first,"f70r2.1,@P1",J-1,,1,5,6,al,r,0,0.5,al ar,r
+length_first,"f70r2.1,@P1",J-1,,1,6,7,r,ar,1,0.5,r,al ar
+length_first,"f70r2.6,+P1",J-1,,1,2,3,ar,al,1,0.666667,ar al al,ar al al
+length_first,"f70r2.6,+P1",J-1,,2,3,5,al,al,0,0.666667,ar al al,ar al al
+length_first,"f75r.31,+P0",M-1,B,1,7,8,qoked,qokedy,1,0.666667,qokey qokar qoked,qokedy
+length_first,"f75r.31,+P0",M-1,B,2,2,4,qokey,qokar,0,0.333333,qokey qokar qoked,qokey qokar qoked
+length_first,"f75r.34,+P0",M-1,B,1,5,6,okar,otar,1,0.666667,okal okar otar,okal okar otar
+length_first,"f75r.42,+P0",M-1,B,1,2,3,qokedy,qokeedy,1,0.5,qokedy qoteey,qokeedy qoteedy
+length_first,"f75r.42,+P0",M-1,B,1,3,4,qokeedy,qoteey,0,0.5,qokeedy qoteedy,qokedy qoteey
+length_first,"f75r.42,+P0",M-1,B,1,4,5,qoteey,qoteedy,1,0.5,qokedy qoteey,qokeedy qoteedy
+length_first,"f75r.45,+P0",M-1,B,1,7,8,otedy,qotedy,1,0.666667,okedy otedy otedy,qotedy
+length_first,"f75r.45,+P0",M-1,B,1,8,9,qotedy,otedy,1,0.666667,qotedy,okedy otedy otedy
+length_first,"f75r.45,+P0",M-1,B,2,7,9,otedy,otedy,0,0.666667,okedy otedy otedy,okedy otedy otedy
+length_first,"f75v.40,+P0",M-1,B,1,3,4,dal,qol,0,0.5,dal dol,qol qol
+length_first,"f75v.40,+P0",M-1,B,2,3,5,dal,qol,0,0.5,dal dol,qol qol
+length_first,"f75v.45,+P0",M-1,B,1,7,8,qokeed,qokeey,1,0.666667,qokeed qokeey qokeey,qokeed qokeey qokeey
+length_first,"f75v.45,+P0",M-1,B,1,8,9,qokeey,qokeey,0,0.666667,qokeed qokeey qokeey,qokeed qokeey qokeey
+length_first,"f75v.45,+P0",M-1,B,2,7,9,qokeed,qokeey,1,0.666667,qokeed qokeey qokeey,qokeed qokeey qokeey
+length_first,"f75v.46,+P0",M-1,B,1,4,5,qokedy,qokedy,0,0.166667,qotain qokedy qokedy qokain,qotain qokedy qokedy qokain
+length_first,"f75v.46,+P0",M-1,B,2,2,4,qotain,qokedy,0,0.166667,qotain qokedy qokedy qokain,qotain qokedy qokedy qokain
+length_first,"f75v.46,+P0",M-1,B,2,5,7,qokedy,qokain,0,0.166667,qotain qokedy qokedy qokain,qotain qokedy qokedy qokain
+length_first,"f75v.47,+P0",M-1,B,1,7,8,qokedy,qokeedy,1,0.5,qokain qokedy,qokeedy
+length_first,"f76r.1,@P0",M-2,B,1,5,6,chcphy,chcphdy,1,0.5,chcphy,chcfhdy chcphdy
+length_first,"f76r.1,@P0",M-2,B,2,7,9,opshey,opchdy,0,0.666667,opshdy opshey opchdy,opshdy opshey opchdy
+length_first,"f76r.3,+P0",M-2,B,1,2,3,qokeey,qokey,1,0.333333,qokeey qokeed qotedy,qokey
+length_first,"f76r.3,+P0",M-2,B,1,3,4,qokey,qokeed,0,0.333333,qokey,qokeey qokeed qotedy
+length_first,"f76r.3,+P0",M-2,B,1,4,5,qokeed,okedy,0,0.166667,qokeey qokeed qotedy,okedy otedy
+length_first,"f76r.3,+P0",M-2,B,1,7,8,qotedy,otedy,1,0.166667,qokeey qokeed qotedy,okedy otedy
+length_first,"f76r.3,+P0",M-2,B,2,2,4,qokeey,qokeed,1,0.333333,qokeey qokeed qotedy,qokeey qokeed qotedy
+length_first,"f76r.3,+P0",M-2,B,2,5,7,okedy,qotedy,0,0.166667,okedy otedy,qokeey qokeed qotedy
+length_first,"f76r.6,+P0",M-2,B,2,2,4,qokeedy,qokeeo,0,0.5,qokeedy,qokeeo qokedy
+length_first,"f76r.13,+P0",M-2,B,2,8,10,otey,ykal,0,0.5,okal otey,ykal
+length_first,"f76r.16,+P0",M-2,B,1,4,5,qokeey,okeey,1,0.5,qokeey qotain,okeey
+length_first,"f76r.16,+P0",M-2,B,2,8,10,qokeedy,qotain,0,0.5,qokeedy,qokeey qotain
+length_first,"f76r.34,+P0",M-2,B,1,4,5,shedy,shey,1,0.666667,shedy shedy,shey shey sain
+length_first,"f76r.34,+P0",M-2,B,1,5,6,shey,shedy,1,0.666667,shey shey sain,shedy shedy
+length_first,"f76r.34,+P0",M-2,B,2,2,4,shey,shedy,1,0.666667,shey shey sain,shedy shedy
+length_first,"f76r.36,+P0",M-2,B,1,3,4,sheol,cheol,1,0.5,shedy sheol,cheol
+length_first,"f76r.36,+P0",M-2,B,2,2,4,shedy,cheol,0,0.5,shedy sheol,cheol
+length_first,"f76r.46,+P0",M-2,B,1,3,4,okedy,otedy,1,0.666667,okedy otedy okedy,okedy otedy okedy
+length_first,"f76r.46,+P0",M-2,B,1,4,5,otedy,okedy,1,0.666667,okedy otedy okedy,okedy otedy okedy
+length_first,"f76r.46,+P0",M-2,B,2,3,5,okedy,okedy,0,0.666667,okedy otedy okedy,okedy otedy okedy
+length_first,"f76r.55,+P0",M-2,B,1,3,4,or,ar,1,0.5,or,ar al
+length_first,"f76r.55,+P0",M-2,B,2,3,5,or,al,0,0.5,or,ar al
+length_first,"f76v.7,+P0",M-2,B,1,3,4,okaiin,oteedy,0,0.166667,okaiin oteedy okeedy okedar,okaiin oteedy okeedy okedar
+length_first,"f76v.7,+P0",M-2,B,1,4,5,oteedy,otedy,1,0.25,okaiin oteedy okeedy okedar,otedy otedy
+length_first,"f76v.7,+P0",M-2,B,1,7,8,okeedy,otedy,0,0.25,okaiin oteedy okeedy okedar,otedy otedy
+length_first,"f76v.7,+P0",M-2,B,2,3,5,okaiin,otedy,0,0.25,okaiin oteedy okeedy okedar,otedy otedy
+length_first,"f76v.7,+P0",M-2,B,2,5,7,otedy,okeedy,0,0.25,otedy otedy,okaiin oteedy okeedy okedar
+length_first,"f76v.7,+P0",M-2,B,2,8,10,otedy,okedar,0,0.25,otedy otedy,okaiin oteedy okeedy okedar
+length_first,"f76v.8,+P0",M-2,B,1,5,6,qokeedy,okeedy,1,0.666667,qokeedy,ochedy okeedy okeedy
+length_first,"f76v.11,+P0",M-2,B,1,5,6,qokeey,qokedy,1,0.666667,qokeey qokedy qokedy,qokeey qokedy qokedy
+length_first,"f76v.29,+P0",M-2,B,1,6,7,schees,shees,1,0.5,sheedy schees,shees
+length_first,"f76v.35,+P0",M-2,B,2,2,4,alchedy,lshedy,0,0.5,alchedy,lshedy lchedy
+length_first,"f77r.14,+P0",M-3,B,1,4,5,qoteedy,qokaiin,0,0.333333,qoteedy qokaiin qokeedy,qoteedy qokaiin qokeedy
+length_first,"f77r.14,+P0",M-3,B,2,5,7,qokaiin,qokeedy,0,0.333333,qoteedy qokaiin qokeedy,qoteedy qokaiin qokeedy
+length_first,"f77r.16,+P0",M-3,B,2,2,4,qotaiin,qokaiin,1,0.333333,qotaiin qokaiin qokeedy,qotaiin qokaiin qokeedy
+length_first,"f77r.20,+P0",M-3,B,1,4,5,qoteey,qokain,0,0.333333,qoteey qokain qotedy,qoteey qokain qotedy
+length_first,"f77r.20,+P0",M-3,B,2,5,7,qokain,qotedy,0,0.333333,qoteey qokain qotedy,qoteey qokain qotedy
+length_first,"f77r.21,+P0",M-3,B,1,6,7,chedy,shear,0,0.5,chedy,shedy shear
+length_first,"f77r.42,+P0",M-3,B,1,2,3,qotedy,qokeedy,0,0.5,qotedy qokeey,qokeedy qokeedy
+length_first,"f77r.42,+P0",M-3,B,1,4,5,qokeedy,qokeey,1,0.5,qokeedy qokeedy,qotedy qokeey
+length_first,"f77r.42,+P0",M-3,B,2,2,4,qotedy,qokeedy,0,0.5,qotedy qokeey,qokeedy qokeedy
+length_first,"f77r.42,+P0",M-3,B,2,3,5,qokeedy,qokeey,1,0.5,qokeedy qokeedy,qotedy qokeey
+length_first,"f77r.43,+P0",M-3,B,1,4,5,qoteedy,qotedy,1,0.5,qotaiin qoteedy,qotedy
+length_first,"f77r.43,+P0",M-3,B,2,3,5,qotaiin,qotedy,0,0.5,qotaiin qoteedy,qotedy
+length_first,"f77v.6,@P0",M-3,B,1,8,9,qotedy,qotedy,0,0.666667,qotedy qotedy qokedy,qotedy qotedy qokedy
+length_first,"f77v.6,@P0",M-3,B,1,9,10,qotedy,qokedy,1,0.666667,qotedy qotedy qokedy,qotedy qotedy qokedy
+length_first,"f77v.6,@P0",M-3,B,2,8,10,qotedy,qokedy,1,0.666667,qotedy qotedy qokedy,qotedy qotedy qokedy
+length_first,"f77v.8,+P0",M-3,B,1,4,5,qodykey,qokedy,0,0.5,qokeedy qodykey,qokedy
+length_first,"f77v.8,+P0",M-3,B,2,3,5,qokeedy,qokedy,1,0.5,qokeedy qodykey,qokedy
+length_first,"f77v.13,+P0",M-3,B,1,6,7,shedy,chedy,1,0.5,sheol shedy,chedy chedy
+length_first,"f77v.25,+P0",M-3,B,2,5,7,saiin,sheedy,0,0.5,shedy saiin,sheedy
+length_first,"f77v.27,+P0",M-3,B,1,4,5,fchedy,cheky,0,0.5,fchedy,cheky chedy
+length_first,"f77v.39,+P0",M-3,B,1,4,5,qokal,qokal,0,0.666667,qokal qokal qotal,qokal qokal qotal
+length_first,"f78r.9,+P0",M-4,B,2,3,5,qokedy,qokain,0,0.333333,qokedy qokain qotedy,qokedy qokain qotedy
+length_first,"f78r.9,+P0",M-4,B,2,5,7,qokain,qotedy,0,0.333333,qokedy qokain qotedy,qokedy qokain qotedy
+length_first,"f78r.10,+P0",M-4,B,1,4,5,otedy,otal,0,0.5,otedy,otal otey
+length_first,"f78r.15,+P0",M-4,B,1,3,4,qokedy,okedy,1,0.5,qokedy,okedy okeed
+length_first,"f78v.8,+P0",M-4,B,1,7,8,okedy,dkedy,1,0.5,otedy okedy,dkedy
+length_first,"f78v.8,+P0",M-4,B,2,2,4,otedy,oteedy,1,0.5,otedy okedy,oteedy
+length_first,"f78v.26,+P0",M-4,B,2,5,7,ol,sol,1,0.5,or ol,sol
+length_first,"f78v.31,+P0",M-4,B,1,3,4,otaiin,otain,1,0.5,otaiin olshdy,otain
+length_first,"f78v.31,+P0",M-4,B,2,4,6,otain,olshdy,0,0.5,otain,otaiin olshdy
+length_first,"f79v.12,+P0",M-5,B,1,3,4,qokedy,qoteedy,0,0.333333,qokedy qokedy qotedy,qoteedy qoltedy
+length_first,"f79v.12,+P0",M-5,B,1,4,5,qoteedy,qokedy,0,0.333333,qoteedy qoltedy,qokedy qokedy qotedy
+length_first,"f79v.12,+P0",M-5,B,1,5,6,qokedy,qoltedy,0,0.333333,qokedy qokedy qotedy,qoteedy qoltedy
+length_first,"f79v.12,+P0",M-5,B,1,6,7,qoltedy,qotedy,1,0.333333,qoteedy qoltedy,qokedy qokedy qotedy
+length_first,"f79v.12,+P0",M-5,B,2,3,5,qokedy,qokedy,0,0.666667,qokedy qokedy qotedy,qokedy qokedy qotedy
+length_first,"f79v.12,+P0",M-5,B,2,5,7,qokedy,qotedy,1,0.666667,qokedy qokedy qotedy,qokedy qokedy qotedy
+length_first,"f79v.13,+P0",M-5,B,1,7,8,okeedy,qokeedy,1,0.5,olshey okeedy,qokeedy
+length_first,"f80r.12,+P0",M-5,B,1,3,4,qokain,qotain,1,0.666667,qokain qotain qokain qotain,qokain qotain qokain qotain
+length_first,"f80r.12,+P0",M-5,B,2,4,6,qotain,qokain,1,0.666667,qokain qotain qokain qotain,qokain qotain qokain qotain
+length_first,"f80r.12,+P0",M-5,B,2,6,8,qokain,qotain,1,0.666667,qokain qotain qokain qotain,qokain qotain qokain qotain
+length_first,"f80r.13,+P0",M-5,B,1,4,5,qokal,qokal,0,0.666667,qokal qokal qokar,qokal qokal qokar
+length_first,"f80r.13,+P0",M-5,B,2,7,9,qokaiin,qokain,1,0.5,qokaiin,qotair qokain
+length_first,"f80r.19,+P0",M-5,B,1,9,10,qokain,okain,1,0.5,qokeel qokain,okain
+length_first,"f80r.21,+P0",M-5,B,2,2,4,qokey,qotar,0,0.333333,qokey qotar qotal,qokey qotar qotal
+length_first,"f80r.27,+P0",M-5,B,1,3,4,otaiin,olkaiin,0,0.333333,otaiin olkain oraiin,olkaiin
+length_first,"f80r.27,+P0",M-5,B,1,6,7,olkain,oraiin,0,0.333333,otaiin olkain oraiin,otaiin olkain oraiin
+length_first,"f80r.27,+P0",M-5,B,2,4,6,olkaiin,olkain,1,0.333333,olkaiin,otaiin olkain oraiin
+length_first,"f80r.28,+P0",M-5,B,1,4,5,qotey,qoty,1,0.5,qotey qokal,qoty
+length_first,"f80r.28,+P0",M-5,B,2,5,7,qoty,qokal,0,0.5,qoty,qotey qokal
+length_first,"f80r.29,+P0",M-5,B,2,3,5,chedy,shedy,1,0.5,chedy,shedy sheey
+length_first,"f80r.45,+P0",M-5,B,2,2,4,shedy,chedy,1,0.5,shedy,chedy cheky
+length_first,"f80r.47,+P0",M-5,B,1,3,4,okain,okaiin,1,0.5,okain,okaiin olkeey
+length_first,"f80v.8,+P0",M-5,B,2,2,4,qokaiin,qokain,1,0.333333,qokaiin qokchdy qokchdy,qokain
+length_first,"f80v.8,+P0",M-5,B,2,4,6,qokain,qokchdy,0,0.333333,qokain,qokaiin qokchdy qokchdy
+length_first,"f80v.24,+P0",M-5,B,1,2,3,qokeey,qokey,1,0.5,qokeey,qokey qotol
+length_first,"f80v.24,+P0",M-5,B,1,3,4,qokey,qoty,0,0.25,qokey qotol,qoty qoky
+length_first,"f80v.24,+P0",M-5,B,1,4,5,qoty,qotol,0,0.25,qoty qoky,qokey qotol
+length_first,"f80v.27,+P0",M-5,B,1,2,3,kain,olkar,0,0.5,kain,olkar okain
+length_first,"f80v.27,+P0",M-5,B,2,3,5,olkar,qokain,0,0.5,olkar okain,qokain
+length_first,"f80v.28,+P0",M-5,B,1,3,4,or,al,0,0.5,or ol,al
+length_first,"f80v.30,+P0",M-5,B,1,3,4,olkain,oikhy,0,0.5,olkain,oikhy okain
+length_first,"f80v.33,+P0",M-5,B,1,5,6,qokey,qokeey,1,0.5,qoker qokey,qokeey
+length_first,"f81r.31,+P0",M-4,B,1,8,9,ar,or,1,0.5,ar,ol or
+length_first,"f81v.11,+P0",M-4,B,1,2,3,qokeey,okeey,1,0.5,qokeey,okeey olchy
+length_first,"f81v.11,+P0",M-4,B,2,3,5,okeey,ykeey,1,0.5,okeey olchy,ykeey
+length_first,"f81v.14,+P0",M-4,B,1,5,6,okedy,qokeed,0,0.5,okedy,qokeed qokedy
+length_first,"f81v.14,+P0",M-4,B,2,5,7,okedy,qokedy,1,0.5,okedy,qokeed qokedy
+length_first,"f81v.19,+P0",M-4,B,1,7,8,qokar,qokal,1,0.666667,qokar qokar qokal,qokar qokar qokal
+length_first,"f81v.22,+P0",M-4,B,1,6,7,lchedy,chedy,1,0.5,lchedy,cheey chedy
+length_first,"f81v.22,+P0",M-4,B,2,4,6,cheey,lchedy,0,0.5,cheey chedy,lchedy
+length_first,"f82r.14,+P0",M-3,B,1,6,7,qokeey,qokaiin,0,0.5,qokain qokeey,qokaiin
+length_first,"f82r.15,+P0",M-3,B,1,3,4,qokedy,qokeedy,1,0.5,qokedy,qokeedy qokaiin
+length_first,"f82r.16,+P0",M-3,B,1,5,6,r,or,1,0.5,r,or ol
+length_first,"f82r.16,+P0",M-3,B,2,5,7,r,ol,0,0.5,r,or ol
+length_first,"f82r.17,+P0",M-3,B,1,4,5,qokeeey,qokedy,0,0.25,qokeeey qokeedy,qoteey qokedy
+length_first,"f82r.17,+P0",M-3,B,2,2,4,qoteey,qokeeey,0,0.25,qoteey qokedy,qokeeey qokeedy
+length_first,"f82r.17,+P0",M-3,B,2,5,7,qokedy,qokeedy,1,0.25,qoteey qokedy,qokeeey qokeedy
+length_first,"f82r.24,+P0",M-3,B,2,6,8,qokeey,qokeey,0,0.666667,qokeoy qokeey qokeey,qokeoy qokeey qokeey
+length_first,"f82r.27,+P0",M-3,B,1,6,7,qoteedy,qokeedy,1,0.666667,qokeedy qoteedy qokeedy,qokeedy qoteedy qokeedy
+length_first,"f82r.27,+P0",M-3,B,2,4,6,qokeedy,qoteedy,1,0.666667,qokeedy qoteedy qokeedy,qokeedy qoteedy qokeedy
+length_first,"f82r.28,+P0",M-3,B,1,3,4,qokeedy,qotaiin,0,0.333333,qokeedy qotaiin qokaiin,qokeedy qotaiin qokaiin
+length_first,"f82r.30,+P0",M-3,B,2,6,8,qokeey,qokeedy,1,0.5,qoteey qokeey,qokeedy
+length_first,"f82v.7,+P0",M-3,B,1,3,4,qotedy,qotedy,0,0.666667,qotedy qotedy qokedy,qotedy qotedy qokedy
+length_first,"f82v.8,+P0",M-3,B,1,5,6,qokey,qokedy,1,0.5,qokey qokol,qokedy
+length_first,"f82v.8,+P0",M-3,B,1,6,7,qokedy,qokol,0,0.5,qokedy,qokey qokol
+length_first,"f82v.15,+P0",M-3,B,1,7,8,rchedy,pchedy,1,0.5,rchedy rsheol,pchedy
+length_first,"f82v.15,+P0",M-3,B,1,8,9,pchedy,rsheol,0,0.5,pchedy,rchedy rsheol
+length_first,"f82v.21,+P0",M-3,B,1,5,6,okaiin,okain,1,0.5,okaiin olkain,okain otain
+length_first,"f82v.21,+P0",M-3,B,1,6,7,okain,olkain,1,0.5,okain otain,okaiin olkain
+length_first,"f82v.21,+P0",M-3,B,1,7,8,olkain,otain,0,0.5,okaiin olkain,okain otain
+length_first,"f83r.12,+P0",M-2,B,1,7,8,okedy,qokedy,1,0.5,okedy,qokeal qokedy
+length_first,"f83r.15,+P0",M-2,B,1,2,3,shedal,shecthy,0,0.5,shedal shcthy,shecthy
+length_first,"f83r.15,+P0",M-2,B,2,3,5,shecthy,shcthy,1,0.5,shecthy,shedal shcthy
+length_first,"f83r.19,+P0",M-2,B,1,9,10,shedy,shey,1,0.5,shedy shedy,sain shey
+length_first,"f83r.19,+P0",M-2,B,2,4,6,sain,shedy,0,0.5,sain shey,shedy shedy
+length_first,"f83r.20,+P0",M-2,B,1,3,4,qokeey,qokedy,1,0.666667,qokeey qokedy qokedy,qokeey qokedy qokedy
+length_first,"f83v.14,+P0",M-2,B,1,3,4,qolchedy,qolchdy,1,0.5,qolshedy qolchedy,qolchdy
+length_first,"f83v.14,+P0",M-2,B,2,2,4,qolshedy,qolchdy,0,0.5,qolshedy qolchedy,qolchdy
+length_first,"f84r.13,@P0",M-1,B,1,3,4,qokeey,otedy,0,0.5,qokeey qotedy,otedy
+length_first,"f84r.13,@P0",M-1,B,1,6,7,okeedy,olshed,0,0.333333,okeedy olshed opshed,okeedy olshed opshed
+length_first,"f84r.13,@P0",M-1,B,1,7,8,olshed,opshed,1,0.333333,okeedy olshed opshed,okeedy olshed opshed
+length_first,"f84r.13,@P0",M-1,B,2,6,8,okeedy,opshed,0,0.333333,okeedy olshed opshed,okeedy olshed opshed
+length_first,"f84r.14,+P0",M-1,B,1,8,9,qol,or,0,0.5,qol,or ol
+length_first,"f84r.14,+P0",M-1,B,2,8,10,qol,ol,1,0.5,qol,or ol
+length_first,"f84r.17,+P0",M-1,B,1,5,6,qotedy,qokeedy,0,0.5,qotedy qokeey,qokeedy
+length_first,"f84r.17,+P0",M-1,B,1,6,7,qokeedy,qokeey,1,0.5,qokeedy,qotedy qokeey
+length_first,"f84r.19,+P0",M-1,B,2,3,5,yqokain,qotedy,0,0.5,yqokain,qotedy qokain
+length_first,"f84r.20,+P0",M-1,B,2,2,4,qokeedy,qokedy,1,0.5,qokeedy qokaiin,qokedy
+length_first,"f84v.7,+P0",M-1,B,1,2,3,olkedy,okedy,1,0.5,olkedy okchdy,okedy
+length_first,"f84v.7,+P0",M-1,B,2,3,5,okedy,okchdy,0,0.5,okedy,olkedy okchdy
+length_first,"f84v.14,+P0",M-1,B,1,3,4,dol,ol,1,0.333333,dol dal dar,ol ol
+length_first,"f84v.14,+P0",M-1,B,1,5,6,otedy,okedy,1,0.666667,otedy okedy okedy,otedy okedy okedy
+length_first,"f84v.14,+P0",M-1,B,1,6,7,okedy,okedy,0,0.666667,otedy okedy okedy,otedy okedy okedy
+length_first,"f84v.14,+P0",M-1,B,1,7,8,okedy,qokedy,1,0.666667,otedy okedy okedy,qokedy
+length_first,"f84v.14,+P0",M-1,B,1,9,10,dal,dar,1,0.666667,dol dal dar,dol dal dar
+length_first,"f84v.14,+P0",M-1,B,1,10,11,dar,ol,0,0.333333,dol dal dar,ol ol
+length_first,"f84v.14,+P0",M-1,B,2,5,7,otedy,okedy,1,0.666667,otedy okedy okedy,otedy okedy okedy
+length_first,"f84v.14,+P0",M-1,B,2,6,8,okedy,qokedy,1,0.666667,otedy okedy okedy,qokedy
+length_first,"f84v.14,+P0",M-1,B,2,9,11,dal,ol,0,0.333333,dol dal dar,ol ol
+length_first,"f84v.22,+P0",M-1,B,1,7,8,okedy,okey,1,0.666667,okain okedy okedy,okey
+length_first,"f84v.22,+P0",M-1,B,2,3,5,okain,qokedy,0,0.666667,okain okedy okedy,qokedy
+length_first,"f84v.22,+P0",M-1,B,2,5,7,qokedy,okedy,1,0.666667,qokedy,okain okedy okedy
+length_first,"f84v.22,+P0",M-1,B,2,8,10,okey,okedy,1,0.666667,okey,okain okedy okedy
+length_first,"f84v.36,+P0",M-1,B,2,6,8,shes,shedy,0,0.5,shey shes,shedy
+length_first,"f85r1.1,@P0",N-1,B,1,2,3,shdol,shey,0,0.25,shdol shedy,shey sair
+length_first,"f85r1.1,@P0",N-1,B,1,8,9,sair,shedy,0,0.25,shey sair,shdol shedy
+length_first,"f85r1.33,+P0",N-1,B,1,4,5,otar,ytar,1,0.666667,otar otar olar,ytar
+length_first,"f85r1.33,+P0",N-1,B,1,9,10,otar,olar,1,0.666667,otar otar olar,otar otar olar
+length_first,"f86v4.6,+P0",N-1,B,1,9,10,al,ol,1,0.666667,al,ol or ol
+length_first,"f86v6.28,+P0",N-1,B,1,2,3,qokar,okar,1,0.333333,qokar qotar qotol,okar
+length_first,"f86v6.28,+P0",N-1,B,1,3,4,okar,qotar,0,0.333333,okar,qokar qotar qotol
+length_first,"f86v6.28,+P0",N-1,B,2,2,4,qokar,qotar,1,0.333333,qokar qotar qotol,qokar qotar qotol
+length_first,"f86v6.35,+P0",N-1,B,1,5,6,qotaiin,qokaiin,1,0.666667,qotaiin qokaiin qokaiin,qotaiin qokaiin qokaiin
+length_first,"f86v5.11,+P0",N-1,B,2,6,8,ytal,otal,1,0.5,ytal,okar otal
+length_first,"f86v5.15,+P0",N-1,B,1,10,11,ar,ol,0,0.5,ar ar,or ol
+length_first,"f86v5.15,+P0",N-1,B,2,2,4,ar,or,1,0.5,ar ar,or ol
+length_first,"f86v5.26,+P0",N-1,B,1,3,4,shoar,pshody,0,0.5,shoar shody,pshody
+length_first,"f86v5.26,+P0",N-1,B,1,4,5,pshody,shody,1,0.5,pshody,shoar shody
+length_first,"f86v5.27,+P0",N-1,B,1,7,8,ytar,odar,0,0.5,ytar,otar odar
+length_first,"f86v5.28,+P0",N-1,B,1,3,4,kar,ar,1,0.5,kar,ar ax
+length_first,"f86v5.28,+P0",N-1,B,1,4,5,ar,or,1,0.5,ar ax,or
+length_first,"f86v5.31,+P0",N-1,B,1,5,6,ytedy,ytain,0,0.333333,ytedy ytain ytody,ytedy ytain ytody
+length_first,"f86v5.31,+P0",N-1,B,2,6,8,ytain,ytody,0,0.333333,ytedy ytain ytody,ytedy ytain ytody
+length_first,"f87r.15,+P0",O-1,A,1,2,3,cheol,cheos,1,0.333333,cheol cheos ckhey,cheol cheos ckhey
+length_first,"f87r.15,+P0",O-1,A,1,3,4,cheos,ckhey,0,0.333333,cheol cheos ckhey,cheol cheos ckhey
+length_first,"f87r.15,+P0",O-1,A,2,2,4,cheol,ckhey,0,0.333333,cheol cheos ckhey,cheol cheos ckhey
+length_first,"f88r.9,+P0",O-2,A,1,2,3,or,om,1,0.666667,or om or om,or om or om
+length_first,"f88r.9,+P0",O-2,A,1,9,10,or,om,1,0.666667,or om or om,or om or om
+length_first,"f88r.10,+P0",O-2,A,1,4,5,cheos,cheol,1,0.833333,cheol cheos cheol cheom,cheol cheos cheol cheom
+length_first,"f88r.10,+P0",O-2,A,2,2,4,cheol,cheos,1,0.833333,cheol cheos cheol cheom,cheol cheos cheol cheom
+length_first,"f88r.28,+P0",O-2,A,1,2,3,cheol,chol,1,0.5,cheol ckhey,chol chey
+length_first,"f88r.28,+P0",O-2,A,1,4,5,chey,ckhey,1,0.5,chol chey,cheol ckhey
+length_first,"f88r.28,+P0",O-2,A,2,2,4,cheol,chey,0,0.5,cheol ckhey,chol chey
+length_first,"f88r.28,+P0",O-2,A,2,3,5,chol,ckhey,0,0.5,chol chey,cheol ckhey
+length_first,"f89r2.7,+P0",O-2,A,1,8,9,chody,cheedy,0,0.5,chody,cheedy choldy
+length_first,"f89r2.13,+P0",O-2,A,1,3,4,okeol,okey,0,0.5,olkey okeol,okey
+length_first,"f89r2.13,+P0",O-2,A,1,8,9,chor,cheky,0,0.333333,chor chol chol,cheky cheol
+length_first,"f89r2.13,+P0",O-2,A,1,9,10,cheky,chol,0,0.333333,cheky cheol,chor chol chol
+length_first,"f89r2.13,+P0",O-2,A,1,12,13,chol,cheol,1,0.333333,chor chol chol,cheky cheol
+length_first,"f89r2.13,+P0",O-2,A,2,2,4,olkey,okey,1,0.5,olkey okeol,okey
+length_first,"f89r2.13,+P0",O-2,A,2,3,5,okeol,okeeol,1,0.5,olkey okeol,okeeol
+length_first,"f89r2.13,+P0",O-2,A,2,8,10,chor,chol,1,0.666667,chor chol chol,chor chol chol
+length_first,"f89r2.13,+P0",O-2,A,2,10,12,chol,chol,0,0.666667,chor chol chol,chor chol chol
+length_first,"f89r2.14,+P0",O-2,A,1,10,11,okey,okeey,1,0.666667,okey,oiiin okeey okeey
+length_first,"f89r2.14,+P0",O-2,A,1,11,12,okeey,keey,1,0.666667,oiiin okeey okeey,keey
+length_first,"f89r2.22,@P0",O-2,A,1,7,8,shody,sholdy,1,0.333333,sheol sheey shody,sholdy
+length_first,"f89v2.8,+P0",O-2,A,2,11,13,okar,okol,0,0.666667,okor okar okol,okor okar okol
+length_first,"f89v2.9,+P0",O-2,A,1,5,6,chor,chos,1,0.333333,chor chos chey,chor chos chey
+length_first,"f89v2.9,+P0",O-2,A,1,6,7,chos,cheos,1,0.222222,chor chos chey,cheos chody cheor
+length_first,"f89v2.9,+P0",O-2,A,1,10,11,chody,cheor,0,0.333333,cheos chody cheor,cheos chody cheor
+length_first,"f89v2.9,+P0",O-2,A,1,11,12,cheor,chey,0,0.222222,cheos chody cheor,chor chos chey
+length_first,"f89v2.9,+P0",O-2,A,2,5,7,chor,cheos,0,0.222222,chor chos chey,cheos chody cheor
+length_first,"f89v2.9,+P0",O-2,A,2,10,12,chody,chey,0,0.222222,cheos chody cheor,chor chos chey
+length_first,"f89v2.10,+P0",O-2,A,1,3,4,cheol,chom,0,0.5,cheol,chom cheo
+length_first,"f89v2.16,+P0",O-2,A,2,8,10,dar,dal,1,0.5,dar dar dal dar,dar dar dal dar
+length_first,"f89v2.16,+P0",O-2,A,2,10,12,dal,dar,1,0.5,dar dar dal dar,dar dar dal dar
+length_first,"f89v2.18,+P0",O-2,A,1,2,3,chor,cthy,0,0.166667,chor cthy chos chey,chor cthy chos chey
+length_first,"f89v2.18,+P0",O-2,A,1,5,6,chos,chey,0,0.166667,chor cthy chos chey,chor cthy chos chey
+length_first,"f89v2.18,+P0",O-2,A,2,3,5,cthy,chos,0,0.166667,chor cthy chos chey,chor cthy chos chey
+length_first,"f94r.2,+P0",Q-2,B,1,4,5,odor,okal,0,0.333333,odor okal okar,odor okal okar
+length_first,"f94r.2,+P0",Q-2,B,1,5,6,okal,okair,0,0.333333,odor okal okar,okair
+length_first,"f94r.2,+P0",Q-2,B,2,4,6,odor,okair,0,0.333333,odor okal okar,okair
+length_first,"f95r1.7,+P0",Q-2,B,1,4,5,chdain,chdaiin,1,0.5,chekar chdain,chdaiin
+length_first,"f95r1.7,+P0",Q-2,B,2,3,5,chekar,chdaiin,0,0.5,chekar chdain,chdaiin
+length_first,"f95r2.6,+P0",Q-2,B,1,7,8,qokar,okar,1,0.666667,qotar qokar qokar,okar
+length_first,"f95r2.6,+P0",Q-2,B,1,8,9,okar,qokar,1,0.666667,okar,qotar qokar qokar
+length_first,"f95r2.6,+P0",Q-2,B,2,7,9,qokar,qokar,0,0.666667,qotar qokar qokar,qotar qokar qokar
+length_first,"f96r.1,@P0",Q-1,A,1,2,3,cheeor,ckheos,0,0.166667,cheeor ckheos cpheol cpheor,cheeor ckheos cpheol cpheor
+length_first,"f96r.1,@P0",Q-1,A,1,5,6,cpheol,cpheor,1,0.166667,cheeor ckheos cpheol cpheor,cheeor ckheos cpheol cpheor
+length_first,"f96r.1,@P0",Q-1,A,2,3,5,ckheos,cpheol,0,0.166667,cheeor ckheos cpheol cpheor,cheeor ckheos cpheol cpheor
+length_first,"f99r.16,+P0",S-1,A,1,2,3,shor,sshor,1,0.5,shor,sshor sheol
+length_first,"f99r.16,+P0",S-1,A,2,2,4,shor,sheol,0,0.5,shor,sshor sheol
+length_first,"f99r.18,+P0",S-1,A,2,2,4,chol,cheey,0,0.333333,chol,cheey chody ckhol
+length_first,"f99r.29,+P0",S-1,A,1,2,3,ckhey,ckheol,0,0.25,ckhey ckhol,ckheol ctheol
+length_first,"f99r.29,+P0",S-1,A,2,5,7,ctheol,ckhol,0,0.25,ckheol ctheol,ckhey ckhol
+length_first,"f99r.30,+P0",S-1,A,1,3,4,okoly,okoldy,1,0.5,okoly,okoldy okchol
+length_first,"f99r.30,+P0",S-1,A,1,5,6,qokoly,qokal,0,0.5,qokoly,qokol qokal
+length_first,"f99r.41,@P0",S-1,A,2,3,5,ckey,ckhey,1,0.5,ckey,ckhey choly
+length_first,"f99r.44,+P0",S-1,A,1,3,4,chey,ckhey,1,0.666667,chey,ckhey ckhey chody
+length_first,"f99r.44,+P0",S-1,A,2,3,5,chey,ckhey,1,0.666667,chey,ckhey ckhey chody
+length_first,"f99r.50,+P0",S-1,A,1,2,3,okeey,qokeey,1,0.25,okeey okesy,qokeey qokeeo
+length_first,"f99r.50,+P0",S-1,A,1,3,4,qokeey,okesy,0,0.25,qokeey qokeeo,okeey okesy
+length_first,"f99r.50,+P0",S-1,A,1,4,5,okesy,qokeeo,0,0.25,okeey okesy,qokeey qokeeo
+length_first,"f100r.15,+P0",S-2,A,2,2,4,shol,chor,0,0.5,shol,chor chol
+length_first,"f100r.23,+P0",S-2,A,1,2,3,chol,cphol,1,0.666667,chol chor chol,cphol
+length_first,"f100r.23,+P0",S-2,A,1,7,8,chor,chol,1,0.666667,chol chor chol,chol chor chol
+length_first,"f100r.23,+P0",S-2,A,2,2,4,chol,shol,1,0.666667,chol chor chol,shol shol
+length_first,"f100r.23,+P0",S-2,A,2,5,7,shol,chor,0,0.666667,shol shol,chol chor chol
+length_first,"f100r.25,+P0",S-2,A,2,5,7,ctheol,cheky,0,0.5,ctheol,cheky cheol
+length_first,"f100v.15,+P0",S-2,A,1,7,8,chol,cheey,0,0.333333,chol,cheey cheol cheey
+length_first,"f100v.15,+P0",S-2,A,2,5,7,cheol,chol,1,0.333333,cheey cheol cheey,chol
+length_first,"f100v.16,+P0",S-2,A,1,2,3,chol,chey,0,0.333333,chol chey ches,chol chey ches
+length_first,"f100v.16,+P0",S-2,A,1,8,9,okeor,okeol,1,0.666667,okeol okeor okeol,okeol okeor okeol
+length_first,"f100v.16,+P0",S-2,A,2,6,8,okeol,okeor,1,0.666667,okeol okeor okeol,okeol okeor okeol
+length_first,"f100v.18,+P0",S-2,A,2,7,9,ckhod,chod,1,0.5,ckhod,cheo chod
+length_first,"f101r.2,+P0",S-2,A,1,7,8,r,or,1,0.666667,r,or ol or
+length_first,"f101r.2,+P0",S-2,A,1,8,9,or,ol,1,0.666667,or ol or,or ol or
+length_first,"f101r.2,+P0",S-2,A,2,7,9,r,ol,0,0.666667,r,or ol or
+length_first,"f101r.3,+P0",S-2,A,1,19,20,sheey,ssheo,0,0.166667,sheol sheor sheey ssheo,sheol sheor sheey ssheo
+length_first,"f101r.3,+P0",S-2,A,2,4,6,sheol,shey,0,0.25,sheol sheor sheey ssheo,shey shey
+length_first,"f101r.5,+P0",S-2,A,1,9,10,okol,okeol,1,0.333333,okor okol,okeol oteol okeol
+length_first,"f101r.7,+P0",S-2,A,1,13,14,sheoor,sheor,1,0.5,shotey sheoor,sheor
+length_first,"f101r.8,+P0",S-2,A,1,8,9,chol,chol,0,0.666667,chor chol chol,chor chol chol
+length_first,"f101r.8,+P0",S-2,A,2,2,4,oteol,oteey,0,0.333333,oteol oteey okeey,oteol oteey okeey
+length_first,"f101r.10,+P0",S-2,A,1,5,6,odor,dor,1,0.25,odor oiin,dor dol
+length_first,"f101r.10,+P0",S-2,A,1,10,11,dol,kor,0,0.5,dor dol,kor
+length_first,"f101v.25,+P0",S-2,A,1,8,9,chey,kchey,1,0.5,chor chey,kchey
+length_first,"f101v.26,+P0",S-2,A,1,12,13,cheey,cthey,0,0.166667,cheor cheey cthey cheol,cheor cheey cthey cheol
+length_first,"f101v.26,+P0",S-2,A,2,13,15,cthey,ctheey,1,0.5,cheor cheey cthey cheol,ctheey
+length_first,"f101v.27,+P0",S-2,A,2,16,18,qodaiin,qokeey,0,0.5,qokeeey qodaiin,qokeey
+length_first,"f102r1.13,@P0",S-1,A,2,4,6,qokey,qokeol,0,0.5,qoeol qokey,qokeol
+length_first,"f102r2.11,+P0",S-1,A,2,2,4,okor,okeey,0,0.5,okor okey,okeey
+length_first,"f102v2.19,+P0",S-1,A,1,6,7,l,or,0,0.5,l,or ol
+length_first,"f102v2.19,+P0",S-1,A,2,6,8,l,ol,1,0.5,l,or ol
+length_first,"f103r.2,+P0",T-1,B,2,8,10,ar,sal,0,0.5,ar,sal sar
+length_first,"f103r.4,+P0",T-1,B,1,2,3,qokedy,okedy,1,0.5,qokedy qokeey,okedy
+length_first,"f103r.4,+P0",T-1,B,1,3,4,okedy,qokeey,0,0.5,okedy,qokedy qokeey
+length_first,"f103r.11,+P0",T-1,B,1,2,3,oteey,otain,0,0.333333,oteey otain okain,oteey otain okain
+length_first,"f103r.11,+P0",T-1,B,2,3,5,otain,okain,1,0.333333,oteey otain okain,oteey otain okain
+length_first,"f103r.18,+P0",T-1,B,1,2,3,qokeol,okain,0,0.5,qokeol qokain,okain okain
+length_first,"f103r.18,+P0",T-1,B,1,6,7,okain,qokain,1,0.5,okain okain,qokeol qokain
+length_first,"f103r.24,+P0",T-1,B,2,9,11,otey,oteey,1,0.5,otey,okeal oteey
+length_first,"f103r.37,+P0",T-1,B,1,4,5,qokshy,qokeedy,0,0.25,qokeey qokshy,qokeedy qokchdy
+length_first,"f103r.37,+P0",T-1,B,2,4,6,qokshy,qokchdy,0,0.25,qokeey qokshy,qokeedy qokchdy
+length_first,"f103r.40,+P0",T-1,B,1,3,4,shckhy,sheol,0,0.5,sheeol shckhy,sheol
+length_first,"f103r.40,+P0",T-1,B,2,2,4,sheeol,sheol,1,0.5,sheeol shckhy,sheol
+length_first,"f103r.43,+P0",T-1,B,2,2,4,cheal,sheey,0,0.5,cheal,sheey sheal
+length_first,"f103r.43,+P0",T-1,B,2,6,8,sheal,sheedy,0,0.25,sheey sheal,sheedy shokey
+length_first,"f103r.45,+P0",T-1,B,1,6,7,qoteedy,oteedy,1,0.25,qokeedy qoteedy,oteedy olkeol
+length_first,"f103r.45,+P0",T-1,B,2,6,8,qoteedy,olkeol,0,0.25,qokeedy qoteedy,oteedy olkeol
+length_first,"f103r.50,+P0",T-1,B,1,6,7,qokeey,okeey,1,0.5,qokeey qokain,okeey
+length_first,"f103r.50,+P0",T-1,B,1,7,8,okeey,qokain,0,0.5,okeey,qokeey qokain
+length_first,"f103r.53,+P0",T-1,B,1,7,8,qokeey,qokeey,0,0.5,qokedy qokeey qokeey qokeey,qokedy qokeey qokeey qokeey
+length_first,"f103r.53,+P0",T-1,B,2,5,7,qokeey,qokeey,0,0.5,qokedy qokeey qokeey qokeey,qokedy qokeey qokeey qokeey
+length_first,"f103v.6,+P0",T-1,B,2,8,10,shedy,chedy,1,0.5,shedy,cheol chedy
+length_first,"f103v.7,+P0",T-1,B,1,2,3,shey,chol,0,0.5,shey,chol chey
+length_first,"f103v.7,+P0",T-1,B,2,2,4,shey,chey,1,0.5,shey,chol chey
+length_first,"f103v.14,+P0",T-1,B,2,5,7,shedy,oshedy,1,0.25,sheol shedy,oshedy oteedy
+length_first,"f103v.18,+P0",T-1,B,1,7,8,olaiin,oteedy,0,0.333333,oqaiin olaiin oteedy,oqaiin olaiin oteedy
+length_first,"f103v.20,+P0",T-1,B,2,4,6,okaiin,oteal,0,0.5,okaiin,oteal okain
+length_first,"f103v.24,+P0",T-1,B,1,7,8,otan,otain,1,0.5,olan otan,otain otain
+length_first,"f103v.24,+P0",T-1,B,2,6,8,olan,otain,0,0.5,olan otan,otain otain
+length_first,"f103v.24,+P0",T-1,B,2,7,9,otan,otain,1,0.5,olan otan,otain otain
+length_first,"f103v.31,+P0",T-1,B,1,4,5,qokeey,oqokeey,1,0.5,qokeey qekchy,oqokeey
+length_first,"f103v.31,+P0",T-1,B,2,5,7,oqokeey,qekchy,0,0.5,oqokeey,qokeey qekchy
+length_first,"f103v.35,+P0",T-1,B,1,2,3,ykeey,okeey,1,0.5,ykeey,okeey okedy
+length_first,"f103v.41,+P0",T-1,B,1,2,3,shey,lshey,1,0.333333,shey shas,lshey lshey lchdy
+length_first,"f103v.41,+P0",T-1,B,2,2,4,shey,lshey,1,0.333333,shey shas,lshey lshey lchdy
+length_first,"f103v.41,+P0",T-1,B,2,4,6,lshey,shas,0,0.333333,lshey lshey lchdy,shey shas
+length_first,"f104r.3,+P0",T-2,B,1,6,7,otedy,otody,1,0.333333,otech otedy otody,otech otedy otody
+length_first,"f104r.3,+P0",T-2,B,2,4,6,otech,otedy,0,0.333333,otech otedy otody,otech otedy otody
+length_first,"f104r.7,+P0",T-2,B,1,6,7,shedy,chedy,1,0.5,sheos shedy,chedy
+length_first,"f104r.8,+P0",T-2,B,1,6,7,qokar,odar,0,0.166667,qokar qokal,odar okar otar
+length_first,"f104r.8,+P0",T-2,B,1,7,8,odar,qokal,0,0.166667,odar okar otar,qokar qokal
+length_first,"f104r.8,+P0",T-2,B,1,8,9,qokal,okar,0,0.166667,qokar qokal,odar okar otar
+length_first,"f104r.8,+P0",T-2,B,2,8,10,qokal,otar,0,0.166667,qokar qokal,odar okar otar
+length_first,"f104r.25,+P0",T-2,B,1,5,6,chckhy,checkhd,0,0.5,chckhy,chckhey checkhd
+length_first,"f104r.25,+P0",T-2,B,2,3,5,chckhey,chckhy,1,0.5,chckhey checkhd,chckhy
+length_first,"f104r.27,+P0",T-2,B,1,2,3,qokaiin,qotaiin,1,0.333333,qokaiin qotaiin qekeeey,qokaiin qotaiin qekeeey
+length_first,"f104r.37,+P0",T-2,B,2,4,6,okar,okar,0,0.666667,okar okar okal,okar okar okal
+length_first,"f104r.43,+P0",T-2,B,2,6,8,qokeedy,qokain,0,0.5,qokaiin qokeedy,qokain
+length_first,"f104v.1,@P0",T-2,B,1,4,5,oltcheey,opchedy,0,0.5,opcheedy oltcheey,opchedy
+length_first,"f104v.4,+P0",T-2,B,2,7,9,chey,chedy,1,0.5,chol chey,chedy
+length_first,"f104v.6,+P0",T-2,B,1,2,3,shol,sheol,1,0.5,shol,sheol shedy
+length_first,"f104v.6,+P0",T-2,B,1,7,8,chedy,shedy,1,0.25,chedy cpheo,sheol shedy
+length_first,"f104v.6,+P0",T-2,B,1,10,11,cheedy,cpheo,0,0.5,cheedy,chedy cpheo
+length_first,"f104v.7,+P0",T-2,B,2,7,9,ochedy,chedy,1,0.5,ochedy,cheey chedy
+length_first,"f104v.10,+P0",T-2,B,1,4,5,qoteedy,otaiin,0,0.166667,qokaiin qoteedy qotedor,otaiin oteedy
+length_first,"f104v.10,+P0",T-2,B,1,6,7,oteedy,qotedor,0,0.166667,otaiin oteedy,qokaiin qoteedy qotedor
+length_first,"f104v.10,+P0",T-2,B,2,3,5,qokaiin,otaiin,0,0.166667,qokaiin qoteedy qotedor,otaiin oteedy
+length_first,"f104v.10,+P0",T-2,B,2,4,6,qoteedy,oteedy,1,0.166667,qokaiin qoteedy qotedor,otaiin oteedy
+length_first,"f104v.10,+P0",T-2,B,2,5,7,otaiin,qotedor,0,0.166667,otaiin oteedy,qokaiin qoteedy qotedor
+length_first,"f104v.11,+P0",T-2,B,1,6,7,qotol,qokol,1,0.666667,qotol qokol qokol,qotol qokol qokol
+length_first,"f104v.11,+P0",T-2,B,1,7,8,qokol,qokol,0,0.666667,qotol qokol qokol,qotol qokol qokol
+length_first,"f104v.11,+P0",T-2,B,2,6,8,qotol,qokol,1,0.666667,qotol qokol qokol,qotol qokol qokol
+length_first,"f104v.12,+P0",T-2,B,1,5,6,oteeey,oteedy,1,0.333333,oteeey oteedy oltedy,oteeey oteedy oltedy
+length_first,"f104v.23,+P0",T-2,B,1,2,3,qokchey,qochey,1,0.166667,qokchey qodaiin,qochey qodeey qotaix
+length_first,"f104v.23,+P0",T-2,B,1,4,5,qodeey,qodaiin,0,0.166667,qochey qodeey qotaix,qokchey qodaiin
+length_first,"f104v.23,+P0",T-2,B,2,2,4,qokchey,qodeey,0,0.166667,qokchey qodaiin,qochey qodeey qotaix
+length_first,"f104v.23,+P0",T-2,B,2,3,5,qochey,qodaiin,0,0.166667,qochey qodeey qotaix,qokchey qodaiin
+length_first,"f104v.33,+P0",T-2,B,1,8,9,ol,ar,0,0.5,or ol,ar
+length_first,"f104v.33,+P0",T-2,B,2,7,9,or,ar,1,0.5,or ol,ar
+length_first,"f105r.8,+P0",T-3,B,1,6,7,qokeedy,qokedy,1,0.5,qokaiin qokeedy,qokedy
+length_first,"f105r.12,+P0",T-3,B,1,3,4,qoeeody,qoeedy,1,0.5,qoeeody qotchdy,qoeedy
+length_first,"f105r.12,+P0",T-3,B,2,4,6,qoeedy,qotchdy,0,0.5,qoeedy,qoeeody qotchdy
+length_first,"f105r.15,+P0",T-3,B,1,8,9,okeeol,oteeol,1,0.333333,okeedy okeeol oteeol,okeedy okeeol oteeol
+length_first,"f105r.18,+P0",T-3,B,1,9,10,oteedy,oteey,1,0.333333,oleedy okeeey oteedy,otedy oteey
+length_first,"f105r.18,+P0",T-3,B,2,5,7,okeeey,otedy,0,0.333333,oleedy okeeey oteedy,otedy oteey
+length_first,"f105r.18,+P0",T-3,B,2,7,9,otedy,oteedy,1,0.333333,otedy oteey,oleedy okeeey oteedy
+length_first,"f105r.34,+P0",T-3,B,1,9,10,al,ar,1,0.666667,al al ar,al al ar
+length_first,"f105r.34,+P0",T-3,B,2,7,9,al,al,0,0.666667,al al ar,al al ar
+length_first,"f105r.36,+P0",T-3,B,2,7,9,qotar,otam,0,0.5,qotar,otar otam
+length_first,"f105v.6,+P0",T-3,B,1,6,7,al,dar,0,0.5,al ar,dar dar
+length_first,"f105v.6,+P0",T-3,B,1,7,8,dar,ar,1,0.5,dar dar,al ar
+length_first,"f105v.6,+P0",T-3,B,2,4,6,dar,al,0,0.5,dar dar,al ar
+length_first,"f105v.8,+P0",T-3,B,1,6,7,opchedy,pchedy,1,0.5,opchedy,pchedy pchdar
+length_first,"f105v.9,+P0",T-3,B,1,5,6,okairy,otchedy,0,0.25,okairy otchey,otchedy ockhedy
+length_first,"f105v.9,+P0",T-3,B,1,7,8,ockhedy,otchey,0,0.25,otchedy ockhedy,okairy otchey
+length_first,"f105v.9,+P0",T-3,B,2,5,7,okairy,ockhedy,0,0.25,okairy otchey,otchedy ockhedy
+length_first,"f105v.9,+P0",T-3,B,2,6,8,otchedy,otchey,1,0.25,otchedy ockhedy,okairy otchey
+length_first,"f105v.15,+P0",T-3,B,2,8,10,opchdy,oraiin,0,0.333333,otaiin opchdy oraiin,otaiin opchdy oraiin
+length_first,"f105v.23,+P0",T-3,B,2,3,5,chees,shees,1,0.5,chees chods,shees
+length_first,"f105v.23,+P0",T-3,B,2,5,7,shees,chods,0,0.5,shees,chees chods
+length_first,"f105v.33,+P0",T-3,B,1,3,4,oteey,oteeo,1,0.666667,oteey oteeo okeey,oteey oteeo okeey
+length_first,"f106r.2,+P0",T-4,B,1,8,9,ched,chedy,1,0.666667,chdy ched,chees chedy chedy
+length_first,"f106r.2,+P0",T-4,B,2,8,10,ched,chedy,1,0.666667,chdy ched,chees chedy chedy
+length_first,"f106r.8,+P0",T-4,B,2,5,7,oteedy,qoteedo,0,0.5,oteedy,qoteedo qoteedy
+length_first,"f106r.29,+P0",T-4,B,1,2,3,chal,chlal,1,0.5,chal char,chlal
+length_first,"f106r.46,+P0",T-4,B,2,5,7,qokaiin,qokain,1,0.5,qokeedy qokaiin,qokain
+length_first,"f106v.6,+P0",T-4,B,1,6,7,shkar,chody,0,0.5,shody shkar,chody
+length_first,"f106v.6,+P0",T-4,B,2,2,4,shody,sheody,1,0.5,shody shkar,sheody
+length_first,"f106v.6,+P0",T-4,B,2,4,6,sheody,shkar,0,0.5,sheody,shody shkar
+length_first,"f106v.15,+P0",T-4,B,1,5,6,qokchdy,qotshdy,0,0.333333,qofchdy qokchdy qotshdy qokchdy,qofchdy qokchdy qotshdy qokchdy
+length_first,"f106v.15,+P0",T-4,B,1,6,7,qotshdy,qokchdy,0,0.333333,qofchdy qokchdy qotshdy qokchdy,qofchdy qokchdy qotshdy qokchdy
+length_first,"f106v.15,+P0",T-4,B,2,3,5,qofchdy,qokchdy,1,0.333333,qofchdy qokchdy qotshdy qokchdy,qofchdy qokchdy qotshdy qokchdy
+length_first,"f106v.15,+P0",T-4,B,2,5,7,qokchdy,qokchdy,0,0.333333,qofchdy qokchdy qotshdy qokchdy,qofchdy qokchdy qotshdy qokchdy
+length_first,"f106v.16,+P0",T-4,B,2,8,10,shedy,chedy,1,0.5,shody shedy,chedy
+length_first,"f106v.18,+P0",T-4,B,1,2,3,qokshdy,qokshy,1,0.666667,qokshdy,qokshy qokshd qotaly
+length_first,"f106v.18,+P0",T-4,B,2,3,5,qokshy,qokshd,1,0.333333,qokshy qokshd qotaly,qokshy qokshd qotaly
+length_first,"f106v.19,+P0",T-4,B,1,6,7,olaiin,otaiin,1,0.666667,otaiin olaiin otaiin,otaiin olaiin otaiin
+length_first,"f106v.23,+P0",T-4,B,1,5,6,chdy,chol,0,0.333333,chor chdy chol,chor chdy chol
+length_first,"f106v.23,+P0",T-4,B,1,6,7,chol,chedy,0,0.333333,chor chdy chol,chedy
+length_first,"f106v.23,+P0",T-4,B,2,3,5,chor,chdy,0,0.333333,chor chdy chol,chor chdy chol
+length_first,"f106v.23,+P0",T-4,B,2,5,7,chdy,chedy,1,0.333333,chor chdy chol,chedy
+length_first,"f106v.28,+P0",T-4,B,1,6,7,qotaiin,oteody,0,0.5,qotaiin,oteody otaiin
+length_first,"f106v.28,+P0",T-4,B,2,6,8,qotaiin,otaiin,1,0.5,qotaiin,oteody otaiin
+length_first,"f106v.29,+P0",T-4,B,1,6,7,otaiin,otain,1,0.5,olchey otaiin,otain
+length_first,"f106v.29,+P0",T-4,B,2,2,4,olchey,qotaiin,0,0.5,olchey otaiin,qotaiin
+length_first,"f106v.29,+P0",T-4,B,2,4,6,qotaiin,otaiin,1,0.5,qotaiin,olchey otaiin
+length_first,"f106v.34,+P0",T-4,B,2,5,7,otos,odal,0,0.333333,otos odal otor,otos odal otor
+length_first,"f107r.11,+P0",T-5,B,1,7,8,oraiin,okaiin,1,0.666667,oraiin okaiin okaiin,oraiin okaiin okaiin
+length_first,"f107r.11,+P0",T-5,B,2,8,10,okaiin,okaiin,0,0.666667,oraiin okaiin okaiin,oraiin okaiin okaiin
+length_first,"f107r.21,+P0",T-5,B,1,3,4,okain,okaiin,1,0.5,okain okeeo,okaiin
+length_first,"f107r.33,+P0",T-5,B,2,3,5,cheo,chey,1,0.666667,cheo chey chky,cheo chey chky
+length_first,"f107r.35,+P0",T-5,B,1,6,7,lkaiin,chedy,0,0.333333,lkeeol lchedy lkaiin,chedy
+length_first,"f107r.42,+P0",T-5,B,2,2,4,sokeey,oteey,0,0.5,sokeey,oteey okeey
+length_first,"f107r.46,+P0",T-5,B,1,3,4,qodaiin,qokaiin,1,0.666667,qodaiin qokaiin qokaiin,qodaiin qokaiin qokaiin
+length_first,"f107v.9,+P0",T-5,B,1,4,5,qokedy,qokaiin,0,0.5,qokain qokedy,qokaiin
+length_first,"f107v.9,+P0",T-5,B,2,3,5,qokain,qokaiin,1,0.5,qokain qokedy,qokaiin
+length_first,"f107v.13,+P0",T-5,B,2,4,6,qokair,qokaiin,0,0.5,qokain qokair,qokaiin qokaiin
+length_first,"f107v.14,+P0",T-5,B,1,4,5,qokar,qokal,1,0.666667,qokar qokal qokal,qokar qokal qokal
+length_first,"f107v.14,+P0",T-5,B,1,5,6,qokal,qokal,0,0.666667,qokar qokal qokal,qokar qokal qokal
+length_first,"f107v.14,+P0",T-5,B,2,4,6,qokar,qokal,1,0.666667,qokar qokal qokal,qokar qokal qokal
+length_first,"f107v.15,+P0",T-5,B,2,3,5,okeey,okain,0,0.333333,okeey okain otain,okeey okain otain
+length_first,"f107v.15,+P0",T-5,B,2,5,7,okain,otain,1,0.333333,okeey okain otain,okeey okain otain
+length_first,"f107v.30,+P0",T-5,B,1,3,4,okaiin,lkeody,0,0.166667,okaiin otaiin,lkeody lkaiin lkeeey
+length_first,"f107v.30,+P0",T-5,B,1,4,5,lkeody,otaiin,0,0.166667,lkeody lkaiin lkeeey,okaiin otaiin
+length_first,"f107v.30,+P0",T-5,B,2,5,7,otaiin,lkaiin,0,0.166667,okaiin otaiin,lkeody lkaiin lkeeey
+length_first,"f107v.32,+P0",T-5,B,1,4,5,okaiin,otaiin,1,0.333333,okaiin otaiin otchey,okaiin otaiin otchey
+length_first,"f107v.32,+P0",T-5,B,1,5,6,otaiin,otchey,0,0.333333,okaiin otaiin otchey,okaiin otaiin otchey
+length_first,"f107v.32,+P0",T-5,B,1,6,7,otchey,qokaiin,0,0.333333,okaiin otaiin otchey,qokaiin
+length_first,"f107v.32,+P0",T-5,B,2,2,4,oaiin,okaiin,1,0.333333,oaiin otedy,okaiin otaiin otchey
+length_first,"f107v.32,+P0",T-5,B,2,4,6,okaiin,otchey,0,0.333333,okaiin otaiin otchey,okaiin otaiin otchey
+length_first,"f107v.32,+P0",T-5,B,2,5,7,otaiin,qokaiin,0,0.333333,okaiin otaiin otchey,qokaiin
+length_first,"f107v.32,+P0",T-5,B,2,6,8,otchey,otedy,0,0.333333,okaiin otaiin otchey,oaiin otedy
+length_first,"f107v.38,+P0",T-5,B,1,2,3,okchey,qokchey,1,0.25,okchey olkeey,qokchey qokaiin
+length_first,"f107v.38,+P0",T-5,B,1,4,5,qokaiin,olkeey,0,0.25,qokchey qokaiin,okchey olkeey
+length_first,"f107v.38,+P0",T-5,B,2,2,4,okchey,qokaiin,0,0.25,okchey olkeey,qokchey qokaiin
+length_first,"f107v.38,+P0",T-5,B,2,3,5,qokchey,olkeey,0,0.25,qokchey qokaiin,okchey olkeey
+length_first,"f108r.3,+P0",T-6,B,1,3,4,okedy,oteal,0,0.333333,okedy oteal okedy otedy,okedy oteal okedy otedy
+length_first,"f108r.3,+P0",T-6,B,1,6,7,okedy,otedy,1,0.333333,okedy oteal okedy otedy,okedy oteal okedy otedy
+length_first,"f108r.3,+P0",T-6,B,2,4,6,oteal,okedy,0,0.333333,okedy oteal okedy otedy,okedy oteal okedy otedy
+length_first,"f108r.6,+P0",T-6,B,1,5,6,qokeey,qokeedy,1,0.5,qokeey qokeey,qokeedy qokchey
+length_first,"f108r.6,+P0",T-6,B,2,4,6,qokeey,qokeedy,1,0.5,qokeey qokeey,qokeedy qokchey
+length_first,"f108r.12,+P0",T-6,B,1,5,6,ocheey,qokaiin,0,0.333333,okchey ocheey okaiin,qokaiin
+length_first,"f108r.12,+P0",T-6,B,2,6,8,qokaiin,okaiin,1,0.333333,qokaiin,okchey ocheey okaiin
+length_first,"f108r.27,+P0",T-6,B,1,3,4,qoaiin,okeey,0,0.333333,qoaiin qokeey qokedy,okeey okedy
+length_first,"f108r.27,+P0",T-6,B,1,4,5,okeey,qokeey,1,0.333333,okeey okedy,qoaiin qokeey qokedy
+length_first,"f108r.27,+P0",T-6,B,1,7,8,okedy,qokedy,1,0.333333,okeey okedy,qoaiin qokeey qokedy
+length_first,"f108r.27,+P0",T-6,B,2,3,5,qoaiin,qokeey,0,0.333333,qoaiin qokeey qokedy,qoaiin qokeey qokedy
+length_first,"f108r.27,+P0",T-6,B,2,5,7,qokeey,okedy,0,0.333333,qoaiin qokeey qokedy,okeey okedy
+length_first,"f108r.29,+P0",T-6,B,1,7,8,otedy,okeedy,0,0.5,okedy otedy,okeedy
+length_first,"f108r.31,+P0",T-6,B,1,3,4,qokedy,qokeedy,1,0.5,qokedy qokedy qokedy,qokeedy qoiiedy
+length_first,"f108r.31,+P0",T-6,B,2,6,8,qoiiedy,qokedy,0,0.5,qokeedy qoiiedy,qokedy qokedy qokedy
+length_first,"f108r.32,+P0",T-6,B,1,5,6,otedy,okedy,1,0.666667,otedy okedy otedy,otedy okedy otedy
+length_first,"f108r.32,+P0",T-6,B,1,6,7,okedy,otedy,1,0.666667,otedy okedy otedy,otedy okedy otedy
+length_first,"f108r.32,+P0",T-6,B,2,5,7,otedy,otedy,0,0.666667,otedy okedy otedy,otedy okedy otedy
+length_first,"f108r.33,+P0",T-6,B,1,2,3,okchd,qokedy,0,0.6,okchd okedy okeol okedy okedy,qokedy
+length_first,"f108r.33,+P0",T-6,B,1,3,4,qokedy,okedy,1,0.6,qokedy,okchd okedy okeol okedy okedy
+length_first,"f108r.33,+P0",T-6,B,2,3,5,qokedy,okeol,0,0.6,qokedy,okchd okedy okeol okedy okedy
+length_first,"f108r.36,+P0",T-6,B,1,2,3,okeol,okeedy,0,0.5,okeol okedy,okeedy
+length_first,"f108r.36,+P0",T-6,B,2,3,5,okeedy,okedy,1,0.5,okeedy,okeol okedy
+length_first,"f108r.37,+P0",T-6,B,1,3,4,okeey,lkeey,1,0.5,okeey,lkeey lkair
+length_first,"f108r.39,+P0",T-6,B,1,6,7,otedy,otarar,0,0.5,otedy,otarar oteedy
+length_first,"f108r.40,+P0",T-6,B,1,2,3,okeedy,qokeedy,1,0.333333,okeedy okeeom oraiin,qokeedy
+length_first,"f108r.40,+P0",T-6,B,1,3,4,qokeedy,okeeom,0,0.333333,qokeedy,okeedy okeeom oraiin
+length_first,"f108r.48,+P0",T-6,B,1,4,5,okeol,keol,1,0.5,okeol otedy,keol
+length_first,"f108r.49,+P0",T-6,B,1,7,8,qokey,qokeey,1,0.5,qokeo qokey,qokeey
+length_first,"f108v.7,+P0",T-6,B,2,6,8,okeey,lkedy,0,0.5,okedy okeey,lkedy
+length_first,"f108v.8,+P0",T-6,B,1,2,3,okeedy,oteedy,1,0.5,okeedy oteedy okeedy okeedy,okeedy oteedy okeedy okeedy
+length_first,"f108v.8,+P0",T-6,B,1,3,4,oteedy,qokeedy,0,0.75,okeedy oteedy okeedy okeedy,qokeedy
+length_first,"f108v.8,+P0",T-6,B,1,4,5,qokeedy,okeedy,1,0.75,qokeedy,okeedy oteedy okeedy okeedy
+length_first,"f108v.8,+P0",T-6,B,1,5,6,okeedy,okeedy,0,0.5,okeedy oteedy okeedy okeedy,okeedy oteedy okeedy okeedy
+length_first,"f108v.8,+P0",T-6,B,2,2,4,okeedy,qokeedy,1,0.75,okeedy oteedy okeedy okeedy,qokeedy
+length_first,"f108v.8,+P0",T-6,B,2,3,5,oteedy,okeedy,1,0.5,okeedy oteedy okeedy okeedy,okeedy oteedy okeedy okeedy
+length_first,"f108v.8,+P0",T-6,B,2,4,6,qokeedy,okeedy,1,0.75,qokeedy,okeedy oteedy okeedy okeedy
+length_first,"f108v.30,+P0",T-6,B,1,5,6,qotedy,qoteedy,1,0.333333,qokeoy qotedy qotain,qoteedy
+length_first,"f108v.34,+P0",T-6,B,2,4,6,qotedy,qokey,0,0.5,qokeey qotedy,qokey
+length_first,"f108v.37,+P0",T-6,B,1,2,3,sheor,sheey,0,0.333333,sheor sheey shedy,sheor sheey shedy
+length_first,"f108v.37,+P0",T-6,B,2,7,9,shey,shedy,1,0.666667,shey,sheor sheey shedy
+length_first,"f108v.38,+P0",T-6,B,1,2,3,qokeedy,qokeedy,0,0.5,qokeedy qokeedy qokeedy qoteedy,qokeedy qokeedy qokeedy qoteedy
+length_first,"f108v.38,+P0",T-6,B,1,5,6,qokeedy,qokedy,1,0.75,qokeedy qokeedy qokeedy qoteedy,qokedy
+length_first,"f108v.38,+P0",T-6,B,2,3,5,qokeedy,qokeedy,0,0.5,qokeedy qokeedy qokeedy qoteedy,qokeedy qokeedy qokeedy qoteedy
+length_first,"f108v.45,+P0",T-6,B,2,8,10,qokey,qokeal,0,0.5,qokey,qokeey qokeal
+length_first,"f108v.49,+P0",T-6,B,1,5,6,cheal,cheol,1,0.333333,cheey cheal cheol,cheey cheal cheol
+length_first,"f108v.49,+P0",T-6,B,2,3,5,cheey,cheal,0,0.333333,cheey cheal cheol,cheey cheal cheol
+length_first,"f108v.50,+P0",T-6,B,2,8,10,oteey,okeey,1,0.666667,oteey oteey okeey,oteey oteey okeey
+length_first,"f108v.52,+P0",T-6,B,2,5,7,chedy,cheal,0,0.333333,cheol chedy cheal,cheol chedy cheal
+length_first,"f111r.1,@P0",T-6,B,1,7,8,shear,shey,0,0.25,sheek shear,shar shey
+length_first,"f111r.1,@P0",T-6,B,2,6,8,sheek,shey,0,0.25,sheek shear,shar shey
+length_first,"f111r.2,+P0",T-6,B,1,2,3,okeey,okeey,0,0.5,okeey okeey okeey oteey,okeey okeey okeey oteey
+length_first,"f111r.2,+P0",T-6,B,1,6,7,okeey,oteey,1,0.5,okeey okeey okeey oteey,okeey okeey okeey oteey
+length_first,"f111r.3,+P0",T-6,B,2,6,8,qokear,qokeear,1,0.5,qokeey qokear,qokeear
+length_first,"f111r.9,+P0",T-6,B,1,3,4,olchedy,lchedy,1,0.5,olchedy okeeedy,lchedy
+length_first,"f111r.9,+P0",T-6,B,2,4,6,lchedy,okeeedy,0,0.5,lchedy,olchedy okeeedy
+length_first,"f111r.15,+P0",T-6,B,1,5,6,oteody,oteedy,1,0.333333,oteody oteedy otedar,oteody oteedy otedar
+length_first,"f111r.29,+P0",T-6,B,1,10,11,qokeedy,qokedy,1,0.5,qokeedy qoteedy,qokedy
+length_first,"f111r.29,+P0",T-6,B,1,11,12,qokedy,qoteedy,0,0.5,qokedy,qokeedy qoteedy
+length_first,"f111v.5,+P0",T-6,B,1,7,8,qokeey,qokeedy,1,0.333333,qokedy qokeey qokeol,qokeedy qotedal
+length_first,"f111v.5,+P0",T-6,B,1,8,9,qokeedy,qokeol,0,0.333333,qokeedy qotedal,qokedy qokeey qokeol
+length_first,"f111v.5,+P0",T-6,B,2,5,7,qokedy,qokeey,1,0.333333,qokedy qokeey qokeol,qokedy qokeey qokeol
+length_first,"f111v.5,+P0",T-6,B,2,7,9,qokeey,qokeol,0,0.333333,qokedy qokeey qokeol,qokedy qokeey qokeol
+length_first,"f111v.5,+P0",T-6,B,2,9,11,qokeol,qotedal,0,0.333333,qokedy qokeey qokeol,qokeedy qotedal
+length_first,"f111v.9,+P0",T-6,B,1,7,8,okeey,qokeey,1,0.25,okear okeey,qokeey qokain
+length_first,"f111v.9,+P0",T-6,B,1,8,9,qokeey,qokey,1,0.5,qokeey qokain,qokey
+length_first,"f111v.9,+P0",T-6,B,1,9,10,qokey,qokain,0,0.5,qokey,qokeey qokain
+length_first,"f111v.15,+P0",T-6,B,2,8,10,chedy,lchedy,1,0.5,chedy chtal,lchedy
+length_first,"f111v.15,+P0",T-6,B,2,10,12,lchedy,chtal,0,0.5,lchedy,chedy chtal
+length_first,"f111v.17,+P0",T-6,B,2,2,4,shey,sheey,1,0.5,shey,sheey saiin
+length_first,"f111v.21,+P0",T-6,B,1,2,3,air,ain,1,0.666667,air ain ain,air ain ain
+length_first,"f111v.31,+P0",T-6,B,2,4,6,cheal,chey,0,0.333333,cheal,chey chey chal
+length_first,"f111v.32,+P0",T-6,B,2,3,5,chkar,chey,0,0.5,chkar chedy,chey chey
+length_first,"f111v.32,+P0",T-6,B,2,5,7,chey,chedy,1,0.5,chey chey,chkar chedy
+length_first,"f111v.32,+P0",T-6,B,2,7,9,chedy,chey,1,0.5,chkar chedy,chey chey
+length_first,"f111v.34,+P0",T-6,B,1,5,6,talol,tarol,1,0.333333,teody talol tarol,teody talol tarol
+length_first,"f111v.34,+P0",T-6,B,1,8,9,qotar,otar,1,0.5,qotar,okar otar
+length_first,"f111v.34,+P0",T-6,B,2,3,5,teody,talol,0,0.333333,teody talol tarol,teody talol tarol
+length_first,"f111v.42,+P0",T-6,B,2,6,8,cheedy,chedy,1,0.666667,cheedy,chear chedy chedy
+length_first,"f111v.45,+P0",T-6,B,1,7,8,okshey,opchedy,0,0.5,opchey okshey,opchedy
+length_first,"f111v.49,+P0",T-6,B,2,2,4,cheey,chal,0,0.5,cheey,chal chey
+length_first,"f112r.9,+P0",T-5,B,1,3,4,okeey,qokeey,1,0.5,okeey,qokeey qokchy
+length_first,"f112r.11,+P0",T-5,B,1,6,7,qokeey,qokedy,1,0.666667,qoteey qokeey qokeey qokedy,qoteey qokeey qokeey qokedy
+length_first,"f112r.11,+P0",T-5,B,2,2,4,qoteey,qokeey,1,0.666667,qoteey qokeey qokeey qokedy,qoteey qokeey qokeey qokedy
+length_first,"f112r.11,+P0",T-5,B,2,4,6,qokeey,qokeey,0,0.666667,qoteey qokeey qokeey qokedy,qoteey qokeey qokeey qokedy
+length_first,"f112r.15,+P0",T-5,B,1,2,3,octhy,otedy,0,0.333333,octhy otedy okedy,octhy otedy okedy
+length_first,"f112r.15,+P0",T-5,B,2,3,5,otedy,okedy,1,0.333333,octhy otedy okedy,octhy otedy okedy
+length_first,"f112r.37,+P0",T-5,B,1,3,4,olkedy,okedy,1,0.333333,okaiin olkedy okeedy,okedy okeey otear
+length_first,"f112r.37,+P0",T-5,B,1,4,5,okedy,okeey,1,0.333333,okedy okeey otear,okedy okeey otear
+length_first,"f112r.37,+P0",T-5,B,1,5,6,okeey,okeedy,1,0.333333,okedy okeey otear,okaiin olkedy okeedy
+length_first,"f112r.37,+P0",T-5,B,2,2,4,okaiin,okedy,0,0.333333,okaiin olkedy okeedy,okedy okeey otear
+length_first,"f112r.37,+P0",T-5,B,2,3,5,olkedy,okeey,0,0.333333,okaiin olkedy okeedy,okedy okeey otear
+length_first,"f112r.37,+P0",T-5,B,2,4,6,okedy,okeedy,1,0.333333,okedy okeey otear,okaiin olkedy okeedy
+length_first,"f112r.37,+P0",T-5,B,2,6,8,okeedy,otear,0,0.333333,okaiin olkedy okeedy,okedy okeey otear
+length_first,"f112r.40,+P0",T-5,B,2,4,6,okar,qokal,0,0.5,okal okar,qokal
+length_first,"f112v.5,+P0",T-5,B,2,5,7,otal,okedy,0,0.5,okey otal,okedy
+length_first,"f112v.8,+P0",T-5,B,1,5,6,okal,okar,1,0.666667,okar okal okar,okar okal okar
+length_first,"f112v.15,+P0",T-5,B,1,2,3,okeedy,qokeedy,1,0.5,okeedy,qokeedy qokedar
+length_first,"f112v.18,+P0",T-5,B,1,5,6,qokeeey,qokeeody,0,0.5,qokeedy qokeeey,qokeeody
+length_first,"f112v.18,+P0",T-5,B,2,4,6,qokeedy,qokeeody,1,0.5,qokeedy qokeeey,qokeeody
+length_first,"f112v.27,+P0",T-5,B,1,8,9,okedal,olkeedy,0,0.5,okeedy okedal,olkeedy
+length_first,"f112v.33,+P0",T-5,B,1,7,8,okeeedy,otaiin,0,0.5,okeeedy,okeedy otaiin
+length_first,"f112v.33,+P0",T-5,B,2,3,5,okeedy,qokeedy,1,0.5,okeedy otaiin,qokeedy
+length_first,"f112v.46,+P0",T-5,B,2,7,9,chey,chdal,0,0.5,chey,cheky chdal
+length_first,"f113r.6,+P0",T-4,B,2,9,11,aiin,kchol,0,0.5,aiin aiin,kchol kaiin
+length_first,"f113r.13,+P0",T-4,B,1,6,7,lkcheol,lkchedy,0,0.166667,lkeches lkcheol lkchedy lpchedy,lkeches lkcheol lkchedy lpchedy
+length_first,"f113r.13,+P0",T-4,B,2,4,6,lkeches,lkcheol,0,0.166667,lkeches lkcheol lkchedy lpchedy,lkeches lkcheol lkchedy lpchedy
+length_first,"f113r.13,+P0",T-4,B,2,7,9,lkchedy,lpchedy,1,0.166667,lkeches lkcheol lkchedy lpchedy,lkeches lkcheol lkchedy lpchedy
+length_first,"f113r.23,+P0",T-4,B,1,9,10,lkchor,lkchedy,0,0.5,lkchey lkchor,lkchedy
+length_first,"f113r.40,+P0",T-4,B,2,5,7,cthes,ctheey,0,0.5,cheey cthes,ctheey
+length_first,"f113r.49,+P0",T-4,B,1,6,7,lkeeey,okeeey,1,0.5,lkeeey lkchey,okeeey
+length_first,"f113r.49,+P0",T-4,B,1,7,8,okeeey,lkchey,0,0.5,okeeey,lkeeey lkchey
+length_first,"f113v.4,+P0",T-4,B,1,8,9,oteody,otaiin,0,0.166667,oteedy otcher oteody otaiin,oteedy otcher oteody otaiin
+length_first,"f113v.4,+P0",T-4,B,2,6,8,otcher,oteody,0,0.166667,oteedy otcher oteody otaiin,oteedy otcher oteody otaiin
+length_first,"f113v.5,+P0",T-4,B,1,2,3,otaiin,otedy,0,0.166667,otaiin oteedy otedar,otedy otees
+length_first,"f113v.5,+P0",T-4,B,2,7,9,qoeear,qokeedy,0,0.5,qokeey qoeear,qokeedy
+length_first,"f113v.8,+P0",T-4,B,1,9,10,otor,otar,1,0.333333,odal otor otar,odal otor otar
+length_first,"f113v.9,+P0",T-4,B,1,5,6,checkhol,cholkaiin,0,0.5,chokaiin checkhol,cholkaiin
+length_first,"f113v.9,+P0",T-4,B,2,4,6,chokaiin,cholkaiin,1,0.5,chokaiin checkhol,cholkaiin
+length_first,"f113v.11,+P0",T-4,B,1,6,7,otar,qotar,1,0.333333,otal otar okar,qotar
+length_first,"f113v.11,+P0",T-4,B,1,7,8,qotar,okar,0,0.333333,qotar,otal otar okar
+length_first,"f113v.11,+P0",T-4,B,2,4,6,otal,otar,1,0.666667,otal otar okar,otal otar okar
+length_first,"f113v.11,+P0",T-4,B,2,6,8,otar,okar,1,0.666667,otal otar okar,otal otar okar
+length_first,"f113v.14,+P0",T-4,B,2,9,11,qokaiin,okaiin,1,0.5,qotaiin qokaiin,okaiin
+length_first,"f113v.29,+P0",T-4,B,2,9,11,al,air,0,0.5,ar al,air
+length_first,"f113v.30,+P0",T-4,B,1,7,8,ar,ol,0,0.5,ar,or ol
+length_first,"f113v.31,+P0",T-4,B,1,8,9,otaiin,otaiin,0,0.666667,okaiin otaiin otaiin,okaiin otaiin otaiin
+length_first,"f113v.31,+P0",T-4,B,2,6,8,okaiin,otaiin,1,0.666667,okaiin otaiin otaiin,okaiin otaiin otaiin
+length_first,"f113v.49,+P0",T-4,B,1,5,6,otaiin,olaiin,1,0.333333,oteedy otaiin olaiin,oteedy otaiin olaiin
+length_first,"f113v.49,+P0",T-4,B,2,3,5,oteedy,otaiin,0,0.333333,oteedy otaiin olaiin,oteedy otaiin olaiin
+length_first,"f114r.24,+P0",T-3,B,2,7,9,chos,chty,0,0.166667,chor chos chty cphy,chor chos chty cphy
+length_first,"f114r.24,+P0",T-3,B,2,9,11,chty,cphy,0,0.166667,chor chos chty cphy,chor chos chty cphy
+length_first,"f114r.26,+P0",T-3,B,1,6,7,olkaiin,okaiin,1,0.5,olkaiir olkaiin,okaiin
+length_first,"f114r.42,+P0",T-3,B,1,3,4,qodaiin,otaiin,0,0.25,qodaiin qotchey qotaiin qopaiin,otaiin
+length_first,"f114r.42,+P0",T-3,B,1,6,7,qotchey,qotaiin,0,0.5,qodaiin qotchey qotaiin qopaiin,qodaiin qotchey qotaiin qopaiin
+length_first,"f114r.42,+P0",T-3,B,2,4,6,otaiin,qotchey,0,0.25,otaiin,qodaiin qotchey qotaiin qopaiin
+length_first,"f114r.42,+P0",T-3,B,2,7,9,qotaiin,qopaiin,1,0.5,qodaiin qotchey qotaiin qopaiin,qodaiin qotchey qotaiin qopaiin
+length_first,"f114v.2,+P0",T-3,B,2,3,5,choddy,chedal,0,0.333333,choddy chedal chedol,choddy chedal chedol
+length_first,"f114v.2,+P0",T-3,B,2,5,7,chedal,chedol,1,0.333333,choddy chedal chedol,choddy chedal chedol
+length_first,"f114v.14,+P0",T-3,B,1,4,5,qopchedy,qopchedy,0,0.666667,qopchedy qopchedy qokchedy,qopchedy qopchedy qokchedy
+length_first,"f114v.14,+P0",T-3,B,1,5,6,qopchedy,qokchedy,1,0.666667,qopchedy qopchedy qokchedy,qopchedy qopchedy qokchedy
+length_first,"f114v.14,+P0",T-3,B,2,4,6,qopchedy,qokchedy,1,0.666667,qopchedy qopchedy qokchedy,qopchedy qopchedy qokchedy
+length_first,"f114v.15,+P0",T-3,B,1,9,10,cheol,kchedy,0,0.5,chedy cheol,kchedy
+length_first,"f114v.15,+P0",T-3,B,2,2,4,chedy,chaiin,0,0.25,chedy cheol,chaiin cheedy
+length_first,"f114v.15,+P0",T-3,B,2,7,9,cheedy,cheol,0,0.25,chaiin cheedy,chedy cheol
+length_first,"f114v.34,+P0",T-3,B,1,3,4,oaiin,aiin,1,0.5,oaiin octhy,aiin
+length_first,"f115r.4,+P0",T-2,B,1,5,6,chey,kchor,0,0.5,chor chey,kchor
+length_first,"f115r.4,+P0",T-2,B,2,4,6,chor,kchor,1,0.5,chor chey,kchor
+length_first,"f115r.8,+P0",T-2,B,1,9,10,dar,ar,1,0.5,dar,ar al
+length_first,"f115r.8,+P0",T-2,B,2,9,11,dar,al,0,0.5,dar,ar al
+length_first,"f115r.14,+P0",T-2,B,2,4,6,cheey,cheedy,1,0.5,cheey chtar,cheedy
+length_first,"f115r.15,+P0",T-2,B,2,5,7,chedy,chody,1,0.333333,chedy chody cheol,chedy chody cheol
+length_first,"f115r.15,+P0",T-2,B,2,7,9,chody,cheol,0,0.333333,chedy chody cheol,chedy chody cheol
+length_first,"f115r.19,+P0",T-2,B,1,8,9,qotchedy,qofchedy,1,0.666667,qotchedy qotchedy qofchedy,qotchedy qotchedy qofchedy
+length_first,"f115r.22,+P0",T-2,B,1,7,8,chdor,cheedy,0,0.333333,chsho chedy chdor,cheedy cheedy
+length_first,"f115r.24,+P0",T-2,B,1,3,4,or,ar,1,0.666667,or or ol,ar
+length_first,"f115r.24,+P0",T-2,B,1,10,11,lor,ol,0,0.666667,lor,or or ol
+length_first,"f115r.24,+P0",T-2,B,2,8,10,or,lor,1,0.666667,or or ol,lor
+length_first,"f115r.27,+P0",T-2,B,2,8,10,shey,chol,0,0.5,shey,chey chol
+length_first,"f115r.32,+P0",T-2,B,1,4,5,qokeey,qokeedy,1,0.5,qokeey qoaiin,qokeedy qotaiin
+length_first,"f115r.32,+P0",T-2,B,1,5,6,qokeedy,qoaiin,0,0.5,qokeedy qotaiin,qokeey qoaiin
+length_first,"f115r.32,+P0",T-2,B,2,6,8,qoaiin,qotaiin,1,0.5,qokeey qoaiin,qokeedy qotaiin
+length_first,"f115r.36,+P0",T-2,B,2,4,6,chody,sheey,0,0.5,cheey chody,sheey
+length_first,"f115r.43,+P0",T-2,B,1,3,4,qotchedy,qokchedy,1,0.666667,qotchedy qokchedy qokchedy,qotchedy qokchedy qokchedy
+length_first,"f115r.43,+P0",T-2,B,1,4,5,qokchedy,qokchedy,0,0.666667,qotchedy qokchedy qokchedy,qotchedy qokchedy qokchedy
+length_first,"f115r.43,+P0",T-2,B,2,3,5,qotchedy,qokchedy,1,0.666667,qotchedy qokchedy qokchedy,qotchedy qokchedy qokchedy
+length_first,"f115v.2,+P0",T-2,B,2,7,9,qokchdy,okchdy,1,0.5,qokeedy qokchdy,okchdy
+length_first,"f115v.15,+P0",T-2,B,1,3,4,qotain,qokain,1,0.333333,qotain qokain qoteey,qotain qokain qoteey
+length_first,"f115v.39,+P0",T-2,B,1,7,8,lkchey,lkain,0,0.5,lkaiin lkchey,lkain
+length_first,"f115v.39,+P0",T-2,B,2,6,8,lkaiin,lkain,1,0.5,lkaiin lkchey,lkain
+length_first,"f116r.7,+P0",T-1,B,1,5,6,qoteey,tokain,0,0.5,qokain qoteey,tokain
+length_first,"f116r.7,+P0",T-1,B,2,4,6,qokain,tokain,1,0.5,qokain qoteey,tokain
+length_first,"f116r.12,+P0",T-1,B,1,7,8,okeey,otain,0,0.333333,okain okeey otain,okain okeey otain
+length_first,"f116r.15,+P0",T-1,B,2,2,4,otedal,oteedy,0,0.333333,otedal oteedy okeedy,otedal oteedy okeedy
+length_first,"f116r.18,+P0",T-1,B,1,5,6,otedy,opain,0,0.333333,otedy opain otain,otedy opain otain
+length_first,"f116r.20,+P0",T-1,B,1,8,9,otar,okal,0,0.333333,otar okal olar,otar okal olar
+length_first,"f116r.20,+P0",T-1,B,2,9,11,okal,olar,0,0.333333,otar okal olar,otar okal olar
+length_first,"f116r.25,+P0",T-1,B,1,4,5,qokeey,qokeedy,1,0.5,qokeey qokain,qokeedy
+length_first,"f116r.25,+P0",T-1,B,2,5,7,qokeedy,qokain,0,0.5,qokeedy,qokeey qokain
+length_first,"f116r.37,+P0",T-1,B,1,5,6,lkeey,olkeey,1,0.5,lkeey lchey,olkeey
+length_first,"f116r.37,+P0",T-1,B,1,6,7,olkeey,lchey,0,0.5,olkeey,lkeey lchey
+length_first,"f116r.38,+P0",T-1,B,2,2,4,qokeey,qokaiin,0,0.5,qokeey,qokaiin qokeedy
+length_first,"f116r.38,+P0",T-1,B,2,7,9,okaiin,qokeedy,0,0.5,okaiin,qokaiin qokeedy
+length_first,"f116r.42,+P0",T-1,B,1,5,6,shekain,shkain,1,0.5,sheckhy shekain,shkain
+length_first,"f116r.49,+P0",T-1,B,1,5,6,qol,or,0,0.5,qol qor,or ol
+length_first,"f116r.49,+P0",T-1,B,2,6,8,or,qor,1,0.5,or ol,qol qor
+length_first,"f116r.49,+P0",T-1,B,2,8,10,qor,ol,0,0.5,qol qor,or ol
+length_both,"f5r.2,+P0",A-4,A,1,6,7,cthey,chey,1,0.5,ckhoy cthey,chey
+length_both,"f5r.2,+P0",A-4,A,2,5,7,ckhoy,chey,0,0.5,ckhoy cthey,chey
+length_both,"f13r.3,+P0",B-4,A,1,8,9,ykchy,kchy,1,0.5,ytshy ykchy,kchy
+length_both,"f13r.3,+P0",B-4,A,2,7,9,ytshy,kchy,0,0.5,ytshy ykchy,kchy
+length_both,"f19r.1,@P0",C-3,A,1,2,3,qodchy,qotshy,0,0.666667,qodchy qotshy qotchy,qodchy qotshy qotchy
+length_both,"f21v.2,+P0",C-4,A,1,4,5,qotchy,qokchy,1,0.666667,qokchy qotchy qokchy,qokchy qotchy qokchy
+length_both,"f21v.2,+P0",C-4,A,2,2,4,qokchy,qotchy,1,0.666667,qokchy qotchy qokchy,qokchy qotchy qokchy
+length_both,"f24r.5,+P0",C-1,A,1,5,6,cthy,cthe,1,0.5,chey cthy,cthe
+length_both,"f24r.5,+P0",C-1,A,2,4,6,chey,cthe,0,0.5,chey cthy,cthe
+length_both,"f26v.3,+P0",D-2,B,1,2,3,opar,dar,0,0.5,opar odar,dar
+length_both,"f26v.5,+P0",D-2,B,1,3,4,qoteedy,qokody,0,0.666667,qoteedy,qokody qotedy qotedy
+length_both,"f26v.5,+P0",D-2,B,2,3,5,qoteedy,qotedy,1,0.666667,qoteedy,qokody qotedy qotedy
+length_both,"f26v.6,+P0",D-2,B,2,3,5,shedy,chedy,1,0.5,shedy,chedy cheky
+length_both,"f27v.2,+P0",D-3,A,1,5,6,shy,dchy,0,0.5,shy shy,dchy dshy
+length_both,"f27v.2,+P0",D-3,A,1,7,8,dshy,kchy,0,0.5,dchy dshy,kchy
+length_both,"f27v.2,+P0",D-3,A,2,4,6,shy,dchy,0,0.5,shy shy,dchy dshy
+length_both,"f27v.2,+P0",D-3,A,2,5,7,shy,dshy,1,0.5,shy shy,dchy dshy
+length_both,"f27v.2,+P0",D-3,A,2,6,8,dchy,kchy,1,0.5,dchy dshy,kchy
+length_both,"f30v.3,+P0",D-3,A,1,4,5,doiin,daiin,1,0.666667,daiin doiin daiin,daiin doiin daiin
+length_both,"f30v.3,+P0",D-3,A,2,2,4,daiin,doiin,1,0.666667,daiin doiin daiin,daiin doiin daiin
+length_both,"f31r.11,+P0",D-2,B,1,4,5,deey,kchy,0,0.5,deey,kchy keey
+length_both,"f31r.11,+P0",D-2,B,2,4,6,deey,keey,1,0.5,deey,kchy keey
+length_both,"f33r.2,+P0",E-1,B,1,8,9,qotar,otar,1,0.25,qokar qotar,otor otar
+length_both,"f33r.2,+P0",E-1,B,2,6,8,otor,qotar,0,0.25,otor otar,qokar qotar
+length_both,"f34v.9,+P0",E-2,B,2,2,4,cphy,keedy,0,0.25,cphy chdy,keedy kchdy
+length_both,"f34v.9,+P0",E-2,B,2,6,8,chedy,chdy,1,0.5,chedy,cphy chdy
+length_both,"f43r.3,+P0",F-3,B,1,2,3,yty,oty,1,0.5,yty,oty ody
+length_both,"f43r.12,+P0",F-3,B,2,6,8,qokody,otedy,0,0.5,qotedy qokody,otedy
+length_both,"f43v.8,+P0",F-3,B,1,3,4,oteody,chedy,0,0.25,ochedy oteody,chedy chody
+length_both,"f43v.8,+P0",F-3,B,2,2,4,ochedy,chedy,1,0.25,ochedy oteody,chedy chody
+length_both,"f43v.8,+P0",F-3,B,2,3,5,oteody,chody,0,0.25,ochedy oteody,chedy chody
+length_both,"f46r.5,+P0",F-3,B,1,8,9,ytedy,ytey,1,0.5,ytedy,ykey ytey
+length_both,"f46r.7,+P0",F-3,B,2,8,10,cthy,chedy,0,0.5,chdy cthy,chedy
+length_both,"f46v.4,+P0",F-3,B,1,5,6,chckhdy,chdody,0,0.5,chckhdy,chckhy chdody
+length_both,"f50v.5,+P0",G-2,B,1,7,8,chedy,chkedy,1,0.5,chedy,chckhy chkedy
+length_both,"f50v.7,+P0",G-2,B,2,4,6,okaiin,daiin,0,0.5,odaiin okaiin,daiin
+length_both,"f52v.4,+P0",G-4,A,1,2,3,ctheor,ctheol,1,0.5,ctheor cheeor,ctheol
+length_both,"f52v.4,+P0",G-4,A,1,3,4,ctheol,cheeor,0,0.5,ctheol,ctheor cheeor
+length_both,"f55r.3,+P0",G-2,B,1,5,6,chky,chdy,1,0.666667,chky chky chdy,chky chky chdy
+length_both,"f55r.3,+P0",G-2,B,2,3,5,chky,chky,0,0.666667,chky chky chdy,chky chky chdy
+length_both,"f55r.12,+P0",G-2,B,2,4,6,oiiin,okaiin,0,0.5,oiiin okain,okaiin
+length_both,"f56r.2,+P0",G-1,A,1,2,3,chol,choly,1,0.5,chol,choly choty
+length_both,"f57r.2,+P0",H-1,B,1,4,5,cheockhy,chockhy,1,0.5,cheockhy,chockhy cheotey
+length_both,"f57r.2,+P0",H-1,B,2,4,6,cheockhy,cheotey,0,0.5,cheockhy,chockhy cheotey
+length_both,"f57r.3,+P0",H-1,B,1,6,7,cheody,cheeody,1,0.5,cheody,cheooky cheeody
+length_both,"f66r.52,+P0",H-1,B,1,2,3,chady,cthdy,0,0.333333,chady cthdy chedy,chady cthdy chedy
+length_both,"f68v2.3,+P0",I-1,,1,2,3,shekeey,shkeey,1,0.5,shekeey shteody,shkeey
+length_both,"f75r.42,+P0",M-1,B,1,2,3,qokedy,qokeedy,1,0.5,qokedy qoteey,qokeedy qoteedy
+length_both,"f75r.42,+P0",M-1,B,1,3,4,qokeedy,qoteey,0,0.5,qokeedy qoteedy,qokedy qoteey
+length_both,"f75r.42,+P0",M-1,B,1,4,5,qoteey,qoteedy,1,0.5,qokedy qoteey,qokeedy qoteedy
+length_both,"f75r.45,+P0",M-1,B,1,7,8,otedy,qotedy,1,0.666667,okedy otedy otedy,qotedy
+length_both,"f75r.45,+P0",M-1,B,1,8,9,qotedy,otedy,1,0.666667,qotedy,okedy otedy otedy
+length_both,"f75r.45,+P0",M-1,B,2,7,9,otedy,otedy,0,0.666667,okedy otedy otedy,okedy otedy otedy
+length_both,"f75v.40,+P0",M-1,B,1,3,4,dal,qol,0,0.5,dal dol,qol qol
+length_both,"f75v.40,+P0",M-1,B,2,3,5,dal,qol,0,0.5,dal dol,qol qol
+length_both,"f76r.1,@P0",M-2,B,1,5,6,chcphy,chcphdy,1,0.5,chcphy,chcfhdy chcphdy
+length_both,"f76r.1,@P0",M-2,B,2,7,9,opshey,opchdy,0,0.666667,opshdy opshey opchdy,opshdy opshey opchdy
+length_both,"f76r.3,+P0",M-2,B,1,2,3,qokeey,qokey,1,0.5,qokeey qotedy,qokey
+length_both,"f76r.3,+P0",M-2,B,1,7,8,qotedy,otedy,1,0.25,qokeey qotedy,okedy otedy
+length_both,"f76r.3,+P0",M-2,B,2,2,4,qokeey,qokeed,1,0.5,qokeey qotedy,qokeed
+length_both,"f76r.3,+P0",M-2,B,2,5,7,okedy,qotedy,0,0.25,okedy otedy,qokeey qotedy
+length_both,"f76r.46,+P0",M-2,B,1,3,4,okedy,otedy,1,0.666667,okedy otedy okedy,okedy otedy okedy
+length_both,"f76r.46,+P0",M-2,B,1,4,5,otedy,okedy,1,0.666667,okedy otedy okedy,okedy otedy okedy
+length_both,"f76r.46,+P0",M-2,B,2,3,5,okedy,okedy,0,0.666667,okedy otedy okedy,okedy otedy okedy
+length_both,"f76v.7,+P0",M-2,B,1,4,5,oteedy,otedy,1,0.5,oteedy okeedy,otedy otedy
+length_both,"f76v.7,+P0",M-2,B,1,7,8,okeedy,otedy,0,0.5,oteedy okeedy,otedy otedy
+length_both,"f76v.7,+P0",M-2,B,2,5,7,otedy,okeedy,0,0.5,otedy otedy,oteedy okeedy
+length_both,"f76v.8,+P0",M-2,B,1,5,6,qokeedy,okeedy,1,0.666667,qokeedy,ochedy okeedy okeedy
+length_both,"f76v.11,+P0",M-2,B,1,5,6,qokeey,qokedy,1,0.666667,qokeey qokedy qokedy,qokeey qokedy qokedy
+length_both,"f76v.35,+P0",M-2,B,2,2,4,alchedy,lshedy,0,0.5,alchedy,lshedy lchedy
+length_both,"f77r.42,+P0",M-3,B,1,2,3,qotedy,qokeedy,0,0.5,qotedy qokeey,qokeedy qokeedy
+length_both,"f77r.42,+P0",M-3,B,1,4,5,qokeedy,qokeey,1,0.5,qokeedy qokeedy,qotedy qokeey
+length_both,"f77r.42,+P0",M-3,B,2,2,4,qotedy,qokeedy,0,0.5,qotedy qokeey,qokeedy qokeedy
+length_both,"f77r.42,+P0",M-3,B,2,3,5,qokeedy,qokeey,1,0.5,qokeedy qokeedy,qotedy qokeey
+length_both,"f77v.6,@P0",M-3,B,1,8,9,qotedy,qotedy,0,0.666667,qotedy qotedy qokedy,qotedy qotedy qokedy
+length_both,"f77v.6,@P0",M-3,B,1,9,10,qotedy,qokedy,1,0.666667,qotedy qotedy qokedy,qotedy qotedy qokedy
+length_both,"f77v.6,@P0",M-3,B,2,8,10,qotedy,qokedy,1,0.666667,qotedy qotedy qokedy,qotedy qotedy qokedy
+length_both,"f77v.8,+P0",M-3,B,1,4,5,qodykey,qokedy,0,0.5,qokeedy qodykey,qokedy
+length_both,"f77v.8,+P0",M-3,B,2,3,5,qokeedy,qokedy,1,0.5,qokeedy qodykey,qokedy
+length_both,"f77v.27,+P0",M-3,B,1,4,5,fchedy,cheky,0,0.5,fchedy,cheky chedy
+length_both,"f77v.39,+P0",M-3,B,1,4,5,qokal,qokal,0,0.666667,qokal qokal qotal,qokal qokal qotal
+length_both,"f78v.8,+P0",M-4,B,1,7,8,okedy,dkedy,1,0.5,otedy okedy,dkedy
+length_both,"f78v.8,+P0",M-4,B,2,2,4,otedy,oteedy,1,0.5,otedy okedy,oteedy
+length_both,"f79v.12,+P0",M-5,B,1,3,4,qokedy,qoteedy,0,0.333333,qokedy qokedy qotedy,qoteedy qoltedy
+length_both,"f79v.12,+P0",M-5,B,1,4,5,qoteedy,qokedy,0,0.333333,qoteedy qoltedy,qokedy qokedy qotedy
+length_both,"f79v.12,+P0",M-5,B,1,5,6,qokedy,qoltedy,0,0.333333,qokedy qokedy qotedy,qoteedy qoltedy
+length_both,"f79v.12,+P0",M-5,B,1,6,7,qoltedy,qotedy,1,0.333333,qoteedy qoltedy,qokedy qokedy qotedy
+length_both,"f79v.12,+P0",M-5,B,2,3,5,qokedy,qokedy,0,0.666667,qokedy qokedy qotedy,qokedy qokedy qotedy
+length_both,"f79v.12,+P0",M-5,B,2,5,7,qokedy,qotedy,1,0.666667,qokedy qokedy qotedy,qokedy qokedy qotedy
+length_both,"f79v.13,+P0",M-5,B,1,7,8,okeedy,qokeedy,1,0.5,olshey okeedy,qokeedy
+length_both,"f80r.12,+P0",M-5,B,1,3,4,qokain,qotain,1,0.666667,qokain qotain qokain qotain,qokain qotain qokain qotain
+length_both,"f80r.12,+P0",M-5,B,2,4,6,qotain,qokain,1,0.666667,qokain qotain qokain qotain,qokain qotain qokain qotain
+length_both,"f80r.12,+P0",M-5,B,2,6,8,qokain,qotain,1,0.666667,qokain qotain qokain qotain,qokain qotain qokain qotain
+length_both,"f80r.27,+P0",M-5,B,1,3,4,otaiin,olkaiin,0,0.333333,otaiin olkain oraiin,olkaiin
+length_both,"f80r.27,+P0",M-5,B,1,6,7,olkain,oraiin,0,0.333333,otaiin olkain oraiin,otaiin olkain oraiin
+length_both,"f80r.27,+P0",M-5,B,2,4,6,olkaiin,olkain,1,0.333333,olkaiin,otaiin olkain oraiin
+length_both,"f80r.29,+P0",M-5,B,2,3,5,chedy,shedy,1,0.5,chedy,shedy sheey
+length_both,"f80r.45,+P0",M-5,B,2,2,4,shedy,chedy,1,0.5,shedy,chedy cheky
+length_both,"f80v.24,+P0",M-5,B,1,3,4,qokey,qoty,0,0.5,qokey,qoty qoky
+length_both,"f81v.11,+P0",M-4,B,1,2,3,qokeey,okeey,1,0.5,qokeey,okeey olchy
+length_both,"f81v.11,+P0",M-4,B,2,3,5,okeey,ykeey,1,0.5,okeey olchy,ykeey
+length_both,"f81v.22,+P0",M-4,B,1,6,7,lchedy,chedy,1,0.5,lchedy,cheey chedy
+length_both,"f81v.22,+P0",M-4,B,2,4,6,cheey,lchedy,0,0.5,cheey chedy,lchedy
+length_both,"f82r.17,+P0",M-3,B,1,4,5,qokeeey,qokedy,0,0.25,qokeeey qokeedy,qoteey qokedy
+length_both,"f82r.17,+P0",M-3,B,2,2,4,qoteey,qokeeey,0,0.25,qoteey qokedy,qokeeey qokeedy
+length_both,"f82r.17,+P0",M-3,B,2,5,7,qokedy,qokeedy,1,0.25,qoteey qokedy,qokeeey qokeedy
+length_both,"f82r.24,+P0",M-3,B,2,6,8,qokeey,qokeey,0,0.666667,qokeoy qokeey qokeey,qokeoy qokeey qokeey
+length_both,"f82r.27,+P0",M-3,B,1,6,7,qoteedy,qokeedy,1,0.666667,qokeedy qoteedy qokeedy,qokeedy qoteedy qokeedy
+length_both,"f82r.27,+P0",M-3,B,2,4,6,qokeedy,qoteedy,1,0.666667,qokeedy qoteedy qokeedy,qokeedy qoteedy qokeedy
+length_both,"f82r.30,+P0",M-3,B,2,6,8,qokeey,qokeedy,1,0.5,qoteey qokeey,qokeedy
+length_both,"f82v.7,+P0",M-3,B,1,3,4,qotedy,qotedy,0,0.666667,qotedy qotedy qokedy,qotedy qotedy qokedy
+length_both,"f82v.21,+P0",M-3,B,1,5,6,okaiin,okain,1,0.5,okaiin olkain,okain otain
+length_both,"f82v.21,+P0",M-3,B,1,6,7,okain,olkain,1,0.5,okain otain,okaiin olkain
+length_both,"f82v.21,+P0",M-3,B,1,7,8,olkain,otain,0,0.5,okaiin olkain,okain otain
+length_both,"f83r.20,+P0",M-2,B,1,3,4,qokeey,qokedy,1,0.666667,qokeey qokedy qokedy,qokeey qokedy qokedy
+length_both,"f83v.14,+P0",M-2,B,1,3,4,qolchedy,qolchdy,1,0.5,qolshedy qolchedy,qolchdy
+length_both,"f83v.14,+P0",M-2,B,2,2,4,qolshedy,qolchdy,0,0.5,qolshedy qolchedy,qolchdy
+length_both,"f84r.13,@P0",M-1,B,1,3,4,qokeey,otedy,0,0.5,qokeey qotedy,otedy
+length_both,"f84r.17,+P0",M-1,B,1,5,6,qotedy,qokeedy,0,0.5,qotedy qokeey,qokeedy
+length_both,"f84r.17,+P0",M-1,B,1,6,7,qokeedy,qokeey,1,0.5,qokeedy,qotedy qokeey
+length_both,"f84v.7,+P0",M-1,B,1,2,3,olkedy,okedy,1,0.5,olkedy okchdy,okedy
+length_both,"f84v.7,+P0",M-1,B,2,3,5,okedy,okchdy,0,0.5,okedy,olkedy okchdy
+length_both,"f84v.14,+P0",M-1,B,1,3,4,dol,ol,1,0.5,dol dal,ol ol
+length_both,"f84v.14,+P0",M-1,B,1,5,6,otedy,okedy,1,0.666667,otedy okedy okedy,otedy okedy okedy
+length_both,"f84v.14,+P0",M-1,B,1,6,7,okedy,okedy,0,0.666667,otedy okedy okedy,otedy okedy okedy
+length_both,"f84v.14,+P0",M-1,B,1,7,8,okedy,qokedy,1,0.666667,otedy okedy okedy,qokedy
+length_both,"f84v.14,+P0",M-1,B,1,9,10,dal,dar,1,0.5,dol dal,dar
+length_both,"f84v.14,+P0",M-1,B,2,5,7,otedy,okedy,1,0.666667,otedy okedy okedy,otedy okedy okedy
+length_both,"f84v.14,+P0",M-1,B,2,6,8,okedy,qokedy,1,0.666667,otedy okedy okedy,qokedy
+length_both,"f84v.14,+P0",M-1,B,2,9,11,dal,ol,0,0.5,dol dal,ol ol
+length_both,"f85r1.33,+P0",N-1,B,1,4,5,otar,ytar,1,0.666667,otar otar olar,ytar
+length_both,"f85r1.33,+P0",N-1,B,1,9,10,otar,olar,1,0.666667,otar otar olar,otar otar olar
+length_both,"f86v6.28,+P0",N-1,B,1,2,3,qokar,okar,1,0.5,qokar qotar,okar
+length_both,"f86v6.28,+P0",N-1,B,1,3,4,okar,qotar,0,0.5,okar,qokar qotar
+length_both,"f86v6.35,+P0",N-1,B,1,5,6,qotaiin,qokaiin,1,0.666667,qotaiin qokaiin qokaiin,qotaiin qokaiin qokaiin
+length_both,"f86v5.27,+P0",N-1,B,1,7,8,ytar,odar,0,0.5,ytar,otar odar
+length_both,"f89r2.7,+P0",O-2,A,1,8,9,chody,cheedy,0,0.5,chody,cheedy choldy
+length_both,"f89r2.22,@P0",O-2,A,1,7,8,shody,sholdy,1,0.5,sheey shody,sholdy
+length_both,"f89v2.8,+P0",O-2,A,2,11,13,okar,okol,0,0.5,okor okar,okol
+length_both,"f94r.2,+P0",Q-2,B,1,4,5,odor,okal,0,0.5,odor okar,okal
+length_both,"f94r.2,+P0",Q-2,B,2,4,6,odor,okair,0,0.5,odor okar,okair
+length_both,"f95r2.6,+P0",Q-2,B,1,7,8,qokar,okar,1,0.666667,qotar qokar qokar,okar
+length_both,"f95r2.6,+P0",Q-2,B,1,8,9,okar,qokar,1,0.666667,okar,qotar qokar qokar
+length_both,"f95r2.6,+P0",Q-2,B,2,7,9,qokar,qokar,0,0.666667,qotar qokar qokar,qotar qokar qokar
+length_both,"f96r.1,@P0",Q-1,A,1,5,6,cpheol,cpheor,1,0.5,cpheol,cheeor cpheor
+length_both,"f99r.29,+P0",S-1,A,2,5,7,ctheol,ckhol,0,0.5,ckheol ctheol,ckhol
+length_both,"f99r.30,+P0",S-1,A,1,5,6,qokoly,qokal,0,0.5,qokoly,qokol qokal
+length_both,"f99r.41,@P0",S-1,A,2,3,5,ckey,ckhey,1,0.5,ckey,ckhey choly
+length_both,"f99r.44,+P0",S-1,A,1,3,4,chey,ckhey,1,0.666667,chey,ckhey ckhey chody
+length_both,"f99r.44,+P0",S-1,A,2,3,5,chey,ckhey,1,0.666667,chey,ckhey ckhey chody
+length_both,"f99r.50,+P0",S-1,A,1,2,3,okeey,qokeey,1,0.5,okeey okesy,qokeey
+length_both,"f99r.50,+P0",S-1,A,1,3,4,qokeey,okesy,0,0.5,qokeey,okeey okesy
+length_both,"f101r.5,+P0",S-2,A,1,9,10,okol,okeol,1,0.666667,okol,okeol oteol okeol
+length_both,"f103r.4,+P0",T-1,B,1,2,3,qokedy,okedy,1,0.5,qokedy qokeey,okedy
+length_both,"f103r.4,+P0",T-1,B,1,3,4,okedy,qokeey,0,0.5,okedy,qokedy qokeey
+length_both,"f103r.37,+P0",T-1,B,1,4,5,qokshy,qokeedy,0,0.25,qokeey qokshy,qokeedy qokchdy
+length_both,"f103r.37,+P0",T-1,B,2,4,6,qokshy,qokchdy,0,0.25,qokeey qokshy,qokeedy qokchdy
+length_both,"f103r.45,+P0",T-1,B,1,6,7,qoteedy,oteedy,1,0.5,qokeedy qoteedy,oteedy
+length_both,"f103r.53,+P0",T-1,B,1,7,8,qokeey,qokeey,0,0.5,qokedy qokeey qokeey qokeey,qokedy qokeey qokeey qokeey
+length_both,"f103r.53,+P0",T-1,B,2,5,7,qokeey,qokeey,0,0.5,qokedy qokeey qokeey qokeey,qokedy qokeey qokeey qokeey
+length_both,"f103v.14,+P0",T-1,B,2,5,7,shedy,oshedy,1,0.5,shedy,oshedy oteedy
+length_both,"f103v.24,+P0",T-1,B,1,7,8,otan,otain,1,0.5,olan otan,otain otain
+length_both,"f103v.24,+P0",T-1,B,2,6,8,olan,otain,0,0.5,olan otan,otain otain
+length_both,"f103v.24,+P0",T-1,B,2,7,9,otan,otain,1,0.5,olan otan,otain otain
+length_both,"f103v.31,+P0",T-1,B,1,4,5,qokeey,oqokeey,1,0.5,qokeey qekchy,oqokeey
+length_both,"f103v.31,+P0",T-1,B,2,5,7,oqokeey,qekchy,0,0.5,oqokeey,qokeey qekchy
+length_both,"f103v.35,+P0",T-1,B,1,2,3,ykeey,okeey,1,0.5,ykeey,okeey okedy
+length_both,"f103v.41,+P0",T-1,B,1,2,3,shey,lshey,1,0.666667,shey,lshey lshey lchdy
+length_both,"f103v.41,+P0",T-1,B,2,2,4,shey,lshey,1,0.666667,shey,lshey lshey lchdy
+length_both,"f104r.8,+P0",T-2,B,1,6,7,qokar,odar,0,0.333333,qokar,odar okar otar
+length_both,"f104v.1,@P0",T-2,B,1,4,5,oltcheey,opchedy,0,0.5,opcheedy oltcheey,opchedy
+length_both,"f104v.7,+P0",T-2,B,2,7,9,ochedy,chedy,1,0.5,ochedy,cheey chedy
+length_both,"f104v.11,+P0",T-2,B,1,6,7,qotol,qokol,1,0.666667,qotol qokol qokol,qotol qokol qokol
+length_both,"f104v.11,+P0",T-2,B,1,7,8,qokol,qokol,0,0.666667,qotol qokol qokol,qotol qokol qokol
+length_both,"f104v.11,+P0",T-2,B,2,6,8,qotol,qokol,1,0.666667,qotol qokol qokol,qotol qokol qokol
+length_both,"f104v.12,+P0",T-2,B,1,5,6,oteeey,oteedy,1,0.333333,oteeey oteedy oltedy,oteeey oteedy oltedy
+length_both,"f104v.23,+P0",T-2,B,1,2,3,qokchey,qochey,1,0.5,qokchey,qochey qodeey
+length_both,"f104v.23,+P0",T-2,B,2,2,4,qokchey,qodeey,0,0.5,qokchey,qochey qodeey
+length_both,"f105r.12,+P0",T-3,B,1,3,4,qoeeody,qoeedy,1,0.5,qoeeody qotchdy,qoeedy
+length_both,"f105r.12,+P0",T-3,B,2,4,6,qoeedy,qotchdy,0,0.5,qoeedy,qoeeody qotchdy
+length_both,"f105r.18,+P0",T-3,B,1,9,10,oteedy,oteey,1,0.333333,oleedy okeeey oteedy,otedy oteey
+length_both,"f105r.18,+P0",T-3,B,2,5,7,okeeey,otedy,0,0.333333,oleedy okeeey oteedy,otedy oteey
+length_both,"f105r.18,+P0",T-3,B,2,7,9,otedy,oteedy,1,0.333333,otedy oteey,oleedy okeeey oteedy
+length_both,"f105v.9,+P0",T-3,B,1,5,6,okairy,otchedy,0,0.25,okairy otchey,otchedy ockhedy
+length_both,"f105v.9,+P0",T-3,B,1,7,8,ockhedy,otchey,0,0.25,otchedy ockhedy,okairy otchey
+length_both,"f105v.9,+P0",T-3,B,2,5,7,okairy,ockhedy,0,0.25,okairy otchey,otchedy ockhedy
+length_both,"f105v.9,+P0",T-3,B,2,6,8,otchedy,otchey,1,0.25,otchedy ockhedy,okairy otchey
+length_both,"f105v.23,+P0",T-3,B,2,3,5,chees,shees,1,0.5,chees chods,shees
+length_both,"f105v.23,+P0",T-3,B,2,5,7,shees,chods,0,0.5,shees,chees chods
+length_both,"f105v.33,+P0",T-3,B,1,3,4,oteey,oteeo,1,0.5,oteey okeey,oteeo
+length_both,"f106v.15,+P0",T-4,B,1,5,6,qokchdy,qotshdy,0,0.333333,qofchdy qokchdy qotshdy qokchdy,qofchdy qokchdy qotshdy qokchdy
+length_both,"f106v.15,+P0",T-4,B,1,6,7,qotshdy,qokchdy,0,0.333333,qofchdy qokchdy qotshdy qokchdy,qofchdy qokchdy qotshdy qokchdy
+length_both,"f106v.15,+P0",T-4,B,2,3,5,qofchdy,qokchdy,1,0.333333,qofchdy qokchdy qotshdy qokchdy,qofchdy qokchdy qotshdy qokchdy
+length_both,"f106v.15,+P0",T-4,B,2,5,7,qokchdy,qokchdy,0,0.333333,qofchdy qokchdy qotshdy qokchdy,qofchdy qokchdy qotshdy qokchdy
+length_both,"f106v.16,+P0",T-4,B,2,8,10,shedy,chedy,1,0.5,shody shedy,chedy
+length_both,"f106v.18,+P0",T-4,B,1,2,3,qokshdy,qokshy,1,0.5,qokshdy,qokshy qotaly
+length_both,"f106v.18,+P0",T-4,B,2,3,5,qokshy,qokshd,1,0.5,qokshy qotaly,qokshd
+length_both,"f106v.19,+P0",T-4,B,1,6,7,olaiin,otaiin,1,0.666667,otaiin olaiin otaiin,otaiin olaiin otaiin
+length_both,"f107r.11,+P0",T-5,B,1,7,8,oraiin,okaiin,1,0.666667,oraiin okaiin okaiin,oraiin okaiin okaiin
+length_both,"f107r.11,+P0",T-5,B,2,8,10,okaiin,okaiin,0,0.666667,oraiin okaiin okaiin,oraiin okaiin okaiin
+length_both,"f107r.33,+P0",T-5,B,2,3,5,cheo,chey,1,0.5,cheo,chey chky
+length_both,"f107r.42,+P0",T-5,B,2,2,4,sokeey,oteey,0,0.5,sokeey,oteey okeey
+length_both,"f107r.46,+P0",T-5,B,1,3,4,qodaiin,qokaiin,1,0.666667,qodaiin qokaiin qokaiin,qodaiin qokaiin qokaiin
+length_both,"f107v.30,+P0",T-5,B,2,5,7,otaiin,lkaiin,0,0.5,okaiin otaiin,lkaiin
+length_both,"f107v.32,+P0",T-5,B,2,5,7,otaiin,qokaiin,0,0.5,okaiin otaiin,qokaiin
+length_both,"f107v.38,+P0",T-5,B,1,2,3,okchey,qokchey,1,0.5,okchey olkeey,qokchey
+length_both,"f107v.38,+P0",T-5,B,2,3,5,qokchey,olkeey,0,0.5,qokchey,okchey olkeey
+length_both,"f108r.3,+P0",T-6,B,1,6,7,okedy,otedy,1,0.666667,okedy okedy otedy,okedy okedy otedy
+length_both,"f108r.6,+P0",T-6,B,1,5,6,qokeey,qokeedy,1,0.5,qokeey qokeey,qokeedy qokchey
+length_both,"f108r.6,+P0",T-6,B,2,4,6,qokeey,qokeedy,1,0.5,qokeey qokeey,qokeedy qokchey
+length_both,"f108r.27,+P0",T-6,B,1,4,5,okeey,qokeey,1,0.5,okeey okedy,qokeey qokedy
+length_both,"f108r.27,+P0",T-6,B,1,7,8,okedy,qokedy,1,0.5,okeey okedy,qokeey qokedy
+length_both,"f108r.27,+P0",T-6,B,2,5,7,qokeey,okedy,0,0.5,qokeey qokedy,okeey okedy
+length_both,"f108r.29,+P0",T-6,B,1,7,8,otedy,okeedy,0,0.5,okedy otedy,okeedy
+length_both,"f108r.31,+P0",T-6,B,1,3,4,qokedy,qokeedy,1,0.5,qokedy qokedy qokedy,qokeedy qoiiedy
+length_both,"f108r.31,+P0",T-6,B,2,6,8,qoiiedy,qokedy,0,0.5,qokeedy qoiiedy,qokedy qokedy qokedy
+length_both,"f108r.32,+P0",T-6,B,1,5,6,otedy,okedy,1,0.666667,otedy okedy otedy,otedy okedy otedy
+length_both,"f108r.32,+P0",T-6,B,1,6,7,okedy,otedy,1,0.666667,otedy okedy otedy,otedy okedy otedy
+length_both,"f108r.32,+P0",T-6,B,2,5,7,otedy,otedy,0,0.666667,otedy okedy otedy,otedy okedy otedy
+length_both,"f108v.7,+P0",T-6,B,2,6,8,okeey,lkedy,0,0.5,okedy okeey,lkedy
+length_both,"f108v.8,+P0",T-6,B,1,2,3,okeedy,oteedy,1,0.5,okeedy oteedy okeedy okeedy,okeedy oteedy okeedy okeedy
+length_both,"f108v.8,+P0",T-6,B,1,3,4,oteedy,qokeedy,0,0.75,okeedy oteedy okeedy okeedy,qokeedy
+length_both,"f108v.8,+P0",T-6,B,1,4,5,qokeedy,okeedy,1,0.75,qokeedy,okeedy oteedy okeedy okeedy
+length_both,"f108v.8,+P0",T-6,B,1,5,6,okeedy,okeedy,0,0.5,okeedy oteedy okeedy okeedy,okeedy oteedy okeedy okeedy
+length_both,"f108v.8,+P0",T-6,B,2,2,4,okeedy,qokeedy,1,0.75,okeedy oteedy okeedy okeedy,qokeedy
+length_both,"f108v.8,+P0",T-6,B,2,3,5,oteedy,okeedy,1,0.5,okeedy oteedy okeedy okeedy,okeedy oteedy okeedy okeedy
+length_both,"f108v.8,+P0",T-6,B,2,4,6,qokeedy,okeedy,1,0.75,qokeedy,okeedy oteedy okeedy okeedy
+length_both,"f108v.30,+P0",T-6,B,1,5,6,qotedy,qoteedy,1,0.5,qokeoy qotedy,qoteedy
+length_both,"f108v.34,+P0",T-6,B,2,4,6,qotedy,qokey,0,0.5,qokeey qotedy,qokey
+length_both,"f108v.38,+P0",T-6,B,1,2,3,qokeedy,qokeedy,0,0.5,qokeedy qokeedy qokeedy qoteedy,qokeedy qokeedy qokeedy qoteedy
+length_both,"f108v.38,+P0",T-6,B,1,5,6,qokeedy,qokedy,1,0.75,qokeedy qokeedy qokeedy qoteedy,qokedy
+length_both,"f108v.38,+P0",T-6,B,2,3,5,qokeedy,qokeedy,0,0.5,qokeedy qokeedy qokeedy qoteedy,qokeedy qokeedy qokeedy qoteedy
+length_both,"f108v.50,+P0",T-6,B,2,8,10,oteey,okeey,1,0.666667,oteey oteey okeey,oteey oteey okeey
+length_both,"f111r.2,+P0",T-6,B,1,2,3,okeey,okeey,0,0.5,okeey okeey okeey oteey,okeey okeey okeey oteey
+length_both,"f111r.2,+P0",T-6,B,1,6,7,okeey,oteey,1,0.5,okeey okeey okeey oteey,okeey okeey okeey oteey
+length_both,"f111r.9,+P0",T-6,B,1,3,4,olchedy,lchedy,1,0.5,olchedy okeeedy,lchedy
+length_both,"f111r.9,+P0",T-6,B,2,4,6,lchedy,okeeedy,0,0.5,lchedy,olchedy okeeedy
+length_both,"f111r.29,+P0",T-6,B,1,10,11,qokeedy,qokedy,1,0.5,qokeedy qoteedy,qokedy
+length_both,"f111r.29,+P0",T-6,B,1,11,12,qokedy,qoteedy,0,0.5,qokedy,qokeedy qoteedy
+length_both,"f111v.34,+P0",T-6,B,1,8,9,qotar,otar,1,0.5,qotar,okar otar
+length_both,"f111v.45,+P0",T-6,B,1,7,8,okshey,opchedy,0,0.5,opchey okshey,opchedy
+length_both,"f112r.9,+P0",T-5,B,1,3,4,okeey,qokeey,1,0.5,okeey,qokeey qokchy
+length_both,"f112r.11,+P0",T-5,B,1,6,7,qokeey,qokedy,1,0.666667,qoteey qokeey qokeey qokedy,qoteey qokeey qokeey qokedy
+length_both,"f112r.11,+P0",T-5,B,2,2,4,qoteey,qokeey,1,0.666667,qoteey qokeey qokeey qokedy,qoteey qokeey qokeey qokedy
+length_both,"f112r.11,+P0",T-5,B,2,4,6,qokeey,qokeey,0,0.666667,qoteey qokeey qokeey qokedy,qoteey qokeey qokeey qokedy
+length_both,"f112r.15,+P0",T-5,B,1,2,3,octhy,otedy,0,0.333333,octhy otedy okedy,octhy otedy okedy
+length_both,"f112r.15,+P0",T-5,B,2,3,5,otedy,okedy,1,0.333333,octhy otedy okedy,octhy otedy okedy
+length_both,"f112r.37,+P0",T-5,B,1,3,4,olkedy,okedy,1,0.75,olkedy okeedy,okedy okeey
+length_both,"f112r.37,+P0",T-5,B,1,5,6,okeey,okeedy,1,0.75,okedy okeey,olkedy okeedy
+length_both,"f112r.37,+P0",T-5,B,2,3,5,olkedy,okeey,0,0.75,olkedy okeedy,okedy okeey
+length_both,"f112r.37,+P0",T-5,B,2,4,6,okedy,okeedy,1,0.75,okedy okeey,olkedy okeedy
+length_both,"f112v.18,+P0",T-5,B,1,5,6,qokeeey,qokeeody,0,0.5,qokeedy qokeeey,qokeeody
+length_both,"f112v.18,+P0",T-5,B,2,4,6,qokeedy,qokeeody,1,0.5,qokeedy qokeeey,qokeeody
+length_both,"f113r.49,+P0",T-4,B,1,6,7,lkeeey,okeeey,1,0.5,lkeeey lkchey,okeeey
+length_both,"f113r.49,+P0",T-4,B,1,7,8,okeeey,lkchey,0,0.5,okeeey,lkeeey lkchey
+length_both,"f113v.11,+P0",T-4,B,1,6,7,otar,qotar,1,0.5,otar okar,qotar
+length_both,"f113v.11,+P0",T-4,B,1,7,8,qotar,okar,0,0.5,qotar,otar okar
+length_both,"f113v.11,+P0",T-4,B,2,4,6,otal,otar,1,0.5,otal,otar okar
+length_both,"f113v.14,+P0",T-4,B,2,9,11,qokaiin,okaiin,1,0.5,qotaiin qokaiin,okaiin
+length_both,"f113v.31,+P0",T-4,B,1,8,9,otaiin,otaiin,0,0.666667,okaiin otaiin otaiin,okaiin otaiin otaiin
+length_both,"f113v.31,+P0",T-4,B,2,6,8,okaiin,otaiin,1,0.666667,okaiin otaiin otaiin,okaiin otaiin otaiin
+length_both,"f114r.42,+P0",T-3,B,1,3,4,qodaiin,otaiin,0,0.333333,qodaiin qotaiin qopaiin,otaiin
+length_both,"f114v.14,+P0",T-3,B,1,4,5,qopchedy,qopchedy,0,0.666667,qopchedy qopchedy qokchedy,qopchedy qopchedy qokchedy
+length_both,"f114v.14,+P0",T-3,B,1,5,6,qopchedy,qokchedy,1,0.666667,qopchedy qopchedy qokchedy,qopchedy qopchedy qokchedy
+length_both,"f114v.14,+P0",T-3,B,2,4,6,qopchedy,qokchedy,1,0.666667,qopchedy qopchedy qokchedy,qopchedy qopchedy qokchedy
+length_both,"f115r.19,+P0",T-2,B,1,8,9,qotchedy,qofchedy,1,0.666667,qotchedy qotchedy qofchedy,qotchedy qotchedy qofchedy
+length_both,"f115r.36,+P0",T-2,B,2,4,6,chody,sheey,0,0.5,cheey chody,sheey
+length_both,"f115r.43,+P0",T-2,B,1,3,4,qotchedy,qokchedy,1,0.666667,qotchedy qokchedy qokchedy,qotchedy qokchedy qokchedy
+length_both,"f115r.43,+P0",T-2,B,1,4,5,qokchedy,qokchedy,0,0.666667,qotchedy qokchedy qokchedy,qotchedy qokchedy qokchedy
+length_both,"f115r.43,+P0",T-2,B,2,3,5,qotchedy,qokchedy,1,0.666667,qotchedy qokchedy qokchedy,qotchedy qokchedy qokchedy
+length_both,"f115v.2,+P0",T-2,B,2,7,9,qokchdy,okchdy,1,0.5,qokeedy qokchdy,okchdy
+length_both,"f116r.37,+P0",T-1,B,1,5,6,lkeey,olkeey,1,0.5,lkeey lchey,olkeey
+length_both,"f116r.37,+P0",T-1,B,1,6,7,olkeey,lchey,0,0.5,olkeey,lkeey lchey

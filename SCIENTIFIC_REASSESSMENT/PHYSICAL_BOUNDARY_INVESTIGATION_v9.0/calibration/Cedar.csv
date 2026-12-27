@@ -1,0 +1,29 @@
+ID,status,x,low,high,feature,note
+C01,OK,717,714,720,slender ochre stem,Near vertical left outline drifts slightly left below mask
+C02,OK,1023,1014,1033,green stem at rightward fork,Left edge of shaft precedes diagonal branch
+C03,UNCERTAIN,929,885,975,red lobe between curled points,Several contours turn in the mask and the first one is unclear
+C04,UNCERTAIN,1154,1115,1180,pale green lobed leaf above stem,Left margin bends sharply and may have an unseen lobe
+C05,OK,615,611,619,vertical pale green stem,Left outline slightly farther left below gap
+C06,OK,1007,1001,1014,dark green blade tapering downward,Left side of narrower blade well before broad leaf on right
+C07,OK,1196,1186,1205,blue green fork above green shaft,Faint row overlaps lower band and left prong slopes into shaft
+C08,UNCERTAIN,589,569,653,ochre point under left green leaf,Unknown height of lower point could place it before diagonal leaf
+C09,OK,720,714,725,broad green blade widening downward,Near outline descends almost vertically
+C10,UNCERTAIN,899,858,934,red curved leaf above a curled green leaf,Turning point of red projection hidden
+C11,OK,837,834,841,unpainted double outline stem,Two long near vertical lines continue across gap
+C12,OK,872,860,884,pale green shaft slanting left below,Faint left boundary slopes toward lower left
+C13,OK,398,380,412,blue striped bud narrowing to diagonal green stalk,Left edge approaches stalk from upper left
+C14,OK,1037,1033,1042,left of two red striped stems,Top of main body overlaps lower part of band
+C15,REJECT,,,,no readable outline,Clipped field ends among writing and diffuse colour
+C16,REJECT,1042,1039,1046,left shaft of red striped fork,Only tall strokes reach band from row below
+C17,UNCERTAIN,732,715,984,broad green leaf left of narrow shaft,If the leaf ends above the band the shaft comes first
+C18,UNCERTAIN,554,500,738,pointed turquoise leaf extending left,Lower leaf edge may flatten above band leaving central shaft
+C19,OK,1151,1142,1161,wide navy painted plant base,Left side narrows above then expands gently downward
+C20,OK,1074,1060,1098,broad green leaf sloping down right,Sloping ink margin above aligns with short returning stroke below
+C21,OK,1225,1218,1234,large dark blue form with scalloped rim at right,Upper part of main body reaches lower band and near edge is almost vertical
+C22,UNCERTAIN,1087,1050,1169,downward left spike of radial green cluster,Spike tips hidden and thin central stem could be first
+C23,OK,733,729,737,thin pale stalk,Parallel near vertical outlines at both borders
+C24,REJECT,906,866,960,curved point beneath green blade,Main body below band with only tall strokes in band
+C25,REJECT,,,,no readable outline,Clipped field ends without distinct plant contour
+C26,UNCERTAIN,168,136,202,leftmost spikes of pale fan,Individual pointed lobes are hidden along the outer edge
+C27,OK,964,953,977,thin outer contour along dark green shaft,Outer line converges with painted shaft from above
+C28,OK,416,401,441,left green blade above fork,Oblique edge runs down right toward narrow base

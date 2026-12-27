@@ -1,0 +1,68 @@
+--- scripts_v3/s2_toy_tests.py	2026-12-24 22:01:35.659151941 +0100
++++ scripts_v4/s2_toy_tests.py	2026-12-24 22:44:43.193141657 +0100
+@@ -383,6 +383,65 @@
+     ok = False
+ check('loader gate allows toy source', ok)
+ 
++# ---------------- v4: recovered rule over tied classes (Kim-approved 22:42) ----------------
++def planted_tie_before_ch(nA=24, nB=20):
++    # Same layout as planted(), but every B group-three token starts with 'aa' ('aachedy'/'aashedy').
++    # 'aa' is then a clean marker of B that sorts BEFORE 'ch', so the lexicographic tie-break
++    # selects 'aa', while 'ch+sh' is tied with it at the same split.
++    recs = []; o = 0
++    for i in range(nA):
++        recs.append(toy_line(['qoka' + 'ynlr'[i % 4], 'okal', 'okedy', 'okain'], 'pA', o)); o += 1
++    for i in range(nB):
++        recs.append(toy_line(['qoka' + 'ynlr'[i % 4], 'okar', 'aachedy' if i % 2 else 'aashedy', 'okam'], 'pB', o)); o += 1
++    # bridge group three 'aaedy' keeps the bridge linked to both sides (with 'okedy' the B lines,
++    # whose group three starts 'aa', are more than distance 4 from the bridge and B drops out).
++    recs.append(toy_line(['qokar', 'okal', 'aaedy', 'okar'], 'pJ', o)); o += 1
++    return recs
++_tb = T3.score_target3(planted_tie_before_ch(), run_nulls=False)
++_tbs = _tb['observed']['selected']
++check("v4 tie toy: label selected by lexicographic tie-break is 'aa' (sorts before 'ch')",
++      _tbs is not None and _tbs['digraph'] == 'aa' and _tbs['piece_sizes'] == [20, 24], _tbs)
++check("v4 tie toy: 'ch+sh' is among the classes tied at the selected split",
++      'ch+sh' in _tb['tied_marker_classes'] and 'aa' in _tb['tied_marker_classes'], _tb['tied_marker_classes'])
++check('v4 tie toy: recovered = TRUE although the selected label is not ch/sh',
++      _tb['marker_rule_ch_sh'] is True and _tb['marker_rule_selected_label_ch_sh'] is False,
++      {'tied': _tb['tied_marker_classes'], 'new': _tb['marker_rule_ch_sh'], 'v3': _tb['marker_rule_selected_label_ch_sh']})
++_pl = T3.score_target3(planted(), run_nulls=False)
++check("v4 planted toy: 'ch+sh' is tied with the selected 'ch+he' -> recovered = TRUE (v3 label rule also TRUE)",
++      'ch+sh' in _pl['tied_marker_classes'] and _pl['selected_digraph'] == 'ch+he'
++      and _pl['marker_rule_ch_sh'] is True,
++      {'tied': _pl['tied_marker_classes'], 'rec': _pl['marker_rule_ch_sh']})
++_nb = T3.score_target3(planted(bridge=False), run_nulls=False)
++check('v4 toy without bridge: no selected split -> tied classes empty, recovered = FALSE',
++      _nb['tied_marker_classes'] == [] and _nb['marker_rule_ch_sh'] is False, _nb['tied_marker_classes'])
++
++# ---------------- v4: parallel nulls identical to serial (toy) ----------------
++_fr = T3.fragments_from_records(planted())
++_ser = T3.null_S_lists(_fr, 12, workers=1)
++_par = T3.null_S_lists(_fr, 12, workers=2)
++check('v4 toy nulls: 2 workers give S lists identical to serial (variable and fixed, 12 each)',
++      _ser == _par and len(_ser['variable']) == 12 and len(_ser['fixed']) == 12,
++      {'serial': _ser, 'parallel': _par})
++_s1 = T3.score_target3(planted(), n_null=12, workers=1)
++_s2 = T3.score_target3(planted(), n_null=12, workers=2)
++check('v4 toy score_target3: workers=2 output identical to workers=1 (serial)',
++      json.dumps(str_keys(_s1), sort_keys=True) == json.dumps(str_keys(_s2), sort_keys=True) and 'nulls' in _s1,
++      {'w1': _s1.get('nulls'), 'w2': _s2.get('nulls')})
++check('v4 worker cap: 1 <= cap <= nproc-1 and cap <= floor(10 GB / 1.6 GB)',
++      1 <= T3.worker_cap() <= max(1, (os.cpu_count() or 1) - 1) and T3.worker_cap() <= int(10.0 // 1.6),
++      {'cap': T3.worker_cap(), 'cpu': os.cpu_count()})
++try:
++    T3.resolve_workers(T3.worker_cap() + 1); _over = False
++except SystemExit:
++    _over = True
++check('v4 worker cap: workers above the cap are refused', _over)
++check('v4 runner: sensitivity readings call run_nulls=False (source check)',
++      'run_nulls=False' in (HERE / 's2_run_study02.py').read_text())
++_src = (HERE / 's2_run_study02.py').read_text()
++check('v4 runner: phase_a_decision is computed before, and without, the sensitivity readings',
++      _src.index("res['decision'] = VD.phase_a_decision(") < _src.index("res['sensitivity_readings'] = {}")
++      and 'sensitivity' not in _src[_src.index("res['decision'] = VD.phase_a_decision("):_src.index("res['voynich_evaluation_V']")])
++
+ out = {'n': len(RESULTS), 'passed': sum(r['pass'] for r in RESULTS), 'failed': sum(not r['pass'] for r in RESULTS),
+        'results': RESULTS}
+ dest = HERE.parent / 'scoring_tests' / 'toy_test_results.json'

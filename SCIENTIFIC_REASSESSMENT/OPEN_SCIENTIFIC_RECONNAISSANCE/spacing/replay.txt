@@ -1,0 +1,123 @@
+All repeat windows, both one group, same split, changed split 173 166 3 4
+Length-compatible directed comparisons, >=27 and all >=18 3796644 1 [(27, 'f81r.12', 'f79v.8'), (18, 'f15v.12', 'f9v.2'), (18, 'f15v.12', 'f19r.10')]
+Fixed edges, keep tedy.ol together? False 576 / 17280
+Fixed edges, keep tedy.ol together? True 576 / 4320
+Step4a rows 2726 304 four forms 13 [('chedy', 'qol'), ('ol', 'or'), ('ol', 'tedy')] turns 2279 reversals 6 final [('f81r.11', 'f81r.12', True, 'ol', 'tedy')]
+Three consecutive groups [('f20v.7', 1, 'shocthy', 'sho', 'cthy'), ('f75v.41', 6, 'olshey', 'ol', 'shey'), ('f81v.2', 6, 'ol', 'kain', 'olkain'), ('f101v.19', 9, 'chor', 'or', 'choror')]
+All four-form sets [('ar', 'or'), ('chedy', 'qol'), ('chol', 'sho'), ('chor', 'ol'), ('chor', 'or'), ('daiin', 'dy'), ('daiin', 'ol'), ('daiin', 'or'), ('dain', 'ol'), ('dal', 'ol'), ('dy', 'kchy'), ('ol', 'or'), ('ol', 'tedy')]
+All reversals [('f28r.5', 'f28r.6', False, 'cho', 'daiin'), ('f77v.32', 'f77v.33', False, 'qokal', 'chedy'), ('f78v.23', 'f78v.24', False, 'ol', 'shedy'), ('f80v.3', 'f80v.4', False, 'qol', 'chedy'), ('f81r.11', 'f81r.12', True, 'ol', 'tedy'), ('f101v.19', 'f101v.20', False, 'okor', 'aiin')]
+ol.tedy ['f78r.12']
+oltedy ['f33v.7', 'f75r.34', 'f77v.31', 'f81r.11']
+tedy.ol ['f81r.12']
+tedyol ['f79v.8']
+ZL3b-n.txt 878 f20v.7 shocthy.sho.cthy.daiin.sheoy.tey.s<->soaiin
+ZL3b-n.txt 880 f20v.9 ykchy.keody.cho.cthy.chol.shd.qoty.d@244;
+ZL3b-n.txt 881 f20v.10 shokaiin.chocthy.chol.daiin.chy.chor.ety
+ZL3b-n.txt 4105 f75v.41 sal.shedy.qokain.shey.qoin.ol,shey.ol.shey.qoky.qol,cheey.chl.or,sheolo
+ZL3b-n.txt 4404 f78r.12 dor.shekedy.qokol.kechdy.otedy.ol.tedy.chckhedy
+ZL3b-n.txt 4562 f79v.8 ychedy.qotey.okedy.tedyol.sheedy.qokeey.qoteedy.lol
+ZL3b-n.txt 4747 f81r.11 olsheol.olkedy.sheckhedy.oltedy
+ZL3b-n.txt 4748 f81r.12 ychedy.tedy.ol.sheedy.qokeey.loly
+ZL3b-n.txt 4778 f81v.2 qokedy.okaiin.kair.okal.sar.ol.kain.olkain.al.ol.rol.dl
+ZL3b-n.txt 4779 f81v.3 saiin.daiin.olkeedy.okedy.dykain.shek.chdy.dalal.oldy
+ZL3b-n.txt 4780 f81v.4 qokaiin.okain.cheeky.dy.ol,kaiin.dain.dy.daiin.chcthy
+ZL3b-n.txt 6514 f101v.19 <%>tolchor.cheopor.or,ody.cphey,r.shee.fol,s,oiin.otsheey.otch???y,kcho,pcholy.chor.or.choror.sy<->dorar<->okoraiin.orolodain
+RF1b-e.txt 9053 f20v.7 shocthy.{ch'}o.cthy.daiin.{ch'}eoy.tey.s<->soaiin
+RF1b-e.txt 9055 f20v.9 ykchy.keody.cho.cthy.chol.shd,qoty.d@244;
+RF1b-e.txt 9056 f20v.10 shokaiin.chocthy.chol.daiin.chy.chor.ety
+RF1b-e.txt 11153 f75v.41 s@221;l.she@152;y.qokain.she@222;.qoin.ol.she@222;.ol.she@222;.qoky.qol.chee@222;.chl.@221;r.sheolo
+RF1b-e.txt 11391 f78r.12 dor.{ch'}e@176;e@152;y.qokol.kech@152;y.otedy.ol.tedy.chckhedy
+RF1b-e.txt 11513 f79v.8 ychedy.qotey.okedy.te@152;yol.shee@152;@222;.qokeey.qoteedy.lol
+RF1b-e.txt 11658 f81r.11 ol,{ch'}eol.olkedy.{ch'}eckhedy.oltedy
+RF1b-e.txt 11659 f81r.12 ychedy.tedy.ol.sheedy.qokeey.loly
+RF1b-e.txt 11681 f81v.2 qoke@152;y.okaiin.kair.okal.sar.ol.kain.olkain.al.ol.rol.@152;l
+RF1b-e.txt 11682 f81v.3 saiin.daiin.ol,kee@152;y.oke@152;y.dykain.shek.chdy.dalal.oldy
+RF1b-e.txt 11683 f81v.4 qokaiin.@221;kain.cheeky.@152;y.ol.kaiin.dain.dy.daiin.chckhy
+RF1b-e.txt 12919 f101v.19 tolchor.cheop,or.or.ody.cphe@221;.r.shee.fols.oiin.otsheey.otch???,y.kcho.pcholy.chor.or.choror.sy<->dorar<->okoraiin.orolojain
+RF1b-er.txt 14675 f20v.7 shocthy.sho.cthy.daiin.sheoy.tey.s<->soaiin
+RF1b-er.txt 14677 f20v.9 ykchy.keody.cho.cthy.chol.shd,qoty.dr
+RF1b-er.txt 14678 f20v.10 shokaiin.chocthy.chol.daiin.chy.chor.ety
+RF1b-er.txt 16775 f75v.41 sal.shedy.qokain.shey.qoin.ol.shey.ol.shey.qoky.qol.cheey.chl.ar.sheolo
+RF1b-er.txt 17013 f78r.12 dor.shekedy.qokol.kechdy.otedy.ol.tedy.chckhedy
+RF1b-er.txt 17135 f79v.8 ychedy.qotey.okedy.tedyol.sheedy.qokeey.qoteedy.lol
+RF1b-er.txt 17280 f81r.11 ol,sheol.olkedy.sheckhedy.oltedy
+RF1b-er.txt 17281 f81r.12 ychedy.tedy.ol.sheedy.qokeey.loly
+RF1b-er.txt 17303 f81v.2 qokedy.okaiin.kair.okal.sar.ol.kain.olkain.al.ol.rol.dl
+RF1b-er.txt 17304 f81v.3 saiin.daiin.ol,keedy.okedy.dykain.shek.chdy.dalal.oldy
+RF1b-er.txt 17305 f81v.4 qokaiin.akain.cheeky.dy.ol.kaiin.dain.dy.daiin.chckhy
+RF1b-er.txt 18541 f101v.19 tolchor.cheop,or.or.ody.cphea.r.shee.fols.oiin.otsheey.otch???,y.kcho.pcholy.chor.or.choror.sy<->dorar<->okoraiin.orolojain
+GC2a-n.txt 20333 f20v.7 2oK9.5o.K9.8,am.5co9.kc9.s.soam
+GC2a-n.txt 20335 f20v.9 9h19.hco89.1o.K9.1oe.28@184;ok9.8@191;o
+GC2a-n.txt 20336 f20v.10 2oham.1oK9.1oe.8am.19.1oy.ck9
+GC2a-n.txt 22539 f75v.41 sAe.2c79.4ohan.3c(.4on.oe.2c(.oe.2c(.4oh9.4oe.1cc(.1e.Ay.%coeo
+GC2a-n.txt 22782 f78r.12 8oy.5cWc79.4ohoe.hc179.okc89.oe.kc89.1Hc89
+GC2a-n.txt 22907 f79v.8 91c89.4okc9.ohc89.kc79oe.2cc7(.4ohC9.4okcc89.eoe
+GC2a-n.txt 23055 f81r.11 oe.5coe.oehc89.5cHc89.oe,kc89
+GC2a-n.txt 23056 f81r.12 9,1c89.kc89.oe.2cc89.4ohC9.eoe9
+GC2a-n.txt 23079 f81v.2 4ohc79.oham.haz.ohae.say.oe.han.oehan.ae.oe.y,oe.7e
+GC2a-n.txt 23080 f81v.3 s,am.8am.oe.hC79.ohc79.8,9han.3ch.189.8aeae.oe89
+GC2a-n.txt 23081 f81v.4 4oham.Ahan.1cch9.79.oe.ham.8an.89.8am.1H9
+GC2a-n.txt 24347 f101v.19 <%>koe1oy.1coj.oy.oy.o89.JcA.y.3C.uoe,s.om.ok2cc9.oko?.9.h1o.g1oe9.1oy.oy.1oyoy.s9.8oyay.ohoyam.oyoeo&an
+IT2a-n.txt 26127 f20v.7 shocthy.sho.cthy.daiin.sheoy.tey.s<->soaiin
+IT2a-n.txt 26129 f20v.9 ykchy.keody.cho.cthy.chol.shd.qoty.d.s
+IT2a-n.txt 26130 f20v.10 shokaiin.chocthy.chol.daiin.chy.chor.ety
+IT2a-n.txt 28225 f75v.41 sal.shedy.qokain.shey.qoin.ol.shey.ol.shey.qoky.qol.cheey.chl.or.sheolo
+IT2a-n.txt 28463 f78r.12 dor.shekedy.qokol.kechdy.otedy.ol.tedy.chckhedy
+IT2a-n.txt 28585 f79v.8 ychedy.qotey.okedy.tedyol.sheedy.qokeey.qoteedy.lol
+IT2a-n.txt 28730 f81r.11 olsheol.olkedy.sheckhedy.oltedy
+IT2a-n.txt 28731 f81r.12 ychedy.tedy.ol.sheedy.qokeey.loly
+IT2a-n.txt 28753 f81v.2 qokedy.okaiin.kair.okal.sar.ol.kain.olkain.al.ol.rol.dl
+IT2a-n.txt 28754 f81v.3 saiin.daiin.olkeedy.okedy.dykain.shek.chdy.dalal.oldy
+IT2a-n.txt 28755 f81v.4 qokaiin.okain.cheeky.dy.ol.kaiin.dain.dy.daiin.chckhy
+IT2a-n.txt 29831 f101v.19 <%>tolchor.cheopor.or.ody.cpheyr.shee.fol.soiin.otsheey.oto???<->???kcho.pcholy.chor.or.choror.sy<->dorar<->okoraiin.orolodain
+ZL3b-n.txt reject rows 977 139 four forms 1 [('ol', 'tedy')] turns 376 reversals 2 final [('f81r.11', 'f81r.12', True, 'ol', 'tedy')]
+Literal local triples [('f20v.7', 1, 'shocthy', 'sho', 'cthy'), ('f81v.2', 6, 'ol', 'kain', 'olkain'), ('f101v.19', 9, 'chor', 'or', 'choror')]
+ZL3b-n.txt join rows 1614 247 four forms 6 [('chedy', 'qol'), ('ol', 'tedy')] turns 1004 reversals 3 final [('f81r.11', 'f81r.12', True, 'ol', 'tedy')]
+Literal local triples [('f20v.7', 1, 'shocthy', 'sho', 'cthy'), ('f75v.41', 6, 'olshey', 'ol', 'shey'), ('f81v.2', 6, 'ol', 'kain', 'olkain'), ('f101v.19', 9, 'chor', 'or', 'choror')]
+ZL3b-n.txt split rows 1614 247 four forms 11 [('ol', 'tedy')] turns 1004 reversals 3 final [('f81r.11', 'f81r.12', True, 'ol', 'tedy'), ('f81v.3', 'f81v.4', True, 'ol', 'dy')]
+Literal local triples [('f20v.7', 1, 'shocthy', 'sho', 'cthy'), ('f79r.37', 3, 'ol', 'sheey', 'olsheey'), ('f81v.2', 6, 'ol', 'kain', 'olkain'), ('f101v.19', 15, 'chor', 'or', 'choror')]
+RF1b-er.txt reject rows 1837 240 four forms 7 [] turns 1276 reversals 1 final []
+Literal local triples [('f20v.7', 1, 'shocthy', 'sho', 'cthy'), ('f81v.2', 6, 'ol', 'kain', 'olkain'), ('f101v.19', 14, 'chor', 'or', 'choror')]
+RF1b-er.txt join rows 2086 301 four forms 13 [('ol', 'tedy')] turns 1646 reversals 4 final [('f81r.11', 'f81r.12', True, 'ol', 'tedy'), ('f81v.3', 'f81v.4', True, 'ol', 'dy')]
+Literal local triples [('f20v.7', 1, 'shocthy', 'sho', 'cthy'), ('f79r.37', 3, 'ol', 'sheey', 'olsheey'), ('f81v.2', 6, 'ol', 'kain', 'olkain'), ('f101v.19', 14, 'chor', 'or', 'choror')]
+RF1b-er.txt split rows 2086 301 four forms 11 [('ar', 'ol'), ('ol', 'tedy')] turns 1646 reversals 4 final [('f81r.11', 'f81r.12', True, 'ol', 'tedy'), ('f81v.3', 'f81v.4', True, 'ol', 'dy')]
+Literal local triples [('f20v.7', 1, 'shocthy', 'sho', 'cthy'), ('f25v.5', 8, 'd', 'aiin', 'daiin'), ('f81v.2', 6, 'ol', 'kain', 'olkain'), ('f82v.14', 3, 'r', 'ol', 'rol'), ('f101v.19', 16, 'chor', 'or', 'choror')]
+IT2a-n.txt reject rows 2064 302 four forms 14 [('ol', 'or'), ('ol', 'tedy')] turns 1623 reversals 4 final [('f81r.11', 'f81r.12', True, 'ol', 'tedy'), ('f81v.3', 'f81v.4', True, 'ol', 'dy')]
+Literal local triples [('f20v.7', 1, 'shocthy', 'sho', 'cthy'), ('f79r.2', 4, 'olshey', 'ol', 'shey'), ('f79r.37', 3, 'ol', 'sheey', 'olsheey'), ('f81v.2', 6, 'ol', 'kain', 'olkain'), ('f101v.19', 12, 'chor', 'or', 'choror')]
+IT2a-n.txt join rows 2064 302 four forms 14 [('ol', 'or'), ('ol', 'tedy')] turns 1623 reversals 4 final [('f81r.11', 'f81r.12', True, 'ol', 'tedy'), ('f81v.3', 'f81v.4', True, 'ol', 'dy')]
+Literal local triples [('f20v.7', 1, 'shocthy', 'sho', 'cthy'), ('f79r.2', 4, 'olshey', 'ol', 'shey'), ('f79r.37', 3, 'ol', 'sheey', 'olsheey'), ('f81v.2', 6, 'ol', 'kain', 'olkain'), ('f101v.19', 12, 'chor', 'or', 'choror')]
+IT2a-n.txt split rows 2064 302 four forms 14 [('ol', 'or'), ('ol', 'tedy')] turns 1623 reversals 4 final [('f81r.11', 'f81r.12', True, 'ol', 'tedy'), ('f81v.3', 'f81v.4', True, 'ol', 'dy')]
+Literal local triples [('f20v.7', 1, 'shocthy', 'sho', 'cthy'), ('f79r.2', 4, 'olshey', 'ol', 'shey'), ('f79r.37', 3, 'ol', 'sheey', 'olsheey'), ('f81v.2', 6, 'ol', 'kain', 'olkain'), ('f101v.19', 12, 'chor', 'or', 'choror')]
+f78r.12 1006214 120 31.6 22.2
+f78r.12 1006214 125 31.4 22.2
+f78r.12 1006214 135 31.3 22.2
+f79v.8 1006217 120 7.1 27.9
+f79v.8 1006217 125 7.1 27.9
+f79v.8 1006217 135 7.0 27.5
+f81r.11 1006220 120 41.3 13.9
+f81r.11 1006220 125 40.4 13.9
+f81r.11 1006220 135 39.6 12.6
+f81r.12 1006220 120 33.2 30.8
+f81r.12 1006220 125 33.0 30.8
+f81r.12 1006220 135 32.4 29.8
+f81v.2 1006221 120 31.0 58.0 10.0
+f81v.2 1006221 125 30.8 58.0 10.0
+f81v.2 1006221 135 29.1 58.0 10.0
+f81v.3 1006221 120 29.8 11.4
+f81v.3 1006221 125 29.8 10.8
+f81v.3 1006221 135 29.8 10.8
+f81v.4 1006221 120 26.0 25.0
+f81v.4 1006221 125 26.0 24.2
+f81v.4 1006221 135 26.0 22.0
+f20v.7 1006113 120 8.0 22.4
+f20v.7 1006113 125 8.0 22.4
+f20v.7 1006113 135 8.0 22.0
+f20v.9–10 1006113 120 26.0 9.0
+f20v.9–10 1006113 125 26.0 8.0
+f20v.9–10 1006113 135 26.0 8.0
+f75v.41 1006209 120 20.2 27.5
+f75v.41 1006209 125 19.2 27.3
+f75v.41 1006209 135 19.1 27.3
+f101v.19 1006251 120 66.4 8.9
+f101v.19 1006251 125 66.3 7.8
+f101v.19 1006251 135 64.1 4.0

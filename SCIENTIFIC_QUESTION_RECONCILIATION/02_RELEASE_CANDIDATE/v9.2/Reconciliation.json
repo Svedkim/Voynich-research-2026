@@ -1,0 +1,523 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "title": "Records and dispositions",
+    "study_id": "senior_post_v9_1_reconciliation_v0_1",
+    "created": "2026-12-20",
+    "version": "0.1",
+    "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+    "authoritative_role": "CANDIDATE_STUDIES"
+  },
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "candidate_only": true,
+  "automatic_successor_authorized": false,
+  "junior_independent": true,
+  "source": {
+    "commit": "0e14905264aab000aaf72d5f087cb6120fdf00ac",
+    "tree": "a84d818027182312712aa48a88e31c78d5ce59ae",
+    "register": {
+      "path": "00_AI_NAVIGATION/RESEARCH_REGISTER.json",
+      "blob": "de66b43856ec8f9f01acdca835ad708b0adf781f"
+    },
+    "lock": {
+      "path": "00_AI_NAVIGATION/RESEARCH_COVERAGE.json",
+      "blob": "a1b9daf0e4978428a3c1ced3d664dcaace4e2d8b"
+    },
+    "authority": {
+      "path": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.1_2026-12-20.json",
+      "blob": "35740b7002648e8c0fe5530f2a8d6f7bc36c0e3d"
+    },
+    "activation": {
+      "path": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.1_ACTIVATION_RECEIPT_2026-12-20.json",
+      "blob": "afd87c53abc13033c9109e7b524acf2df99d2383"
+    },
+    "parent": {
+      "path": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.1.json.zip",
+      "blob": "c20f1cc2ba288493b35daac85667f73f8a42de09"
+    },
+    "completed": [
+      "passage-networks-06",
+      "passage-networks-07",
+      "passage-networks-08",
+      "passage-networks-09",
+      "passage-midpoints",
+      "passage-t6-bifolios",
+      "passage-networks-10",
+      "passage-networks-11"
+    ],
+    "observation": "passage-networks-06-return-windows"
+  },
+  "records": {
+    "passage-networks-06": {
+      "role": "Networks and gradual routes",
+      "treatment": "Keep 177 routes with a maximum of 20 disjoint. Distinguish direct extensions from whole routes.",
+      "read_with": [
+        "passage-networks-09"
+      ],
+      "link": "https://github.com/Svedkim/Voynich-Research/blob/0e14905264aab000aaf72d5f087cb6120fdf00ac/SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/README.md",
+      "entry": {
+        "id": "passage-networks-06",
+        "section": "Structural studies after v9.1 · for review",
+        "title": "Passage networks 06 · The 37, 57 and 43 passages and the structure of f103r",
+        "status": "The 37 are a subset of the 198. One comparison on f103r and f103v supplies bridges in both the 57 and 43. At most 20 of 177 gradual routes can coexist without shared groups.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/Voynich_Passage_Networks_06.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/Voynich_Passage_Explorer_06.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/Voynich_Passage_Evidence_06.zip"
+        ]
+      },
+      "coverage": {
+        "files": 5,
+        "sha256": "5cf799f61e875226e9eddb45cb86b95ecdb35b95db6b37ca327d25a63495fe16"
+      },
+      "files": [
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/README.md",
+          "100644 10a57bc12ea13b664e3b45e404f21b9ced50812a"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/SHA256SUMS",
+          "100644 fdd64ff6bf8e9bff378ba3bde9bbcdeeb9be1a48"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/Voynich_Passage_Evidence_06.zip",
+          "100644 ac3a9f6f9d934a079225bd27544cfcb9793bdecd"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/Voynich_Passage_Explorer_06.html",
+          "100644 37972943cfbabf34467adbe2bcc5de6b20e6cad1"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/Voynich_Passage_Networks_06.pdf",
+          "100644 14d4fcf6b90043fdd67e31709c07c7e469ef6938"
+        ]
+      ],
+      "deliverables_sha256": {
+        "Voynich_Passage_Networks_06.pdf": "e0d4d3697844c9a00ff6915e10950236285fd102604e438700bfdb9c4d5d5b6f",
+        "Voynich_Passage_Explorer_06.html": "fa29e42b4b2a0c0c2ff59ae5a552cc0d5d6ad6fccd08a3e2bddcdcf6ad178541",
+        "Voynich_Passage_Evidence_06.zip": "216d85e2deb90daf49eab93a21690c38f488912a217863d4aea71cb076888c9d"
+      }
+    },
+    "passage-networks-06-return-windows": {
+      "role": "Linked observation",
+      "treatment": "Original queue entry retained as history. The return study was completed in 09.",
+      "read_with": [
+        "passage-networks-06",
+        "passage-networks-09"
+      ],
+      "link": "https://github.com/Svedkim/Voynich-Research/blob/0e14905264aab000aaf72d5f087cb6120fdf00ac/SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/RETURN_WINDOWS/README.md",
+      "entry": {
+        "id": "passage-networks-06-return-windows",
+        "section": "Structural studies after v9.1 · for review",
+        "title": "Earlier observation · f80r.35 and f103r.19 · Opposite network returns",
+        "status": "Original observation from 06. The dedicated investigation is complete in Passage networks 09. The queue status in this note is historical.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/RETURN_WINDOWS/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/RETURN_WINDOWS/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/RETURN_WINDOWS/windows.csv"
+        ]
+      },
+      "coverage": {
+        "files": 2,
+        "sha256": "61bb8b1fc4f23a907f0cbf5f00ac15712f9e3159760886766a5ecadfc239cc85"
+      },
+      "files": [
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/RETURN_WINDOWS/README.md",
+          "100644 48258171657ec2487548a92eef174e2890703953"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/RETURN_WINDOWS/windows.csv",
+          "100644 28b371131cbf885bfb7d6aaedda4a11f263d2831"
+        ]
+      ],
+      "deliverables_sha256": {}
+    },
+    "passage-networks-07": {
+      "role": "Page reach",
+      "treatment": "Three lines reach 13 destinations. Ordering gives little support to an ordered summary.",
+      "read_with": [
+        "passage-networks-06",
+        "passage-networks-08"
+      ],
+      "link": "https://github.com/Svedkim/Voynich-Research/blob/0e14905264aab000aaf72d5f087cb6120fdf00ac/SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/README.md",
+      "entry": {
+        "id": "passage-networks-07",
+        "section": "Structural studies after v9.1 · for review",
+        "title": "Passage networks 07 · Does f103r preview Quire 20? A comparison with f108v and f111v",
+        "status": "Lines 19, 36 and 50 reach all 13 partner pages. Forward and reverse sequences both fit. Overlaps reduce the three-line reach to five disjoint matches. Original order and function remain unresolved.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/Voynich_Quire20_Study_07.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/Voynich_Quire20_Explorer_07.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/Voynich_Quire20_Evidence_07.zip"
+        ]
+      },
+      "coverage": {
+        "files": 5,
+        "sha256": "0354437354ed0b57d7b5781ea4586ab6d0999d2df3d178e958e0b933a4e16390"
+      },
+      "files": [
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/README.md",
+          "100644 0d045c7723849371e7c8afca524719c1ca08e549"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/SHA256SUMS",
+          "100644 1b24b14295cd29c9bf4653d193ab07ce82f51059"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/Voynich_Quire20_Evidence_07.zip",
+          "100644 a3bf1e88ea4322779540871f787a6f8520d78b8b"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/Voynich_Quire20_Explorer_07.html",
+          "100644 64ef44de40f68e5466dd6443c6ee083d1918448c"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/Voynich_Quire20_Study_07.pdf",
+          "100644 8cc1552c8068294a91bfcfac17a09c7ed82c9a16"
+        ]
+      ],
+      "deliverables_sha256": {
+        "Voynich_Quire20_Study_07.pdf": "90af5490d349e71711e0752acfb6bc90620653f19220b25c3d09c3eff1eb8dad",
+        "Voynich_Quire20_Explorer_07.html": "893dfd9bea18ac8ba041e4b612a065d8cad3c9403a5263889ef35ffef755f5d6",
+        "Voynich_Quire20_Evidence_07.zip": "dbb680075a98b2b88fe5d8d1d962d75f2af94856ffa5d54b7eeb310f9a3399a7"
+      }
+    },
+    "passage-networks-08": {
+      "role": "Overlapping passages",
+      "treatment": "Only one of 57 longer central spans has a full approximate partner. Preserve the line-turn distinction.",
+      "read_with": [
+        "passage-networks-07",
+        "passage-midpoints"
+      ],
+      "link": "https://github.com/Svedkim/Voynich-Research/blob/0e14905264aab000aaf72d5f087cb6120fdf00ac/SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/README.md",
+      "entry": {
+        "id": "passage-networks-08",
+        "section": "Structural studies after v9.1 · for review",
+        "title": "Passage networks 08 · Overlapping passages and changing partners in Quire 20",
+        "status": "Structural study for review. 320 routes cover 98 spans. Of 57 spans six groups or longer, one matches in full elsewhere, f111v.5 with f82v.8. Overlap and reading choices limit the counts.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/Voynich_Overlapping_Passages_08.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/Voynich_Overlap_Explorer_08.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/Voynich_Overlap_Evidence_08.zip"
+        ]
+      },
+      "coverage": {
+        "files": 5,
+        "sha256": "dc0fa723ceb9999cc67cf63b3188f2b31031e8a81945b23f28631483ccb45e0a"
+      },
+      "files": [
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/README.md",
+          "100644 fb268de24adbaa68af65ef3f3315abe854511be8"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/SHA256SUMS",
+          "100644 636976817f80ebbe856f462a65dc33be95ecc681"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/Voynich_Overlap_Evidence_08.zip",
+          "100644 c9b3e598c72965c7037425ed9091afc393544223"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/Voynich_Overlap_Explorer_08.html",
+          "100644 91d4874a102d417172b9e3d0e09d704b796ad5fe"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/Voynich_Overlapping_Passages_08.pdf",
+          "100644 fbf3bb3ff1605e2c13444202a9ae51ce08d52217"
+        ]
+      ],
+      "deliverables_sha256": {
+        "Voynich_Overlapping_Passages_08.pdf": "5879f2f267d1f163cb56589d010d9cf1d166478fe93978d503c452257d9f9850",
+        "Voynich_Overlap_Explorer_08.html": "c7c55543668cfddcafcf1150ddd6fdc6ca7563e11dfe1725179afadd11f7b9ea",
+        "Voynich_Overlap_Evidence_08.zip": "03c46871eb0bad17a0eef2d8373a19f9c2f9f5d45a4352bb6bcb9b9fcdc8d615"
+      }
+    },
+    "passage-networks-09": {
+      "role": "Opposite returns",
+      "treatment": "Keep the two focal returns with their threshold and bridge sensitivities.",
+      "read_with": [
+        "passage-networks-06-return-windows",
+        "passage-networks-10"
+      ],
+      "link": "https://github.com/Svedkim/Voynich-Research/blob/0e14905264aab000aaf72d5f087cb6120fdf00ac/SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/README.md",
+      "entry": {
+        "id": "passage-networks-09",
+        "section": "Structural studies after v9.1 · for review",
+        "title": "Passage networks 09 · Opposite returns on f80r.35 and f103r.19",
+        "status": "Structural study for review. Five returns among 143 fully linked stretches. The focal pair persists in all four readings. Its uniqueness and direct links depend on the reading. Photographic review is separate.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/Voynich_Opposite_Returns_09.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/Voynich_Return_Explorer_09.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/Voynich_Return_Evidence_09.zip"
+        ]
+      },
+      "coverage": {
+        "files": 5,
+        "sha256": "639b509c6f8d9729df15e38f1ec6de5f997c31368c93fbab044b3522efcdf3bd"
+      },
+      "files": [
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/README.md",
+          "100644 afa80fa1f3aee453e050772b25db9bb4e78ab08d"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/SHA256SUMS",
+          "100644 d295de05bad8b6645c61242e078306afc53035d9"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/Voynich_Opposite_Returns_09.pdf",
+          "100644 ee39289eea1c7df889ffc5421e4c0e1be36e5f97"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/Voynich_Return_Evidence_09.zip",
+          "100644 95cb915e3859e72bd13cb8c1728cdfdb91e519cd"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/Voynich_Return_Explorer_09.html",
+          "100644 f07041aeee64e811a768ae4e2ca5d14220696ad1"
+        ]
+      ],
+      "deliverables_sha256": {
+        "Voynich_Opposite_Returns_09.pdf": "88788b3754d386fd884f1c758920312344e3c487465849ee73d88031e36c887d",
+        "Voynich_Return_Explorer_09.html": "e78f0b830aee7b6b6ed08629104ba51d2e6a21a9f4d039838e2ba6e6ee7a18d0",
+        "Voynich_Return_Evidence_09.zip": "c3d755acb694bdc2011c779c0fa74520898e332df13cfb77e1ca45472896ba93"
+      }
+    },
+    "passage-networks-10": {
+      "role": "Selected photographs",
+      "treatment": "Short forms favoured locally at f80r.35 groups 7 and 10. Group 7 remains less secure.",
+      "read_with": [
+        "passage-networks-09",
+        "passage-networks-11"
+      ],
+      "link": "https://github.com/Svedkim/Voynich-Research/blob/0e14905264aab000aaf72d5f087cb6120fdf00ac/SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/README.md",
+      "entry": {
+        "id": "passage-networks-10",
+        "section": "Structural studies after v9.1 · for review",
+        "title": "Passage networks 10 · Photographic review of f80r.35, f77r.15, f103r.19 and f79r.7",
+        "status": "For review. The shorter reading is favoured at f80r.35 groups 7 and 10, with uncertainty at 7. Both returns survive all four combinations. Selected examples only.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photographic_Review_10.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photo_Explorer_10.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photo_Evidence_10.zip.001",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photo_Evidence_10.zip.002",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/assemble.py"
+        ]
+      },
+      "coverage": {
+        "files": 7,
+        "sha256": "6c8546acb15a5df2fdfaac981a39ebddbd12dde575e8a4f45de84e216ca0b617"
+      },
+      "files": [
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/README.md",
+          "100644 5e8c12f742c34122e3392a40c9448a2981f34576"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/SHA256SUMS",
+          "100644 bcc3f286ea0db6ae9564352b86e70273a86e4a88"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photo_Evidence_10.zip.001",
+          "100644 a9978c66e2263ee38a6fb9e2a430cc8cf28f1d09"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photo_Evidence_10.zip.002",
+          "100644 b7ecd6baab83cdf2a9623b2f1d48156609ba5564"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photo_Explorer_10.html",
+          "100644 26bf55083c7b83c2c60a0d83631ff30613f293be"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photographic_Review_10.pdf",
+          "100644 9f4139509bf8d43b1243c5f27f0a1b736eece0ad"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/assemble.py",
+          "100644 d2834463483512da317eb17ef3b3523897298b22"
+        ]
+      ],
+      "deliverables_sha256": {
+        "Voynich_Photographic_Review_10.pdf": "31a6467106cc424c5dda491db6daffdf0269f76fe60b4b0fb9b6514f47b4b03a",
+        "Voynich_Photo_Explorer_10.html": "d75a221022d497783638d3158ae5a50d2aa28dd2d071b04edb3a0f2fcfa06e8d",
+        "Voynich_Photo_Evidence_10.zip": "42caea91bcd01e2af14f41a1ff54c79c03c7e5688265594f1e5659a4af4a9dc4"
+      }
+    },
+    "passage-networks-11": {
+      "role": "Transcription sensitivity",
+      "treatment": "839 of 1,196 main four-group links survive. Two alternative single divisions can join members of the 198 and 43.",
+      "read_with": [
+        "passage-networks-09",
+        "passage-networks-10"
+      ],
+      "link": "https://github.com/Svedkim/Voynich-Research/blob/0e14905264aab000aaf72d5f087cb6120fdf00ac/SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/README.md",
+      "entry": {
+        "id": "passage-networks-11",
+        "section": "Structural studies after v9.1 · for review",
+        "title": "Passage networks 11 · Transcription disagreements and manuscript-wide passage networks",
+        "status": "Complete for review. 839 of 1,196 direct matches qualify across four readings. Two individual divisions on f75v connect members of the 198 and 43 networks. Placement is unresolved for 184 matches. Follow-up paused.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/Voynich_Reading_Sensitivity_11.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/Voynich_Network_Explorer_11.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/Voynich_Reading_Evidence_11.zip"
+        ]
+      },
+      "coverage": {
+        "files": 5,
+        "sha256": "1a3e301008d378327e896472c644b2915cb8ff7489c73001cd55a65909dbd356"
+      },
+      "files": [
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/README.md",
+          "100644 c13dd9596761d79204c346d238b6c98822a4e98f"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/SHA256SUMS",
+          "100644 766b170945f3a4be4ca6dfb3856866910f6d86c6"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/Voynich_Network_Explorer_11.html",
+          "100644 c662c3d4d48dc3075369b3432279f493a32e80aa"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/Voynich_Reading_Evidence_11.zip",
+          "100644 067041e2d65a935dcf2d6d49e9d6c6da1c48e8d8"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/Voynich_Reading_Sensitivity_11.pdf",
+          "100644 9a46b1cf5ff9a609132be37210d02e59cc7bc2f8"
+        ]
+      ],
+      "deliverables_sha256": {
+        "Voynich_Reading_Sensitivity_11.pdf": "5b7339c3161814a305a558df7cf5b86ea81dbd603fb4e2c7df54266230d54f54",
+        "Voynich_Network_Explorer_11.html": "c66b052ba8ce55d582576bec201c4c630f97b094c54eb9ef3404c2a0c41a71e5",
+        "Voynich_Reading_Evidence_11.zip": "f566ad7bce124e577f29a643ac96b00bb3d50772f3e4cf4f92125478d1e5a53e"
+      }
+    },
+    "passage-midpoints": {
+      "role": "Exact midpoints",
+      "treatment": "Retain both routes between the f103 triples. Repeated modifications also arise under adjacent-pair controls.",
+      "read_with": [
+        "passage-networks-08",
+        "passage-t6-bifolios"
+      ],
+      "link": "https://github.com/Svedkim/Voynich-Research/blob/0e14905264aab000aaf72d5f087cb6120fdf00ac/SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/README.md",
+      "entry": {
+        "id": "passage-midpoints",
+        "section": "Structural studies after v9.1 · for review",
+        "title": "Exact midpoints, coordinated changes and exact triples",
+        "status": "Structural study for review. Two different midpoints link the f103 endpoints. Of 95 exact cross-page triples, 70 stop at three groups. Broad two-edit counts recur under adjacent-pair controls. Narrow case selection was exploratory. Reuses 08 and ASTRA.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/Voynich_Exact_Midpoints.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/Voynich_Midpoint_Explorer.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/Voynich_Midpoint_Evidence.zip",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/SHA256SUMS"
+        ]
+      },
+      "coverage": {
+        "files": 5,
+        "sha256": "945eff7cc92e3f44143d1ea7a4b1abc79877acb79cb27ca1c926da462bb1cf6c"
+      },
+      "files": [
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/README.md",
+          "100644 aa737aafcaa1a03f5d2401040646e42e960b49c8"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/SHA256SUMS",
+          "100644 dda1c95555ff000f609ef77e81b6df6c4732ed85"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/Voynich_Exact_Midpoints.pdf",
+          "100644 e230b90d3330d0e017a7fbf1a8985e38e4e25270"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/Voynich_Midpoint_Evidence.zip",
+          "100644 27315eab9b19692a61edb178caab803650bc2b19"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/Voynich_Midpoint_Explorer.html",
+          "100644 8fb06934eddab3fa625f30c1d01c6f15de907f62"
+        ]
+      ],
+      "deliverables_sha256": {
+        "Voynich_Exact_Midpoints.pdf": "f40af2324779c9c0a2a75050bdf7abd614e8bd619e90b3935d374414597c6fc9",
+        "Voynich_Midpoint_Explorer.html": "bf96663877046e7a788819901aa9f75e3592d031d6d21cf1d49eacfea63787ca",
+        "Voynich_Midpoint_Evidence.zip": "53c6865532f5be6dea393001b11ec4e7b4f64d125c7b7be319de06436c904cde"
+      }
+    },
+    "passage-t6-bifolios": {
+      "role": "Physical assignments",
+      "treatment": "T-6 participates in selecting both long examples. Keep the filter-sensitive M count exploratory.",
+      "read_with": [
+        "passage-midpoints",
+        "passage-networks-11"
+      ],
+      "link": "https://github.com/Svedkim/Voynich-Research/blob/0e14905264aab000aaf72d5f087cb6120fdf00ac/SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/README.md",
+      "entry": {
+        "id": "passage-t6-bifolios",
+        "section": "Structural studies after v9.1 · for review",
+        "title": "T-6 and physical bifolios · Quire 20 and Quire M",
+        "status": "Complete for review and paused. Both long stretches depended on T-6 during selection. M has 68 direct matches, reached by 3 of 945 pairings. This exploratory result weakens with stricter reading and length criteria. Reuses Study 08 and the midpoint study.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/Voynich_T6_Bifolios.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/Voynich_T6_Explorer.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/Voynich_T6_Evidence.zip",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/SHA256SUMS"
+        ]
+      },
+      "coverage": {
+        "files": 5,
+        "sha256": "abc5dade4e4d620b2b757b5e53dee06cceb7fdcc7f3fa9fa48594e3c53c2620f"
+      },
+      "files": [
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/README.md",
+          "100644 b31d0f7dfd7005c9459fd426819f2b006f9f00c2"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/SHA256SUMS",
+          "100644 8d96704aa6dd46e9e55d9ecdb79fe64be1a328e5"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/Voynich_T6_Bifolios.pdf",
+          "100644 fb890e7ebaa396f03151b913f289014e521620ea"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/Voynich_T6_Evidence.zip",
+          "100644 20a0fa860f59dbfad742e215f1bbd68796c9609c"
+        ],
+        [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/Voynich_T6_Explorer.html",
+          "100644 63bee3e05a5e95d0b718232a7c7ab166e8a7b7b8"
+        ]
+      ],
+      "deliverables_sha256": {
+        "Voynich_T6_Bifolios.pdf": "aee101553e8a3009b5b26c056a0b7ef84f42e34a39efa1ff324e34cc9b42a1c1",
+        "Voynich_T6_Explorer.html": "bc4ebb6f5ec161a294a8c73f0214794d94d2be24881a8b108fc5d4b185699330",
+        "Voynich_T6_Evidence.zip": "aad250d53952f3109f1cc039f59d455a2d4eca83d4cba7f7118a1bb1d210ca13"
+      }
+    }
+  },
+  "independent_study_count_inferred": false
+}

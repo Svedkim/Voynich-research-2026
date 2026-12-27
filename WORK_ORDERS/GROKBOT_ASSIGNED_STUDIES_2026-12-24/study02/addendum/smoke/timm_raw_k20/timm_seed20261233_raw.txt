@@ -1,0 +1,1535 @@
+#Properties
+#----------
+#text.lines_to_create=1500
+#text.max_repeat_count=3
+#text.max_line_length=55
+#text.min_line_length=15
+#text.lines_per_page=29
+#text.initial_line=pchal shal shorchdy okeor okain shedy pchedy qotchedy qotar ol lkar
+#method.random=pseudo
+#method.random.pseudo.seed=20261233
+#method.canFollow=curveline
+#method.canFollow.error_rate=0
+#method.morph.use_word_final_substitutions=true
+#method.suggestions=top
+#method.suggestions.probability=40
+#method.suggestions.iType_min_percentage=20
+#method.suggestions.olType_min_percentage=25
+#method.suggestions.dyType_min_percentage=25
+#method.sourceChooser=page
+#method.morph=slim
+#method.morph.combine_split.probability=30
+#method.morph.add_remove.probability=20
+#method.morph.replace.probability=50
+#method.morph.reuse_last.probability=10
+#
+#Statistics
+#-----
+#Line count: 1500
+#None VMS token count: 3917 (29 %)
+#VMS tokens count: 9641 (71 %)
+#Proportion of i-Types: 0.335 %
+#Proportion of ol-Types: 0.328 %
+#Proportion of dy-Types: 0.251 %
+#
+#
+pchal shal shorchdy okeor okain shedy pchedy qotchedy qotar
+ykain shchdy okaiin chedyy okedy shchdy ochedy qokain
+chedyy chedy otaiin chdy chedyol shcthdy chedy otaiin
+otain dain ain cheedy
+kchdy chedyol pain qopain chedyy cheedy opedy sheedy aim
+chedy chedyo daiin kaiin tain chdyol cthdy yshedy okedy
+an chdyol dain okain chedyy dain chedyol shckhdy cheedy
+cheedy dain cheedyal okaiin daiin shedy daiin ain ain
+daiin chdy chdyol dair yshedy aiir sheedy daiin an dyom
+fchdy ain daiin chedyo aiir chedyal chdyol shcphdy saiir
+cheedyal dain aiin dyoman oman shchdy tchdy kshdy oeeedy
+dan shckhdy okain dain saiin cheedy daiin shcheedy shedy
+aiin qokain sair daiin aiin shedy dain ain cthd daiin an
+ochdy aiin kain okaiin cheedyo aiin dyomol chedy daiir
+aiinol ol cheedy dal chdychdy daiin cheed ochedy ocheedy
+shchdy an shchdy cheedy otain chedy
+paim shtchdy air an chedy osheedy air chedyy edyar dyom
+otaiin kchd shchdy sain dyalol san tchdy an chkedy kaim
+dain daiin cheedyol ol dyorol sheedy kain aiin dan dain
+cheedyal chd chdychedy chedyy dain chedyor ykedy cheedy
+oted daiin daiin otaim
+pair cheedy ochdy daiin ochedy chedy aiin ar chedyo dyom
+chdal cheedy daiiin kchdy chdychdy ain chdyal ytaiin tar
+daiin an aiin daiin dyor okaiir chedyar chdachtdy daiin
+ain daiin daiin chedy cheedyo ckhdy chedy dain chdain an
+saiin sain dyom
+paiir saiin chedy cheedy shchdy aiin ychdy ytaiin chedy
+cheedy cheedy air daiin oeedy chedyy chedy an dyomol edy
+oeedychedy chedy dain
+faim aim aiin cheedy eedy cheedy paiin arar yshdy shdy
+aiin daim daim chedy edy ykshdy chedy ain ar ar chedy am
+ar ain sain dan kshdy aiin saiin archedy dair ain otedy
+ar chedy shdyaim
+fair daiin ychedy archedy cheedy aiin daiin chedy kchedy
+daiin aiin cheed eed shdyaiin shdyaim dain dyaim dar dan
+char kshdy cheedy chedy archeedy dain chedy aim dain aim
+ar dyain shd ain daiin ain saiin shdyar shdyain dyain an
+dan shar aiiin
+kchdy dain chedyy ochedy chedy edy paim char aiin daiin
+ched ed cheedy daiin dyaim aim daiin cheedy charaiin dam
+chdydain dail dain okedy cheedy cheedy chkaiin taiin aim
+dar dyaiin aiin yteedy dyaim
+pair ain kchdy chedy paiin chedyo edyo chedyo cheeedy an
+dyan aiin dar cheedy dain aiin dyaim arain shar edycham
+daiin ched ain daiin char otedy cheedy dyaiiin air aiin
+chal chdydain aim air chdachkdy shdyain dyain dyair
+keeedy air chedy chedyol aiin shpchdy aiin charaiin chdy
+tchdy dy chkaiin cheedy daiin cheeedy chkaiin ar cheedy
+archedy dy dyair okeedy cheedy shdyaim ain dain shtaiin
+shar chdydain dydaiin ytaiin dair ar chedy dyain shdyar
+arain daiin dy saiir char dain chdydair shy ykeedy
+kchedyo cheedy san arar ain chedy paiin ochedy aiin dan
+daiin dyar chedy chol cheedy odaiin dor dyain dyainar am
+shd aiin dain chdydaiin cheedy ykchdy arain dyaiin ar an
+daiin chedy ykair kaiin daiiin sho ain cheedy chedy
+faiin chedy saiin cheedyy sheedy yfedy aiin aiinar ain
+ochal an shdyain ain shedy saiin chdachkdy shedy daiin
+aiin dyaiin edy
+pchdy dyain dyaiiin dyain ain tedy daiin chdaiin aiinar
+an chdachkdy chdaiin dyaiiin aiiin chdair chd aiiin anam
+dyaiiin aiin daiin ar ainam daiiin chdar aiin chdaiin am
+chdaiin ain daiin dyaiin dan arainam dair danam dyain an
+air dyain daiin daiiin dyan an
+feedy dypan dain dar aiiin aiinar ar chdaiin pan sheedy
+aiir dainam aral ar aiin aiin ar ainam chdaiin chdaiin
+chdy aiir chdaiin aiiram san dyaiiin ar daiin daiin ydan
+aiinar dyan daim
+pyfedy aiiin chedyy cheedy chdaiin daiiin aiiin paiin an
+daiin aiiin ain chdaiin chdan ar ar chdain chdaiiin dyan
+chdair araiin ar dan ain dyaiiin ainar chdain char chdan
+sair ykeedy chdar chdain dain qodan chdar
+paiin daiin fain aiin chedy aiin dykan dar chdyaiin tedy
+dol dor dain chdan chdaiin daiin chdan chdy ainam chol
+arainol chdaiin cheedy dyaiin chdaiiin chdaiin chdaiin
+ar ainol chdaiin ochdar dyan an
+kchdy an cho ail chdaiin kchar cheedy kchdan dain tan an
+aiiin char ochdy ar daiin ain otchdy dyaiin chdaiin dan
+daiiin okeedy chdanar odain chtaiin danam aiinam aiinal
+chedy odan sheedy aiin dain ytchdy daiin chdaiin chol ar
+dyan dar daiin chsain ykaim char daiin chdaiin chdaiiin
+dair ar ainol an
+kain daiin aiinol daiin char aiin daiin chedyal chedyy
+daiin chsaiin sheedy ydain daiiin dyaiin dyal chdaiin an
+ochar dyain odain air ain chedy arainol dyain dyol odar
+daiir aror shed daiin aiinol ol qodanar dal dyain chsaim
+ain sal ar aiin chdaiin ykaim ytchdy aiin ordain ararom
+sol aiin ar arom daiin ain aralom aim
+pchdyol arolor ar ailail araly daiiin tarom daiin dain
+chdyol chdyal ar olor aromarom chdyal ardaiiin dair air
+olorolor sholor chkair chdyal daiin ain ar daiiin olal
+olorolor dor aim
+kshdy olal ysheedy do ocheedy pchedy aiin arol paiin edy
+shol arolor aiin sholol aiin daim aimor cholor char kam
+dain aiin aiin aiinol olol kair sain doraim aiinal aral
+ol orolor yshdy ain oraim cheedy olal arolar daim chdair
+ain dain aralor doraim ololair ched air dyolal dain ain
+aiin olar olor arolol ail cheed an dair aiinor aiin daim
+arolol olororor
+char aiin cheedy aiiin aralor aiinar ar ain an ched daim
+olaroror olar chdyol aiin olair aiis aiin chedy ochar ar
+dyolol cheed olal al chdyar olalolal aiisaiin aiin oched
+dyalol al ain dyaror olalal aimor cheedy daiin arolo
+teeedy ain olalolal ain ar cheedy air taiir aral dar aim
+sholor dol airar daiin olol ocheedy olar olor daiiin nom
+daiin cholor an aiisaiin ain ochar cheedy ain ail char
+cholar dan aiin aiiin aroral aiin dain olalal an
+paim olalal chalaiin cheedy dair oly aiin ailapil ilapil
+shol olorolor shedy dain chorol ychor ainar charain olom
+ol aroror chorol aiisain cholol oshol shed chedyar oshed
+olalolkal oshedchedy an chal cheedy cheed aiir ched ed
+chdair daiin aiin chor or ar
+peedy ol orolor ykar aiiin chalain aiisaiin aiin tchdy
+olarolar sharo ar olar daiin ychedy aiin aiinarol charag
+daiin sharar chor cheedy chal aiin ar olor ain chedy aim
+aiin aiin aralor ain aiin oraiin dain arolar ar aiin amg
+air ain air ain
+tan ain chedyo edyo sal cheedyy eedyy aral ar aiisaiin
+salcheedy chedyo edyol sor chedyo cheedyo arol aisaiin
+sar sar chedyor cheedyo sol so cheedyol ol chedyo sol sy
+sol sosy chedyol sy solsol ol chedyol chedyal sal edyam
+taiin dor arar ar cheedyal yeedy eedy sy kain solsol som
+dal saledyam chedyal cheedyar olol olol cheedyal al so
+sysol so dol ydal solsar ar aiin qoeedy eedy cheedyal sy
+ain somol dal odal alsar aiir aiinor sam
+kair saror dalodal dol aiin ycheedy kaim dain sar ar an
+araiin soral sol olydal aiiror aiinor sar cheedyol saram
+sal daledyam dolydal aiinor ydar dar chedyo edyo char
+ycheedy cheedyal sarol cheedyo eedyo sar cheedyal domar
+ain sol olol ol sar ais cheedyal aiiral ain aiiin ychar
+dy ain daiin sy chedyal ainor somy aledyam daiin odar
+dalodal soal chedyal
+teedy sal daiir chy kol osheed chko ched an ar dair sor
+dor osy so dorodal chyol cheedyal aiinar al edyam sal an
+cheedyal sol daiin yain soldal al dor or cheedy cheedyom
+aral aram dar
+kain sor aiin fain chdachfdy saledyam kain ar ar yain an
+dol sal sor dol dain solso aiiral yedy dal soal dain dom
+cheedy sordair cheedyal al aiin ochedy cheedyor cheedy
+chedyal dol chedyo somol aldol aiin dalol sal salan ar
+dais aiis dal odal dar dal osheed sy ydor sal an air dom
+cheedyar ain sal aiin dol dan an sar dal qochar sor daim
+saldaiir al daiin so arol aiinor sar cheedyol aiin osol
+so osy yshal al odar shdal so odain chdar sal al daiin
+dor chedy dainar ar sarol cheeed aiinol odar samor ysol
+cheed cheed samol ydar cheeedy
+kain pcheed cheed cheeds odar dyol ainal cheedy dyain ed
+aiinol cheedy eedy cheds cheedcheed an aiin cheedy eedy
+daiin ain cheedy chedy cheedy anar cheedy air arol airom
+anar cheedy chedy cheedy chedy ar ar aiin ais aiin chedy
+aiis dair air an daiin cheedy chedy ain ain ar daiin rog
+aiin anal dair arol cheedy chedy xar sog airomar anar ed
+ain cheedy sogar ailal
+par dain chdyor or dykom arar chedy ain aiiin dol danom
+arol cheedy air chdyo chedy airomar aiiin air cheedy dam
+cheedy chedy chtaiin chdyal cheedy cheedy cheed xarog am
+aiir dain aiinal cheedy cheedy cheedy eedy saiin chedy
+aiinal al dair
+kchar cheedy orolar araro archeedy chdyar kchdy dairar
+dain daiin aiin arolo shdair daiin araiin daiin chdyar
+dal al chedy aiin cheedy eedy aror chedy ainar aiinor an
+chedy ain chdyor aiin dair xor chom ochedy dol daiin ar
+aiin chal cheedy
+kar ar ain dain cheedy eedy chal aiin ychdy cheedy chol
+ychal dain ochedy aldair daiin dar ail aiinor chedyar am
+ain chedy edy aiinomol dyky taiin daiinar aldair chedy
+ochal chedy airarol chdyal chdyol dal aiin daiiin aiiin
+ardain char dain chedy amar chdyar chdyor aiir doldol an
+arain ar chol cheedy amar
+fsheedy kair dypom dair air pan pshdy olalolal aiiin edy
+chedy cheed daiiin ochdy aiin cheedy cheed ykedy chedy
+aiin shedy chees dairar aiin dair air dykom airal air an
+cheedy dan cheedy daiin sogar chdyo cheedy ar dar ar edy
+cheedy aiinal chkaiin arary ched edy ocheedy ardaiin ar
+ardain ar daiin kaiin ar daiin ardair
+aiisaiin ardaiin olor ain aiinar ar taiin pedy dain daim
+ar daiin shar ardair ydain daiin orain char dain daiin
+ar dair daiin ardaiin saiin ar dair dair ochar okain aim
+ochar dain ykain char dain daiin daim daiin
+fan kaiin ain sar daiin an dain yfchdy aiisain chedy edy
+daiin saiin ail daiin cho oshar dain okaiin chardain or
+dar qochar aiinar okan chy ardaiin dan ain aiin dain kan
+kaiin ain chkaiin ardaiin dal al aiin dail qoshol ardaim
+okair dan ardair dail air ar daiin okal chor ar daiin an
+ardaiin daiil an
+kol daiin an san kaiin aiin yain chedyol ar dain ain aim
+daiin aiin aiin chol ol chy ain daiin chedyol odaiin dan
+ardaiin qosholar dan ykan chal chy ain dail aiisaiil ail
+qokan qochar ochol chkar chkaiil chkaiin chor daiir ar
+dain chardair oshol ol ykar sain daiin aiin chedyam
+kain oshar ardain ar yshol dan dar kain chedyy cheedyo
+ykaiin daiin dain aiis ar daiin chal al dail dain ydaim
+ardair kan olykar dain daiin daiil daiin ychar ar chedy
+or ain yshor qochol ardaiin qochar san dair ychar char
+dain sair ychar chtain ychal ardair an air archedy okair
+chtol chaldair octhar saim ailakil ychor ar karkaiil dan
+daiin daiin chtal yshol aiil dan chtal dair
+kaiin ardaiin chor ain chdachkdy dachkdy ar daiin chedyo
+chalchy ar shtaiin ykaiin otain ochal al air aiin ar dar
+odan aiin dail ail dain chedyol ar daiin odar char ain
+chal chy air sho
+kaiin qotain aimol ain char kchal daiin chdain olorolor
+ar kaiil aiin yshar daiin chal shy char air shol aiildan
+araiil chkar ar ail dan
+fchedyo tarar daiin daiin aiir qopedy chedy chkar charar
+dan aiin tedy edy chtar charol ar chedyar chedy ar char
+archar chedyol archar chtal cheedy ain char charar char
+air dar chol chkar char ar chky chedy chedy cheedy chom
+cheeedy ar chkom
+pched odar chedy chedy aiin cholol ockheedy cheedy achdy
+dain cheedy chtarar ar char cheedy archkom oked char kam
+ochkar ckheedy chedyor karchar chkal chedy cheedy eedy
+cheedy chkol dain olol chtor chedy dal dor or chedy aram
+ockheedy ckheedy kar ar char ar chtom chedy
+pedy octheedy dain chedy archar archpom chedyol ydar olo
+cholor cheed chtom ctheedy archtom cheedyar ar ochkom ed
+ckheedy chkal ckheedy chkom ched kcheedy ain ar char kog
+okedy cheedy kom
+paiir charar sar chkedy ainar ololp chpom aiinar chedy
+cheedy chedy edy ochtom chtol dain cheedy cheedyar komam
+cheedy chedy chedy ed ochkol chor char chedy cthedy cham
+cheedy omom chkom cheedy chedy chedy chor ko
+kodar archpom daiin aiin cheedyy chedy cholar aiin chol
+cheedy amam ydor ochkom cheedy chalar ain cheedy eedy
+chedyol cheedy olol chedyor cheedy charar ar cheedy eedy
+oked chedyol chedar shkom tom chedyar char char ar olom
+cheedy chkar ar arar ckhshdy omom chedy cheedyam qodar
+ychtom chol yctheedy ckhchd chd chol ar chkom archkom
+komom chorchar chkol ksheedy
+pchedy chpedy daiis aimal fair chtom ainol syain chom an
+archtom chedy cheedy chtar cheedy eedy cheedy ochkol ol
+odarar ar ochkom dain ockheedy chalal al omal cheeedy
+ockheedy shar yckheedy edy
+far ksheedy kar pan oroly okeedy teedy chal shchdy dan
+dor arsheedy char shchdy chedy otchdy shchd ochal shchdy
+arshchedy ar sheedy chol cheedy ytchdy shchdy chdy chdy
+dar sheedy eedy shedy shckhdy cholchol tchdy cham
+kaiin ychal cheedy aiin chdy or olar aiin kaiin ochol
+sheedy air ocham chol chol tchdy ain aiin chdy oshor
+ar shchedy shchdy ar sheedy cheedy oshar ochdy oshal an
+dol shcheedy chol chedy shedy shchd sheedy chol chol
+chol shcheedy ochal chal cheedy air ochol do oshdy oldom
+aiin cheedy chal ochal cheedy eedy okchdy otchdy ar odo
+kchar sheedy fchedy kaiin sheedy chpol ochdyal al ain an
+dair yshor ain dal shchdy shcthdy cheedy kchdy chol edy
+chor ain chedy chalchal daiin ar cheedy ychol chedy chy
+alain sheedy dan
+fchar oshor paiin aiin arpedy dain poshdy chdy chkom edy
+olaraiin ched aiir olor qoshor olol ykchdy ail qocham
+arsheedy ar pedy yshal chal daiin ain tchdy ar shchedy
+chedy qochol chalchtal arshedy cheedy ochy ochdy chal an
+chol ychol dar ychol edy
+pchdy chdy chy pochal al chedy edy air oshdyol olol aim
+ychar tchdy qochdy kchy chal chal chom qoshal ychar cham
+air cheedy qochol ol qoshal oshar daiin kchdy chdy shor
+chor sholol oshor sheedy okedy shchdy ochold dar shchedy
+otedy ochal sar
+tar pchdy an daiir aiin chdychol yshdy paiin an kan an
+shal an ain aiin chdaiir chal oly cheedy eedy eedy ocham
+air chorol or daiin chedy qoshal ychol oshal olol chy so
+chdyshor arkeedy al ain cholchol tchdy dar yshol dody an
+dain qoshol arkedy
+far ar kedy yshdy dair an anar ar chedy dan ar kedy aim
+char aredy aiin anar ain dan aredy oshdy airal saiin an
+ychdy ainal yshdy ockhdy airal dan ar aiin ain daiin aim
+an charar araiin aiin an cheedy chkan chkan anar ochdy
+ar aiin aiiin nam
+por dan sy ain aiin ain cho chpedy chkedy chy aiinol an
+airol ainal al ochdy kedy chol chtedy ainal airal ar edy
+ar ochol aiin qoshdy airal airal chkedy ar aiin airal an
+dan oshol ol aim
+kchedy aiinar qoshdy air chpol aiin pair yshedy araiin
+daiin ain ar aiin ochy dan chedyaiin edyaiin ordan chkan
+ain dain char daiin airal al char air chteedy oshedy an
+daiin daim chedy aiin ain air an aiinar
+pain dar ychol dol cheedy ain chedyo cheed pan oshdy nam
+dain dan aiin aiin ain aiinol sar ar ar air aimol chtan
+aiin air charar dain yshdy chokedy daiin char ychdy sol
+aiin shkain fain chtan sal oshdy yshed ychkan chol ol am
+daiin ockhdy aiin air ram
+pchar ar ary danol cheedy aiin chped daiin aiinar oeal
+air dain charar ar ail ar an chedy shdol chtan oshedy an
+chkar airal ain sar cheedy daiin air shkain air chedy an
+yshedy ckhdy dan shdy an cheedy oetedy etedy dy air anam
+dan dain cheedy aimol kedy ainar dain ar chal chy or dan
+alchar ain cheed chtar daiin qochdy ychor cheedy nam
+tshedy ain dor aralpy anal al saiiin aiin aror cheedy
+ar anol an chy chdor sor arair ar aiir yeol ochar char
+ain aiis oetedy ar aiin char odan oshdyal chedyaiin cham
+ochol ar chkedy kedy chtanal chteedy kedy chdaiin yshdy
+chdaiin ochdy qochol chkaral chtedy teedy olam
+pyain ochor or aiin chedy chedychedy olorolor taim kain
+yshor aiin ol orolor cheedy ochal ain cheedy oair ain om
+aiin cheedy oshol ychor orolor chedy oaiin orolol omain
+oralal al olor cheedy eedy or olor aiin cheedy daiin aim
+okedy orolor or chedy edy cholor
+pedy or alal ol alolal pedy dain qochal al aiinaror olom
+aiin aiin chal oraror okedy chedy cheedy eedy olorolor
+cheedy ororol or alal chedy oralar ar aiin oaiin oroly
+orolal cheeedy alaiinar chedy orolar cheedy al olal
+paim opedyorol or olor chedy edy cheeedy chedyy edyy eds
+oraror olal olor chedy alaral chkedy or olor ched olalam
+olor cheed alor chol ol chedy cheeedy oshar chol kedy
+chor ororal aiinoror olol olalolal orolor cheedy yaiin
+omain qoshar chedyor oteedy okedyor cheeedy oralor aim
+tor or chedy daiiin pchar opeedy dar daiiin aiiin oshal
+cheeedy dain olor okedy tedy chedyal ychar cheedy ol dan
+oralal chol chedy char or alar ololol oaiin omain olol
+qoshar ainom orolor aror cheedy dair chedy
+pain ain aiin air alalalal chtar dain ororal ain chedal
+orolor or orol ain orolor ykedy kedy oror oair olor alam
+cheedy yshol orolor or cheedy oralor al ochol al al edy
+aloral chedyorol cholor olalar omain chedy ochar aiinor
+otcthdy ochedy chedy or
+psheedy cheedy daiin ydar sair ytedy olol an oaiin chedy
+or alal al olal cheedy qochor chedyy alor al chtol oman
+oroaiin or orol aror cholor oair cheedy cholol chor edy
+okedyor kshal olorolor ochar olor or an air oraror oraly
+olarolor chedy ochor or aror or alar cheedy chol cheedy
+aly ol arolor
+kain arolor alky fain pchdy cheed sor chol taly kedy dy
+ainar shaly aroro araro cholaly al alto chor chaly olaly
+olalo char daly alko chol aly choral shalo alalt chalyom
+chy ychol olalar alky al chory alyom alo al chal chal
+chochty ainar
+tchedy chedy dan pedy pedy chdychedy kain ain charaiin
+shalal alchory chy ochal chal chorain an charo char aim
+olalol shal alchal chalyal chdychedy dychedy chalo dain
+alar ychor chal alyo cheedy aloaly chdyshedy chedy aramg
+aiin ol alol chorair alcheedy ar ychololal cholary chor
+chalo ychoral cheedy okchal ochal al
+tochor chy chdyor chkor pochol odol aiiin ched chal dyom
+chor cholaly olaral alo air chdyshedy air cheedy chalyom
+aiin cholaly olaly ol aral alol chal aiin cheedy aly yog
+ain aloaly char char chor chaly chom
+pan chochy chped cheedy cheedy char aiin chdyaiin oshar
+air shalor al dair korochol dan an chdychedy dyckhedy am
+chdyshedy aloal chyochal chedy ain aloal dory aiin char
+dol air aiin chor cho aiinol chedy chdyor chdyshedy alan
+chorary chal chalky chdychedy ychom soly alto al oal aly
+alo al ain alolair alchol oroshol chol ain dyomal cholyo
+alaiin okedy chaly chky chor or am
+pchdy chalchal arar chd cheedy chdar chdain ain amor ar
+chal chochar cheedy yal charaiin amor or okaly chdychedy
+sholo chor ochal chochy choro chol ol alaly alor shal am
+ain al cheedy chol aly al cheedy dyal chedy edy chol ol
+chedy ychdar doly alcheedy sharo yal alolt dyckhed ysham
+qoog sholy an al chory cheedy chal chedy aly chdain oly
+okedy olan char dan cheedy alychd
+pshpaiir okeedy cheedy chalshol chal chdyal alychdy edy
+kaiir cheedy chal shol cheedy eedy chalshal shtaiir daim
+daiiin shkol cheedy taiir cheedy eedy shkaiir taiir aiir
+ain chedy aiiin chedy shal kaiir chal shal sholshol kom
+daiiin ochedy chedy shar chedy edy ain shtaiin cheedy ar
+daiiin daiir ain cheedy daiin chedy shkol edy
+pyshdy shar ar char cheeed eeed kchy air tchedy sholchom
+okedy daiiin chalshal daiin cheedy cheedy kol aiiin edy
+cheedy shal char aiin an shtain cheedy daiir aiin shedy
+shkol chedyd aim
+kchedy daiiin chorar pain cheedy ysheedy cheedy dy aiin
+cho sheedy chedy shkaiin cheedy oshkol aiin shor or edy
+cheedy daiin chedy chal kaiin ain ain shtal shkain dain
+chedyd aiiin daiiin
+kain shpal sain chedy an yshal aiiin cheedy oror ycheedy
+ochedy chedyd orol dain aiin cheedyd char chedy ain ain
+shtol shkolchedy chalaiin okaiin shkor ain cheedy ychedy
+chedyd edyd daiin cheedy chalaiin cheed aiiin chol chedy
+daiir palain chalain cheedy cho cheedy chal archar ain
+cheedy daiin al
+kchar shkal al daiiin chol cholol ar ar kan alo ychdy
+chy daiin or daiiin aldaiin daiiin daiin chy kaiir chedy
+yeeedy chdyal archar cheedy daiiin ysheedy aiiin aiin an
+ain chy charaiin ochdy aiin chal shal
+kaiin aiin chal ain shtol chochky aiin chol shkair fair
+ain aiiin shtal cheedy ychdy okaiin dain dair shtaiir ed
+daiin aim an aiin ain taiir cheedy daiiin shar ain shar
+okaiin aiinor aiin cheeedy daiiin shchdy chochy aloychdy
+otain ykaiin aiiin ain chdy cheedy dair airor okaiin ar
+kolal yfain daiin kan chedy edy paiin shchdy chdy tan an
+olar ar otain dain ar okaiin chdyan okain dain aiin dan
+oly olal daiin ain dair daiin cholar ainar dair ytaiin
+daiiin olalolal qokain kaiin olarar ar ar
+kotedy arar ar poly tain pain chtor or ainoror olarar am
+qotain ol arar chdain odair choly aiin ainar ar orainor
+ainar ar ol alolal odaiin daiin olalol aroly odaiin anam
+aral dar olo an ololor otain ol
+tchal dar ar cheedy daiin paiin cholar dain ain alaral
+daiin chol dain taiin ol olor kain arol ainar ainalar an
+aror ain cholaiin arol darol ain qotain dair chdain ar
+tain chedy dain ain daiin dor arar aral daiin ololk anam
+arar qotedy aralaral air shar olar olalolal dair air al
+ar ar chedy tedy ol olor aim
+taiin dain ain olal shal sar opain dair shchdy cheedy dy
+ololor daiin daiiinal arar aror arol char daiin arar aim
+anar olalolor olarolal aral aiin olal shar daiin aiin am
+dain tain ain olol aiiin qotan
+kain ainal ychor otchor chol aiin sy tchdy somol oraiin
+ainal al aiinal shol ol shalar daiin daiin daiiin aiin
+alarol olorain or okaiin daiin cheedy arolarol ainol ar
+arol dair dainar dair aiin sol yshar charom
+pchtom ydaiin cheedy chedyy chalchal al aran ain an aram
+char otan dan sal ytchor chdyol ain daiin shal dair ain
+ol ar chor dain aiinar alolol oly cholaiin aroldair ar
+chol aiin daiin dan oly an
+keedy ainar aiin ainal opshdy shkar ar daiin chalol daim
+chdaiin choly aror tchor ar chdyor ol orain olaro charom
+chdaiiin cholaror ary chy an
+fol chyan cheedy ar chy aro arol chedyo chdain cho kair
+char choair cheedy shar chsaiin char chy chdain ocho cho
+ycho chol chochy choair chsair sair ochar cho chdair dar
+chedy cholchol ol ochar dor chsaiin char qochar choair
+chsaiin chy chdair chor shal cheedy dol ol chor char shy
+chsair choaiin chdaiin chochky ochky sal al chol cham
+pair chdaiin dair alolar chdain aiin chol chol air edyom
+ochol okedy chdain ocho char ar cheedy chal char ochol
+qocho chol daiin chedy edy chsair choair chor oshar oaim
+saiin qoeey chochy sar chdaiin ochar dolol cholair daram
+oshol daiin cholshar
+kchpar chto daiiin aiiin arolo dor or kain chol ochedy
+chsaiin chdaiin choain qoeeor daiin oshar chol oshal cho
+chorchar saiin oeeal shol dain shdar cholchkol dain ysho
+chdain daiin aim
+kar olor daiin chol chol chtar aiin aiin cheeedy aralo
+dair ocho chdaiin daiin chalshol alshal daiin ain dan ar
+chsaiin chkol sair chol choaiin chsain chdain chdain al
+chol chdain sain chyain daim charshy dol alchd cholair
+sor cholshy choair sho olar aim chal chsain chdaiin dan
+chedyol dan chsaiin
+kan ocho alalal cholchol sarar paiin chal octhor aiin ar
+choeeal sain aiin yckhor or chsain sain ochal sol daim
+aiiinar ar chychal dain dairalol oshor dain dolalchd cho
+chdain chedyol chdaiin aiin ochol chsair aiin yctho kaim
+octhor chedy dain daiiin dain daiin cheedy chdan octhor
+ochar cheedy sain chy osho chsair chedyol chol chkol chy
+oey cho chdain choeeal chsair dair yshar sol air aiin an
+dal oeear oeey chdaiiin sair air ocho sar shkair san
+pchkol ochor chedy air cheedy tair oeor paiir dypom pom
+chkal kolochor ain oeal cheeed daiir oeear aiin cheedy
+cheedy dain aiir ochal chkar cheeed daiin an oeeor ycham
+ychar cheedy ol ochor air
+far ocham chedy darain ailail ilail chedyy chdachpdy aim
+kalochor dar oloshor dain chkal ockhar aiin ain qocham
+dain aiin daiin aiiral cheeed chtal airor otain cheedy
+chkar ar dain an
+kshkaiir ykchar ordyfom pchal aror oshdy shdy chor air
+okedy al ochor ockhar airor cheedy otchar saiin chkar am
+olochol al ochor ain karam karam okain cheedy osham ain
+chkain ckhar ardain ar ytedy chtain ockhar aiinol ochag
+pochar cheeed tain okedy chedyar falairor air cheedy edy
+oshor aiin kaiir qochar airor aiin aroraror dair karam
+tain ain airor chedy air ochor daiin dair cheedy chtor
+olychol aiinar ar dain aiinar chedy ytain arar ain
+tchol qoshar chpor aral aiin an dain chalchal alairol an
+qotain dainal saiin qoeal ainal al ainaram ar oshal edy
+ycham or dyfom koraral or dyfom ockhar airor okain kal
+ychag chag cheeedy eeedy karar daiin ckhol chkor ychol
+okchar chedy an
+kokaiin dainal ochoalal dail aiinol tair tchdy oaiin rom
+kain yshar ychol ol kchol daiin ain dar ainarar ar kaiir
+sain chkaiin cholol ol dair chkail yckhal ckho olochor
+daiiin ychol cheeedy cheeed ainaram arar ar aiinar oeeom
+olchol okaiir airor chol ykedy tedy oeeor dol aiir daim
+kaiir aro okshar qokedy chdachdy ainarar ar airar ar ed
+cheedy dain cheedy chol dain oaiin ain ockhar chkar kedy
+dair cheedy daim
+tshedy chedy chdchd kair paim daiin cheedy chdaiin daim
+cheedy okedy dain chdeed ain chdain chedy chseed chdain
+chdain chedy dain aiin chedy ychedy chedy chdeed dair ar
+chedyy ysheedy daiin chedy chseed ychedy cheedy eedy aim
+chseedy chdaiin odain chedy edy aiin otedy aiin daiin an
+chseedy chedychd chedyy cheedy chdain chedy daiin qotedy
+chseed dain ykedy tedy chedyy edyar chsaiin sain ykedy
+chdain dain edyd
+pain chdaiin ar chedy edy pain ain dain chor daiin ar an
+chdan cheedy cheeedyo chdain daiin dain osair cheedy dar
+chdair chedyal daiin chedy chdaiin cheedy chedy dain edy
+chdaiin cheeedy okedy archedy dain aiin air chdair ched
+dain chkaiin kaiin chdaiin
+par chedyor chedyo ocheedy cheedy chdaiin daiin cholar
+chdaiin aiin dol cheedy qodain dain kaiin chedy chdain
+cheedy qodain daiin daiir chdan dan dain an qosair edyo
+chdaiin okedyar dain daiin cheedy daiin chdan dan ochedy
+chdeed cheedy chedyol ches chdain dain chedyy osaiin dyo
+chdair dain edy
+pcheedy daiin dain chalchkal arar daiin alyedy daiin dan
+chdaiin dair cheedy eedy ocheedy ched saiin aiin shtaim
+cheedy chedyy dar ches ydaiin ar chedy cheedy dan chdeed
+daiin dair dain aim cheeedyo chdeed daiin dain sair daim
+chees dain ar dain okes dy ochedy cheedy ychedy chsain
+chedy dair aiin dan cheedyar ydaiin chdeedy
+kaiin daiin kain daiin arolol ar arary kain pain yshar
+dar cheedyol daiin chedyo dan chsar ar chedyo chdain sed
+daiin daiin chedyo chedy ain an chedy cheedyol dair air
+an dain an aiin dan air cheedy aiin okaiin chdaiin dan
+koshdy kan pchedy chdyais aiin olol ain daiin pchedy edy
+qoshdy yshdy aiinolol ol olar olar ochedy aiinolol chedy
+qoshdy shdy qoshdy aiinol shol cholar olor shdy aiinol
+sholshtol shal
+pom chedy edy sheed sholshol aiinaror ar cheedy eedy edy
+sholchto ocheedy oshal al aiinol olal shy aiinar chedy
+shalshtol oshdy shed shol alshal sholshkol chedy anolam
+qoshdy shdy shor anolar shdyaiinol charal shol shkol edy
+shdyainol ol shoranol sholetol aiinol yshdy cheedy eedy
+sholchtar qoshdy shar ychedy sheedy yshor or aiisol sham
+ochedy dyainol sheedol olarolar
+pykeed olchpy charor ar dar ar octhchdy qoshdy kedy chy
+cholal chedy olol shol shkol chalar sheedy qoshor chedy
+shdyaiinar ochedy olar chedy edy chalal shalshkal oshol
+qochdy shdy dam
+kan qoshdy so cholchol chkar chkedy aiin sholchkol tedy
+shor oeedy shtal shalol dyaiiinol shchd chol chol ychdy
+chyedy yedy yshdyaiinol shkal aiisy olalshy ycthshdy tom
+shalshal oshdy sheed qoshdy shal cholor oeteshdy ochor
+olorshdy qochdy shdydam chal sheedy cthshdy shalshal nom
+char qokeed teed cheed sholetar airol an
+kshol qoshdy cheedy eedy eedy ain aiin olol chdaiin ain
+aiinor oeedy yshedy shedy oshol alchtal airal cthshdy
+oly alshal chedy yshdyol ychdy dyaiiinol aiso sar shol
+shalchtol shdy chedy shy cthchdy nom
+fchar yshedy ykshdy pchdy daiiin chkedy yshal chol chol
+shary olshol kedy shedy ochdy shol etol yckhchdy olchtam
+yshedy chdain olchtar shal olshol aiisy airar ychedy dam
+shar ychedy ched oshedy
+taiin ychedy kor or sar chedy shor char opeedy choly edy
+ain oror chor ychedy oror orchar orchar sol oteedy olam
+ykeedy orar char olar orol teedy oly ytchdy aiiin oteedy
+solsol orchol chedy olor olal
+kaim cheedy olar ar aiiin ched ololol cheedy cheeedy ked
+otchdy or olkar ocheedy cheedy chedolol tchdy chdy olam
+cheedy chedol ol cholar ain oral olamolam ol oly oly edy
+oshedy oror cholal ychedy aiil yteedy chdyolam olar edam
+ycheedy amolam
+kain amolal xoltar parolo par paim kedy ched amaram ar
+chol daim chedy aiin yshedy shedy chedy chedol cholal
+chal shedy ochdy ychedy ololy chedarol cheedy chedol edy
+ololy okedy chedol chedy aiin cheedy sheedy chdyaram edy
+ol oly yshedy cheedy chol or
+pan ar aiinar kain ain oeedy air chedar arolol choman an
+oshedy sheedy chol chdyolam cheedy chol ol shol chedy
+olalar sholor olyoly chdyalam or cholam yshedy dair alo
+dain teedy anam
+kaiin chedy pshedy charal ar kain chedy amy anal chedy
+aiin osheedy cheedy ychedy chedy cholam chedar alodair
+sheedy shalo chor chedyol orar ar cheedy eedy air choly
+chedol chedalal chalal choral otshdy aramaram cheedy edy
+cholair qokedy om
+kain ory or cheedy panal pchdy yshedy olooly ain sheedy
+aral ail oral ol alar amarar qokeedy cheedy shor or oram
+teedy danal qotedy araiiin cheedy danam chedy kedy chor
+oched ched olor olshol araiin chol air chedyol sheedy om
+aiin shedy yedy cheedy ain daiin otshdyar yteedy chedy
+yteedy daiin yteedy cheedy an edy
+keedy kedy edy shdain ain paiin aiin chedyy aiin yshol
+shdain chedyy ain dain daiin chedyy ain ain ain daiin am
+chedyor chedyy sain aiin dain cheedyo chedyy aiin dar ar
+shdain dain chedyar daiin aiin dair chedyol edyy
+pcholal cheedyy chdain daiin shdair ar pedy shdain dain
+shdain dan olal chedyy sair an ain aiin shdain daiin dan
+odaiin dain chdaiin sor dan aiiin cholal shdain amam dan
+daiin aiin edyo
+faiin daiin dain chedy cheed chdyaiin aiinor dol dain fy
+shdain saiiin cheedyy dain dar dan darar chedyy daiin an
+dol dain daiin danol otaiin daiir dain dain dar ardar am
+shdain aiinor dan anol cheedyy ar dar chedyar amam dar
+chedyy ain dair cheedyar ain ardor dain chedyy edyar dam
+chedyor sair chkain tain dan
+fchyan shdail ar aiin cheedyar ar ain cholor tchal ched
+chedyar chdaiin dan kain cheedyor saiin cheedyor ain aim
+chdain daiin chaly dain shdaiin sal daiin dain daiin dar
+ainardor daiin airar ardal ar saiiin choral daiin ar
+peedy sol air dail ychedy aiinol daiin chalal par anarom
+odaiin daramam chyain aiinar daiin ardaiin san cheedyor
+chedyy chtaiin aiinor daiin dain chedyor daiin cheedyy
+dan shdain dain chedyar saiin shar chol chtain aiin dan
+chdaiin odaiin chkaiin amam shdaiin olol ydol dain san
+ardar chkaiir saiiin ardar aiin dain aiin shdaiin edyom
+dain odaiinar an
+tarolo chedyy sol oly ol chaldyom daiin airol ain amol
+shar chedyy cholal okaiin daiin shsair odol chdaiin daim
+daiin chedyo daiin daiinar cheedyy oldain ol amar cheed
+chedyo edyal dyo
+taiin chedyo ar ar char aiin cheeedy chal chal chedyan
+aiin ain chedy chal chalchal daiin aiin chalchal chedyan
+an ain chalchal dain chal chal dain chol daiin aiin chom
+ain aiin daiin cheedy otain ainal chalchol ychom ain cho
+ar cholchar dain chol daiin cheedy daiiir char ar
+faral cholcphar faiin cheedy okair soledyam cheedyo sham
+dain ychol chalchal chor aiin chal chol shal chol cphar
+dair dain chedy dain chalchal char ychol choleeol aiil
+ydain ckhal chedyal chor or cheedy dain dain otain an
+faiinar cholchol ol arychol yfain ail ochol dar dain rom
+chol chedyol cheedy oshal dain daiiin ar ar daiin cheedy
+olychol ain chedy chal chal ain qodain ykaiin dair chol
+ycholal cholshal chedy chor an chol dain aiin sham
+pchar chol eeol dycheedy oror ain cheedy daiin aiin arom
+chal daiin cheedy chedyol chor chedyol ol dain chol eeom
+okair tair dain aiil cheedy chalchal ochar charom ar an
+yshal cholchol cholshar ochor dain cheedy daiin ochol
+paiin chal chal cheedor daiin dan chedy air oral ochol
+archar an chedyd cheedyol ochol chaldain chedy cheedy an
+chedy chal chedyar dain ar dar chal cheed dair daiiin an
+chalchy olyshor ycham
+keedy opair arolo chal chal cheedy chpeedy odaiin anar
+qocham shy kchol ain cholchol ol ched ed chy chol yshol
+shtain aiin saiin aiileeol chol chol daiin qochol edyom
+ocharar cholsan
+kolchom ar ar dair aiin sarom air daiin chpedy chdyaiin
+yshor daiin olsan yeeol ol cheedyo chalchar ytair ain ar
+qokair chol ochar ochalar amaiin daiin aror anal olchtom
+dais qotair amaiin ocharochal tog
+pain daiiin pedy fais cheedy dal olo an kyshdy ko kain
+dain ain aisais sal aiin y cheed aiin ain cheedy dain ar
+aiisais ched aiir salaiin daiin aiin an ain chedy chdan
+otaiin aiiin chedy sor cheedy eedy okeed dalain al dan
+aiisain ain okedy
+kolor daiin aiin olar paiir air ain air kchal alan chol
+aiisain cheed daiin ykedy al an dan dain dar chol aiin
+olar air cheed aiinolar chedy ykedy char chedys ain alan
+aiiin otaiiin ochol aim
+kan paiin aiin air or oral kan chol aiin saiin okchor am
+aiin aiisain aiin aiin choral chalalan chol ardain shal
+okchol odan cheedy eedy chal aiisain dain choldain chedy
+ain ochar air okeedy aiin taiin chedy cheedy chedyd edy
+ain aiir char an ain aim
+peedy ydan ararar sal edyam ain ais chor aiinor aiin edy
+aldan amam dan aisain daiir dan airor daiin chal alan
+otain sholor taiiin ykedy daiin an aiin an aiinor daiin
+ochal daiin cheedy eedy daiin ainalan cholalan al qotan
+otaiin aiin cheedy sor aiinol ain daiin ardain char aim
+okaiin oked ched
+kychkar dalaiin saiin chdy dol ardaiin chedy daiin paim
+daiin araiir chor dain cheedy araror aiisaiin cheeedy an
+daiin aisaiin daiiin aiin chedy aiin cholaran aiisain ar
+ain olal sholar ykeed aiir ched ainar ar aiin aiin anom
+aiinaran chtaiin amam an
+teeed ar chedy analair chedy edy cheedy ardair ainalar
+chy olal ain aiin ain ar an ain dain ched oshal aiin dan
+chtaiin aisaiin arar amam chalchkal al daiiin daiin aim
+chkaiin chkan an
+tol ar aiiin air ochtan chedyol kan pom air chpar ar aim
+olar aimar aiin chkar ochkar chedyo aiin araiiin karar
+ochkar ychkol ais kar air aiinar chedyo ain karkar anam
+chkar chtar aiis kol chkol arair aisar
+keedy chpar cheeedy aiin daiis aiis chpy aiinol kardain
+dais kar aimar daiis kar kol ol kar aiin kar aiinar edyo
+daisar olchkol olol dain ain chdais dais chky kar ar nam
+ainarkar chkol aimar ky
+tcheedyy paiis chedy omom ain daiiin aiin faiin an pchom
+chky ar kar chtar dais o daiin cheedyar chkor arair anam
+ar ar olchkol cheed araiin yar o qo daiiin ar chtor anam
+chky chkar arar chedyol chky chkar aimar qodaiiin ar air
+araiin char chkar chtol char dais araimar ar korarair am
+dais karaimar ar chkar cheedyar airar chtar chkar qodaim
+oraraiin an air ain cheedyar ychkar ar y ochtar o yaim
+dain ochky akis
+taiin chol chkeedy cheedy cheedyar ocphy chdaiin dain am
+anamor qochky ain y ol chkor an keedy char akis kis imom
+ainol amam kyar cheedy ochky chkol air chtar odaiin o an
+aiin chtar shkol daiis dakis aiis chdais
+fan daiin ain chdais ainar ched airol pararar cheedy edy
+chor chdaiin shtor charar o chtakis chtar chtor cheedy
+aram aisar daiin shtol ainol dair chtar ochtar y chedyo
+ainar kar chkar
+par chol ol paiin par tain chfar pain char dol daiinom
+daiin amam ochar ol chkol chkol o ochky olaiin ol kyakis
+chardais chkol karaimar yaim cheedyar ar dain chdaiin ty
+ais daiin ain arol dainar ar yar cheedyar o araiinar ty
+arolarol chedyom
+kokedy ar olarol chped cheedy aralalol dain chped olol
+shkain dain ol arol daiin aralolol ololar ol arol daiin
+shtaiin san olarol daiinar ar alolol oloral arorolol aim
+ar alolol shkain dain dain ainol alalol olalar arololol
+aralolol kain char alalor anolam
+peedy shpain chdchd aiiin dain chal shol dan char aiin
+aiinar kain dain chor ol olar al alol dain sharol artom
+ydain dain ain chkain aralolor ar aral ololal aiin arom
+dain daiinar dar taiin kain daiin aiin alalal ochor or
+ar orolol tom chdchdy dar air anol olarar ain ol olal am
+alorol shol chol chdchdy dshdy arolarol shtain ainol ar
+aiin odaiiin olom
+kain olarol araram chkar ar dy arain ar chpedy orochor
+alarol ainol aralorol arar olomolom ar daiin shtain olom
+aralolol ar kain cholchol dchdy shol tain daiin arororom
+schdy chdy olomolom aral arkedy chor alolal olomolom aim
+arar ainol ol karar ar alorol omom olol arkchdy ar chkan
+al olal dan aim
+fockhy ockhy kaiin aiin daiin olfar chdair ain amaral an
+shtain chdshdy olkar ar chor arain choltar ar shkain kan
+aiin aiinar ydaiin chtor dain alolol al sholol ol sedy
+olomolom ar ain olal al ar alory okaiin edy
+kar aiin aiinarom aiiinor okchy fedy partedy folal til
+alalar daiin ol omolom arol dain alolor al alol ar tedy
+olomalor chdaiin arorolor aiin danol ar alolol chkedy am
+aloro aiinar omom chdchdy araiin anol shar arorolol anam
+arol shtain char daiin alalol daim chol ol dain aiin dam
+char ar chor shal dain ararolol ar aroltain shar omolog
+archor shal chy
+kaiisaiin kshal kan cho dain ar chedyo dair shol cheedy
+oshal cheedyol cheedyar chodain chedyo chedyo dan chedy
+oshor oshalol okan cheedy eedy dol dar yshal dol daiin
+cheedy shalol daiin dor dor okedy dor otar shald alchedy
+qotar cheedy oshal oshoroshal shal
+paim dy chedy chdaiin ar odor olar shol kaiin chol fil
+cheedy chedy dol qoshal cheedy eedy shor dar ar ychar an
+dar chedy edy dorol oshal dy shol qoshor chedy olol oram
+chdaiin daiin an
+pokedy odorol cheedy aiir aiin chted ar ofol chedy paim
+chedy daiin daryshal oshor shal darar chedy edy ychal an
+ched cheedy chdair shaldy arychar tchal chdan aiin shol
+yeeal okedyor dain qoshal ain chdol om
+kaiin air oshol dar chedyol alckheedy aiin chpeed cheedy
+okedy ain yeear chedy chedyol tar dychedy chdol qoshor
+dor or dan aiiin darol ar cheedy tedar omom dolal chdar
+ain qochal arotol ochol ochar ar dychedy chted dar shor
+cheedy eedy dar ar otol daroshor chdy qochar ychor or ed
+dol yshol qochal chedyol ain alcheedy chdaiin dor ochdy
+daiinor chalchkal am
+kaiin aiin aiirar cheedy chor oshal aroly chpeedy dachdy
+ain cheedy chedyol dain amam qokedy cheedy dyckhedy sham
+chdy qochar chedyol yshol archeedy ar chdyar chdain aim
+dar chdyal daiin cheedyal orotar
+ar dol pair chteedy qocphal kan par arokol chedyar ochom
+ychal chedyd chedyol yckhol ol aiin oshalar dain char es
+dar ar chdain dair qoshal ychar aiin orochdy qokol omol
+orol cheedyol okar shar ordan sholshol dair ar oly achdy
+olo shol ol chorol
+pofed olchorol archdy shor or sholol shfol aiin chedy
+yked an sholal al ar chdy shoror ain yshor oshkol cheedy
+shol qoked chdachkdy oshor ychkol aiin dan alar ar shor
+shkol chdachdy dachdy shor ochor kol ychkor daiin arshom
+dochdy ain arshor al ychol shoror aiin achdy qochor oram
+shtor achdyor yted aiin qochor or qoshor chor dain ain
+oramoram chdy ar shor arshor ar ed
+par shfor oraror chol chol aiin ar chdy kaiin kain aim
+or amoram dain qoted ainar ar ain al orolal shkar qochom
+qochor daiin aiin oshol chdachdy anal or olal shor daim
+shol dar dair kol san shal ainal ain yshal olked om
+pchol ororam ocphchdy aiin arshol tolchdy chalchol ain
+arshal oshdy air ar archdy ar shor chor dal ckhchd ochdy
+shar ar shor kedchkdy yshol ol dain chor oshol chol shom
+chor daiin chtom
+faiin shpol ainal ockhshdy ckhshdy chedy pain ain ar pom
+aiin qochor ochdy qoteed ckhshdy daiin shkol char oshor
+ain char ar shfor ychdy chdy dain al or olal shol ol kog
+shal ain chdydan
+far cthchdy chal chal aisain qopes air dy chkol ydorol
+dan ain aiin air cho sachdy cheedy tedainar ar aiin alam
+aiin dyckhdy aiin ar shor dan qochor dain sholdar ochol
+ckhchdy qochar ochtom ckhchdy air chaltchol dyckhdy amom
+ockhdy ar chdy
+pchal al cho danarar qoshdy dal ainal ain oral qochor om
+chol aiir tchdy shtor chdydan kchd daiin shar achdyo dar
+yted amoram ychal yckhdy air ochdy kolchdy qoeeal olanam
+oralal al ain qoshor or ochor char ched kor or daiin aim
+chor alal alain
+kol alar salsal opchor ytain daiin arol daiin ain alor
+daiinar dain sal sal kchal daiin dain ain sal sal aiin
+ain chald chkain sar ain aiinol chalchal chalchkal danam
+dol ol an chal
+pchol salaiin kan chol oralol ain ain air aiin chal dan
+chal ychol chor chkain daiinar aiin daiin sol daiin dal
+oralar ar odal ain ochal al ochor ochal aiiir dain char
+dar dain sol sam
+tar solam ain chkedy fchal al ytedyol chedyaiin chedy an
+dain ain dain ochar solam ol odar ar ykain chtain aiir
+daiinal sar ar okain sol chdal shdaiin chal chkal solam
+solam dair aiin yshal kain ydol ochdal ain dain chedy dy
+an daiir oshal sy arolam an
+keedy orolal kaim daiinar aimar cheedy chdais air dain
+ysol ychdal al shdar okaiir daiir ydol daiin aiin chdal
+cheed an sol chalal sol aiin dy daiiral air aiin odor om
+odaiin chalchal am
+pchedy sy ainar chdain dan cheedy chdal kal ain ocpheed
+sor or chdol ol daiin chal chkal ydor airal char daiiin
+chal chal sy chkaiin daiin chor aiin ar kalydor dain dam
+cheedy shdal an chalchal so chol ol aiiral aiin ychal an
+omodor dy daiinar dain dolal dan
+koshdy chdal chdor pal al dain dainar omydol chpar dair
+dol ol chkan dan chtain amal doly chal chal dain ochar
+salan al alochor al daiin dain cho cheeedy qoshdy osol
+ain ochal saiin salal dain chalal chdal an
+kal fain dain olal dain char po chpeed ychdal al sal aim
+daiin ochal chdy chalan dol or alol cheeedy ainal ar kam
+dan dain chalal edy
+kain dainal aiin dy archeedy chpeeed char aiiin daiin om
+dycheedy chol dainol chy chdaiin archedy ainal ain danom
+dycheedy chtol aiinar ochy cho cheedy aiiinol chdair nam
+aiinar chdaiin chkol om
+kshdy chdain char chdain alaiiin chdain pain dychedy ol
+chdain daiin chdair alain dysheedy aiinol dain daiin nog
+dyckheedy chdaiin chdain chdain aiinar chdan aiin dain
+dycheedy chdain aiinar kolom chdair daiin aiinol daiiin
+omol ol dyckhedy daiiin chdain al aiiin aiinar chsain an
+chy dain chochy omol chdain chdaiin anal chdaiin ainar
+airal daiin dyckheedy ckheedy ochy ainal aiinar chdaiin
+chkain ochol ckhedy chdan
+keedy dycheedy daiin aiin or okar tair aiinol airol ol
+ochy dair char chdain cho ckhed chsaiin kain chdair tom
+sain chdair anol daiin ckhshedy al aiiin ckheedy chdaim
+omol daiin chdain ckhshdy shdy ckhchedy ar chdaiin chdan
+chdair ychy chy
+pain anol paiin olorolol cholchfol ar ar yain dor or kan
+omol chtol yshol kolom tchedy cho chdan dar aiin chdol
+ain ckheedy chkar sheedy daiin aiin al aiiin olol ol aim
+oshar dycheedy cheedy dykchedy chdor cheedy eedy dychedy
+chdain chky air dycheedy ckheedy aiirar ar chdar aiin an
+okaiin ar cho chol dycheedy dytcheedy omol yshol
+kor opaiin aiinaror chdaiin chdain chor ochol kchedy olo
+omol ycthol ainar ar saiin chdal ainol dain chal cho aim
+okaiin aiinar anol ochdan chdaiin chdaiin chtol chdain
+chdain ain airol omo kain chdaiin chsan chkol aiin daim
+chdaiin daiin chedy chdaiin dain chtal dycheedy chdaiin
+chdain chdair an
+kchdy chdaiin ain chsaiin aiiin arolochedy chdain chsan
+chdachdy ychsan chdain saiin chsaiin aiiinar ochsan saim
+sain chdy shsan sain aiiinal chsan chsaiin chdan chsar
+ochdan chsan yshsar chsal
+peedy saiin cphshdy chdyor aiin chdain aiir daiin oshsan
+sain aiiinal al chsor an shsair dair chsalar chsy saiin
+san chsan ochdy ar ain aiiinar aiin okair chsal chsy san
+okain ochsan shdy chsalol sain saiin okair san chsor sar
+shsaiin shsan ochsan ain chdyar shdan aiiinar sar dashdy
+dar oshsar oshdan char sor chal sol ychdy shsar sarshdy
+ochdaiin chsan shdaiin cthchdy charor daiin ychsaiin san
+daiin an chsar char ar aiiinal arain ar daiin chsaiin an
+dain chsan chsain chsol aiin ochsal saiiin ar ar sy
+paiin kain chkaiin chfedy shoror ain pain shkain dain
+yshsan shsan chsan sar chsaiin saiin kain ain chsalar
+ochdan ar ochsan saiin chsor ychsan cthchdy air ochdan
+char ar chdyor
+kaiin aiin chedyo paiin chdain arshdy ar ochom arar alom
+ochdan shdan yshdy alchsor chdyor arain chsal chsan chdy
+chkain chdaiin dain ckhsar chal saiin chsan chsalchs sam
+ychdy chdar yshdy an
+por ochsain shpaiin an ochdy aiin aiinar daiiin pchol om
+chsal an aiiinal sol chsor sol chsal chs chdan aiin dan
+oror aiiinar dan aiin chalaiin chsain archdyor chol dan
+kain chsor shsain sain char sain ain kain cthchdy chdy
+oshdar charar ar ain shdair cthchdy an
+kchdy archdyor ar shdar ar olol pchedy cfheedy chsor tam
+cthchdyar saiiin cheedyo shdaiin chdain chsaiin chdyol
+saiiin cthshdyol shdain dain chsair chdain daiin
+kchal dyom dy olal al shdain saiin dain cthshdyol air
+char chaldyom ychal alshd dair sain daiin cthshdyo daim
+daiin saiin chal dyom chardyom alchdy ychar al shd alchs
+dain aiir sain ycharal alchd chal dyom choldyom shdy aim
+ochar daiin aiin saiin sain oshd alckhdy chol dyom chal
+alshd sair dyog
+par dain ain ychal chedyol chedy aiiin ckheedyo ain san
+daiir shdalchs ochal ochar dain dain air ychol cthshdyo
+qochal daiin chaldyom al shd char ar chedyol ychal omam
+yshal chal dyom alshs aiin otaim chor or dyol dyar sain
+daiin chdaiir chal dyom aiin ytaiin alshdy oldyar aiir
+ardain saiin dolchs al shs sain chor char qochol chshdy
+alchs ar dain shal shdan
+pchal dykog cheedy chedy al chs daiin chkor chpchd ain
+ched daiin sainar dyaim shdy al shd otair ychol chkchdy
+daiin ochal dyor char cheedy oshd daiiir aiiir cthshdyo
+chy daiin aiin cheedy alchd daiin shdan alshs alshd dan
+aiir sair saiin aiin dyol ol daiiir chshdy ainar daiin
+dyar chdaiir cho okan kan dyam
+pshdy chor or dypog al airol air aiinar chedyy aranar ar
+chedyal daiin chal dyom dyaim alshdy chaldyom qochol air
+ardaiin shal chaldyor ykaiiin dyal shdy kchdy qochol air
+chydaiin daim aiin ychalom dol chs aiinol qochar qoshor
+al shd daiinar
+pachdy achdy kair chdyor chedyol ol ardol aiinol dal pom
+qochol chckhdy ckhdy dyar shdyaim daiin ain dyog chor an
+dyol ochs daiin chal dyom alshd choror ochor okaiin daim
+shd char chedyor shar dyol oldaiiir alshdy aldyor chol
+chal shor edyom
+kan ochal dair cho pchdy saiin chedyo chedyar sol shal
+dain qochal solshal air chdy aiin ar dan chedyar sar san
+sol qochal ochal saran dair aiin ain ardan aiir chd dan
+chkan san chal
+kain daiin ainalor aiinolol chdchd otshor chedyo edyo an
+an qochal chedyar an char daiin ain chedyo aiiin chalan
+chol chdy qoeeal daiin ychal chdchd chpan anal aiiin aim
+aiin chol ochalar anal ochar ar dan
+paiin chal qoeeal foral chpedy aiin arain chdshd aiin
+choral qoeeol qochal anal chedyo ochal dal ain daiiin an
+chkaiin chalchal chy qoshal ychar daiin ochol aiin oeeam
+ochal oral qochal cholchdy qochar chol ykshor chdshd aim
+dain oshor cholchal an
+panom cholshal pair daiir or ychor aiin chpar chdair aim
+chor qochal qoeeal chol dain daiin chedyor ochkan solsom
+ain solal aiin qoeeor dalain oshor shor or char sy alan
+ochdy dalal cholal cholchol chpan sar
+paiin kaiin qocheol ol olkal aiin shpal pchedy cheedyo
+okaiin oral ainar ain an aiin aiiinal daiiror daly al
+aiin ain chtain cholchy otain dain arom shtol ol qochal
+shkaiir oro qockhar chdshdy cho olaiin aiinal shd
+tan daiin dain dal aiin chdan kain alainal ychdy qoear
+daiin air daiin chkaiin choral daiin shky ykcthor qoeeam
+oeal dain chol shal yckhar ochol cheedy chal kcthor or
+anomal dain choldain chkol chalan oeald dain chor chtam
+aiin ychdy dainar daiin aiin alaiin ocharar yeeor dain
+chol oror chtaiin aiin ar olaiin chtan aiinol anal al om
+san qochal qochor ainar chtor ochal al ar dan ar anal an
+anal qochal chom
+pal yedy chomal orolar ain aiinar chy chor chor anal tam
+air char ochy or olar aiirar ar chychor dain chychor aim
+aiin chol aiin aiin air aiirol arar arar chdain chychol
+chychy ar dair
+pan airar cholchol cheedy aiin ain pchar daiin aralor ed
+chochor ain dairar ar daiin aiin daiin oshy dor air cham
+chocthor or daiin oeeo chol air chyor choshol chdain chy
+orolar dain chochy dain ain olol dain dairar chochy dan
+chycthor daiin an an
+kar chochy anarar ar daiin kain cheedy chockhor o aiin
+ain cholair chycho ar cholaiin chochy chychy ainar daram
+daiin chychy anar chyckho dan airar choeey dan chycthal
+arar dair ochol qoeeo eeo choshol char am
+par aiir ainar char ain kain okchdy ain chochy cheedy ar
+char yshar daiin orolar aiirar arar daiin aiinar ar dan
+chychor chor daiin choshol ardaiin aiin choeeol cheed
+char chyshal daiir shtaiin dain daiin char dair araiin
+cholchar chycthar charain oshar anal chyshal dorair chom
+dain aiin chycho ain arain qoshar dain dain an cholar an
+otchdy charam ar
+pair y alckhchdy kan aiiin aiis chdail pan chedy aiis an
+chyckho ar chol ol daiinorol chychy aiin arar kchdy cham
+odair ardaiin aiin archaram ain chtain ain sain chockhom
+chockhar dair cho chockhol chkedy anol air ardair
+kaiin chychor kair chalain ain anal taiin cho ailail dan
+tchdy orolal orolol charaiin qoshar otan dol choeeol ar
+aro qodair air o tchdy ainarar chockhol cho air chyshor
+aiinal ainal oeey charochy aiin dair chochy ainar ain am
+char ochy daiin airal aiinar ain am
+kaiin pain sheed ainol pchdy pchedy kain amain ochpo ram
+sheedain aiin air shees eed cheedy ykedy ainamain sar an
+saran aran sheed chedy air tchdy ain chedy edy chedain
+sheeedy sheedaiiin chd shes
+pchdaiin ainalaiin aiin dair chedy aiin chted dar chedy
+chdaiin chked chtedar chdair cheedy chedy an chdy aiiin
+chdain dain ar ykedy ain cheedy sheeedy ainamain dair an
+cheedy chkain cheedy chedy shed tedar cheedy chted saran
+ar dain cheeedy shchd chdachdy sheedaiiin chedy ochedy
+chdain dainar sheedy chkeed sheeedy daiin kain otedy edy
+cheedy cheedy eedy dain ardain chdaiin ain ykedy edy
+paim dy amaral chomar archedy dol pchedy sheedy chedy
+aiin shedy sheed cheed eed daiinal chdyain chked oshedy
+chdaiin chdain ainamain aiin cheedy ytedy sheedain shedy
+daim chdar shchedaiin chdaiir dair chkedy chdain chdaim
+chdain ain chedy
+pair cheedy sal sal daiin aiin chdshd daiinor cheed kchd
+shedy chdain dal darchedy daiir ain air aiinor cheedy an
+ardain cheedy ar aiir san cheedy sheedy chkedy cheed ar
+air chdain ain shchd aiin tedar ardaiin aiin chdair tedy
+cheedy shar chdain
+kain cheedy air feed ochedy ain alalal kain taiin kaim
+shchs sarar chkaiin ain sheedaiiin eedair oteedy daiin
+kain aiin yshar dyamaral chdaiin cheedy shked olchedy ed
+shkar cheedy ain chdaiin chteed chkeed dain aiin ochked
+daiin aiin chdaiin chedain chedy chdain shchdy cheedy ed
+chdy shkaiin chdaiin aiinamain ainamain chkedy solar aim
+ain daiin aiin sheeedy chdair dair chdaiin ain an aiin
+chdair ain an an
+kol pain ain chdair char o pain arsheedy ar archeedy aim
+chol y ain ar sheedy aiir archeedy aiin ain y ar cheedy
+chor ochol ol sheedy chor o char aiin ain air yar char o
+chedy aiin an dain shchd daiir ar aiir ais air oor shedy
+archeedy qo chol okain chy chal araiir char dan o
+kar ar cheedy kchedy ar cheedy cho chpo py tain tain an
+chol arair ar archedy char sheedy ain ar cheedy arar nam
+aiin kchd ain an aiir ar aiir archeedy archeedy air aram
+char chedy arol
+kshal archedy chkol shchdy dan cheedol ol faiin chochpo
+oal archeedy ar yar ar aiin chy ar cheedy chkar ochar y
+oshal cheedy archeedy ykain daiir dan daiir archedy aram
+cholchol aror air cheedy eedy chtal ain cheeedy arol qo
+chol an ar cheedy cholchol aiin chtal archeedy dan ary o
+qoarol ar chedy shar ar qo
+far ar yar kain anol archeedy shsain sain chdyain ar edy
+sheedy ar chedy ar cheeedy sharar ain chkal chy cheeedy
+chor sharar air dair yshor ar cheedy char aramair dar am
+ched ed chky archeedy araiin dar talain qoar cheeedy ar
+ochol aiin kycheedy cheedy cho dar char cheedy ochy kam
+ochedy sheedy chedy char chedy odar dair chor chdyaiin y
+char shar ochar arar shcthdy dain ychol daiin archeedy y
+arol charar cheed ar cheedy archeedy ar aiir chal ain
+pchdy aralain arkedy sho olaraiir kaim daiin ctheedyor
+ar ar chkar ochkol ysheedy chdyaiin shedy edy shol ochom
+shed anar y ar ar aral ochdy dy chol air daiir ochar edy
+ar chodar sharar ar ched charar dor ain cheedy y y anam
+dain aiin chkol ol shor dar cheedy okaiin shchd o aral
+sharal kolol ain shal
+tan aiin archdy ar shy shalain shalain sal sal pshal aim
+air ar shal ain alshal aiin sholaiin ol salal arshy ar
+oshal airar shar al shal ain alchol shol aiin al shal
+shor air airar
+pain orair aryshol anar amor alshal air qodan chdyol an
+shorair airar shol ol shar air chal ainorair oshor ain
+oshar ar shy alshol oshar ain an chol aiin ainarair shom
+chdyor ainal shol dan ainar air alchol al sholol ainaran
+chalair al sho al chol al shal aiin airar araiin shy an
+chalair aiin aiin sho dain al shal dain chal ainolaiin
+ainaraiin aiinam
+por aiin peedy sar ary chdair chalal ked ardain aiin air
+dan air shol chor or odain alshal chal chal air alchol
+dair aiin dair shal alchal air aiin air chdain alshal ar
+ainar air alshal al airar ar airol alshol dan daiin dan
+ain ainolaiiin chal oror ain aiinar ar char shy aiin an
+shoal dainar ar
+kshpol aiin dain shol aiiral chedyol alain chedycheedy
+dainar cho alchol alain olshar shorair aiin chalaiin nag
+dainal dainar air yshol oshol shor dainar dainar ar orom
+ainorair airal ain
+kar shor or oshal aiin chedy aiinoral al aredy cheeedy
+airal ain chalair sholain sholol airal al chol oraiin an
+ainar ar oshal aiin dair olshar ar char shoal chdan omam
+shor or ochol aiinar am
+faiiin chal aiin ar shal al ainar aiin ar chy poshal edy
+alsho chal air alshal aiinol ochol shol aiinam an oshkom
+ainarain ar airal alchol amaiinar ar chor ainar sho oran
+arairal ainoraim
+fody arairar chedar ypedy paiin chdyain paim ar airal an
+chedar chdyaiin dyan aiin chdyain odyairar daim char edy
+okaim an chdyair chdyaiin cheedy dyaiin odyairar charedy
+dyaiin air ytedy
+kain ain kain qokedy tan ain ypeedy aiin ainal choman am
+yteedy dyaiin aiin cholar keedy ar ykeedy cheedy teedy
+chdyain dan chdyain amam chdyaiin cheedy ytedy cheed eed
+aiin dyain aiin aiin
+kedy chedy aiin okedy fan chdan daiin aiiin choral chedy
+dyair ydaiin ykaiin dain chedy chedy ain dyaiin qotedy
+teedy ykaiin chdyair dyair dain ain an dyain dan kedy an
+cheedy ain aiin dyaiin dyaiiin ar odyairar aiiinal daim
+aiiinal qotedy cheedy aiin dyaim
+pshpol paiin opchar dalom cholol ytedy daiin dyaiin kom
+arar dair ar ar ykchar chdyair chol kolaiin ar cheedy ed
+an chkar tedy edy cheedy teedy dain aiinal chdyaiin tedy
+chedy chdyair dyair dyaiin aiin chedy ched an
+tchdy aiiinal an daiin cheedy cheedyo ykchar pain aiin
+dain daiin chedy aiiin chedy chdyaiin dan cheedy dain
+aiin olaiiin cheed eedy ar daiin aiin chdyair chedy anam
+chedyan edyan cheedy odyairar yteedy dyair daiin ail edy
+dar ar dyain qotedy ain am
+pochol ar chdyan qopedy an paiin chal dan dyaiin chpor
+okedy dain ain cholal air an chkar aiin chdyair chedy an
+cheedy chedy ochkar aiiin dyaiinol dyaiin aiin chedy kam
+ytshar daiin dyair chedy kar ar yteedy char dyaiin chedy
+dair dain dainal cheedy kol aiinal chol dain cheedy daim
+odain aiiinal chdyan dyan ain chedy chal chdyair ain ail
+ydaiin chdyor odainal dyor
+tedy daiin pair or dyfom dyal paiin tchedy aiisain iisan
+dykol aiisain aiin airor or dyol cheedy eedy dytom aisan
+airor airor chedy ordyol chom dyal dykom dyoldyol an kan
+chor or ar aisaiin dytor dyal chomal chedyordy an oldyam
+dyalchom orar aiisain or dyol chor or airol aiisaiin ol
+aiinor dyal olol airar om
+por or airor ain pchol dar ysheedy ol arol aiin osheedy
+chor dykal airor cheedy arolaiin aiisan aiinol sheedy
+ochor aiinor dyol dyol chor ochol sheedy chom aiinor aim
+chom qochor sheedy shchdy arar sheedy eedy aiisar shedy
+aiinor dytar aiiror shchdy choror oeeol shchdy chedyoldy
+shedy ordyar or dyol aisain omairar dyar shchd an
+paiisaiin ar cheedy oshedy sheedy kain aiin dyol kchy an
+shchd chor shchdy dyor or chomor sheedy qochor dyor aim
+choror aiisain aiinol dykor dytaror sheedy chdy aim edy
+dyoldyol arar dar ar dal chdy chdy ainam
+keedyo dypar aralo yshdy opshdy airor chor or olchy kom
+dytal dyal shedy aldyal aiinol ochom ychol airor ar edy
+tordyal al yeeedy aryshdy dytal aroly ainol dyky ain yan
+ol dyam chal shchd kalairor dykor chomal shchdy ochdy
+olsho qocthol aryshdy aror sheedy qochom dyor shchdy ar
+choror shchdy yeeedy ochomol dan aiin chomaiin sheedy om
+chomaiin ychol aiisar oshedy dytor or yor chdy chom isan
+arolo dykol alyeeedy aiin ochor arshchdy nom
+kain ochoraiin aiisaiin chomol cheeedy aiin daiin cheedy
+ainor otchd tchd shchdy chdy chol kol cheeedy eeedy chd
+dyal al airor shchd dyar an shedy dykor shedyaldy edyom
+dan ar ochor chdy oleeal ainol ol sheedy eedy aiisaiin
+danar dan yeeor
+pokedy ychar pan oeeal sar chdychdy danar dain yeor or
+oeal sal chdain ain sal oshar chor dar ar daiin ykeedy
+char chordar chdain ar dain yshol ochor char ar chdaiin
+saiin ochol chdan chdaiin ychar chordar dan
+kaiin cho shdychor chol kaiin arary ain ain alsal ycpham
+chdaiir salchd al shar chdain aiin ychor chor dar chdaim
+shol sal chd chal chsain aiin chy chardar ar chdol ychag
+chdaiir dal saim
+kain ain aiinarar al sal oraloral chsaiin aiinor pchdy
+oshol chol sol chdain dain chkar chdaiin chor yckham air
+shdychor sholal ochal saiin chdar chordar qochag cho dom
+chdaiin dain chdchal al chal yshar ar otan chordar daim
+dar chol daim chdor ainal dy chor dar daiin saiis chdaim
+darchol dy sholar ainol ocho aiin aim chy daim yckham an
+alsol charary daiin chdaiin yeor or daimor choror daim
+paiiin chdaiin chpal chdarar ykshar kaiin dyor char anam
+chdain char an chsaiiin chal chdaiin chsaiin chdaiin amg
+char aiinor chdaiin oshar aiinar dytchal dol aiin aroly
+choldor osharar chdor san
+kar chdaiin chdar ar fain ain arar ain dain dain cheedy
+chdain qochol al sal choldar chedy daimor chordor chdaim
+cheedy eedy kalchdar qochag ykchal daiin yshor yckhar
+chdain chodom chdaiin ainol dor ainal chd dar chdol an
+podol saloshar chdy aiiin ochdal faiir chedy arar dainam
+ochar orchar chsaiiin chsain oroloral sar ychar oshol an
+chdain cho oshol dol shdychor sal oshar odolar daiin an
+ycharar odor chd chaldol chkaiin chal tchal chdair daim
+ckham dar ochd chd chdain ardain yshal al ochar dor kedy
+qochar ychal shd
+pchar qochar ochdy ain dychal chedy oralar shpal al aim
+charar chedy qochdy shtar dychar dychal alar aiin chol
+shtarar shalar shto ychdy cholaiin shtor alal al cholaim
+alalal oshtor dychor shky qochdy shkor shkal chalal chdy
+shko alaraiin oshdy toychdy okedy cholal dychal aiinol
+oshto chorol dalchal chedy ochtol shkol yshtor chol ol
+oyckhd qoshto am
+tchom dyshor cheedy eedy ain dain pain orolor kaiin ain
+qochdy oshdyoy chedy toychdy cholol cheedy alar chol amg
+or olor qoshko dychor ochdy qochdy charol oshtor chdyal
+qochdy oshdy korshkal chkain an chtar ain qochdy chdy ko
+cheedy shkarar shtal al shto chdy ochtor am
+por shtor chedy aiirar dal daiin karar cholaiin shfol ar
+tor char shko to tor olchol oshkol chol shky yshko shky
+chtol arshkol al araiin oshdy olaiin charal qoshko shky
+oshky olal oshky orshtal aiin qoshdy shtar alalal tor om
+kyshtal daral shtor omor ockhdy char ky
+kshdy shfar cholamg aiin cholchor ar dain cheedyo an pam
+dychal qochedy cholamg ol torchedy aiin chalor alaim dan
+shkol yted chko qoshdy chtain ychtor chedy ychdy shtol o
+orolor oshdy cheedyo olalky chdy dar shtor dol ain oshky
+char shko shtor sharar qochdy ochdy chalol chedyor chor
+chal olar shky ky sar qochdy olol ol ychtar alor o ar to
+ko ain ychar ky ychdy
+pchar kor or ololo aiin an ain kar aiin arar dararal fan
+yar chal ychky chedy alal al ockhdy araraiin dolain olo
+shko chal shtor chol amg o chtor shto omar shkalchal tom
+chol tochorol ochtal dychor or anar ar chtaiis daiin ky
+aral artaiis ochol chkal oranar nam
+kedy yshol ar taiis ched ed dair tolor or dain ar ain an
+ain arain yshor ais daiis sholor daiin oloror or shar ar
+dain ol oror ochol ol oror aiiin an chkaiin orshar ar om
+aiir chol shol ain dais orol orar dan aiinolor ain shom
+dain shomain omain aiin dar oshar daiiir chtail tail aim
+oral sair shomaiin shol daiiin dain ain kaiin sharar an
+shorar dal omaiin tail anar tail oshol sho sain dan aim
+chor daiin orororor shor dais aiis dar daiin dan
+kar koral chpol dor aiin orshol sholol daiin char kaiir
+arom sharo orar odal ain omaiin daiin or ororor chal dy
+dain ain oro dais arom dais dain toldor ororor aiinol
+daiin omar orol oralair oral daiin aiisdam
+pol olaror tedy dain dar ar chy ordykog qoshdy cheedy an
+aiin shor dain chedy sholshol daiin aisdy saiin shar ar
+omaiin shalol chkol ochor orol chedy daim orar ain daisd
+omain omaiin kam
+panal dain alain dair ochdy ckhy daiin sheedy daiin cham
+aiin shar yeedy oshar shoral orolorkol ailanar aiinom
+ytair dan aiiir ainaror dais ochy orar ar ar chkain aram
+aiir orol or dair aiin shol shol cheedy eedy cheedy or
+or oror chedy aiin doraiin olain ckho amomaiin
+kchedy ol ain yeeal chor aiin dorarar okedy kchedy omar
+cheed chydykog orolor dychal ar chorar char kaiin charar
+odain dan shal sain ain shar chkedy cheedy tail dain aim
+cheedy shordais daisd orororor cheedy ain amomaiin
+kain cheedy ar ychol ar ar cheeedy ar cheedy eedy par an
+aiiin aiin oman sholol daiin daiin oshy shol shol ororam
+cheedy orororor air ain cheedy oralo al chedy oral dain
+an cheedy alchedy ar edy
+kchdy cheed tain olololol arar keedy cphdy sol qoshdys
+qoshdys ar chees ar ochdy cphdysol chdachkdy sor aiin an
+soraiin sal air ched dy ochdycthdy cheesar daiin ain dys
+sor aiin okees chees olaiin ches soraiin cheesor cheesam
+ochdys ol aiin cheesar sol solaiin soraiin chesor ain ed
+ochdys ychdys ochdys dol ol aiin kes
+kor kaiin chdachkdy pched chedy dain an chedyo to paiin
+soraiin chdys yshdys aiis sor aiin dal chedy yked an aim
+an sol daiin chdys ain sor aiin oraiin dalchedy cheesor
+daiin ches ain ytees chees shol chkes chol ain air air
+dair so olaiin ain ches aiin ain shol dy daiin ain daim
+sol arochdy ain sor cheesor or chdys daiin solaiin ol an
+sol ain sar oraiin oraiin or so chesor ain olaiin chedyo
+cheedy ar ochdy chdys dolol oldaiin aiin ar
+pykedy yshdys aiiin ched cheedy aiinar or ochor al olar
+aiin ykedyyshdy sol arochdy ain cheed dor dain ar ochdy
+sair soraiin aiin cheesol chesar ar chtees cheed daiin
+solain aiin otaiin dan an sor ainor dal arochdy olaiin
+aiin ain ain dolol ar olain ol daiin ain dan
+kchedy paiin pees dan fal aroshdy shor aiin sheedol air
+ches chdys sor aiin chdyd dar chdys cheesar dain soraim
+chdys daiin olaiin chdys oraiir sheedor olais ychdys ar
+ched ochdys an aiin olain aiin chol sholdy cheesor or
+oches aroshdy es
+pain do chedy osy oain ykedy kaiin chdyan yshdy ain edy
+keschol cheed qochor or chedor ches ycthal chkeed cheedy
+shol cheedy sy chedol odan dan y oain air dain chesor ed
+oraiin shdys dol aiin olaiin chteed ched an arochdy olan
+odol ol air shdys daiin ol aiin teed anar ol aiin ked
+kaiiinal taiin kail dain kan ain chalchal al akal ain an
+dail alakal ain ain ar ain aiiinal cholshal atal akol ar
+aiin atol dain ain al akal arakol dain arain akol ol aim
+datal daiin alom
+paiin pal ainal chdchdy dychal air aiinol aiin paldaiin
+shdys datol aiir aiin shdyd atol an shdyd dyd saiir air
+ainar shdyd dyd ain alol shalom dair shdys alor ar ar am
+ain shdyd shdatal shdys dys dakal aiir ato araiin aiin
+chkaiin atoar am
+kain al akal shdyd shdyd olal daiir chtain ypchdy chalom
+aiinal atol ain ar akol daiin daiin alainal alor daiinam
+shdyd aiin shdyd chalom shdyd ainol akor atoar kchdy aim
+chtaiin dain shdyd cholor shdyd atoar dyd
+pain shdyd sorchol shdyd alomalom afyar chedy chtair dan
+alainal al shdyd daiin chkain cholckhal atoar ar shdyd
+alatal arakol arakol ar shdyd dakol alom shdyd chkair ar
+alomalom chal shdyd alanol chdyaim dyaim shdyd akol olom
+daiinal dor ator aiin shdys shdyd daiin dair air amam
+olar al ainal aiinal ain shdyd dychal shdyd daiin chalom
+dain al omalom sar shdys shdyd cheedy
+chedyo akol ol chorol cheedyol ais paim afoar dyolain an
+chdyaiiin ain shdyd cheedy alor chedy cholchal chtain ar
+alainal shar ar daim daiin air shdyd alol atol sain dyd
+an tair chtain
+pshdyd shdyd shdyd olor chdaiin chedyo ochor kaldaiin am
+tair aratol datol shol ain tain aiin aiir chedy akolol
+chdain char chal aiinal al shdyd shdyd chalchal cheeedy
+arshdyd alororom ainal an dain dator atyar ainalol anag
+danag cheedy dakor aral akor daiin edy
+pair ator cheedy otedy ain oshdys apag aiin cheedy chdy
+akar chdachkdy dachkdy cheedy oshdys air aiin cheedy air
+yshdys akor aiin chkdy chedy ain ain cheedy air chedy an
+dain dan chedy
+kaiin aiin ched cheedy aiin ainal arar aiin ain yshkol
+dal ar cheedy shkol chkdy shkol sain ochdys dair cheedy
+octhdys an cheedy chtedy okedy aror daiin dair ain shkom
+cheedy ykain kom
+kolor chpedy paiin shfol kaiin yshdys ckhdys aman ardan
+chom shdys shkol chedy kdyshkol cheed daiin dain kolaim
+ain ar shkaiin daiin chkdy aiir cheedy dar chkan aiir ar
+chor olar cheedy
+koshpol aiin folor cheedy aiinal chedy paiin cheedyar es
+aiinal chedy edy chedy aiinolor ochom amor cheedyar edy
+cheedy oly odal chedy edy daiin aiin okaiin chedy cheedy
+dalar dair atal dan ol cheedy aiiinolor chedy daiin aim
+dain cheedy dain ykedy cholaim okedy chedy dol cheedy ar
+cheedy atal shkal chkan kaiin chkan
+taiin pchedy dan aiin or olal cheedy dan pan dain chedy
+chol dan dain cheedy ched an aiinolol chedy aral shkar
+akol kolchkdy chedy chol orolor dol oched aiinol char an
+choldan olty ol okal an
+par polor ydaiin daiin chedy ain sor oralpedy arar dair
+chkedy omom cheedy chedy kdychedy dychedy dal chedyol an
+shtal shkar chkain chy air cheedy eedy chkaiin cheedyar
+chdal ar ar chedy chdain chol orolol chedy dys
+faiin aiin kchdy dol chom olol chkeeedy daiin chdys dyom
+chol dan qokain chdan dan cheedy ain an dolchom daiin
+chal ochol kain
+pom char dar ain aiin chor dain fain kain dar aiin naran
+chdain aiin odar ochar an aiin saiin chy air araiin ail
+char ain ochor oshol aiinar dair air aiin ydar dain ain
+ochar aiin ais ain ailar dan ain ar aiin charain ar aim
+chdaiin qoshol daiin aiin ailar kar
+pshal air aiir aiiin dain ain oralo saiir qotedy yaiin
+okedy aiin aiin aimar ochol aiin ain oshal al dain daim
+dais san ychal ain qochol air ainal orolo arain araiir
+daiin aiin ororo ar aiin oroly daiin
+paim aiinor ain chdachpdy ororol an chdol an painol ol
+saiir daiin aiin ar yshar ar dair ar chdaiin qokedy dar
+chororo aiiin oshor chol qoshol ainor an aiiin ainal air
+qokedy qoshor oshol aiinorol aiinar aiir daiin sho dy an
+oeal daiin air daiin chdar daiin ainal orarain ar
+pain fedy aiin ararain pedy chedy edy oshol qoshol anog
+san orar dain ar airal ar aiinar ar aiilol kedy chedy an
+odar chol chedy aiin daiin or orol ochar chkedy dain an
+okedy shar ain ochedy cholaiin oeom
+kainol sol arar cheedy char cheedy pan ychol shchdy chom
+orolal oshar shody odaiin chol air ain okedy yeom oshol
+dair qoeom solarar qokedy dain chedyol ochol qodar ain
+aiiinar ykedy oshal aiin araiin ar
+fokedy daiir aiiin chedyol ol oshkol daiin ypedy chdyan
+aiin dain ykeedy shar char ain yeol aiiinal okedyd shedy
+ydal ainol ororor aiinor chedy qochol ol odol yeol aim
+odaiin daiin ain ydal cheedy shar aiilar dain aiinor nam
+ororol daiil orar cheedy aiin ched oeol aiilal arair aim
+cheedy chedy daiin chedy sain aiin shkol aiinol aiinar
+ched cheedy chedy cheeedy ain san
+peedy cheed cheeedy cheeed ainal chedy cheedy par chtedy
+cheedy eedy cheeed cheeed ainal ainal okedy ainal artedy
+kedy cheedy cheeed cheeed cheeed ainal okedyain airal ed
+otedy cheed edy
+par cheedy aiin dar kar cheedy paiin pchedy chedy edy an
+otedy chedy cheeed cheedy darar ched ar ykedy cheeed ed
+qotedy ches chedy cheeed darar chedy ched cheedy cheedy
+ar ykedy ched cheedy chedy dar cheed arar chedy cheedy
+ytedy chedy edy chees ees chedy edy cheedy chedy
+polal cheedy ainal dol ol chedy air dain omo yeeal chedy
+ytedy chedy qotedy chees ainal al cheeed qotedy olar ar
+alcheeed dorar tedy cheeed ytedy dal cheed chkeed chedy
+char cheeed cheedy ches cheeedy alcheed qotedy tedy omo
+dorol oly chedy edy dolol qokedy ched airal chtchd ched
+dolol chedy edy tedy cheedy shdar dair ched ed olo yeal
+tedy dol ol okeedy ched dar cheedy chedar tedy dor olal
+qotedy olalolkal dal ches
+keedyo cheeed chpedy chorol chalchal ochdy sain dyar aim
+aiin oteedy cheedy chedar ched chedy dy ychar ytedy kedy
+cheedy teedy chees cheeedy omo ar cheedy tedy cheedy ked
+chees qokedy cheedy do edam
+tair alcheeed cheedy eedy dar chesd oral chdyan ykedy am
+ainal ary cheeed chkedy dol ol omo ain cheedy chkeed ed
+cheed dol dar an cheeedy chedy dalor aiin archeedy olam
+ykedy dol cheed qokedy ched aiinol airal chedy cheedy ed
+okedy dol chedy cheedy chees ees ain dain ain chedy tedy
+darcheed cheedy dolar cheed darcheed daiin otedy chees
+qotedy chedyal kedy edy cheedar airal ched tedy oteed ed
+aiinol airal chedyal cheed qoteed tedy edy nom
+fshar qokchd chedyor chkol cheedy keed kaiin aiin oshedy
+ychedy shal ochkol chtar ar chedy daiin kchd qokshd ain
+otedy teedy oshal kol kol dain ochd dain chdy kshd aiin
+ochedy chdyshd chedy ochdy dain air chedy daiin daiin an
+shdaiin chdy yshar daiin tarar dain kol okain shdain kan
+ychal al dan dan
+pchar an orolor cheedy eedy dan chom daiin ain cheedy ar
+chdkshd shkaiin daiin chtar ar sain ychalal aldan daiin
+daiin ochedy chd daiinar kolchtar ar ychedy air shdy aim
+daiin chal daiin cthedy alkol chkain olol ain dan an dan
+or olor shsaiin ar edy
+paiin chedy ain kaiin ain kar dais fain ar air ched ed
+oshal saiin sain yeed aiir alkar chkor kol ol ain cho an
+okais dar shtain otaiin dan dar ar shol sair ochdy ainam
+ochkar olorolor
+pan pychal ail daiir aiin an chpar cheeor chol cheedy an
+chdain dain daiir chtal aiin daiin tarar dair saiin yeam
+chdain chd kshd aiiin air chkain ain shtar ar kshd aran
+shdan olar chkar dain ail char ar osheedy edy
+al airol taiin daiiin ainamor ol orolor dyoldyol ain tam
+yshal shdaiin ain shsaiin oshar ychedy dain aldan oraro
+tarar ar ychedy ytedy chtol chal aiin oralol dair daiin
+ain chdyshd dyshd sho cheedy eedy ochtal shdaiin qoshal
+shdaiin ain oly dan oroly ochtol ychtal charan oshol ol
+ychedy shsair ychal al dol oed shar daiin ain ychkor kam
+dan ochar dan oshal cholchol san shdaiin aramor
+toshol ochal chal ched dor chsain char yshol aiin air an
+chtol ol ochdy dan daiin sain aldol al ain dain saiin an
+saiin tolol shdy
+ar olal dyain chedy chdyais dyaiis shdyolol pedy chedy
+ol dyaiis dyair chdyaiin shdyorol cheedy shdyol dyan ais
+ain dyaiis dyol dyaiin dyan shdyal shdyar shdyol an an
+cheedy dyain dyoldy dyarol ar dyalar
+tedyom dyaiir pair airar aiil arar ar cheedy aiin kolal
+dyaiiin dyar dyar dyain cheedy arol olar aiinolal shdyom
+dyor chedy dyain shdyal dyar oldyaiis dyar shdyol dykan
+ar dyaiis aiis dyarol aiin ail shdyor ardyalar shdyol ed
+aiin oldyaiis ol aiin dyarar ar dyolol dyal
+kan kaiil pchdy dykan ol orolor chol chpedy aiin dairar
+dyaroldy ol dyaiis ychdy dykain shdyor cheedy dyain dail
+dyaiiin aiiin olol aiinar ar sholar ar ar dyaiis an dyam
+ar air dyalar aiilchdy dyarar shdyor shdyal al dyol aim
+aiiin dyaiis dan kanol shdyar dyorol shorol ain dyaiin
+aisdyan dyaiin air
+kchedy dyaiir air chor aiis par shol chol an aiin cheedy
+dyol orolor dyor or orolor chedy ar dyain aiin ain ar an
+dyaiin aiin cholan shdyol dyol char ar aiinol char cheed
+dyal dyolal dyaiin aiin olom
+kchdyan ar dyol shdyal ororor oryeor chy dyal al chor om
+dyolor shdyol ol chol an ardyalar arar ar dyor dyar anom
+chedy dyaiin aiis shdyar airor olor cholom olar ain dyam
+dyor dyol shdyal olchol dyaiis aiin chol an ar ar ain om
+cheedy chd dyair chalog
+pochfy dyais chpol chedys aiin aiir tchor or kol cheedy
+daiinor otedy chalar dain aisdyan ain chydyal dyaiin aim
+dyar omom aisdyar charan arair aisdyan ainar ar aiiin
+shdyom dyaiis shdyor ychkol dyol shorar chal aldyol aim
+dyaiin dyain dyaiis chkol dyom aimal shdyal am
+kaiin chol aiischky fedy olair daiin aiin qotedy chedy
+ain dan qokeedy aiisshky tedy dain ol air tedy ain chkom
+air ky dol keedy aiin keedy dan dain aiin aiin chkan kan
+qokchdy dar edy
+pain an dy aiin an air py ycheedy koral olair ol dachdy
+ar ar qo ain cheedy shdar air okan ar cheedy eedy chtan
+ain o kchdy cheedy dan daredy ydan char dor ain dal edy
+qo dain kchdy dain ytan aiin kchdy daiin dar am
+pol sain cheedy kan ysheed dan air dain chees alalol edy
+komain daram y qokeedy air shedy orol or y choral achdy
+y daiin otshdy cheedy yfar chedy daiin chy chedy daledy
+dan daiin kchdy chdy chkain dain chdy chedy kchdy
+kaiin dal kedy chedy cheedy aiin olchdy dair dal shdor
+olain dair qokchedy ain odar chkar chdachdy cheedy kchdy
+qokshdy alolo olcthdy chkaiin daledy y dy qokan arar tan
+kain chkain chdychdy ol cthdy ain ar ar olshdy ol cho am
+ochdy saiin kedy
+polchom ar al alol sheed aiir pchdy dain chdy ofckhdy ar
+ykchdy daiin cheedy qokan dar aiin danar ar cheedy aiin
+san dal edy cheedy dair daredy ain dain dain ais cheedy
+oro tchdy chd dalal ykol dain alar air cheedy dalshdor
+aiischkal dain daiin chkar odarar orolor aim
+kaiir aiir chsain cheedy eedy chedy aiin or olor chedyam
+kchdydar ar dol olair kanarar ar dair aiin alarair ocho
+chtaiin aiin chdchd aiin chdysy saiin oralar ykar ar dom
+ar dan an ain komain ol air ocheedy chdachdy saiin daim
+arolshdy o an o aiin ain otchedy ol shdy ar daim karodam
+sain taiin karodar ar y cheed aiin okaiin chtor or qodan
+o ain oror ar odar aiir daiiin aiil
+kchedy aiir dan dain aiin choal faiil odoral ydol daim
+daiin ail dolal ykan daimol dain choar odor odor ydal ar
+odaiin otan choor dorar daimol daimor dalol odar saiin
+dain saiinar odor ytar aiinol chkain tain ykaiin ydol om
+ydain okar dan
+polo ykan aiinol ydal ol air pshdy arocham dar ain saim
+dol qodor sainol ainol sain qodor shdan dan solol daiin
+ykaiin qodor ykor dol ydol oshdy chkaiin ydor saiin dail
+dair aiinar ydar dorar qodain sain daral char ytaraiin
+odair dair aiin odorar dal chkan qodor
+peed chkain chpar ar air aiir pom ar ainal chdain chol
+ydar dar daimol dashdy chkaiin dalar ar shdor ydoror aim
+dar dair chdan kain aiin dal aiinol otol otaiin chkaiin
+arosham okol ol chtaiin qodais dor dal dalol odaiin dan
+darol ain dar qokar qodal ain
+dain fair chsair odorar chdain chedy dair aiinar kcho an
+otan oly ydor dorol or dal ain aiiin qotar otar dair aim
+daiin daiir daldalol al aiin anar ykaiin chkair qokar am
+sashdy ytar aiin ody aiinol chkol ol dan dolar olo
+pachdy daiin olain ol tchedy chtar pcho aromaiin alor am
+osor dor odol dair kar cheedy dain qodan ar ocham airar
+dal dalol chkaiin danol dain dal aiin daiinol ol dain am
+qodor odol okal al daiin an
+tchor olo ypol air tan aiin chdain dal ainamor dainor an
+ainar ar daiin dol ol aiinor kaiin chyor ain chor or chy
+char air dolor chkor odain sair ail anar ain okaiin daim
+daiin kolol ol ain chky odain chtair tair ain dor ytal
+qotal anol qotan chkol dain olodolar qodorol or odaiin
+odaiin ochkol ytal
+kais pol aman ar odaiin ockhol cheedy ypol ain anol daim
+saim aman aiin dain ain ydan amair ytol yckhar ar cheedy
+amair daiin air odain amol qodan amaiin chedy ckhar edy
+ain chedy aman ar ar aiin char dain aiin dain cheedy nag
+qodan aman aiin dain yckhar sain dan an chardain amair
+qodar aman aiir amaiin dain odaiin chedy ain yckhar daim
+odaiin daiir daiin amol yckhor qodanam daiinam
+peedy ainar opedy chedy ain amain san dainam chyaiin rom
+aiin ain yckhor ain amaiin ckhor or ain odar ar otol ol
+qodanam ainamain anar ar daiinor ydol ol aiis ckhar cham
+sair aim chedy daiir dainol qotol aiin ar dain aiin dar
+amain odaiin aiir ainar an yckhar ckharedy an
+po kair cheedy air shchdy danar ar yshol cholain ocphar
+darol odar char ar dain ycham ckhor cheedy okain amaiin
+ockhar ar ched ain dan daiiin air aiir an aiin amaiin an
+aryshol aman nam
+psheedy aiin air aiin chedy yckhar odanam ched ed paiin
+odor daiin ainar ain amar shchdy chdy cheedy qo amain ar
+arar anar aiinal tchol ckhar ar ain amaiin air an amol
+yckhor amain daiis aman chdy qocham cheedy aman chkan om
+dain amaiin aim
+pqotedy amain cheedyy tain cheedy taiin ychal ainamain
+amar saiin y ain char qodain chol ain amaiin aiiin yaim
+ckhol dain an aiinol dor ais ckhar air cheedy shchdy sam
+daiiin qodar cheedy qodain dair air omom cheedy ain aman
+amain aiin daiin okaiir ched dain amaiin aiin dain yeeam
+y ain dair aiin daiinor dol chdair ckho shkain ain anam
+sheedy ycthor ain qodaiin ainamain ar ainaman daiiin aim
+aiin shedy ycthor analain ainamain ainamain dais
+par ainamair yckhor alaralal dyol chor amain shedyor cho
+ochor shedyor ocho al aralal al aralal chocho ckhor amar
+ckhoram ycho amaramar alaralal alaralal chycho ycho oram
+qochor or ychal al chysho arolal arolal alal ochy am
+kaiin oshy chdainar choshy aimal alar chyshar ar olal an
+alor an amochy ychal amor or chyshar chysho arolol tsham
+ckhoram ar ocho ararar amaror aimol ol tchol aroral amam
+qocho oral arorol ar arar ockho aiin alal alol ychal sho
+shol amo olol alom
+tchkain ololalom daiiin arolar alomolol yckhor or cheedy
+amy amoamo qochal alar chocho arolal yckhal chysho oamty
+shal ckhor alo aimol ar alal orol chtain tair chysho ar
+alol qochar olal osho ockhal shor oshar
+pedyom pamo chedy ain arar orolal al pair ar yfshdy edy
+chyeo ar olar osho sho daiiin alor ar olal alan chosho
+olal alal olor qochal oshy olar shar ararar chochar shdy
+yshar ockho alal qoeeor ckhol orar amy shal arararar aim
+alomolol chysho arolal alalorol ar chtain aral alor al
+oror amoamo dair
+paiin qocho aiisaiin saiir ochy chedyal aroro chpar aiir
+qoeor amoamo oalo alal olkol shal amy araral aimol oram
+chyeo olol shyol chtaiin char olar shyar chyshor kcho an
+ochor alo olaralom amoamy alor oeor oshal chysho amoamo
+qoeoram or amoamo chy al alorol oror ar
+peedy eedy osho an ochar ain alol tedy cphor chkedy edy
+shol daim aiin amyamor chtain chkair amyamoam chal oeal
+ochar alalolor ain oly aimar ar shar aiinor alal amol
+qochal osho sho qocho dain olor aloledy alar dair air am
+qochal qochal ochy shy aiin osho ain olkor air alardair
+paiin qochar fain daiinol kosho aiin cheedy karalo cham
+daiin aiin dain chedy dainar ycho daiin cheedy arolo chy
+dais dain an charolo qocho chy chyarol cho archy sain an
+char olo air daiin ain qochy chol chedy dain yshar aroly
+choroly ar chy oeey dain air ar anar air
+tar archy qokedy charaiin kchedy daiiin kol aiin keedy
+chol chorolol okedy oey daiin an chy char chedy anar ais
+chal dar ar ockhy char olo ychar yshararol cheedy dan om
+ar chy chyar chor chedy cheedy aiin chyorol archol oeam
+kain cho aman chyoeey ar cheedy oeor aral tolor archedy
+dain yshol olor cheedy eedy cho char ar okedy air chal
+darar cheedy cheedy omom yey choralol chedyd char ar oly
+ararchy ain olor or aiin dain cheedy oeol ochar ochy edy
+daiir ainolor orolol daiin daiin ain aiiin oshararal olo
+yeychor okaiir qockhy chyoeo char chdaiin eom
+karol ain doral choraro anor olar pain kaiin daiin aror
+arol archor oralol qokedy dair chol char yeal anar chy
+chychyar chkaiin chol archor chy daiin ain aiin dainol
+dolar ararchar chychyar nom
+kor omom ychdy por cheedy karol ar cholchar chdyar ainam
+dainam chedy nag

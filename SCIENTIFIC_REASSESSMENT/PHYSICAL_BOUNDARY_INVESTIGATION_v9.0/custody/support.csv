@@ -1,0 +1,13 @@
+scope,quire_A,geography,input_rows,input_pages,input_sheets,pooled_sites,strata,strata_ge4,sites_ge4,rows_ge4,pages_ge4,sheets_ge4,bases_ge4,sum_floor,max_sets,min_sheets,max_sheets,min_bases,max_bases,least_largest_base,most_largest_base
+herbal_inner,reserved,any_page,976,113,29,1696,1451,21,96,87,51,23,12,21,19,21,23,11,12,5,5
+herbal_inner,reserved,one_page,976,113,29,1696,1670,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+herbal_inner,included,any_page,1108,128,33,1819,1549,23,104,95,57,26,12,23,21,25,26,11,12,5,5
+herbal_inner,included,one_page,1108,128,33,1819,1793,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+herbal_all,reserved,any_page,1408,113,29,2337,2074,21,96,87,51,23,12,21,19,21,23,11,12,5,5
+herbal_all,reserved,one_page,1408,113,29,2337,2311,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+herbal_all,included,any_page,1602,128,33,2515,2225,23,104,95,57,26,12,23,21,25,26,11,12,5,5
+herbal_all,included,one_page,1602,128,33,2515,2489,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+prose_all,reserved,any_page,3768,188,46,10652,8131,256,1735,1064,108,39,33,375,253,,,,,,
+prose_all,reserved,one_page,3768,188,46,10652,10114,23,102,95,15,8,7,23,22,,,,,,
+prose_all,included,any_page,3986,204,50,10857,8309,258,1743,1072,114,42,33,377,255,,,,,,
+prose_all,included,one_page,3986,204,50,10857,10319,23,102,95,15,8,7,23,22,,,,,,

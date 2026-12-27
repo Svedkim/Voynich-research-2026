@@ -1,0 +1,13 @@
+reading,locus,run,run_count,position_dots,position_dots_or_commas,position_whole_row_dots,run_text
+ZL,f18v.6,1,1,3,4,3,"qotor,chor.otchy.qokeees.chy.s.ar.ykar"
+ZL,f23r.9,2,3,3,3,5,dal.[d:j]she.qokeees.y.oly
+ZL,f113r.35,1,1,3,7,3,"y,sh,s,sheeo,lkeeos.aiin.qokeees.okchedy.qotaiin.otar.okar.ockhy.rchdy.qosain"
+RF expanded,f18v.6,1,1,4,4,4,qotor.chor.otchy.qokeees.chy.s.ar.ykar
+RF expanded,f23r.9,2,3,3,4,6,"d@221;l.@152;,she.qokeees.y.oly"
+RF expanded,f113r.35,1,1,4,4,4,yshssheeo.lkeeos.aiin.qokeees.okchedy.qotaiin.otar.okar.ockhy.rchedy.qosain
+RF reduced,f18v.6,1,1,4,4,4,qotor.chor.otchy.qokeees.chy.s.ar.ykar
+RF reduced,f23r.9,2,3,3,4,6,"dal.d,she.qokeees.y.oly"
+RF reduced,f113r.35,1,1,4,4,4,yshssheeo.lkeeos.aiin.qokeees.okchedy.qotaiin.otar.okar.ockhy.rchedy.qosain
+IT,f18v.6,1,1,4,4,4,qotor.chor.otchy.qokeees.chy.s.ar.ykar
+IT,f23r.9,2,3,3,3,8,dal.dshe.qokeees.y.oly
+IT,f113r.35,1,1,5,5,5,yshs.sheeo.lkeeos.aiin.qokeees.okchedy.qotaiin.otar.okar.ockhy.rchedy.qosain

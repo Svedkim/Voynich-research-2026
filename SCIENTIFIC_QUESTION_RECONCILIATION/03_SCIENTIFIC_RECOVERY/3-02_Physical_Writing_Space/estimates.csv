@@ -1,0 +1,6 @@
+contrast,pairs,positive,ties,negative,pair_mean,sheets,sheet_mean,positive_sheets,negative_sheets,low,high,omit_low,omit_high,decision
+unmatched,183,115,55,13,1.2076502732240437,,,,,,,,,
+all comparable,5,5,0,0,1.8,2.0,1.9166666666666665,2.0,0.0,1.3770833333333332,2.45625,1.333333333333333,2.5,
+primary,2,2,0,0,2.5,2.0,2.5,2.0,0.0,2.0375,2.9625,2.0,3.0,unresolved
+clear notation,2,2,0,0,2.5,2.0,2.5,2.0,0.0,2.0375,2.9625,2.0,3.0,
+same start status,2,2,0,0,2.5,2.0,2.5,2.0,0.0,2.0375,2.9625,2.0,3.0,

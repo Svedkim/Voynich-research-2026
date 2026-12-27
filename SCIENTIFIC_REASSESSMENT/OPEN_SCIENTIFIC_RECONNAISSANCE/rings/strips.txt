@@ -1,0 +1,5 @@
+A f73r 970 90 local coordinate of selected group 201.6
+B f72v1 1160 328 local coordinate of selected group 322.9
+C f72v3 1140 187 local coordinate of selected group 118.7
+D f72r2 875 58 local coordinate of selected group 240.9
+E f72v2 1120 345 local coordinate of selected group 316.6

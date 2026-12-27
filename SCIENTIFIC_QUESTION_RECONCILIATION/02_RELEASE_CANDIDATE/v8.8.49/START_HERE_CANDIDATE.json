@@ -1,0 +1,21 @@
+{
+  "title": "v8.8.49 — Scientific Recovery Batch I",
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "live_version": "8.8.48",
+  "author_approval": false,
+  "installation": false,
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "filename": "voynich_project_compendium_v8.8.49.json",
+  "sha256": "3b63899d9038edbd555e91c9f0a962bbf9516582c2f841256a18688d57b7e10b",
+  "git_blob_sha1": "2016ded188795419f63982d5db06b6e0d5676b63",
+  "bytes": 42203286,
+  "root_count": 657,
+  "scientific_view": "senior_postfreeze_current_scientific_view_v0_3",
+  "register": "scientific_question_reconciliation_v1_1",
+  "recovery_evidence": "senior_scientific_recovery_batch1_evidence_v0_1",
+  "navigation": "active_research_state_v1_78",
+  "registry": "root_object_registry_v1_51",
+  "recovery": "scientific_question_reconciliation_v1_1.recovery",
+  "downstream": "scientific_question_reconciliation_v1_1.dependency_review",
+  "on_review": "Candidate routing only; live authority unchanged until approved and verified."
+}

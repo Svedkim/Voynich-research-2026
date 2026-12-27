@@ -1,0 +1,461 @@
+{
+  "classes": {
+    "1": "Existing evidence • recover the bounded answer or check saved records",
+    "2": "Commissioned comparison omitted from the reported investigation",
+    "3": "Fresh observations or independently grounded comparisons needed",
+    "4A": "Subsequently answered",
+    "4B": "Infeasible as specified on available evidence",
+    "H": "Excluded conditional steps or retired proposals"
+  },
+  "priority": "Rank within classes by directness to the original question, expected reduction of ambiguity and feasibility. The ranking conveys no execution authority. Category 1 includes partial answers and record-only opportunities, not claims that any new analysis ran. H is excluded from scientific priorities.",
+  "priority_order": [
+    "1-01",
+    "1-02",
+    "2-01",
+    "3-01",
+    "3-02"
+  ],
+  "routes": [
+    {
+      "id": "1-01",
+      "category": "1",
+      "priority_within_class": 1,
+      "question": "What can we already tell about a token that sits between two interruptions?",
+      "existing_answer_or_limit": "The two recorded averages describe relative strength. They leave open whether the same tokens carry both effects. The original precedence test failed its consistency rule.",
+      "smallest_distinction": "Keep 0.810 ending and 0.608 opening scores side by side. For co-occurrence, first establish whether paired case scores survive in the native bundle. Marginal means cannot reconstruct them.",
+      "register_rows": [
+        "r122"
+      ]
+    },
+    {
+      "id": "1-02",
+      "category": "1",
+      "priority_within_class": 2,
+      "question": "Does a change of transcription change which physical spans count as exact echoes?",
+      "existing_answer_or_limit": "L06 projected 163 occurrences on 76 lines. Alignment succeeded. Classification stability was never scored.",
+      "smallest_distinction": "Existing projected spans offer a direct comparison of retained, changed and ambiguous readings if the saved crosswalk is complete. No historical identity follows. The comparison remains unexecuted.",
+      "register_rows": [
+        "r242"
+      ]
+    },
+    {
+      "id": "1-03",
+      "category": "1",
+      "priority_within_class": 3,
+      "question": "What grouping evidence survives when a space is treated as uncertain?",
+      "existing_answer_or_limit": "The separator contrast is real. The strict changed-space search and all 199 matched shuffles yielded zero. Neither result validates the transcriber’s units.",
+      "smallest_distinction": "Separate the known passage witnesses from the null census and the separator effect. The surviving answer concerns transcription sensitivity. Physical grouping requires independent observations.",
+      "register_rows": [
+        "r11",
+        "r195",
+        "r196",
+        "r330"
+      ]
+    },
+    {
+      "id": "1-04",
+      "category": "1",
+      "priority_within_class": 4,
+      "question": "Do threshold misses erase evidence for a local preference, line progression or final jump?",
+      "existing_answer_or_limit": "The paragraph contrast reached .57903 against .58. LC1 found gradual change plus a last-token jump. Distinct endpoint and whole-line measures answer different questions.",
+      "smallest_distinction": "Report the estimates and uncertainty alongside each frozen decision. Keep the failed magnitude test and unresolved closure mechanism.",
+      "register_rows": [
+        "r140",
+        "r141",
+        "r146",
+        "r175"
+      ]
+    },
+    {
+      "id": "1-05",
+      "category": "1",
+      "priority_within_class": 5,
+      "question": "Which boundary findings survive different populations and readings?",
+      "existing_answer_or_limit": "The first resumption, later resumptions and pooled interruptions target different populations. Four N1 views have evidence, two lack support.",
+      "smallest_distinction": "Use the existing stratified results. A detected effect in one population and an inconclusive effect in another cannot establish their difference.",
+      "register_rows": [
+        "r120",
+        "r188",
+        "r341"
+      ]
+    },
+    {
+      "id": "1-06",
+      "category": "1",
+      "priority_within_class": 6,
+      "question": "What remains of the sheet and preceding-line signals after controls?",
+      "existing_answer_or_limit": "Balanced evidence supports a repertoire contribution. The matched one-edit test did not establish directional inheritance. Locality and direction are separate.",
+      "smallest_distinction": "Read 7B with 7C and 7D, and Stage 8 with MU1. No claim of sheet-wide transfer, copying direction or observed production history.",
+      "register_rows": [
+        "r73",
+        "r84",
+        "r346"
+      ]
+    },
+    {
+      "id": "1-07",
+      "category": "1",
+      "priority_within_class": 7,
+      "question": "What marginal or star patterns are visible before assigning a function?",
+      "existing_answer_or_limit": "The f49v count changes under the faint-curve alternative. Visual star runs and the f115r exception were reported. Independent centre classification and exact mapping fell short.",
+      "smallest_distinction": "Keep both f49v counts. Separate the earlier star sequences from the failed replication. Existing records constrain description, not the role or cause of alternation.",
+      "register_rows": [
+        "r5",
+        "r14",
+        "r131",
+        "r148"
+      ]
+    },
+    {
+      "id": "1-08",
+      "category": "1",
+      "priority_within_class": 8,
+      "question": "How far can we localize the f116r shift using the saved passages?",
+      "existing_answer_or_limit": "There are three unequal transitions and a selected lower passage. Descriptive overlap is available. A source switch or summary function is unresolved.",
+      "smallest_distinction": "Use equal-length excerpts only if already preserved or separately authorized for comparison. Report the short denominator and prior selection.",
+      "register_rows": [
+        "r156",
+        "r157"
+      ]
+    },
+    {
+      "id": "1-09",
+      "category": "1",
+      "priority_within_class": 9,
+      "question": "Which image products are independent of editorial boundaries?",
+      "existing_answer_or_limit": "The lineage records identify inherited divisions, stale dimensions, fitted transforms and software-specific assignments. Agreement can reflect shared input.",
+      "smallest_distinction": "Use the provenance map to distinguish usable locators from independent measurements. Historical segmentation and unseen-sheet accuracy still require separate validation.",
+      "register_rows": [
+        "r8",
+        "r9",
+        "r388",
+        "r391"
+      ]
+    },
+    {
+      "id": "1-10",
+      "category": "1",
+      "priority_within_class": 10,
+      "question": "What can the saved predictions establish about generalization?",
+      "existing_answer_or_limit": "Aggregate gain, weighting sensitivity, ablation, alternate reading coverage and subgroup disagreement are documented. One model’s loss does not measure a property of all writers.",
+      "smallest_distinction": "Report model, comparator and target together. Keep a positive point gain distinct from practical qualification, profile sharing and general rules.",
+      "register_rows": [
+        "r353",
+        "r354",
+        "r355",
+        "r358",
+        "r364",
+        "r371"
+      ]
+    },
+    {
+      "id": "1-11",
+      "category": "1",
+      "priority_within_class": 11,
+      "question": "Which broad claims no longer follow from the model failures?",
+      "existing_answer_or_limit": "The coupled constraints survived, but the finite generator failures and selected closeouts cannot rank meaning, establish a single cause or estimate a drift rate.",
+      "smallest_distinction": "Use the corrected November interpretation. Preserve all original model verdicts. No hypothesis gains support by subtraction.",
+      "register_rows": [
+        "r41",
+        "r167",
+        "r350"
+      ]
+    },
+    {
+      "id": "2-01",
+      "category": "2",
+      "priority_within_class": 1,
+      "question": "Do the nine marked f76r lines differ from the twenty unmarked lines in that paragraph?",
+      "existing_answer_or_limit": "MRT-1 commissioned a fresh photographic reconstruction and marked-versus-unmarked comparison. Its report uses earlier f76r work as context. Earlier specified null results remain intact.",
+      "smallest_distinction": "First check the earlier 29-line roster against the brief’s requested fields. A missing independent reconstruction still requires fresh reading of the photograph. No claim that all prior comparisons were missing.",
+      "register_rows": [
+        "r7"
+      ]
+    },
+    {
+      "id": "3-01",
+      "category": "3",
+      "priority_within_class": 1,
+      "question": "Which visible strokes belong together, and which variants preserve a unit across contexts?",
+      "existing_answer_or_limit": "The locator stopped early. The positive separator result cannot decide physical segmentation. A computational grouping of fixed transcription codes is a different target.",
+      "smallest_distinction": "Independent readings of disputed ink, selected without using the disputed boundary, plus a prediction on which the rival cuts differ. Keep identity across hands separate from segmentation.",
+      "register_rows": [
+        "r147",
+        "r269",
+        "r378"
+      ]
+    },
+    {
+      "id": "3-02",
+      "category": "3",
+      "priority_within_class": 2,
+      "question": "Does available writing space constrain endings, resumed text or gallows choices?",
+      "existing_answer_or_limit": "Existing form and placement contrasts do not isolate physical clearance. Some comparisons had zero eligible pairs. A shorter final token and choosing to stop are distinct outcomes.",
+      "smallest_distinction": "Independently located endpoints and genuinely comparable tight and loose spaces. Distinguish one preselected contrast from a general geometry claim. New annotation may use old images.",
+      "register_rows": [
+        "r29",
+        "r142",
+        "r145",
+        "r174",
+        "r193",
+        "r309",
+        "r312",
+        "r377",
+        "r396",
+        "r398"
+      ]
+    },
+    {
+      "id": "3-03",
+      "category": "3",
+      "priority_within_class": 3,
+      "question": "Which written lines or entries are actually linked to particular marginal marks, stars, figures or vessels?",
+      "existing_answer_or_limit": "Alignment is discernible in places. Role and identity do not follow. The f76r omission is separately recorded.",
+      "smallest_distinction": "Independent page-level binding with uncertain and unmatched cases. A visible one-page mapping is possible even when a general association has too few pages. Require separate evidence for function.",
+      "register_rows": [
+        "r4",
+        "r13",
+        "r15",
+        "r112",
+        "r152",
+        "r153",
+        "r154",
+        "r322"
+      ]
+    },
+    {
+      "id": "3-04",
+      "category": "3",
+      "priority_within_class": 4,
+      "question": "Can independently defined visual parts be linked to comparable local text?",
+      "existing_answer_or_limit": "Root and flower distances were never scored. The completed plant prose and label comparisons remain negative at their own scales.",
+      "smallest_distinction": "New independently justified local bindings and adequate independent comparisons. A descriptive witness would answer a smaller question only. No change to failed splits or sealed outcomes.",
+      "register_rows": [
+        "r2",
+        "r51",
+        "r52",
+        "r53",
+        "r54",
+        "r205"
+      ]
+    },
+    {
+      "id": "3-05",
+      "category": "3",
+      "priority_within_class": 5,
+      "question": "What did a particular correction change, and in what order were strokes deposited?",
+      "existing_answer_or_limit": "Earlier forms are generally not separable. A later file inventory establishes availability of some materials, not the sequence of ink.",
+      "smallest_distinction": "A registered independent before/after or layer observation at one secure locus. Frequency needs its own detection denominator. A layer crossing does not date the whole page.",
+      "register_rows": [
+        "r136",
+        "r137",
+        "r308",
+        "r332",
+        "r384"
+      ]
+    },
+    {
+      "id": "3-06",
+      "category": "3",
+      "priority_within_class": 6,
+      "question": "When do unlike forms represent the same item, value, function or named object?",
+      "existing_answer_or_limit": "The shared obstacle is independent grounding. Similarity, register alignment, possible plant parts and known analogues supply candidates, with no independent reading key.",
+      "smallest_distinction": "A target-specific anchor such as a documented named parallel, externally fixed function or a separately justified invariant. No single anchor would validate all these questions.",
+      "register_rows": [
+        "r19",
+        "r160",
+        "r201",
+        "r216",
+        "r220",
+        "r263",
+        "r267",
+        "r268",
+        "r270",
+        "r271"
+      ]
+    },
+    {
+      "id": "3-07",
+      "category": "3",
+      "priority_within_class": 7,
+      "question": "Can local reuse or transfer be separated from shared repertoire and role?",
+      "existing_answer_or_limit": "Exploratory signals and constrained failures coexist. The old transformations and selected subgroups have already been inspected.",
+      "smallest_distinction": "Independent eligible examples for one explicitly contrasting prediction. A new sample is needed for confirmation of a selected effect. No automatic expansion of a failed family.",
+      "register_rows": [
+        "r35",
+        "r77",
+        "r78",
+        "r85",
+        "r240",
+        "r247",
+        "r249",
+        "r262",
+        "r266",
+        "r368",
+        "r370"
+      ]
+    },
+    {
+      "id": "3-08",
+      "category": "3",
+      "priority_within_class": 8,
+      "question": "Which process explains the observed structure and can a person use it?",
+      "existing_answer_or_limit": "Several accounts accommodate the observations. Development failures, historical analogy and known-system calibration do not identify a production or reading procedure.",
+      "smallest_distinction": "A discriminating prediction with different outcomes under named rivals, or actual production and recovery observations for a human-use claim. A working example would establish feasibility only.",
+      "register_rows": [
+        "r1",
+        "r91",
+        "r92",
+        "r93",
+        "r169",
+        "r176",
+        "r229",
+        "r232",
+        "r243",
+        "r251",
+        "r260",
+        "r295",
+        "r297",
+        "r307",
+        "r315"
+      ]
+    },
+    {
+      "id": "3-09",
+      "category": "3",
+      "priority_within_class": 9,
+      "question": "Can alignment, tracing or reading order be fixed independently of a convenient match?",
+      "existing_answer_or_limit": "Repeated shapes, optimized arrangements and selected overlaps constrain layouts but leave direction and provenance open.",
+      "smallest_distinction": "An independent physical transfer mark, continuation cue, registration or pre-existing ordering rule. Treat uncertainty about image distortion separately.",
+      "register_rows": [
+        "r95",
+        "r107",
+        "r116",
+        "r325",
+        "r336"
+      ]
+    },
+    {
+      "id": "3-10",
+      "category": "3",
+      "priority_within_class": 10,
+      "question": "Would a measurement recover the right relation on known examples?",
+      "existing_answer_or_limit": "Previous calibration was inconclusive or never ran. The pairing score had limited sensitivity even on the known comparison.",
+      "smallest_distinction": "New blinded ratings or known-answer controls for the specific instrument. These could validate a method, never by themselves a Voynich mechanism.",
+      "register_rows": [
+        "r204",
+        "r228",
+        "r379",
+        "r380"
+      ]
+    },
+    {
+      "id": "3-11",
+      "category": "3",
+      "priority_within_class": 11,
+      "question": "Which historical source, practice or language can be linked to this manuscript?",
+      "existing_answer_or_limit": "Prior searches, language comparisons and identified analogues cannot establish borrowing, attribution or ownership.",
+      "smallest_distinction": "An independently dated and discriminating document, reading or provenance chain. Prior unsuccessful searches and narrow exclusions stand.",
+      "register_rows": [
+        "r254",
+        "r284",
+        "r285",
+        "r286",
+        "r310",
+        "r329",
+        "r335"
+      ]
+    },
+    {
+      "id": "4A-01",
+      "category": "4A",
+      "priority_within_class": null,
+      "question": "Does exact spelling add positional information beyond coarse R1?",
+      "existing_answer_or_limit": "Subsequently answered by CAR-R1D1R in October. The August technical abort stands. The later gain was 0.014475 nats per event on 18,983 events across 50 physical bifolios.",
+      "smallest_distinction": "No recovery needed for the stated contrast. The later study cannot settle a historical carrier or retrospectively score CAR0.",
+      "register_rows": [
+        "r226"
+      ]
+    },
+    {
+      "id": "4B-01",
+      "category": "4B",
+      "priority_within_class": null,
+      "question": "Can the specified comparisons be made from the eligible material?",
+      "existing_answer_or_limit": "The radial and vessel page counts, final archive panel supply, four-way slot-skeleton coverage and untouched prefix-transfer material are insufficient or empty under the stipulated rules.",
+      "smallest_distinction": "Blocked as specified. A replacement corpus, parser or holdout would change the question. Zero eligible cases contribute no negative effect estimate.",
+      "register_rows": [
+        "r49",
+        "r50",
+        "r113",
+        "r209",
+        "r359"
+      ]
+    },
+    {
+      "id": "4B-02",
+      "category": "4B",
+      "priority_within_class": null,
+      "question": "Can missing targets or exact model outputs be reconstructed from summaries?",
+      "existing_answer_or_limit": "Original causal detail, denominators, tie rules, individual predictions, folds or execution details are missing in these records. Aggregate margins cannot uniquely supply them.",
+      "smallest_distinction": "Blocked for exact recovery unless the missing native artifacts surface. Existing bounds, direct counts, stored scores and successful replays survive.",
+      "register_rows": [
+        "r150",
+        "r237",
+        "r301",
+        "r339",
+        "r345",
+        "r348",
+        "r349"
+      ]
+    },
+    {
+      "id": "4B-03",
+      "category": "4B",
+      "priority_within_class": null,
+      "question": "Can the original controls support a Voynich chant score or a complete historical architecture ranking?",
+      "existing_answer_or_limit": "The chant detector failed specificity. ASE reached seven of 75 prospective predictions and no common ranking. Its exact model rejection stands.",
+      "smallest_distinction": "Neither promised inference is available under the frozen evidence and methods. A new discriminator or new historical evidence would be a separate question.",
+      "register_rows": [
+        "r306",
+        "r288"
+      ]
+    },
+    {
+      "id": "H-00",
+      "category": "H",
+      "priority_within_class": null,
+      "question": "Which conditional tests remain outside the recovery list?",
+      "existing_answer_or_limit": "The predecessor failed, the design was retired or the relevant scope was never authorized. These include GM1 and MU1 extensions, 7B joint, Stage 6 successors, MGML evaluation, Phase C reserve, Phase D and CAR0 proposals.",
+      "smallest_distinction": "Keep closed. An untriggered conditional step is neither an omitted commission nor proof that the underlying question is impossible.",
+      "register_rows": [
+        "r16",
+        "r17",
+        "r18",
+        "r65",
+        "r66",
+        "r67",
+        "r68",
+        "r180",
+        "r181",
+        "r182",
+        "r192",
+        "r194",
+        "r224",
+        "r225"
+      ]
+    }
+  ],
+  "unresolved_or_partial_rows_by_class": {
+    "1": 35,
+    "2": 1,
+    "3": 84,
+    "4A": 1,
+    "4B": 14,
+    "H": 14
+  },
+  "subsequent_answer": {
+    "r226": "r289"
+  },
+  "conditional_rows_excluded": true
+}

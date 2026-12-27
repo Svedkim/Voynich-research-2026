@@ -1,0 +1,1074 @@
+{
+ "voynich": {
+  "line_initial_letter": [
+   [
+    "q",
+    17.0
+   ],
+   [
+    "s",
+    16.4
+   ],
+   [
+    "d",
+    15.0
+   ],
+   [
+    "y",
+    12.4
+   ],
+   [
+    "t",
+    11.9
+   ],
+   [
+    "p",
+    10.3
+   ]
+  ],
+  "line_final_letter": [
+   [
+    "y",
+    45.3
+   ],
+   [
+    "m",
+    14.0
+   ],
+   [
+    "l",
+    12.7
+   ],
+   [
+    "n",
+    11.0
+   ],
+   [
+    "r",
+    8.4
+   ],
+   [
+    "s",
+    2.7
+   ]
+  ],
+  "all_word_initial": [
+   [
+    "o",
+    22.7
+   ],
+   [
+    "q",
+    19.2
+   ],
+   [
+    "c",
+    14.6
+   ],
+   [
+    "s",
+    13.2
+   ],
+   [
+    "d",
+    8.6
+   ],
+   [
+    "y",
+    5.0
+   ]
+  ],
+  "non_line_initial_word_initial": [
+   [
+    "o",
+    24.7
+   ],
+   [
+    "q",
+    19.5
+   ],
+   [
+    "c",
+    16.2
+   ],
+   [
+    "s",
+    12.8
+   ],
+   [
+    "d",
+    7.7
+   ],
+   [
+    "a",
+    4.3
+   ]
+  ],
+  "all_word_final": [
+   [
+    "y",
+    49.9
+   ],
+   [
+    "n",
+    15.8
+   ],
+   [
+    "l",
+    13.4
+   ],
+   [
+    "r",
+    13.1
+   ],
+   [
+    "s",
+    2.2
+   ],
+   [
+    "m",
+    2.1
+   ]
+  ]
+ },
+ "markov_char3": {
+  "line_initial_letter": [
+   [
+    "o",
+    21.4
+   ],
+   [
+    "q",
+    19.6
+   ],
+   [
+    "c",
+    15.7
+   ],
+   [
+    "s",
+    12.2
+   ],
+   [
+    "d",
+    7.7
+   ],
+   [
+    "l",
+    4.0
+   ]
+  ],
+  "line_final_letter": [
+   [
+    "y",
+    47.0
+   ],
+   [
+    "n",
+    15.2
+   ],
+   [
+    "l",
+    13.4
+   ],
+   [
+    "r",
+    11.1
+   ],
+   [
+    "s",
+    2.5
+   ],
+   [
+    "m",
+    2.5
+   ]
+  ],
+  "all_word_initial": [
+   [
+    "o",
+    21.3
+   ],
+   [
+    "q",
+    20.4
+   ],
+   [
+    "c",
+    15.4
+   ],
+   [
+    "s",
+    12.5
+   ],
+   [
+    "d",
+    7.6
+   ],
+   [
+    "l",
+    4.0
+   ]
+  ],
+  "non_line_initial_word_initial": [
+   [
+    "o",
+    21.3
+   ],
+   [
+    "q",
+    20.5
+   ],
+   [
+    "c",
+    15.3
+   ],
+   [
+    "s",
+    12.5
+   ],
+   [
+    "d",
+    7.6
+   ],
+   [
+    "l",
+    4.0
+   ]
+  ],
+  "all_word_final": [
+   [
+    "y",
+    47.4
+   ],
+   [
+    "n",
+    15.2
+   ],
+   [
+    "l",
+    13.1
+   ],
+   [
+    "r",
+    10.9
+   ],
+   [
+    "s",
+    2.6
+   ],
+   [
+    "m",
+    2.2
+   ]
+  ],
+  "facing_matrix_vs_voynich": {
+   "cells": 402,
+   "pearson": 0.9932978317363219,
+   "pearson_log": 0.9604205969615693,
+   "cosine": 0.9935311498273548
+  },
+  "top_facing_pairs": [
+   {
+    "pair": "y|q",
+    "count": 28571,
+    "share_pct": 16.59,
+    "obs_over_exp": 1.7
+   },
+   {
+    "pair": "y|o",
+    "count": 13561,
+    "share_pct": 7.87,
+    "obs_over_exp": 0.78
+   },
+   {
+    "pair": "y|c",
+    "count": 9325,
+    "share_pct": 5.41,
+    "obs_over_exp": 0.74
+   },
+   {
+    "pair": "n|o",
+    "count": 8821,
+    "share_pct": 5.12,
+    "obs_over_exp": 1.59
+   },
+   {
+    "pair": "y|d",
+    "count": 7833,
+    "share_pct": 4.55,
+    "obs_over_exp": 1.27
+   },
+   {
+    "pair": "y|s",
+    "count": 6779,
+    "share_pct": 3.94,
+    "obs_over_exp": 0.66
+   },
+   {
+    "pair": "r|o",
+    "count": 6230,
+    "share_pct": 3.62,
+    "obs_over_exp": 1.56
+   },
+   {
+    "pair": "n|s",
+    "count": 6131,
+    "share_pct": 3.56,
+    "obs_over_exp": 1.87
+   }
+  ]
+ },
+ "markov_char3__reset": {
+  "line_initial_letter": [
+   [
+    "q",
+    16.7
+   ],
+   [
+    "d",
+    15.3
+   ],
+   [
+    "t",
+    14.8
+   ],
+   [
+    "s",
+    12.9
+   ],
+   [
+    "y",
+    12.9
+   ],
+   [
+    "p",
+    10.5
+   ]
+  ],
+  "line_final_letter": [
+   [
+    "y",
+    47.3
+   ],
+   [
+    "n",
+    15.2
+   ],
+   [
+    "l",
+    13.3
+   ],
+   [
+    "r",
+    10.7
+   ],
+   [
+    "s",
+    2.5
+   ],
+   [
+    "m",
+    2.2
+   ]
+  ],
+  "all_word_initial": [
+   [
+    "q",
+    19.8
+   ],
+   [
+    "o",
+    19.7
+   ],
+   [
+    "c",
+    13.8
+   ],
+   [
+    "s",
+    12.7
+   ],
+   [
+    "d",
+    8.5
+   ],
+   [
+    "y",
+    4.5
+   ]
+  ],
+  "non_line_initial_word_initial": [
+   [
+    "o",
+    21.3
+   ],
+   [
+    "q",
+    20.2
+   ],
+   [
+    "c",
+    15.4
+   ],
+   [
+    "s",
+    12.7
+   ],
+   [
+    "d",
+    7.5
+   ],
+   [
+    "l",
+    4.0
+   ]
+  ],
+  "all_word_final": [
+   [
+    "y",
+    46.8
+   ],
+   [
+    "n",
+    15.2
+   ],
+   [
+    "l",
+    13.1
+   ],
+   [
+    "r",
+    10.9
+   ],
+   [
+    "s",
+    2.8
+   ],
+   [
+    "m",
+    2.2
+   ]
+  ],
+  "facing_matrix_vs_voynich": {
+   "cells": 402,
+   "pearson": 0.9940254579313593,
+   "pearson_log": 0.959711302431156,
+   "cosine": 0.994186863745717
+  },
+  "top_facing_pairs": [
+   {
+    "pair": "y|q",
+    "count": 27899,
+    "share_pct": 16.2,
+    "obs_over_exp": 1.72
+   },
+   {
+    "pair": "y|o",
+    "count": 13469,
+    "share_pct": 7.82,
+    "obs_over_exp": 0.79
+   },
+   {
+    "pair": "y|c",
+    "count": 9211,
+    "share_pct": 5.35,
+    "obs_over_exp": 0.75
+   },
+   {
+    "pair": "n|o",
+    "count": 8759,
+    "share_pct": 5.09,
+    "obs_over_exp": 1.57
+   },
+   {
+    "pair": "y|d",
+    "count": 7649,
+    "share_pct": 4.44,
+    "obs_over_exp": 1.26
+   },
+   {
+    "pair": "y|s",
+    "count": 6786,
+    "share_pct": 3.94,
+    "obs_over_exp": 0.67
+   },
+   {
+    "pair": "r|o",
+    "count": 6271,
+    "share_pct": 3.64,
+    "obs_over_exp": 1.56
+   },
+   {
+    "pair": "n|s",
+    "count": 6221,
+    "share_pct": 3.61,
+    "obs_over_exp": 1.87
+   }
+  ]
+ },
+ "naibbe": {
+  "line_initial_letter": [
+   [
+    "o",
+    26.1
+   ],
+   [
+    "q",
+    17.7
+   ],
+   [
+    "s",
+    11.6
+   ],
+   [
+    "c",
+    10.5
+   ],
+   [
+    "d",
+    7.5
+   ],
+   [
+    "l",
+    6.1
+   ]
+  ],
+  "line_final_letter": [
+   [
+    "y",
+    37.7
+   ],
+   [
+    "n",
+    18.3
+   ],
+   [
+    "r",
+    15.6
+   ],
+   [
+    "l",
+    13.7
+   ],
+   [
+    "s",
+    4.1
+   ],
+   [
+    "m",
+    3.6
+   ]
+  ],
+  "all_word_initial": [
+   [
+    "o",
+    25.7
+   ],
+   [
+    "q",
+    17.8
+   ],
+   [
+    "s",
+    11.4
+   ],
+   [
+    "c",
+    10.2
+   ],
+   [
+    "d",
+    7.7
+   ],
+   [
+    "l",
+    6.6
+   ]
+  ],
+  "non_line_initial_word_initial": [
+   [
+    "o",
+    25.7
+   ],
+   [
+    "q",
+    17.9
+   ],
+   [
+    "s",
+    11.4
+   ],
+   [
+    "c",
+    10.2
+   ],
+   [
+    "d",
+    7.7
+   ],
+   [
+    "l",
+    6.7
+   ]
+  ],
+  "all_word_final": [
+   [
+    "y",
+    37.7
+   ],
+   [
+    "n",
+    18.2
+   ],
+   [
+    "r",
+    15.6
+   ],
+   [
+    "l",
+    13.8
+   ],
+   [
+    "s",
+    4.1
+   ],
+   [
+    "m",
+    3.7
+   ]
+  ],
+  "facing_matrix_vs_voynich": {
+   "cells": 204,
+   "pearson": 0.8749291245257127,
+   "pearson_log": 0.8353607900127122,
+   "cosine": 0.8836485327798029
+  },
+  "top_facing_pairs": [
+   {
+    "pair": "y|o",
+    "count": 16648,
+    "share_pct": 9.67,
+    "obs_over_exp": 1.0
+   },
+   {
+    "pair": "y|q",
+    "count": 11168,
+    "share_pct": 6.48,
+    "obs_over_exp": 0.96
+   },
+   {
+    "pair": "n|o",
+    "count": 8189,
+    "share_pct": 4.75,
+    "obs_over_exp": 1.02
+   },
+   {
+    "pair": "y|s",
+    "count": 7393,
+    "share_pct": 4.29,
+    "obs_over_exp": 1.0
+   },
+   {
+    "pair": "r|o",
+    "count": 6759,
+    "share_pct": 3.92,
+    "obs_over_exp": 0.98
+   },
+   {
+    "pair": "y|c",
+    "count": 6375,
+    "share_pct": 3.7,
+    "obs_over_exp": 0.97
+   },
+   {
+    "pair": "l|o",
+    "count": 6229,
+    "share_pct": 3.62,
+    "obs_over_exp": 1.02
+   },
+   {
+    "pair": "n|q",
+    "count": 5654,
+    "share_pct": 3.28,
+    "obs_over_exp": 1.01
+   }
+  ]
+ },
+ "naibbe__reset": {
+  "line_initial_letter": [
+   [
+    "o",
+    25.3
+   ],
+   [
+    "q",
+    20.8
+   ],
+   [
+    "s",
+    13.6
+   ],
+   [
+    "c",
+    10.1
+   ],
+   [
+    "l",
+    7.9
+   ],
+   [
+    "d",
+    7.8
+   ]
+  ],
+  "line_final_letter": [
+   [
+    "y",
+    36.9
+   ],
+   [
+    "n",
+    18.1
+   ],
+   [
+    "r",
+    15.1
+   ],
+   [
+    "l",
+    14.2
+   ],
+   [
+    "m",
+    4.2
+   ],
+   [
+    "s",
+    4.2
+   ]
+  ],
+  "all_word_initial": [
+   [
+    "o",
+    25.6
+   ],
+   [
+    "q",
+    18.1
+   ],
+   [
+    "s",
+    11.7
+   ],
+   [
+    "c",
+    10.2
+   ],
+   [
+    "d",
+    7.6
+   ],
+   [
+    "l",
+    6.7
+   ]
+  ],
+  "non_line_initial_word_initial": [
+   [
+    "o",
+    25.7
+   ],
+   [
+    "q",
+    17.7
+   ],
+   [
+    "s",
+    11.4
+   ],
+   [
+    "c",
+    10.2
+   ],
+   [
+    "d",
+    7.6
+   ],
+   [
+    "l",
+    6.5
+   ]
+  ],
+  "all_word_final": [
+   [
+    "y",
+    37.9
+   ],
+   [
+    "n",
+    17.7
+   ],
+   [
+    "r",
+    15.3
+   ],
+   [
+    "l",
+    14.1
+   ],
+   [
+    "s",
+    4.1
+   ],
+   [
+    "m",
+    3.8
+   ]
+  ],
+  "facing_matrix_vs_voynich": {
+   "cells": 206,
+   "pearson": 0.8760367502402099,
+   "pearson_log": 0.8353454228574405,
+   "cosine": 0.8845532278620466
+  },
+  "top_facing_pairs": [
+   {
+    "pair": "y|o",
+    "count": 16873,
+    "share_pct": 9.8,
+    "obs_over_exp": 1.0
+   },
+   {
+    "pair": "y|q",
+    "count": 11228,
+    "share_pct": 6.52,
+    "obs_over_exp": 0.97
+   },
+   {
+    "pair": "n|o",
+    "count": 7770,
+    "share_pct": 4.51,
+    "obs_over_exp": 1.0
+   },
+   {
+    "pair": "y|s",
+    "count": 7430,
+    "share_pct": 4.31,
+    "obs_over_exp": 0.99
+   },
+   {
+    "pair": "r|o",
+    "count": 6622,
+    "share_pct": 3.84,
+    "obs_over_exp": 0.98
+   },
+   {
+    "pair": "y|c",
+    "count": 6544,
+    "share_pct": 3.8,
+    "obs_over_exp": 0.98
+   },
+   {
+    "pair": "l|o",
+    "count": 6434,
+    "share_pct": 3.74,
+    "obs_over_exp": 1.03
+   },
+   {
+    "pair": "n|q",
+    "count": 5460,
+    "share_pct": 3.17,
+    "obs_over_exp": 1.01
+   }
+  ]
+ },
+ "slot_grammar_f3": {
+  "line_initial_letter": [
+   [
+    "q",
+    26.1
+   ],
+   [
+    "y",
+    15.7
+   ],
+   [
+    "o",
+    11.1
+   ],
+   [
+    "s",
+    8.7
+   ],
+   [
+    "k",
+    8.2
+   ],
+   [
+    "p",
+    7.3
+   ]
+  ],
+  "line_final_letter": [
+   [
+    "y",
+    35.5
+   ],
+   [
+    "m",
+    19.3
+   ],
+   [
+    "l",
+    18.2
+   ],
+   [
+    "n",
+    13.8
+   ],
+   [
+    "r",
+    9.6
+   ],
+   [
+    "a",
+    1.4
+   ]
+  ],
+  "all_word_initial": [
+   [
+    "q",
+    27.9
+   ],
+   [
+    "o",
+    24.5
+   ],
+   [
+    "k",
+    12.9
+   ],
+   [
+    "t",
+    6.1
+   ],
+   [
+    "y",
+    5.2
+   ],
+   [
+    "c",
+    5.0
+   ]
+  ],
+  "non_line_initial_word_initial": [
+   [
+    "q",
+    28.1
+   ],
+   [
+    "o",
+    26.3
+   ],
+   [
+    "k",
+    13.5
+   ],
+   [
+    "t",
+    6.0
+   ],
+   [
+    "c",
+    5.4
+   ],
+   [
+    "l",
+    4.8
+   ]
+  ],
+  "all_word_final": [
+   [
+    "y",
+    37.6
+   ],
+   [
+    "n",
+    22.9
+   ],
+   [
+    "l",
+    18.1
+   ],
+   [
+    "r",
+    14.2
+   ],
+   [
+    "m",
+    2.8
+   ],
+   [
+    "a",
+    1.1
+   ]
+  ],
+  "facing_matrix_vs_voynich": {
+   "cells": 238,
+   "pearson": 0.7920240994394366,
+   "pearson_log": 0.795723079744208,
+   "cosine": 0.8084227726977943
+  },
+  "top_facing_pairs": [
+   {
+    "pair": "y|q",
+    "count": 18449,
+    "share_pct": 10.71,
+    "obs_over_exp": 1.01
+   },
+   {
+    "pair": "y|o",
+    "count": 16963,
+    "share_pct": 9.85,
+    "obs_over_exp": 0.99
+   },
+   {
+    "pair": "n|q",
+    "count": 11788,
+    "share_pct": 6.84,
+    "obs_over_exp": 1.01
+   },
+   {
+    "pair": "n|o",
+    "count": 10992,
+    "share_pct": 6.38,
+    "obs_over_exp": 1.01
+   },
+   {
+    "pair": "y|k",
+    "count": 8743,
+    "share_pct": 5.08,
+    "obs_over_exp": 0.99
+   },
+   {
+    "pair": "l|q",
+    "count": 8575,
+    "share_pct": 4.98,
+    "obs_over_exp": 0.98
+   },
+   {
+    "pair": "l|o",
+    "count": 8184,
+    "share_pct": 4.75,
+    "obs_over_exp": 1.0
+   },
+   {
+    "pair": "r|q",
+    "count": 7128,
+    "share_pct": 4.14,
+    "obs_over_exp": 0.99
+   }
+  ]
+ }
+}

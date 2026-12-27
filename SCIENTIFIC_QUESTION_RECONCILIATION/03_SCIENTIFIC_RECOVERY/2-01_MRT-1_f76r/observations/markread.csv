@@ -1,0 +1,30 @@
+id,kind,x0,y0,x1,y1,y_anchor,shape,tone,confidence,notes
+T01,trace,110,306,121,324,317,loose cluster of brown points,warm brown,medium,Diffuse discoloration near the edge. No continuous stroke.
+T02,trace,176,357,203,385,371,soft round patch,pale ochre,low,Stain-like. Boundaries diffuse.
+T03,trace,123,408,144,439,423,irregular oblique blot with smaller flecks below,mottled warm brown,medium,Soft edges with a few darker islands. No clear enclosed shape.
+T04,trace,158,467,163,472,469,small isolated point,very dark brown,high,Dark center. A pit or speck could look similar.
+T05,trace,126,472,130,480,475,short vertical fleck,light brown,low,Faint and isolated.
+M01,mark,228,465,274,501,483,angular sweep up to right then down left and a short right foot,medium warm brown,high,Thin upstroke and broad folded foot. The high corner is close to the mask.
+T06,trace,142,493,145,497,495,pinpoint,light brown,low,Possibly surface texture.
+T07,trace,113,595,116,599,597,small point near edge,brown,low,Possibly surface texture.
+M02,mark,252,580,273,617,598,two stacked lobes joined at a narrow waist,dark brown,high,Upper lobe nearly solid. Small opening in the lower lobe. Close to mask.
+M03,mark,228,691,281,758,705,triangular loop with a broad crossbar and a long tapering stem,medium brown,high,Anchor at the crossbar. Thin descending stroke included in the box.
+T08,trace,141,700,153,710,705,short rising curved dash,reddish brown,medium,Stroke-like but isolated well to the left of the large forms. Origin unclear.
+T09,trace,105,734,113,749,742,rounded dark wedge clipped at left edge,warm brown,medium,Incomplete outline. Could be part of an edge feature.
+T10,trace,152,869,155,873,871,tiny fleck,brown,low,Possibly surface texture.
+M04,mark,227,865,259,905,885,round open arch bending down left to a broad rightward curl,medium to dark brown,high,Thin arch above a thick terminal. No separate dot.
+T11,trace,163,912,167,917,915,small solitary fleck,brown,medium,Short and irregular. No clear stroke.
+M05,mark,231,1036,253,1060,1047,compact oblique ring with a thickened lower edge,dark brown,high,Small central aperture and a short projection at upper right.
+T12,trace,130,1106,134,1110,1108,small fleck,brown,medium,Isolated to the right of a long crease.
+T13,trace,166,1151,171,1158,1155,isolated round point,near black center,high,A pit or speck could look similar. No attached stroke.
+M06,mark,231,1199,264,1243,1212,upper loop crossed at base with a left tail and a short right foot,dark brown,high,Anchor near loop center. Dark left tail ends near original y 1236 with a possible faint continuation.
+M07,mark,245,1383,283,1446,1419,two joined uprights with a high right loop and turned right foot,medium to dark brown,high,Anchor between the stems below the shoulder. Right loop extends above the main body.
+T14,trace,273,1454,288,1472,1463,small diffuse patch,pale ochre,low,Stain-like color below the paired stems.
+M08,mark,251,1542,283,1592,1567,open rounded arch curving down left then turning sharply down right,dark brown,high,Broad angled terminal and short left nib. No separate dot.
+T15,trace,109,1635,123,1651,1642,diffuse round blot,ochre brown,low,Stain-like near left edge.
+T16,trace,198,1748,202,1752,1750,pinpoint,brown,low,Possibly surface texture.
+M09,mark,249,1791,290,1834,1814,open upper bow curving back through a broad waist to a lower left hook,medium to dark brown,high,Lower hook turns right. Upper free end is faint.
+T17,trace,118,2033,122,2040,2036,small irregular fleck,brown,low,Possibly surface texture.
+T18,trace,123,2111,130,2118,2114,small oblique spot,dark brown,high,Distinct spot above and left of a short curved dash. Origin unclear.
+T19,trace,134,2119,150,2127,2123,short thick curved dash with faint left extension,very dark brown,high,Stroke-like but no larger coherent outline. Surface defect possible.
+T20,trace,118,2137,137,2146,2140,thin broken slant with a pale spur,light brown,medium,Below the dark pair. Possibly a scratch.

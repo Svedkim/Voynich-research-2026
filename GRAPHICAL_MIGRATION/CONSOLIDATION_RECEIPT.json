@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-13",
+  "status": "VERIFIED_REPOSITORY_CONSOLIDATION",
+  "authorization": "Author approved repository merge; no new corpus version, experiment or interpretation authorized.",
+  "source": {
+    "repository": "Svedkim/Voynich-Graphical-Research",
+    "branch": "main",
+    "commit": "0908346f8efba10f081be8f439a3a7ce39e89b9b",
+    "tree": "5e6ab9c9879a4eeda0cc654dff35b8edec8f2c64",
+    "role": "Historical source repository; unchanged and retained. GitHub archive setting not changed by this operation."
+  },
+  "destination": {
+    "repository": "Svedkim/Voynich-Research",
+    "branch": "main",
+    "pre_import_commit": "4b196a5465031053dc1a59ea7face3a912810d6c",
+    "staging_merge_commit": "25d14cdea9f3a047e6c0c5d35388c46955251072",
+    "staging_merge_tree": "042b254e431488880f8c32bf2b146a1053be0a47",
+    "preparation_commit": "24acda63ea56c8b5cef7ed81bb359906596045bb",
+    "import_prefix": "GRAPHICAL_RESEARCH/",
+    "history_checkpoint_branch": "migration/graphical-history-transfer-2026-12-13",
+    "source_manifest": "GRAPHICAL_MIGRATION/source_manifest.json",
+    "manifest_blob_sha1": "45a4e8bb5f898b8ac86740f7e40983d190d71986"
+  },
+  "verification": {
+    "staging_readback": "PASS",
+    "tracked_file_identities": 184,
+    "expected_file_identities": 184,
+    "total_file_bytes": 565771876,
+    "exact_subtree_sha1": "5e6ab9c9879a4eeda0cc654dff35b8edec8f2c64",
+    "old_senior_files_unchanged": 149,
+    "source_commit_direct_merge_parent": true,
+    "senior_parent_preserved": true,
+    "duplicate_file_references": 39,
+    "full_remote_byte_download_by_assistant": false,
+    "scope": "Git tree and per-path mode, blob SHA-1 and size comparison; user-side authenticated Git transfer and verification. No new scientific replay, image review or broad semantic audit."
+  },
+  "scientific_status": {
+    "active_corpus": {
+      "version": "v8.8.49",
+      "title": "Scientific Recovery Batch I",
+      "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.49.json",
+      "repository": "Svedkim/Voynich-Research",
+      "branch": "main",
+      "bytes": 42203286,
+      "root_count": 657,
+      "sha256": "3b63899d9038edbd555e91c9f0a962bbf9516582c2f841256a18688d57b7e10b",
+      "git_blob_sha1": "2016ded188795419f63982d5db06b6e0d5676b63",
+      "identity_basis": "Local original release ZIP: CRC test passed, 9/9 manifest SHA-256 entries verified, 10/10 package Git blob IDs and sizes match pinned candidate tree; exact corpus blob reused without rebuilding. No independent full remote byte download.",
+      "validation": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.49_validation.json",
+      "checksum": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.49.json.sha256",
+      "source_provenance": {
+        "original_library_archive": "Voynich_v8.8.49_Release_Candidate.zip",
+        "pinned_candidate_commit": "0917f87f90b8196186368ff713e774d0609d62d6",
+        "scientific_source_commit": "14f375d8f42805670b3100e258762afc13eb1c38",
+        "archived_corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.49/voynich_project_compendium_v8.8.49.json"
+      },
+      "activation_rule": "Explicit author approval, verified source identity, and live navigation readback. Detached authority governs lifecycle status; candidate-time metadata and original package bytes remain unchanged."
+    },
+    "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+    "junior_independence": true,
+    "graphical_lineage": "Preserved intact within unified repository; study-level scientific dispositions and limits unchanged. Storage and navigation consolidation is not scientific promotion.",
+    "independent_scientific_vote": "NONE",
+    "new_research_authorized": false
+  },
+  "archive_policy": {
+    "old_repository": "Retain unchanged at original commit; author may enable GitHub read-only archive after live verification.",
+    "dropbox": "Native evidence, historical and large archives remain at existing Dropbox paths. No Dropbox relocation.",
+    "duplicates": "All old paths retained; 39 exact blob matches are duplicate references, not additional evidence or replications.",
+    "restricted_packets": "Repository folders are not technical blinding or access boundaries. Preserve restrictions on author-only BGT and other masked-study materials."
+  },
+  "navigation_note": "The original imported GRAPHICAL_RESEARCH subtree is deliberately immutable at the migration checkpoint, including historical path/status statements. Read the live Senior navigation and this receipt to resolve current custody."
+}

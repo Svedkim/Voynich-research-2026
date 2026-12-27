@@ -1,0 +1,26 @@
+{
+  "filename": "voynich_project_compendium_v8.8.50.json",
+  "sha256": "9ad1c31c2a4c1bcc567c865dfb2b78fb8b3da3d8e3517cd33f0c13783d773ce6",
+  "git_blob_sha1": "530b42f3a2e6f5f0e28cfdfdfd94d6c4b9766563",
+  "bytes": 43594351,
+  "root_count": 665,
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "junior_independent": true,
+  "title": "Scientific Recovery Batch II",
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "live_version": "8.8.49",
+  "author_approval": false,
+  "installation": false,
+  "scientific_view": "senior_postfreeze_current_scientific_view_v0_4",
+  "register": "scientific_question_reconciliation_v1_2",
+  "recovery_evidence": [
+    "senior_scientific_recovery_batch1_evidence_v0_1",
+    "senior_scientific_recovery_batch2_evidence_v0_1"
+  ],
+  "navigation": "active_research_state_v1_79",
+  "registry": "root_object_registry_v1_52",
+  "recovery": "scientific_question_reconciliation_v1_2.recovery",
+  "downstream": "scientific_question_reconciliation_v1_2.dependency_review",
+  "graphical_navigation": "active_research_state_v1_79.graphical_navigation",
+  "orientation": "README.md"
+}

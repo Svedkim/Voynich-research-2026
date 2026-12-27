@@ -1,0 +1,2146 @@
+{
+  "graph": "evidence_dependency_graph_v0_21",
+  "index_rule": "Zero-based positions in the unchanged edges array. Follow existing type and direction. Listed nodes can be context. Proximity or reachability alone does not imply a changed result. Other outgoing links are a lookup aid, not automatic propagation.",
+  "source_rule": "For studies beyond the graph use native dependency fields, NOV26 corrections and downstream_impacted_claims, CV-01 to CV-09, the EER register and December source links. Root numbers in prose refer to the preserved zero-based file order.",
+  "graph_nodes_referenced": 65,
+  "scope_notes": 41,
+  "scope": "Interpretive checks grouped by question. Overlap is deliberate. No added graph votes, amended source scores or new tests.",
+  "notes": {
+    "E01": {
+      "issue": "Step 4B single peak and inherited eligibility",
+      "preserved": "Component order remains strongly constrained. The historical executable admitted 31,061 of 32,052 occurrences, or 96.91%.",
+      "correction": "The written single-peak rule admits 30,478, or 95.09%. The code allowed valleys between tied maxima. NOV26-R113 gives separate matched shuffle comparisons for recognized forms. Do not pair the all-occurrence percentage with a recognized-only baseline.",
+      "downstream": "The November replay changed zero of 88 Step 4D family decisions. The exact-slot rule and November predictor are unaffected. Keep BND2’s negative paragraph-start result only for its original eligible targets and controls, which used the old flag.",
+      "evidence_gap": "No corrected BND2 eligibility roster was tested. The effect of reselecting those cases is unknown.",
+      "register_rows": [
+        "r31",
+        "r38",
+        "r118",
+        "r343",
+        "r352"
+      ],
+      "source_roots": [
+        "token_grammar_step4b_v0_7",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "generative_tournament_step4d_v0_9",
+        "bnd2_post_drawing_start_regime_transfer_v0_1",
+        "evidence_dependency_graph_v0_21"
+      ],
+      "graph_context_nodes": [
+        "FOUND-TOK",
+        "BOUND-BND2"
+      ],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": [
+        2,
+        60,
+        117,
+        120,
+        121,
+        123
+      ]
+    },
+    "E02": {
+      "issue": "Step 4B slot coverage and family inheritance",
+      "preserved": "The twelve-slot model covered 24,734 of 32,052 occurrences. Among recurrent uniquely parsed types 817 of 819 had a one-slot neighbour.",
+      "correction": "Only 2,971 of 8,046 distinct types fit. Of the fitting occurrences 8,173 had multiple parses. The recurrence and uniqueness restrictions matter.",
+      "downstream": "Retain TC1 form prediction, MECH0-T02 rare-form classification and the specific L05 and L06 residuals under their inherited representations. L06 controls share data. FAMILY20 had zero complete slot comparisons. Only the separate three-layer comparison yielded a scoped null on 14 sets.",
+      "evidence_gap": "No independent sign inventory or functional equivalence follows from parser coverage. The unscored slot contrast has no effect estimate.",
+      "register_rows": [
+        "r31",
+        "r32",
+        "r33",
+        "r34",
+        "r127",
+        "r171",
+        "r209",
+        "r210",
+        "r236",
+        "r238",
+        "r239",
+        "r344"
+      ],
+      "source_roots": [
+        "token_grammar_step4b_v0_7",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "evidence_dependency_graph_v0_21",
+        "active_research_state_v1_76",
+        "plant_external_grounding_family20_closeout_v0_1",
+        "mech0_t02_unseen_rare_form_event_compression_v0_1",
+        "tc1_terminal_token_decomposition_v0_1",
+        "l05_marginal_closure_lineage_v0_1",
+        "svr0_l06_residual_exact_echo_lineage_v0_1"
+      ],
+      "graph_context_nodes": [
+        "FOUND-TOK",
+        "TERM-TC1",
+        "MECH0-T02",
+        "SVR0-L05-MC1",
+        "SVR0-L06-MC1",
+        "SVR0-L06-POS1",
+        "PLANT-FAMILY20-SLOT",
+        "PLANT-FAMILY20-3L"
+      ],
+      "graph_edges_within_set": [
+        2,
+        60,
+        120,
+        123,
+        124
+      ],
+      "other_outgoing_edges": [
+        12,
+        22,
+        23,
+        24,
+        25,
+        47,
+        66,
+        69,
+        117,
+        121
+      ]
+    },
+    "E03": {
+      "issue": "Step 4F historical preference and long repeats",
+      "preserved": "Zero repeated five-token types occurred in 16,383 strict within-line windows. The eleven tested implementations each missed vocabulary productivity, local or paragraph behavior, or both.",
+      "correction": "Nine models produced zero repeated five-token types in every draw. This observation alone needs no deliberate suppression rule. NOV26-R129 and CV-02 withdraw the July preference for a meaningful or operational hybrid.",
+      "downstream": "Retain the working theory in root 637 only as compatible structural constraints. The normalized phrase result and Stage 8 copy comparison do not establish intent. Stage 6 demoted a particular distributed-record prediction. None ranks broad historical families.",
+      "evidence_gap": "No balanced comparison of meaning-bearing and nonsemantic systems or working historical reader exists here. Root 143 has no dedicated Step 4F node. The named nodes identify related evidence only.",
+      "register_rows": [
+        "r37",
+        "r38",
+        "r41",
+        "r89",
+        "r92",
+        "r93",
+        "r347",
+        "r349",
+        "r350"
+      ],
+      "source_roots": [
+        "local_generation_step4c_v0_8",
+        "generative_tournament_step4d_v0_9",
+        "post_stage4_synthesis_step4f_v1_1",
+        "stage4_completion_v1_1",
+        "sidequests",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "active_research_state_v1_76",
+        "evidence_dependency_graph_v0_21"
+      ],
+      "graph_context_nodes": [
+        "FOUND-TOK",
+        "SEQ-STAGE8",
+        "RECORD-STAGE6"
+      ],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": [
+        2,
+        7,
+        8,
+        60,
+        117,
+        120,
+        121,
+        123
+      ]
+    },
+    "E04": {
+      "issue": "Step 5C six local contrasts versus Q13",
+      "preserved": "FIND-01 retains drawing-edge behavior and same-side panel cohesion. The Q13 arrangement, connection-count and construction comparisons actually tested local text. None passed discovery correction.",
+      "correction": "The six circular, vessel, root and flower contrasts stopped before text scoring. The first two lacked independent folios. Roots lacked adequate replication support. Flowers passed pair counts but lacked enough distinct assignments.",
+      "downstream": "Keep the Stage 5 conclusion that no specific mapping was established. Exclude all six stops from evidence against local coupling. Q13 supplies three discovery outcomes within one study, with no replication result. Neither the earlier page-level screen nor vessel counts resolve those six questions.",
+      "evidence_gap": "Q13 replication text remained unopened and its arrangement contrast also lacked replication examples. The six original contrasts have no text estimates. Vessel-to-band registration is a separate untested question.",
+      "register_rows": [
+        "r2",
+        "r15",
+        "r30",
+        "r42",
+        "r44",
+        "r47",
+        "r48",
+        "r49",
+        "r50",
+        "r51",
+        "r52",
+        "r53",
+        "r54",
+        "r55",
+        "r56",
+        "r57"
+      ],
+      "source_roots": [
+        "step5c_master_preregistration_v0_1",
+        "step5c_C_reversed_official_image_review_v0_2",
+        "step5c_P_reversed_official_image_review_v0_2",
+        "step5c_R_actual_text_window_pair_gate_v1_1",
+        "step5c_F_actual_text_window_pair_gate_v1_1",
+        "q13_step5c_local_network_arm_v0_3",
+        "stage5_full_synthesis_v1_0",
+        "abandoned_dormant_ideas_registry_v1_1",
+        "evidence_dependency_graph_v0_21",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "VIS-STAGE5"
+      ],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "E05": {
+      "issue": "Stage 6 record models and unused follow-ups",
+      "preserved": "The visual zodiac template and page-local recognition remain supported. Individual label predictions failed discovery. The larger-unit allocation model lost to page repertoire on held-out physical blocks. Reconstruction and corruption tests missed their targets.",
+      "correction": "CLOSED-02 applies to the registered architecture-linked effects. Stage 6D transfer, 6F adversarial challenge, 6G historical interpretation and the reserved Rosettes confirmation supplied no additional tests.",
+      "downstream": "Retain the demotion of the specific Goblin Summa independent-label and distributed-record predictions. Keep the thirty-place visual register and descriptive Rosettes findings separate. These outcomes cannot reject all document functions or establish the absence of meaning.",
+      "evidence_gap": "No independently replicated effect qualified for transfer or challenge. The f73 text and confirmatory Rosettes reservations did not supply replications.",
+      "register_rows": [
+        "r58",
+        "r59",
+        "r60",
+        "r61",
+        "r62",
+        "r63",
+        "r64",
+        "r65",
+        "r66",
+        "r67",
+        "r68",
+        "r94"
+      ],
+      "source_roots": [
+        "stage6_final_synthesis_v0_1",
+        "stage6_status_v3_7",
+        "sidequests",
+        "abandoned_dormant_ideas_registry_v1_1",
+        "evidence_dependency_graph_v0_21",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "RECORD-STAGE6",
+        "VIS-STAGE5"
+      ],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "E06": {
+      "issue": "Stage 7 recognition and identification of its source",
+      "preserved": "Keep FIND-02 for recognition on the original 7A holdouts. The restricted section and within-bifolio page contrasts did not meet their respective criteria.",
+      "correction": "On new 7B holdouts raw rank exceeded length by 0.0137 against 0.030 required. This blocked formal carrier, joint and residual attribution even though diagnostic scores were computed.",
+      "downstream": "FIND-03 survives as a narrower adaptive result. After exact size balancing, 7C inventory accuracy reached 66.0% while residual adjacency failed. The later CAR recovery tests additional exact-form information within R1. It cannot validate a 7B carrier or supply independent sheet replication.",
+      "evidence_gap": "The source of the entire block signature remains unresolved. Neither the recognition score nor the later predictive gain identifies subject matter or a stable historical unit.",
+      "register_rows": [
+        "r18",
+        "r69",
+        "r70",
+        "r71",
+        "r72",
+        "r73",
+        "r74",
+        "r75",
+        "r226",
+        "r289"
+      ],
+      "source_roots": [
+        "stage7a_section_block_page_identity_v0_1",
+        "stage7b_bifolio_signature_mechanism_localization_v0_1",
+        "stage7c_length_balanced_adjacency_disambiguation_v0_1",
+        "evidence_dependency_graph_v0_21",
+        "active_research_state_v1_76",
+        "abandoned_dormant_ideas_registry_v1_1",
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1"
+      ],
+      "graph_context_nodes": [
+        "LOC-7A",
+        "LOC-7B",
+        "LOC-7C",
+        "CAR-R1D1-DESIGN"
+      ],
+      "graph_edges_within_set": [
+        3,
+        4,
+        108
+      ],
+      "other_outgoing_edges": [
+        5,
+        110
+      ]
+    },
+    "E07": {
+      "issue": "Stage 7D transfer and OPEN03 locality",
+      "preserved": "The 7C inventory contrast survives. On opposite leaves, 7D exact and family recognition favored the correct candidate at 55.49% and 57.60%.",
+      "correction": "Neither reached the required 58%. Family-only and exact-within-family diagnostics were inactive. The latter retained only 37.5% of ZL query replicates. OPEN03 exact paragraph recognition reached 57.903%, also short of 58%.",
+      "downstream": "Retain CLOSED-04 and CLOSED-13 at their stated practical thresholds. The follow-up chain narrows the claim to local repertoire information. Do not infer uniform sheet transfer, a paragraph-sized unit, or zero graded locality.",
+      "evidence_gap": "Neither the precise scale nor the cause of locality was established. The three-layer OPEN03 comparison was near chance despite the exact-form tendency.",
+      "register_rows": [
+        "r75",
+        "r76",
+        "r77",
+        "r78",
+        "r146"
+      ],
+      "source_roots": [
+        "stage7c_length_balanced_adjacency_disambiguation_v0_1",
+        "stage7d_cross_leaf_repertoire_localization_v0_1",
+        "open03_p1_paragraph_vs_page_repertoire_concentration_v0_1",
+        "open03_dp2_branch_reconciliation_v6_3",
+        "evidence_dependency_graph_v0_21",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "LOC-7C",
+        "LOC-7D",
+        "LOC-OPEN03"
+      ],
+      "graph_edges_within_set": [
+        5,
+        6
+      ],
+      "other_outgoing_edges": [
+        108
+      ]
+    },
+    "E08": {
+      "issue": "Stage 8 local resemblance, restart and directional copying",
+      "preserved": "The first four small experiments calibrated simulations. The manuscript showed no strong corpus-wide exact-copy trace. Previous-line similarity exceeded older lines and continuity fell at paragraph boundaries.",
+      "correction": "The exploratory forward one-edit advantage did not survive MU1 matching. Past minus future advantage was −0.0045 with interval −0.0214 to +0.0122. GM1 found a discontinuity without renewal toward the first new line.",
+      "downstream": "Retain FIND-04 only as exploratory history, FIND-05 as a boundary contrast and CV-03 as local resemblance. CLOSED-05 through CLOSED-07 restrict the tested mechanisms. These related tests provide no independent confirmation of a directed update or paragraph restart.",
+      "evidence_gap": "Weak or differently transformed copying remains possible. GM1 transcription and page-start extensions and MU1 transcription and broader transformation extensions were not scored.",
+      "register_rows": [
+        "r16",
+        "r17",
+        "r35",
+        "r36",
+        "r79",
+        "r80",
+        "r81",
+        "r82",
+        "r83",
+        "r84",
+        "r138",
+        "r139",
+        "r346"
+      ],
+      "source_roots": [
+        "stage8_small_experiment_sequence_v0_1",
+        "gm1_paragraph_local_state_reset_v0_1",
+        "mu1_matched_directional_single_character_micro_update_v0_2",
+        "local_generation_step4c_v0_8",
+        "evidence_dependency_graph_v0_21",
+        "active_research_state_v1_76",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "abandoned_dormant_ideas_registry_v1_1"
+      ],
+      "graph_context_nodes": [
+        "SEQ-STAGE8",
+        "SEQ-GM1",
+        "SEQ-MU1"
+      ],
+      "graph_edges_within_set": [
+        7,
+        8
+      ],
+      "other_outgoing_edges": [
+        9,
+        10
+      ]
+    },
+    "L01": {
+      "issue": "BND6 — A single token between two drawings",
+      "preserved": "The 22 targets on ten bifolios already belonged to both parent samples. Ending superiority was .810 and opening superiority .608 descriptively. Their mean difference of +.202 missed the sign criterion (p=.0898). The registered precedence decision stands.",
+      "correction": "Separate the four possibilities in the original question from the difference the decision rule tested. Equal scores could mean two strong effects or two weak ones. Averages across targets also cannot identify which effects coincide on individual tokens.",
+      "downstream": "Retain WT-03’s COLLISION and post-BND6 limits and NOV26-R318. The token occupies both positions by definition. Whether it expresses both forms remains unresolved. Preserve BND4-S recurrence and BND3’s original first-resumption result with its Phase B sensitivity. CV-03 gives no universal reset. BND6 supplies no independent replication.",
+      "evidence_gap": "The missing comparison is the joint distribution of both scores on the same targets against paired controls, with uncertainty and a defined standard for calling either effect negligible.",
+      "register_rows": [
+        "r122",
+        "r119",
+        "r121",
+        "r185",
+        "r186"
+      ],
+      "source_roots": [
+        "bnd6_one_token_dual_role_collision_precedence_v0_1",
+        "post_BND6_collision_constraint_composition_synthesis_v0_1",
+        "bnd3_post_drawing_line_open_regime_transfer_v0_1",
+        "bnd4s_later_interruption_stop_regime_recurrence_v0_1",
+        "phaseB_core_robustness_integration_synthesis_v0_1",
+        "phaseB_core_robustness_results_v0_4_1",
+        "evidence_dependency_graph_v0_21",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "BOUND-BND6",
+        "OPEN-LO1",
+        "TERM-TC1",
+        "BOUND-BND3",
+        "BOUND-BND4S",
+        "ROBUST-PHASEB"
+      ],
+      "graph_edges_within_set": [
+        18,
+        20,
+        23,
+        24,
+        29,
+        45,
+        47,
+        50,
+        51
+      ],
+      "other_outgoing_edges": [
+        12,
+        19,
+        21,
+        22,
+        25,
+        28,
+        56,
+        63,
+        66
+      ]
+    },
+    "L02": {
+      "issue": "OPEN-04 — Language or notation",
+      "preserved": "CLOSED-14 and CLOSED-15 correctly record two implementation stops. B0 located 84 of 120 events. A0 recovered 322 pairs of crop records, but A1 achieved only 12 usable unique links in 48 attempts. Neither CR1 nor A2 ran.",
+      "correction": "No test compared rival groupings or discriminated language from notation. The parent question survives both route closures. Root 143 has no dedicated OPEN-04 node. The listed nodes identify related star studies only.",
+      "downstream": "Keep WT-03’s central alternatives open, including cipher and nonsemantic accounts. RS0’s comment-to-locus method cannot complete the historical crop links. URT-0 U3 supports a distinction between transcribed separator classes. VDI-1 establishes export provenance. Neither establishes historical units. CV-02 withdraws any earlier preference for the hybrid account.",
+      "evidence_gap": "No contrasting prediction ties either historical account to an independently identified sign grouping or marker effect. Even a complete coordinate list would leave that step outstanding.",
+      "register_rows": [
+        "r1",
+        "r147",
+        "r148",
+        "r149",
+        "r150",
+        "r151",
+        "r196",
+        "r200",
+        "r8",
+        "r9"
+      ],
+      "source_roots": [
+        "active_research_state_v1_15",
+        "open04_b0_scope_control_closeout_v0_1",
+        "open04_programme_a_crosswalk_feasibility_closeout_v0_2_1",
+        "abandoned_dormant_ideas_registry_v1_1",
+        "evidence_dependency_graph_v0_21",
+        "rs0_recipe_stars_visible_entry_paragraph_crosswalk_v0_1",
+        "unit_ontology_navigation_integration_v0_1",
+        "urt0_final_scientific_closeout_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "senior_december_08_research_evidence_v0_1",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "RS-DP1",
+        "RS-RS0"
+      ],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": [
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    "L03": {
+      "issue": "LC3 — Character count and physical ink width",
+      "preserved": "LC2 predicts the next-token stop from the preceding text. LC2B found no added benefit from the tested nonlength features after accounting for character mass. LC3 recovered nine usable groups against 24 required, including three of the 12 required close matches on character count.",
+      "correction": "The perfect descriptive visual score on nine groups cannot establish replication. Exact physical extent and its added value at comparable character counts remain untested at the intended scope. The inherited boxes located lines, not token endpoints.",
+      "downstream": "Retain FIND-LC2 and the Phase B robustness finding. Read WT-03’s extent or field budget as accumulated transcribed length wherever LC2 supplies the evidence. Phase C addressed measurement capability. MECH1-T2 compared ending forms conditional on stopping and settled neither mechanism. CV-03 keeps those outcomes separate.",
+      "evidence_gap": "The record lacks enough independently located prefix endpoints and matched controls at similar character counts to tell physical width apart from transcription length.",
+      "register_rows": [
+        "r145",
+        "r143",
+        "r144",
+        "r175",
+        "r190",
+        "r191"
+      ],
+      "source_roots": [
+        "lc3_visual_prefix_extent_pilot_v0_1",
+        "lc2_line_stop_trigger_discriminator_v0_1",
+        "evidence_dependency_graph_v0_21",
+        "phaseB_core_robustness_integration_synthesis_v0_1",
+        "phaseC_capability_integration_synthesis_v0_1",
+        "mech1_t2_unified_extent_vs_separate_closure_hazards_v0_1",
+        "mech0_mech1_integration_synthesis_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "TERM-LC3",
+        "TERM-LC2",
+        "TERM-TC1",
+        "CAP-PHASEC",
+        "MECH1-T2",
+        "ROBUST-PHASEB"
+      ],
+      "graph_edges_within_set": [
+        12,
+        13,
+        47,
+        48,
+        54,
+        55,
+        56,
+        66,
+        67
+      ],
+      "other_outgoing_edges": [
+        22,
+        23,
+        24,
+        25,
+        72
+      ]
+    },
+    "L04": {
+      "issue": "DP1 — Star centres, alternation and entry roles",
+      "preserved": "OBS-04 records exploratory dotted and plain runs with an f115r exception. Entry alignment reached .963. Five-state centre agreement reached .714 against .95 required. DP2 recovered agreement on pale centres alone among its three core features.",
+      "correction": "CLOSED-11 concerns reproducibility of the coding scheme. Independent alternation, f115r exception analysis, visual striping and association with text never ran. The earlier observation remains exploratory.",
+      "downstream": "Keep RS0’s structural distinction and the exploratory f116r overlap. Those use star locations without classifying centres. NOV26-R008 shows that paragraph alignment at f111v changes by edition. Read WT-03’s ENTRY_ROLE as a possible description. RS1–RS3 neither establish a third opening system nor prove ordinary openings equivalent to starred ones.",
+      "evidence_gap": "The missing evidence is an independently classified complete ordered run of centres, with uncertain cases retained, linked to specific entries for any text comparison.",
+      "register_rows": [
+        "r129",
+        "r130",
+        "r131",
+        "r13",
+        "r14",
+        "r132",
+        "r151",
+        "r152",
+        "r153",
+        "r154",
+        "r155",
+        "r324"
+      ],
+      "source_roots": [
+        "dp1_recipe_stars_annotation_reliability_v0_1_3",
+        "dp2_m1_compound_centre_morphology_calibration_v0_1",
+        "sidequests",
+        "abandoned_dormant_ideas_registry_v1_1",
+        "evidence_dependency_graph_v0_21",
+        "rs0_recipe_stars_visible_entry_paragraph_crosswalk_v0_1",
+        "rs1_star_entry_fam2_start_transfer_v0_1",
+        "rs2_star_entry_vs_ordinary_line_open_lo1_axis_v0_1",
+        "rs3_star_open_third_regime_reused_data_v0_1",
+        "f116r_register_to_running_text_forensic_synthesis_v0_1",
+        "post_RS_f116r_document_role_repertoire_synthesis_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "RS-DP1",
+        "RS-DP2",
+        "RS-RS0",
+        "RS-RS1",
+        "RS-RS2",
+        "RS-RS3",
+        "F116R-FORENSIC"
+      ],
+      "graph_edges_within_set": [
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "other_outgoing_edges": [
+        38,
+        39
+      ]
+    },
+    "L05": {
+      "issue": "Phase C — Locating lines and measuring tokens",
+      "preserved": "C1 v0.3 accepted 23 of 24 sequence locations. Initial C2 precision failed across 151 jointly accepted tokens. In R1 there were zero complete jointly grounded tokens, so endpoint precision could not be estimated. The measurement programme stopped as specified.",
+      "correction": "C2 v0.2 confirmation, C3 corridor measurement and Phase D manuscript testing did not run. No precise Phase D comparison can be recovered from this closeout. Failure to measure cannot decide whether available space matters.",
+      "downstream": "Keep WT-03’s post-Phase-C limit. SOB1’s recurring pre-obstacle association survives with magnitude sensitivity. MECH1-T1 used realized run size, not independently observed space. VMP-1 lacked eligible drawing pairs and VIGA failed broad detection. CV-06 and CV-08 preserve later gallows dimensions without certifying general token geometry or proving a clearance mechanism.",
+      "evidence_gap": "Line location, token identity, endpoint precision and writable space require separate evidence. No reliable joint token measurements or independent corridor comparison resolved physical capacity here.",
+      "register_rows": [
+        "r190",
+        "r191",
+        "r192",
+        "r193",
+        "r194",
+        "r123",
+        "r174",
+        "r187",
+        "r309",
+        "r311",
+        "r312",
+        "r397",
+        "r398"
+      ],
+      "source_roots": [
+        "phaseC_formal_closeout_v0_1",
+        "phaseC_capability_closeout_appendix_v0_1",
+        "phaseC_capability_integration_synthesis_v0_1",
+        "phaseC_C2_v0_2_final_disposition_v0_1",
+        "phaseC_formal_closeout_release_manifest_v0_1",
+        "phaseC_formal_closeout_reproducibility_check_v0_1",
+        "phaseC_formal_closeout_validation_v0_1",
+        "phaseC_lineage_manifest_v0_1",
+        "evidence_dependency_graph_v0_21",
+        "sob1_same_obstacle_yale_geometry_stop_recurrence_v0_1",
+        "phaseB_core_robustness_integration_synthesis_v0_1",
+        "mech1_t1_capacity_vs_first_interruption_v0_1",
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "CAP-PHASEC",
+        "TERM-LC3",
+        "BOUND-SOB1",
+        "ROBUST-PHASEB",
+        "MECH1-T1"
+      ],
+      "graph_edges_within_set": [
+        52,
+        55,
+        56
+      ],
+      "other_outgoing_edges": [
+        71
+      ]
+    },
+    "L06": {
+      "issue": "OPEN03 — How local is the repertoire?",
+      "preserved": "ZL exact-token accuracy was .579029, with a clustered interval of .532–.628, and RF accuracy was .612. ZL missed the .580 practical threshold by .000971. Three-layer profile accuracy was near chance. The registered decision stands.",
+      "correction": "A same-paragraph preference appeared in both transcriptions. Missing the required size does not show that preference is absent. Neither the exact-token contrast nor the near-null family comparison identifies a natural paragraph-sized unit.",
+      "downstream": "Keep CLOSED-13 and WT-03’s broad locality constraint R. Stage 7C inventory recognition survives. The practical miss in 7D motivated the smaller-scale comparison. NOV26-R117–118 and CV-03 retain nearby-line similarity without establishing copying direction or paragraph renewal. None of these sets a unique spatial scale.",
+      "evidence_gap": "The comparison alone cannot separate a paragraph boundary from graded distance. Evidence at matched distances on both sides of a paragraph break would address that distinction.",
+      "register_rows": [
+        "r146",
+        "r75",
+        "r76",
+        "r346"
+      ],
+      "source_roots": [
+        "open03_p1_paragraph_vs_page_repertoire_concentration_v0_1",
+        "stage7c_length_balanced_adjacency_disambiguation_v0_1",
+        "stage7d_cross_leaf_repertoire_localization_v0_1",
+        "evidence_dependency_graph_v0_21",
+        "gm1_paragraph_local_state_reset_v0_1",
+        "mu1_matched_directional_single_character_micro_update_v0_2",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "LOC-OPEN03",
+        "LOC-7C",
+        "LOC-7D",
+        "SEQ-GM1",
+        "SEQ-MU1"
+      ],
+      "graph_edges_within_set": [
+        5,
+        6
+      ],
+      "other_outgoing_edges": [
+        9,
+        10,
+        108
+      ]
+    },
+    "B01": {
+      "issue": "Plant resemblance and botanical identification",
+      "preserved": "Study A recovered proposed visual matches above chance in 162 tasks. VH1 described 56 of the 61 selected relations at component or multiple-component scope.",
+      "correction": "Root 384 explicitly changed the question. NOV26-R413 records zero external Study B comparisons. The 61 pairs were selected using the retrieval results.",
+      "downstream": "Retain FIND-PLANT-A1 and OBS-PLANT-VH1-COMPONENT-SCOPE. Use the matched features in text comparisons. Treat strength ratings as secondary given possible reviewer drift. Neither the roster nor VH1 supplies independent confirmation of species or names.",
+      "evidence_gap": "Botanical identity needs independent diagnostic evidence. Assigning a word to a plant would require a separate naming test.",
+      "register_rows": [
+        "r201",
+        "r202",
+        "r203",
+        "r204"
+      ],
+      "source_roots": [
+        "plant_visual_to_text_bridge_navigation_v0_1",
+        "plant_direct_retrieval_study_a_lineage_v0_1",
+        "plant_external_grounding_priority_v0_1",
+        "plant_visual_homology_vh1_closeout_v0_1",
+        "plant_vh1_cal1_description_calibration_diagnostic_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "active_research_state_v1_76",
+        "evidence_dependency_graph_v0_21"
+      ],
+      "graph_context_nodes": [
+        "PLANT-SOURCE-REGISTER",
+        "PLANT-DR-A1",
+        "PLANT-EXT-PRIORITY-61",
+        "PLANT-VH1-61"
+      ],
+      "graph_edges_within_set": [
+        126,
+        127,
+        128
+      ],
+      "other_outgoing_edges": [
+        129,
+        130
+      ]
+    },
+    "B02": {
+      "issue": "Whole plant passages and local labels",
+      "preserved": "TXT1 found no excess similarity between complete associated passages under its three representations and controls. The label study separately observed zero exact target hits in 20 comparisons versus two among 60 alternatives.",
+      "correction": "The v8.8.28 clarification identifies whole passages as the intended main text test. Label assignment was needed only for the later side tests. Three-layer scoring yielded a null on 14 tasks. Slot scoring had zero eligible tasks.",
+      "downstream": "Retain CLOSED-PLANT-TXT1 independently of label availability. Restrict CLOSED-PLANT-LABEL-SIDE-TESTS to the tested representations and eligible comparisons. Exclude the slot result from any count of negative findings.",
+      "evidence_gap": "No flower or head had a complete label comparison. No complete entry comparison existed. Other ways of linking pictures to text remain open.",
+      "register_rows": [
+        "r205",
+        "r206",
+        "r207",
+        "r208",
+        "r209",
+        "r210"
+      ],
+      "source_roots": [
+        "active_research_state_v1_76",
+        "evidence_dependency_graph_v0_21",
+        "plant_txt1_whole_unit_closeout_v0_1",
+        "plant_label_binding_geometry_closeout_v0_1",
+        "plant_label_exact20_closeout_v0_1",
+        "plant_external_grounding_family20_closeout_v0_1",
+        "plant_external_grounding_programme_closeout_v0_1",
+        "senior_november_reconciliation_evidence_v0_1"
+      ],
+      "graph_context_nodes": [
+        "PLANT-VH1-61",
+        "PLANT-TXT1-WHOLE",
+        "PLANT-LABEL-BIND20",
+        "PLANT-LABEL-EXACT20",
+        "PLANT-FAMILY20-SLOT",
+        "PLANT-FAMILY20-3L"
+      ],
+      "graph_edges_within_set": [
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "other_outgoing_edges": []
+    },
+    "B03": {
+      "issue": "A local label and prose recurrence",
+      "preserved": "The ZL reading of f102v1 contains okeody in two root labels and prose. One label differs in another transcription.",
+      "correction": "CV-07 records a specific locus. The earlier study counted target labels in corresponding query texts against three alternatives per task. A same-page observation uses a different comparison.",
+      "downstream": "Keep the f102v1 example as a candidate correspondence and preserve the measured zero in LABEL-EXACT20. Neither observation establishes that a spelling identifies a plant.",
+      "evidence_gap": "Independent evidence of shared reference and agreement on the disputed label are missing.",
+      "register_rows": [
+        "r201",
+        "r208",
+        "r389"
+      ],
+      "source_roots": [
+        "plant_label_exact20_closeout_v0_1",
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "PLANT-LABEL-EXACT20"
+      ],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "B04": {
+      "issue": "CAR design review and the later recovery",
+      "preserved": "CAR0 closed at design review. The August CAR-R1D1 parser stopped before scoring. The separate October CAR-R1D1R run improved held-out position prediction by 0.014475 nats per event across 18,983 events on 50 bifolios.",
+      "correction": "Read the graph and CAR_R1D1_note as August history. NOV26-R301 and R302 separate the abort and recovery. CV-04 supplies the current bounded answer.",
+      "downstream": "Retain the conclusion that exact spelling adds information beyond coarse R1 for this estimator. Exclude the abort from scientific counts. The recovery neither supplies the original CAR0 feasibility counts nor creates a second independent result.",
+      "evidence_gap": "Exact identity may stand in for omitted finer features. No historical carrier or mechanism was identified.",
+      "register_rows": [
+        "r224",
+        "r225",
+        "r226",
+        "r289"
+      ],
+      "source_roots": [
+        "car0_v0_4_fresh_br0_closeout_v0_1",
+        "car_r1d1_terminal_execution_closeout_v0_1",
+        "car_r1d1_design_review_lineage_v0_2",
+        "evidence_dependency_graph_v0_21",
+        "active_research_state_v1_76",
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1"
+      ],
+      "graph_context_nodes": [
+        "CAR0-FBR0-V04",
+        "CAR0-RECOVERY-STATUS",
+        "CRX0-CAR",
+        "CAR-R1D1-DESIGN",
+        "CAR-R1D1-EXEC-ABORT"
+      ],
+      "graph_edges_within_set": [
+        107,
+        110
+      ],
+      "other_outgoing_edges": [
+        75,
+        94
+      ]
+    },
+    "B05": {
+      "issue": "Exact spelling and terminal form",
+      "preserved": "TC1 recognized terminal position better from shared form than from identity alone. October CAR measured a gain for identity added to a coarse family in a three-position prediction.",
+      "correction": "VSYN-1 distinguishes the targets, baselines and scores. November character prediction uses bits per character, while CAR measured nats per event and TC1 compared ranking accuracy.",
+      "downstream": "Keep all three bounded comparisons. The CAR gain does not overturn TC1 or replicate the November predictor. LOC-7C supplies the family definition and adds no independent confirmation.",
+      "evidence_gap": "A common comparison with the same target, feature budget, physical holdout and score would be needed to rank these approaches.",
+      "register_rows": [
+        "r127",
+        "r289",
+        "r302",
+        "r352"
+      ],
+      "source_roots": [
+        "tc1_terminal_token_decomposition_v0_1",
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "evidence_dependency_graph_v0_21"
+      ],
+      "graph_context_nodes": [
+        "TERM-TC1",
+        "LOC-7C",
+        "CAR-R1D1-DESIGN"
+      ],
+      "graph_edges_within_set": [
+        108
+      ],
+      "other_outgoing_edges": [
+        5,
+        12,
+        22,
+        23,
+        24,
+        25,
+        47,
+        66,
+        110
+      ]
+    },
+    "B06": {
+      "issue": "PCAL instrument review and synthetic recovery",
+      "preserved": "The reviewed implementation failed readiness checks. The final proposed repairs were never activated. No synthetic bank was generated or scored.",
+      "correction": "The decision closed an implementation after repeated reviews. No experiment measured whether state and persistent identity could be separated under known synthetic truth.",
+      "downstream": "Preserve the terminal PCAL status and exclude it from scientific failures. October CAR measured position prediction on manuscript data and provides no validation of the PCAL instrument.",
+      "evidence_gap": "Recovery under known synthetic truth remains unmeasured. The proposed repair list supplies no observations.",
+      "register_rows": [
+        "r227",
+        "r228",
+        "r289"
+      ],
+      "source_roots": [
+        "pcal_syn_i0_recovered_lineage_v0_1",
+        "pcal_syn_i0_br4_review_closeout_v0_1",
+        "pcal_syn_i0_recovery_status_v0_4",
+        "pcal_syn_i0_terminal_branch_closeout_v0_1",
+        "active_research_state_v1_76",
+        "evidence_dependency_graph_v0_21",
+        "senior_postfreeze_october_evidence_v0_1"
+      ],
+      "graph_context_nodes": [
+        "CRX0-PCAL",
+        "PCAL-SYN-BR4",
+        "PCAL-SYN-BR5-LEDGER",
+        "PCAL-SYN-I0-CLOSEOUT"
+      ],
+      "graph_edges_within_set": [
+        102,
+        104,
+        105
+      ],
+      "other_outgoing_edges": [
+        74,
+        93,
+        103,
+        106
+      ]
+    },
+    "B07": {
+      "issue": "L06 recurrence and transcription stability",
+      "preserved": "The fixed family showed a Currier difference beyond coarse and fine position controls. The excess fell from 0.241 to 0.209 under finer control. Only 13 A lines qualified.",
+      "correction": "Both comparisons use the same occurrences. Broader exploratory hits weakened after removing L06. XTR1 projected 163 spans on 76 lines but never scored classification agreement.",
+      "downstream": "Retain FIND-SVR0-L06 as one result conditional on the Step4B family. Keep POS1 as a stronger control. Exclude a second replication, pooled significance, generalization to other families and any claim of demonstrated transcription stability.",
+      "evidence_gap": "The alternate readings have no scored exact-repeat versus varied-member decisions. Independent family support is also missing.",
+      "register_rows": [
+        "r238",
+        "r239",
+        "r240",
+        "r241",
+        "r242"
+      ],
+      "source_roots": [
+        "svr0_l06_residual_exact_echo_lineage_v0_1",
+        "elder_post_l06_mc1_pos1_conceptual_navigation_integration_v0_1",
+        "l06_treasure_chest_bank_v0_1",
+        "l06_cross_transcription_lock_test_design_v0_1",
+        "active_research_state_v1_76",
+        "evidence_dependency_graph_v0_21"
+      ],
+      "graph_context_nodes": [
+        "FOUND-TOK",
+        "FOUND-POS",
+        "SVR0-L06-RECON",
+        "SVR0-L06-MC1",
+        "SVR0-L06-POS1"
+      ],
+      "graph_edges_within_set": [
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "other_outgoing_edges": [
+        1,
+        2,
+        60,
+        114,
+        116,
+        117,
+        119,
+        120
+      ]
+    },
+    "B08": {
+      "issue": "Zodiac orientation and individual alignment",
+      "preserved": "The unmarked f73 registers admit 1,280 maps. All 58 scorable figure–star pairs share the same orientation. Mirroring reverses the sign.",
+      "correction": "Preserving both ring orientations leaves 320 maps in official page orientation, or 640 if global orientation transport is uncertain. The earlier symmetry count remains correct for the unmarked representation.",
+      "downstream": "Retain FIND-ZOD-F73-CHIRALITY as drawing orientation. The older claim of no handedness cue applies only to the unmarked model. No unique alignment, tracing, first slot, degree assignment or reading direction follows.",
+      "evidence_gap": "The historical parallels fixed no seam or cross-ring phase. A specific slot assignment would require an independent landmark.",
+      "register_rows": [
+        "r94",
+        "r95",
+        "r220",
+        "r221",
+        "r222",
+        "r223"
+      ],
+      "source_roots": [
+        "sidequests",
+        "zodiac_correspondence_identifiability_closeout_v0_1",
+        "zodiac_external_anchor_and_f73_chirality_closeout_v0_1",
+        "evidence_dependency_graph_v0_21",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "ZOD-IDENT-CLOSEOUT",
+        "ZOD-F73-CHIRALITY"
+      ],
+      "graph_edges_within_set": [
+        112
+      ],
+      "other_outgoing_edges": []
+    },
+    "B09": {
+      "issue": "Windwheel geometry and reading key",
+      "preserved": "The f69r census gives 44 lanes, including 22 text records. GW5 found no reliable sorting of the tested spellings by scaffold class. MS17 supplies a historical wind diagram.",
+      "correction": "The verified comparison is 46 roundels versus 44 lanes. Neither 22 adjacent pairs nor the sum of sixteen outer and six central labels provides a demonstrated indexing key.",
+      "downstream": "Retain OBS-GW-MS17-COMP as genre context. Preserve GW5 at its spelling scope. The comparator supplies no independent confirmation of a wind-name assignment, and pigment cannot be assumed to have guided writing.",
+      "evidence_gap": "No source fixes a direction-to-record correspondence or establishes when the relevant pigment was applied relative to the writing.",
+      "register_rows": [
+        "r102",
+        "r161",
+        "r211",
+        "r212",
+        "r213",
+        "r214",
+        "r215",
+        "r216"
+      ],
+      "source_roots": [
+        "sidequests",
+        "gw_f69r_windwheel_closeout_v1_0",
+        "f69r_ms17_f40v_external_windwheel_anchor_audit_v0_1",
+        "production_order_evidence_v0_1",
+        "production_time_visual_state_chronology_firewall_v0_1",
+        "active_research_state_v1_76",
+        "evidence_dependency_graph_v0_21"
+      ],
+      "graph_context_nodes": [
+        "PROD-01",
+        "GW-F69R",
+        "GW-MS17-COMP"
+      ],
+      "graph_edges_within_set": [
+        111,
+        113
+      ],
+      "other_outgoing_edges": [
+        30,
+        31,
+        32,
+        57
+      ]
+    },
+    "M01": {
+      "issue": "ASE model comparison",
+      "preserved": "F2-01 failed during construction. Of 15 adapted models, only F6-04 faced manuscript tests. Two others faced historical searches alone. Twelve faced neither.",
+      "correction": "Seven of 75 prospective predictions were tested. The three contradictions T06, T07 and T12 share one evidence source. T07 alone disqualifies the fixed F6-04 version. T08 retains narrow support for multiple continuations.",
+      "downstream": "Retain FIND-ASE5-F6-04-COLLISION and CLOSED-ASE5-F6-04-EXACT. The terminal decision supersedes earlier ASE-6 eligibility. No ranking, count of 14 survivors or preference for a historical family follows. WT-03 stays open.",
+      "evidence_gap": "Forty-two predictions lacked evidence and 26 lacked usable measurement definitions. The available outcomes cannot identify which model needs the fewest additions.",
+      "register_rows": [
+        "r278",
+        "r279",
+        "r281",
+        "r282",
+        "r283",
+        "r284",
+        "r285",
+        "r286",
+        "r287",
+        "r288"
+      ],
+      "source_roots": [
+        "ase_programme_terminal_closeout_v0_1",
+        "ase5_8_deterministic_collision_consolidation_and_final_freeze_v0_1",
+        "ase5_7_cross_donor_fairness_dependency_interpretation_audit_v0_1",
+        "ase5_5_kill_reclassification_and_claim_boundary_propagation_v0_1",
+        "ase5_4_result_M01_f6_04_manuscript_v0_1",
+        "ase3_6_final_ASE3_freeze_v0_1",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "M02": {
+      "issue": "Notation and language",
+      "preserved": "N1 and N7 support local repertoire effects. N3 distinguishes labels from prose in its original comparison. N2 and N5 lack the predicted effects. N4 and N6 remain mixed.",
+      "correction": "Read the earlier claim that notation gained support as compatibility with shared features. Phase B reused the manuscript. N1 lacked data in both ambiguity-excluded views. N3 reversed in some RF block omissions.",
+      "downstream": "Keep WT-03’s language versus notation question open. FAM1 excludes its particular selector and FAM2 preserves paragraph-opening classification. Both follow the same branch. Neither establishes notation as dominant.",
+      "evidence_gap": "A discriminating observation would have to differ under explicitly specified notation and language models. Both can reproduce role-dependent spelling.",
+      "register_rows": [
+        "r1",
+        "r124",
+        "r125",
+        "r188",
+        "r189",
+        "r243",
+        "r244",
+        "r245",
+        "r246",
+        "r247",
+        "r248",
+        "r249",
+        "r250"
+      ],
+      "source_roots": [
+        "notation_branch_N0_N7_full_synthesis_v0_1",
+        "notation_branch_evidence_vs_promotion_governance_v0_1",
+        "evidence_dependency_graph_v0_21",
+        "phaseB_core_robustness_results_v0_4_1",
+        "fam1_rc_context_conditioned_family_member_selection_v0_1",
+        "fam2_open_paragraph_opening_surface_routing_v0_1",
+        "active_research_state_v1_76",
+        "frontier_historical_equivalence_red_thread_discussion_v0_1"
+      ],
+      "graph_context_nodes": [
+        "NOT-N0N7",
+        "CTX-FAM1",
+        "OPEN-FAM2",
+        "ROBUST-PHASEB"
+      ],
+      "graph_edges_within_set": [
+        14,
+        15,
+        44,
+        53
+      ],
+      "other_outgoing_edges": [
+        16,
+        17,
+        56
+      ]
+    },
+    "M03": {
+      "issue": "OPEN-04 feasibility and later star studies",
+      "preserved": "B0 located 84 of 120 events confidently. A1 yielded 12 usable unique mappings in 48 cases. The separate RS0 comparison showed that visible star entries can subdivide paragraphs.",
+      "correction": "Keep CLOSED-14 and CLOSED-15 as feasibility stops. Neither competing token groupings nor the planned A2 causal question reached scoring. RS0 used a narrower linkage and cannot supply the missing original crop identities.",
+      "downstream": "Retain the WT-03 distinction between entry markers and token-opening behavior. RS1–RS3 did not establish a third opening regime. The f116r lead uses that visible segmentation. None resolves OPEN-04 or transfers a negative to sign grouping.",
+      "evidence_gap": "The original mapping and the rival predictions remain separate requirements. Even perfect registration would not distinguish the two proposed systems by itself.",
+      "register_rows": [
+        "r1",
+        "r147",
+        "r148",
+        "r149",
+        "r150",
+        "r151",
+        "r152",
+        "r153",
+        "r154"
+      ],
+      "source_roots": [
+        "active_research_state_v1_15",
+        "open04_b0_scope_control_closeout_v0_1",
+        "open04_programme_a_crosswalk_feasibility_closeout_v0_2_1",
+        "rs0_recipe_stars_visible_entry_paragraph_crosswalk_v0_1",
+        "rs1_star_entry_fam2_start_transfer_v0_1",
+        "rs2_star_entry_vs_ordinary_line_open_lo1_axis_v0_1",
+        "rs3_star_open_third_regime_reused_data_v0_1",
+        "evidence_dependency_graph_v0_21",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [
+        "RS-RS0",
+        "RS-RS1",
+        "RS-RS2",
+        "RS-RS3",
+        "F116R-FORENSIC"
+      ],
+      "graph_edges_within_set": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "other_outgoing_edges": [
+        38,
+        39
+      ]
+    },
+    "M04": {
+      "issue": "Historical notation analogies",
+      "preserved": "Documented historical systems combine visual features or require trained knowledge. P07 and P09 constrain specific progress and penultimate-change predictions. The pitch-order result depends on representation.",
+      "correction": "CAL4 stopped on specificity before Voynich scoring. The separate height pilot failed to recover stable levels on six sheets. These findings cannot reject every notation model or assign musical values.",
+      "downstream": "Retain CV-05 and the historical precedents. Keep P04, P16, P17 and P18 as unactivated proposals. A missing penultimate shift leaves P16 group conservation untested. The ancestry hypothesis carries no new weight.",
+      "evidence_gap": "Operational resemblance alone cannot identify borrowing. A conserved total would require an independently specified grouping and predictions of compensating changes.",
+      "register_rows": [
+        "r254",
+        "r258",
+        "r260",
+        "r263",
+        "r264",
+        "r265",
+        "r268",
+        "r269",
+        "r270",
+        "r305",
+        "r306",
+        "r307",
+        "r386",
+        "r387",
+        "r390"
+      ],
+      "source_roots": [
+        "cross_domain_medieval_notation_adaptation_audit_v0_1",
+        "notation_adaptation_collision_matrix_v0_1",
+        "notational_architecture_ancestry_hypothesis_v0_1",
+        "mensural_notation_comparator_v1",
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "M05": {
+      "issue": "MGML1 and the minimum working generator",
+      "preserved": "None of ten development configurations met all robustness requirements simultaneously. The interface ran and the scoring checks were completed. GM1 and MU1 shaped the design.",
+      "correction": "Preserve CLOSED-09 as a development result. No sealed evaluation, document-position extension or payload recovery ran. A reader trace that survives deletion does not establish recovery.",
+      "downstream": "Do not combine MGML1 with its design inputs as independent failures or use it to restore the old 4F preference for a meaningful hybrid withdrawn in CV-02. The smallest human-operable mechanism remains unknown.",
+      "evidence_gap": "No candidate advanced to a generalization test. Minimality needs comparison against smaller alternatives, and practical use requires a separately demonstrated reader task.",
+      "register_rows": [
+        "r38",
+        "r41",
+        "r138",
+        "r139",
+        "r176",
+        "r177",
+        "r178",
+        "r179",
+        "r180",
+        "r181",
+        "r182"
+      ],
+      "source_roots": [
+        "mgml1_phase1_development_tuning_closeout_v0_1",
+        "minimal_goblin_mechanism_ladder_v0_1",
+        "minimal_goblin_mechanism_status_v5_6",
+        "evidence_dependency_graph_v0_21",
+        "active_research_state_v1_76",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "senior_november_reconciliation_evidence_v0_1"
+      ],
+      "graph_context_nodes": [
+        "SEQ-GM1",
+        "SEQ-MU1",
+        "SEQ-MGML1"
+      ],
+      "graph_edges_within_set": [
+        9,
+        10
+      ],
+      "other_outgoing_edges": []
+    },
+    "M06": {
+      "issue": "Persistent content and the research pause",
+      "preserved": "Role, position and local repertoire help predict written forms. URT-0 U3 distinguishes two separator classes under one transcription and grouping method. MECH0-T02 predicts surface roles for previously unseen forms.",
+      "correction": "Use these as observations about forms. Neither a common underlying item nor a rule converting that item into writing has been identified. TG-CONV contributes a conceptual synthesis only.",
+      "downstream": "Keep WT-03’s proposed separation of content from rendering hypothetical. CV-09 and the pause remain intact. A conditioned process without persistent content remains possible. The pause does not prove exhaustion of every route or absence of meaning.",
+      "evidence_gap": "An independent constraint must identify what stays the same as expression changes, or distinguish that account from selection of whole forms in context.",
+      "register_rows": [
+        "r19",
+        "r171",
+        "r196",
+        "r197",
+        "r199",
+        "r200",
+        "r259",
+        "r378"
+      ],
+      "source_roots": [
+        "frontier_pause_missing_carrier_synthesis_v0_1",
+        "frontier_historical_equivalence_red_thread_discussion_v0_1",
+        "urt0_final_scientific_closeout_v0_1",
+        "mech0_t02_unseen_rare_form_event_compression_v0_1",
+        "tg_conv_authoritative_corpus_registration_v0_2",
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "active_research_state_v1_76",
+        "evidence_dependency_graph_v0_21"
+      ],
+      "graph_context_nodes": [
+        "MECH0-T02",
+        "CRX0-TG"
+      ],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": [
+        69,
+        73,
+        92
+      ]
+    },
+    "M07": {
+      "issue": "Historical equivalence of occurrences",
+      "preserved": "The f57v correspondences, f49v variable positions and f102v1 label and prose recurrences identify places to examine. The masked cases and transfer checks retain their specific outcomes.",
+      "correction": "Use the corrective discussion in root 615. Root 609 remains historical provenance. Failed predictions, missing validation and mixed transfer results do not demonstrate a single hidden cause of earlier difficulties.",
+      "downstream": "Retain CV-07 and the December observations at the level of visible correspondence. Equivalence for the maker or user remains unassessed. No earlier negative is reversed and no unique project bottleneck is established.",
+      "evidence_gap": "Evidence independent of the similarity used to select a pair must show what a maker or user could change without changing its function. A matched location alone cannot establish this.",
+      "register_rows": [
+        "r19",
+        "r10",
+        "r11",
+        "r12",
+        "r379",
+        "r380",
+        "r382",
+        "r389"
+      ],
+      "source_roots": [
+        "frontier_historical_equivalence_red_thread_discussion_v0_1",
+        "historical_equivalence_red_thread_synthesis_v0_1",
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "senior_december_08_research_evidence_v0_1",
+        "active_research_state_v1_76"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "D01": {
+      "issue": "CAL4 specificity and manuscript scoring",
+      "preserved": "CAL2 and CAL3 found context effects in known chant. After the technical refusal, the CAL4 replacement passed the chant check and triggered 17 of 43 gating controls after Holm adjustment.",
+      "correction": "Specificity failed before any Voynich score. NOV26-R303 and R304 distinguish the technical stop from the completed control test. The original boundary-information result stands.",
+      "downstream": "CV-05 retains an open manuscript question. The pitch-order pilot followed CAL4 but measured a different feature. Its v101 score of 27.52 points, the six-sheet height result and readable external ciphers neither repair CAL4 nor collectively rule out notation.",
+      "evidence_gap": "No qualified discriminator with a manuscript score. A smaller control set can conceal false positives, as noted in NOV26-R021.",
+      "register_rows": [
+        "r303",
+        "r304",
+        "r305",
+        "r306",
+        "r386",
+        "r387",
+        "r390"
+      ],
+      "source_roots": [
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "D02": {
+      "issue": "Recovered spelling prediction and the original abort",
+      "preserved": "The August attempt produced no scientific score. The separate October recovery improved position prediction by 0.014475 nats per event over coarse R1 across 18,983 events on 50 bifolios.",
+      "correction": "The graph describes the August event. Its unanswered status belongs to that attempt. October answered the bounded contrast. The effect could reflect finer form omitted by R1.",
+      "downstream": "CV-04 may retain the positive recovery alongside the abort. Keep TC1 terminal-form description and November next-character prediction separate. Neither replicates this exact position target or establishes that exact spellings carry meaning.",
+      "evidence_gap": "No independently grounded item identity or comparison that uniquely separates fine graphical form from a lexical role.",
+      "register_rows": [
+        "r226",
+        "r289",
+        "r302",
+        "r352"
+      ],
+      "source_roots": [
+        "car_r1d1_design_review_lineage_v0_2",
+        "car_r1d1_terminal_execution_closeout_v0_1",
+        "evidence_dependency_graph_v0_21",
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1"
+      ],
+      "graph_context_nodes": [
+        "CAR-R1D1-DESIGN",
+        "CAR-R1D1-EXEC-ABORT"
+      ],
+      "graph_edges_within_set": [
+        110
+      ],
+      "other_outgoing_edges": []
+    },
+    "D03": {
+      "issue": "Predictive improvement and rule recovery",
+      "preserved": "The November predictor gained 0.01414 bits per character against B on 15 sheets. C-minus retained 96.1% of the point gain. Interior-letter identity contributed most.",
+      "correction": "The registered 0.020 practical standard and raw-ZL coverage gate were not cleared. The added sharing interval spans zero. Changing profile weights follow cumulative evidence, without an explicit transition rule.",
+      "downstream": "CV-04 records useful prediction. CV-09 leaves historical production and reading rules unresolved. EER-P04 measures different model-specific positional residuals. Those residuals supply no independent confirmation of a hidden state or the withdrawn Step 4F historical preference.",
+      "evidence_gap": "The matched prefix-transfer proposal NOV26-R222 lacks eligible new material. Predictive fit alone cannot distinguish mechanisms with the same observable output.",
+      "register_rows": [
+        "r41",
+        "r352",
+        "r353",
+        "r354",
+        "r355",
+        "r356",
+        "r357",
+        "r358",
+        "r359"
+      ],
+      "source_roots": [
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "senior_external_evidence_reconciliation_eer1_v0_1"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "D04": {
+      "issue": "Earlier lines and the biological subgroup",
+      "preserved": "Stage 3 outperformed its n-gram controls. Every evaluation sheet favored within-line prediction. The separate implementation also favored it overall.",
+      "correction": "On the same 708 biological start characters from two sheets, cross minus within is −0.0567 bits in Grok and +0.0267 in Stage 3. The model comparison shares preparation and physical sheets.",
+      "downstream": "CV-04 retains an architecture-specific penalty. Restrict the subgroup benefit to its implementation. A distant-opening restoration task and the separate opener forecast in EER-P05 cannot establish general cross-line independence or a reading rule.",
+      "evidence_gap": "The subgroup has two sheets and lacks paired Grok character losses. No general absence of earlier-line information was tested.",
+      "register_rows": [
+        "r360",
+        "r361",
+        "r362",
+        "r363",
+        "r364",
+        "r371"
+      ],
+      "source_roots": [
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "senior_external_evidence_reconciliation_eer1_v0_1"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "D05": {
+      "issue": "Separator classes and historical sign grouping",
+      "preserved": "URT0-U3 recovered different crossing rates at erased uncertain and certain separators, 21.41% and 2.62%. U1 missed robustness and U2 missed depth. The f75v/f80v split example depends on the reading.",
+      "correction": "The Roles and Layout census tested recurrence with a changed split. Excluding discovery sheets produced zero four-versus-five matches in ZL and IT. All 199 strict shuffles also yielded zero. Two shorter edge cases appeared only in IT.",
+      "downstream": "Retain graded editorial distinctions for boundary-sensitive work. The zero census does not select correct groupings. NOV26-R015/016 describe physical gap associations with editorial labels. EER-S05 corrects one scan row and cannot certify aggregate gap estimates.",
+      "evidence_gap": "No independent criterion chooses between rival historical groupings. A change in transcribed boundaries, a change in photographed spacing and a change in historical unit are distinct observations.",
+      "register_rows": [
+        "r196",
+        "r197",
+        "r198",
+        "r199",
+        "r200",
+        "r317",
+        "r330",
+        "r331",
+        "r375"
+      ],
+      "source_roots": [
+        "unit_ontology_navigation_integration_v0_1",
+        "urt0_final_scientific_closeout_v0_1",
+        "urt0_u1_non_scientific_consistency_audit_v0_1",
+        "senior_november_reconciliation_evidence_v0_1",
+        "senior_late_november_december_research_v0_1",
+        "senior_external_evidence_reconciliation_eer1_v0_1"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "D06": {
+      "issue": "Restoration, class transfer and item equivalence",
+      "preserved": "Two flanks improved top-five restoration by 0.88 points. Artificial line joining reached 69.1% with edge spelling. The named f84r returns survive in part across editions.",
+      "correction": "Literal cross-sheet returns hit three times against 3.56 expected. Same-page successes share a reciprocal pair. Only four strict plant puzzles qualified. Class transfer failed under the specified procedure. Blind pairing was weak even on known English relations.",
+      "downstream": "Restrict Grammar of Writing and CV-07 to observed correspondences. These dependent tests neither demonstrate the same item changing form nor establish that such changes are absent. The later English same-form versus tense difference remains unresolved.",
+      "evidence_gap": "The truth criteria differ between languages. Historical item identity independent of the visible spelling is missing.",
+      "register_rows": [
+        "r365",
+        "r367",
+        "r368",
+        "r369",
+        "r370",
+        "r371",
+        "r372",
+        "r373",
+        "r376",
+        "r377",
+        "r378",
+        "r379",
+        "r380"
+      ],
+      "source_roots": [
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "D07": {
+      "issue": "Gallows construction, opening preference and transfer",
+      "preserved": "All eight graphic combinations occur. Same-frame opening-line odds favor one leg by 6.48. Loop odds are 1.84, chiefly k/t. Only 15 occurrences support the bench contrast.",
+      "correction": "The known ciphers motivated construction comparisons. Similar feature combinations do not transfer their values. Matching written frames does not fix the underlying item.",
+      "downstream": "CV-06 retains position-sensitive usage and unresolved bench choice. The variable-position study found four recurrent f/p frames versus 4.11 shuffled and 56/166 grouped k/t quartets versus 61.17 expected. Those are different endpoints and do not overturn the opening association or establish a shared selector.",
+      "evidence_gap": "No independent correspondence establishes reading values or explains why a particular member was chosen.",
+      "register_rows": [
+        "r10",
+        "r12",
+        "r390",
+        "r392",
+        "r393",
+        "r394",
+        "r395",
+        "r396"
+      ],
+      "source_roots": [
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "senior_december_08_research_evidence_v0_1"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "D08": {
+      "issue": "Gallows clearance and occupied space",
+      "preserved": "Of 60 matched occurrences, 55 were measurable. One-legged forms were taller in 20/22 pairs and reached farther left in 21/22. Both readings found only two-legged forms at ten tight sites.",
+      "correction": "Neither reading supplied a close-clearance pair confirmed by both. Continuous adjusted odds differed, 0.50 versus 1.47. Completed marks measure occupied space, which could have been reserved.",
+      "downstream": "Keep physical accommodation as an alternative in CV-06. CV-08 still limits general geometry claims. These selected measurements cannot retroactively qualify Phase C endpoints, supply VMP’s missing pairs or clear VIGA detection.",
+      "evidence_gap": "No agreed close comparison separates paragraph position from available space, and the prior state of the gap is unknown.",
+      "register_rows": [
+        "r191",
+        "r193",
+        "r309",
+        "r311",
+        "r312",
+        "r394",
+        "r397",
+        "r398"
+      ],
+      "source_roots": [
+        "evidence_dependency_graph_v0_21",
+        "phaseC_formal_closeout_v0_1",
+        "senior_postfreeze_october_evidence_v0_1",
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1"
+      ],
+      "graph_context_nodes": [
+        "CAP-PHASEC"
+      ],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "D09": {
+      "issue": "Concealed position versus concealed value",
+      "preserved": "At f57v, masked flanks locate four corresponding places. Variable Positions found two qualifying displays in 58 eligible runs. The f76r location was identified even though the predicted figure eight was wrong.",
+      "correction": "The ring halves and positions vary together. ZL gives f/f/p/p and v101 f/w/g/g. The first eligible flanks-only prose reveal was cthor, outside the proposed pair. Ring-order matches were o/l in 4,415 of 4,416 cases.",
+      "downstream": "Retain CV-07 localization and the December display observation. Limit the negative transfer finding to tested sequences. Neither an inventory function nor skilled reading requires successful arbitrary next-word prediction.",
+      "evidence_gap": "No independently anchored repetition separates diagram sector from position or provides a verified common value.",
+      "register_rows": [
+        "r10",
+        "r11",
+        "r12",
+        "r382"
+      ],
+      "source_roots": [
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "senior_december_08_research_evidence_v0_1"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "D10": {
+      "issue": "Marginal alignment and the annotation alternative",
+      "preserved": "At f49v, 26 countable marks align with 26 prose lines. The largest gap coincides at lines 13–14. Only one of five repeated slots has unanimous line role, versus one and two after shifts.",
+      "correction": "MRT-1 qualifies the earlier 3/11/18 display count. Including the faint curve yields 3/11/19 but breaks the second run and creates 27 marks beside 26 lines. Both readings remain recorded.",
+      "downstream": "Retain placement and lack of a consistent paragraph-role selector. Do not transfer marginal repetition to running-text rules. Indexing and later annotation remain possible. The f76r comparison cites prior work. A new full comparison and prospective MRT prediction were not established.",
+      "evidence_gap": "No independent text-content prediction, date, writer or secure classification of the curve. The separate f76r variable-position reveal did not test all 29 lines.",
+      "register_rows": [
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r10",
+        "r11"
+      ],
+      "source_roots": [
+        "senior_december_08_research_evidence_v0_1"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    },
+    "D11": {
+      "issue": "VoynichDuctus provenance and boundary independence",
+      "preserved": "VDI-1 confirmed the four pinned archives and 229 members, traced all 37,601 exported spellings and replayed 5,670 standard line boxes. Another 99 boxes required fitted transforms.",
+      "correction": "EVA affects upstream boundaries and downstream labels. Direct literal-EVA control of final clustering was not established. Refinement retains 15,115 stale dimensions. Neural line indices use a filtered crop list. Catalogue incidence needs page-level reconstruction.",
+      "downstream": "CV-08 retains these tools for locating and comparing candidate shapes. No independent alphabet, historical pen motion or segmentation accuracy follows. OCR localization of the f102v1 example adds no independent confirmation of its label reading.",
+      "evidence_gap": "Independent image registration and accuracy on unseen physical sheets remain unverified. The 176 straightforward sides are a prospective frame only. VDI-2 was not activated.",
+      "register_rows": [
+        "r8",
+        "r9",
+        "r388",
+        "r389",
+        "r391"
+      ],
+      "source_roots": [
+        "senior_late_november_december_research_v0_1",
+        "senior_postfreeze_current_scientific_view_v0_1",
+        "senior_december_08_research_evidence_v0_1"
+      ],
+      "graph_context_nodes": [],
+      "graph_edges_within_set": [],
+      "other_outgoing_edges": []
+    }
+  },
+  "selected_downstream_paths": [
+    {
+      "subject": "Single-peak implementation",
+      "edge_refs": [
+        {
+          "edge": 2,
+          "from": "FOUND-TOK",
+          "to": "TERM-TC1",
+          "type": "REPRESENTATION_INHERITANCE"
+        },
+        {
+          "edge": 60,
+          "from": "FOUND-TOK",
+          "to": "MECH0-T02",
+          "type": "REPRESENTATION_INHERITANCE"
+        },
+        {
+          "edge": 117,
+          "from": "FOUND-TOK",
+          "to": "SVR0-L05-RECON",
+          "type": "REPRESENTATION_INHERITANCE"
+        },
+        {
+          "edge": 120,
+          "from": "FOUND-TOK",
+          "to": "SVR0-L05-MC1",
+          "type": "REPRESENTATION_INHERITANCE"
+        },
+        {
+          "edge": 121,
+          "from": "FOUND-TOK",
+          "to": "SVR0-L06-RECON",
+          "type": "REPRESENTATION_INHERITANCE"
+        },
+        {
+          "edge": 123,
+          "from": "FOUND-TOK",
+          "to": "SVR0-L06-MC1",
+          "type": "REPRESENTATION_INHERITANCE"
+        },
+        {
+          "edge": 124,
+          "from": "SVR0-L06-MC1",
+          "to": "SVR0-L06-POS1",
+          "type": "PROSPECTIVE_SAME_MANUSCRIPT_CONFOUND_STRENGTHENING"
+        },
+        {
+          "edge": 132,
+          "from": "PLANT-LABEL-BIND20",
+          "to": "PLANT-FAMILY20-SLOT",
+          "type": "MEASUREMENT_DEPENDENCY"
+        },
+        {
+          "edge": 133,
+          "from": "PLANT-LABEL-BIND20",
+          "to": "PLANT-FAMILY20-3L",
+          "type": "MEASUREMENT_DEPENDENCY"
+        }
+      ],
+      "november_crosswalk": [
+        "NOV26-R113",
+        "NOV26-R114",
+        "NOV26-R115"
+      ],
+      "notes": [
+        "E01",
+        "E02",
+        "B02",
+        "B07"
+      ],
+      "disposition": "The graph records method reuse. R113 separately identifies BND2 target and control eligibility. Keep the historical parser for old rosters. No replacement eligibility claim. Zero of 88 family judgments changed in the existing Step 4D replay."
+    },
+    {
+      "subject": "Scope of a location effect",
+      "edge_refs": [
+        {
+          "edge": 3,
+          "from": "LOC-7A",
+          "to": "LOC-7B",
+          "type": "ADAPTIVE_FOLLOW_UP"
+        },
+        {
+          "edge": 4,
+          "from": "LOC-7B",
+          "to": "LOC-7C",
+          "type": "ADAPTIVE_FOLLOW_UP"
+        },
+        {
+          "edge": 5,
+          "from": "LOC-7C",
+          "to": "LOC-7D",
+          "type": "ADAPTIVE_FOLLOW_UP"
+        },
+        {
+          "edge": 6,
+          "from": "LOC-7D",
+          "to": "LOC-OPEN03",
+          "type": "ADAPTIVE_FOLLOW_UP"
+        },
+        {
+          "edge": 108,
+          "from": "LOC-7C",
+          "to": "CAR-R1D1-DESIGN",
+          "type": "FIXED_R1_LINEAGE_CONTEXT"
+        }
+      ],
+      "november_crosswalk": [
+        "NOV26-R223",
+        "NOV26-R224",
+        "NOV26-R302"
+      ],
+      "notes": [
+        "E06",
+        "E07",
+        "L06",
+        "B05"
+      ],
+      "disposition": "Recognition, repertoire, transfer and paragraph concentration have different outcomes. CAR uses inherited categories for a different prediction. Neither transfer failure nor CAR success changes earlier observations."
+    },
+    {
+      "subject": "Direction and generator feasibility",
+      "edge_refs": [
+        {
+          "edge": 7,
+          "from": "SEQ-STAGE8",
+          "to": "SEQ-GM1",
+          "type": "ADVERSARIAL_FOLLOW_UP"
+        },
+        {
+          "edge": 8,
+          "from": "SEQ-STAGE8",
+          "to": "SEQ-MU1",
+          "type": "ADVERSARIAL_FOLLOW_UP"
+        },
+        {
+          "edge": 9,
+          "from": "SEQ-GM1",
+          "to": "SEQ-MGML1",
+          "type": "DESIGN_CONTEXT"
+        },
+        {
+          "edge": 10,
+          "from": "SEQ-MU1",
+          "to": "SEQ-MGML1",
+          "type": "DESIGN_CONTEXT"
+        }
+      ],
+      "november_crosswalk": [
+        "NOV26-R117",
+        "NOV26-R118",
+        "NOV26-R123",
+        "NOV26-R129"
+      ],
+      "notes": [
+        "E08",
+        "M05"
+      ],
+      "disposition": "Control failures restrict particular update rules. They do not establish a unique hybrid. No evaluation of the discarded development candidates occurred."
+    },
+    {
+      "subject": "Line roles and single-token collision",
+      "edge_refs": [
+        {
+          "edge": 16,
+          "from": "OPEN-FAM2",
+          "to": "BOUND-BND2",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 18,
+          "from": "OPEN-LO1",
+          "to": "BOUND-BND3",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 19,
+          "from": "OPEN-LO1",
+          "to": "BOUND-BND4O",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 20,
+          "from": "OPEN-LO1",
+          "to": "BOUND-BND6",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 22,
+          "from": "TERM-TC1",
+          "to": "BOUND-BND1",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 23,
+          "from": "TERM-TC1",
+          "to": "BOUND-BND4S",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 24,
+          "from": "TERM-TC1",
+          "to": "BOUND-BND6",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 28,
+          "from": "BOUND-BND3",
+          "to": "BOUND-BND4O",
+          "type": "TARGET_POPULATION_EXTENSION"
+        },
+        {
+          "edge": 29,
+          "from": "BOUND-BND3",
+          "to": "BOUND-BND6",
+          "type": "TARGET_POPULATION_OVERLAP"
+        },
+        {
+          "edge": 50,
+          "from": "BOUND-BND3",
+          "to": "ROBUST-PHASEB",
+          "type": "INTERNAL_ROBUSTNESS_REVALIDATION"
+        },
+        {
+          "edge": 51,
+          "from": "BOUND-BND4S",
+          "to": "ROBUST-PHASEB",
+          "type": "INTERNAL_ROBUSTNESS_REVALIDATION"
+        },
+        {
+          "edge": 63,
+          "from": "BOUND-BND3",
+          "to": "MECH1-T1",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 64,
+          "from": "BOUND-BND4O",
+          "to": "MECH1-T1",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 71,
+          "from": "MECH1-T1",
+          "to": "MECH-SYN",
+          "type": "EXPLANATORY_RANKING"
+        }
+      ],
+      "november_crosswalk": [
+        "NOV26-R111",
+        "NOV26-R313",
+        "NOV26-R314",
+        "NOV26-R315",
+        "NOV26-R316",
+        "NOV26-R317",
+        "NOV26-R318",
+        "NOV26-R407"
+      ],
+      "notes": [
+        "L01",
+        "M02",
+        "L05"
+      ],
+      "disposition": "Use the same-token comparison as reused evidence. No four-way answer, direct first-versus-later difference or inferred causal priority follows."
+    },
+    {
+      "subject": "Length, geometry and line endings",
+      "edge_refs": [
+        {
+          "edge": 11,
+          "from": "TERM-LC1",
+          "to": "TERM-TC1",
+          "type": "ADAPTIVE_FOLLOW_UP"
+        },
+        {
+          "edge": 12,
+          "from": "TERM-TC1",
+          "to": "TERM-LC2",
+          "type": "ADAPTIVE_FOLLOW_UP"
+        },
+        {
+          "edge": 13,
+          "from": "TERM-LC2",
+          "to": "TERM-LC3",
+          "type": "MEASUREMENT_DEPENDENCY"
+        },
+        {
+          "edge": 25,
+          "from": "TERM-TC1",
+          "to": "BOUND-SOB1",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 27,
+          "from": "BOUND-BND1",
+          "to": "BOUND-SOB1",
+          "type": "PHYSICAL_GEOMETRY_DISCRIMINATOR"
+        },
+        {
+          "edge": 48,
+          "from": "TERM-LC2",
+          "to": "ROBUST-PHASEB",
+          "type": "INTERNAL_ROBUSTNESS_REVALIDATION"
+        },
+        {
+          "edge": 52,
+          "from": "BOUND-SOB1",
+          "to": "ROBUST-PHASEB",
+          "type": "INTERNAL_ROBUSTNESS_REVALIDATION"
+        },
+        {
+          "edge": 54,
+          "from": "TERM-LC2",
+          "to": "CAP-PHASEC",
+          "type": "MEASUREMENT_DEPENDENCY"
+        },
+        {
+          "edge": 55,
+          "from": "TERM-LC3",
+          "to": "CAP-PHASEC",
+          "type": "DESIGN_CONTEXT"
+        },
+        {
+          "edge": 56,
+          "from": "ROBUST-PHASEB",
+          "to": "CAP-PHASEC",
+          "type": "DESIGN_CONTEXT"
+        },
+        {
+          "edge": 65,
+          "from": "BOUND-BND1",
+          "to": "MECH1-T2",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 66,
+          "from": "TERM-TC1",
+          "to": "MECH1-T2",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 67,
+          "from": "TERM-LC2",
+          "to": "MECH1-T2",
+          "type": "DESIGN_CONTEXT"
+        },
+        {
+          "edge": 72,
+          "from": "MECH1-T2",
+          "to": "MECH-SYN",
+          "type": "EXPLANATORY_RANKING"
+        }
+      ],
+      "november_crosswalk": [
+        "NOV26-R305",
+        "NOV26-R306",
+        "NOV26-R403",
+        "NOV26-R404",
+        "NOV26-R405"
+      ],
+      "notes": [
+        "L03",
+        "L05",
+        "D08"
+      ],
+      "disposition": "Endpoint non-readiness leaves length-based prediction and selected obstacle observations intact. It blocks a conversion to physical width or a historical rule."
+    },
+    {
+      "subject": "Star alignment and entry behavior",
+      "edge_refs": [
+        {
+          "edge": 17,
+          "from": "OPEN-FAM2",
+          "to": "RS-RS1",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 21,
+          "from": "OPEN-LO1",
+          "to": "RS-RS2",
+          "type": "SCORER_INHERITANCE"
+        },
+        {
+          "edge": 33,
+          "from": "RS-DP1",
+          "to": "RS-DP2",
+          "type": "ONTOLOGY_REVISION"
+        },
+        {
+          "edge": 34,
+          "from": "RS-RS0",
+          "to": "RS-RS1",
+          "type": "STRUCTURAL_FOLLOW_UP"
+        },
+        {
+          "edge": 35,
+          "from": "RS-RS0",
+          "to": "RS-RS2",
+          "type": "STRUCTURAL_FOLLOW_UP"
+        },
+        {
+          "edge": 36,
+          "from": "RS-RS0",
+          "to": "RS-RS3",
+          "type": "REUSED_DATA_FOLLOW_UP"
+        },
+        {
+          "edge": 37,
+          "from": "RS-RS0",
+          "to": "F116R-FORENSIC",
+          "type": "DISCOVERY_CONTEXT"
+        },
+        {
+          "edge": 38,
+          "from": "F116R-FORENSIC",
+          "to": "F116R-RRT1",
+          "type": "DISCOVERY_DERIVATION"
+        },
+        {
+          "edge": 39,
+          "from": "F116R-FORENSIC",
+          "to": "F116R-RRT2",
+          "type": "DISCOVERY_DERIVATION"
+        },
+        {
+          "edge": 40,
+          "from": "F116R-RRT1",
+          "to": "F116R-SYN",
+          "type": "EXPLANATORY_RANKING"
+        },
+        {
+          "edge": 41,
+          "from": "F116R-RRT2",
+          "to": "F116R-SYN",
+          "type": "EXPLANATORY_RANKING"
+        }
+      ],
+      "november_crosswalk": [
+        "NOV26-R008"
+      ],
+      "notes": [
+        "L04",
+        "M03"
+      ],
+      "disposition": "DP1 centre classification does not gate the independent definition of RS0 locations. RS1–3 do not establish a separate star grammar. f116r discourse function remains speculative."
+    },
+    {
+      "subject": "Plant links",
+      "edge_refs": [
+        {
+          "edge": 126,
+          "from": "PLANT-SOURCE-REGISTER",
+          "to": "PLANT-DR-A1",
+          "type": "DISCOVERY_DERIVATION"
+        },
+        {
+          "edge": 127,
+          "from": "PLANT-DR-A1",
+          "to": "PLANT-EXT-PRIORITY-61",
+          "type": "DISCOVERY_DERIVATION"
+        },
+        {
+          "edge": 128,
+          "from": "PLANT-DR-A1",
+          "to": "PLANT-VH1-61",
+          "type": "REUSED_DATA_FOLLOW_UP"
+        },
+        {
+          "edge": 129,
+          "from": "PLANT-VH1-61",
+          "to": "PLANT-TXT1-WHOLE",
+          "type": "STRUCTURAL_FOLLOW_UP"
+        },
+        {
+          "edge": 130,
+          "from": "PLANT-VH1-61",
+          "to": "PLANT-LABEL-BIND20",
+          "type": "MEASUREMENT_DEPENDENCY"
+        },
+        {
+          "edge": 131,
+          "from": "PLANT-LABEL-BIND20",
+          "to": "PLANT-LABEL-EXACT20",
+          "type": "MEASUREMENT_DEPENDENCY"
+        },
+        {
+          "edge": 132,
+          "from": "PLANT-LABEL-BIND20",
+          "to": "PLANT-FAMILY20-SLOT",
+          "type": "MEASUREMENT_DEPENDENCY"
+        },
+        {
+          "edge": 133,
+          "from": "PLANT-LABEL-BIND20",
+          "to": "PLANT-FAMILY20-3L",
+          "type": "MEASUREMENT_DEPENDENCY"
+        }
+      ],
+      "november_crosswalk": [
+        "NOV26-R408",
+        "NOV26-R409",
+        "NOV26-R410",
+        "NOV26-R411",
+        "NOV26-R412",
+        "NOV26-R413"
+      ],
+      "notes": [
+        "B01",
+        "B02",
+        "B03"
+      ],
+      "disposition": "The whole-prose and local-label arms share selection but diverge after VH1. Empty slot coverage leaves the exact, three-layer and whole-prose results intact. No external identification was run."
+    },
+    {
+      "subject": "CAR and PCAL",
+      "edge_refs": [
+        {
+          "edge": 101,
+          "from": "PCAL-SYN-BR4-LEDGER",
+          "to": "PCAL-SYN-BR4",
+          "type": "GOVERNANCE_APPLIES"
+        },
+        {
+          "edge": 102,
+          "from": "PCAL-SYN-BR4",
+          "to": "PCAL-SYN-BR5-LEDGER",
+          "type": "GOVERNANCE_APPLIES"
+        },
+        {
+          "edge": 103,
+          "from": "PCAL-SYN-BR5-LEDGER",
+          "to": "PCAL-RECOVERY-STATUS",
+          "type": "DESIGN_CONTEXT"
+        },
+        {
+          "edge": 104,
+          "from": "PCAL-SYN-BR4",
+          "to": "PCAL-SYN-I0-CLOSEOUT",
+          "type": "GOVERNANCE_APPLIES"
+        },
+        {
+          "edge": 105,
+          "from": "PCAL-SYN-BR5-LEDGER",
+          "to": "PCAL-SYN-I0-CLOSEOUT",
+          "type": "DESIGN_CONTEXT"
+        },
+        {
+          "edge": 106,
+          "from": "PCAL-SYN-I0-CLOSEOUT",
+          "to": "PCAL-RECOVERY-STATUS",
+          "type": "GOVERNANCE_APPLIES"
+        },
+        {
+          "edge": 107,
+          "from": "CAR0-FBR0-V04",
+          "to": "CAR-R1D1-DESIGN",
+          "type": "NEW_STUDY_SUCCESSOR_NOT_RESCUE"
+        },
+        {
+          "edge": 108,
+          "from": "LOC-7C",
+          "to": "CAR-R1D1-DESIGN",
+          "type": "FIXED_R1_LINEAGE_CONTEXT"
+        },
+        {
+          "edge": 110,
+          "from": "CAR-R1D1-DESIGN",
+          "to": "CAR-R1D1-EXEC-ABORT",
+          "type": "PROSPECTIVE_DESIGN_TO_TERMINAL_EXECUTION"
+        }
+      ],
+      "november_crosswalk": [
+        "NOV26-R301",
+        "NOV26-R302",
+        "NOV26-R309"
+      ],
+      "notes": [
+        "B04",
+        "B05",
+        "B06",
+        "D02"
+      ],
+      "disposition": "The procedural history ends before the later recovered score. Read the October record separately. It does not answer the synthetic calibration question."
+    },
+    {
+      "subject": "Zodiac and windwheel",
+      "edge_refs": [
+        {
+          "edge": 112,
+          "from": "ZOD-IDENT-CLOSEOUT",
+          "to": "ZOD-F73-CHIRALITY",
+          "type": "MEASUREMENT_DEPENDENCY"
+        },
+        {
+          "edge": 113,
+          "from": "GW-MS17-COMP",
+          "to": "GW-F69R",
+          "type": "SOURCE_GROUNDED_CONTEXT"
+        }
+      ],
+      "november_crosswalk": [],
+      "notes": [
+        "B08",
+        "B09"
+      ],
+      "disposition": "An orientation cue changes admissible alignments. A comparator is contextual evidence. Neither fixes historical reading values."
+    }
+  ]
+}

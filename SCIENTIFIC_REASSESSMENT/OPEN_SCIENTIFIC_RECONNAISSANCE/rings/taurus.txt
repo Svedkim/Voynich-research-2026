@@ -1,0 +1,25 @@
+ZL3b-n.txt
+f71v.1 24.0 al.oteey
+f72r1.1 14.3 al.oteey
+f71v.1 134.1 otar.okam
+f72r1.1 231.9 otam.otam
+RF1b-e.txt
+f71v.1 24.0 al.oteey
+f72r1.1 14.3 al.oteey
+f71v.1 134.1 otar.okam
+f72r1.1 231.9 otam.otam
+RF1b-er.txt
+f71v.1 24.0 al.oteey
+f72r1.1 14.3 al.oteey
+f71v.1 134.1 otar.okam
+f72r1.1 231.9 otam.otam
+GC2a-n.txt
+f71v.1 24.0 ae.okC9
+f72r1.1 14.3 ae.okC9
+f71v.1 134.1 okay.ohap
+f72r1.1 231.9 okap.okap
+IT2a-n.txt
+f71v.1 24.0 al.oteey
+f72r1.1 14.3 al.oteey
+f71v.1 134.1 otar.otam
+f72r1.1 231.9 otar.otam

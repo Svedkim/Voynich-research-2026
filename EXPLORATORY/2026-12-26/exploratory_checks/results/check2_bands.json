@@ -1,0 +1,301 @@
+{
+ "cremma_diplomatic__flowed": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": true,
+   "clause2_facing_within_4pp": false,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": true,
+   "clause3_drop_at_least_6pp": false,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   -4.53,
+   8.83
+  ],
+  "per_k_range_gap": [
+   -6.82,
+   8.95
+  ]
+ },
+ "cremma_diplomatic__sentence": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": true,
+   "clause2_facing_within_4pp": false,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": true,
+   "clause3_drop_at_least_6pp": false,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   -8.47,
+   10.84
+  ],
+  "per_k_range_gap": [
+   -3.61,
+   7.04
+  ]
+ },
+ "cremma_stripped_az__flowed": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": true,
+   "clause2_facing_within_4pp": false,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": false,
+   "clause3_drop_at_least_6pp": false,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   -5.81,
+   6.83
+  ],
+  "per_k_range_gap": [
+   -8.11,
+   9.26
+  ]
+ },
+ "cremma_stripped_az__sentence": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": true,
+   "clause2_facing_within_4pp": false,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": true,
+   "clause3_drop_at_least_6pp": false,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   -5.96,
+   8.77
+  ],
+  "per_k_range_gap": [
+   -9.08,
+   4.3
+  ]
+ },
+ "faust__flowed": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": true,
+   "clause2_facing_within_4pp": false,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": false,
+   "clause3_drop_at_least_6pp": false,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   -6.32,
+   6.03
+  ],
+  "per_k_range_gap": [
+   -6.91,
+   6.25
+  ]
+ },
+ "faust__sentence": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": false,
+   "clause2_facing_within_4pp": false,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": true,
+   "clause3_drop_at_least_6pp": true,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   -0.35,
+   14.17
+  ],
+  "per_k_range_gap": [
+   -8.24,
+   2.74
+  ]
+ },
+ "forme_of_cury__flowed": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": false,
+   "clause2_facing_within_4pp": true,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": false,
+   "clause3_drop_at_least_6pp": false,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   -4.22,
+   6.37
+  ],
+  "per_k_range_gap": [
+   -18.19,
+   -9.55
+  ]
+ },
+ "forme_of_cury__sentence": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": false,
+   "clause2_facing_within_4pp": true,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": true,
+   "clause3_drop_at_least_6pp": true,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   15.26,
+   19.73
+  ],
+  "per_k_range_gap": [
+   -14.25,
+   -11.37
+  ]
+ },
+ "forme_of_cury_recipe__flowed": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": false,
+   "clause2_facing_within_4pp": true,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": false,
+   "clause3_drop_at_least_6pp": false,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   -4.22,
+   6.37
+  ],
+  "per_k_range_gap": [
+   -18.19,
+   -9.55
+  ]
+ },
+ "viandier__flowed": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": false,
+   "clause2_facing_within_4pp": false,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": false,
+   "clause3_drop_at_least_6pp": false,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   -5.07,
+   6.65
+  ],
+  "per_k_range_gap": [
+   -16.06,
+   -10.51
+  ]
+ },
+ "viandier__sentence": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": false,
+   "clause2_facing_within_4pp": false,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": true,
+   "clause3_drop_at_least_6pp": true,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   9.72,
+   9.72
+  ],
+  "per_k_range_gap": [
+   -19.69,
+   -19.69
+  ]
+ },
+ "viandier_recipe__flowed": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": false,
+   "clause2_facing_within_4pp": false,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": false,
+   "clause2_turn_within_3pp": false,
+   "clause3_drop_at_least_6pp": false,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   -5.07,
+   6.65
+  ],
+  "per_k_range_gap": [
+   -16.06,
+   -10.51
+  ]
+ },
+ "viandier_recipe__sentence": {
+  "T1": "FAIL",
+  "T2": "FAIL",
+  "T1_clauses": {
+   "clause1_whole_within_3pp": false,
+   "clause2_facing_within_4pp": false,
+   "clause3_gap_at_least_10pp": false
+  },
+  "T2_clauses": {
+   "clause1_ordinary_within_3pp": true,
+   "clause2_turn_within_3pp": false,
+   "clause3_drop_at_least_6pp": false,
+   "clause4_drop_within_3pp_of_voynich": false
+  },
+  "per_k_range_drop": [
+   4.09,
+   4.09
+  ],
+  "per_k_range_gap": [
+   -21.48,
+   -21.48
+  ]
+ }
+}

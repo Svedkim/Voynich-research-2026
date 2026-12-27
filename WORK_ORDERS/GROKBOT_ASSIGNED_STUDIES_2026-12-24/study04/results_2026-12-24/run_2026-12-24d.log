@@ -1,0 +1,17 @@
+Total ambiguity retries: 0
+{
+ "overall": "NOT REPRODUCED",
+ "axes": {
+  "transcription": "NOT_REPRODUCED",
+  "currier": "NOT_REPRODUCED",
+  "section": "NOT_REPRODUCED"
+ },
+ "specificity": "SPECIFIC",
+ "gate": {
+  "label": "FAIL",
+  "reasons": [
+   "overall NOT REPRODUCED (retired as a within-manuscript robustness claim)"
+  ],
+  "notes": []
+ }
+}

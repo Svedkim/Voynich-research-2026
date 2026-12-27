@@ -1,0 +1,37 @@
+panel,N,F,R,H,dy,T,pitch,kind,geometry,approach,note
+U01,17,45,,23,-8,-145,74,plant,reject,short,Illustrated leaf blocks approach and branches flank stem
+U02,18,98,627,21,13,-32,81,edge,good,clear,Wide outlined stalk with pale right interior
+U03,22,42,,22,3,-337,67,unclear,uncertain,short,Leaf overlaps approach and right leaf extent hidden
+U04,22,64,,20,6,0,77,plant,uncertain,cut,Faint outlines and oblique branch below
+U05,20,43,,,,,,plant,reject,none,Flower stalk enters from left in mask
+U06,22,77,,20,-4,-324,74,plant,reject,short,Multiple leaves converge across stem
+U07,16,60,1470,24,10,-44,89,edge,good,clear,Paired outlines and distinct page edge
+U08,25,70,,21,1,-336,,plant,reject,short,Oblique leaf contours cross gap and meet stalk
+U09,,,,,,,,plant,reject,none,Several parallel and merging stalks
+U10,-81,-13,967,20,6,-124,64,edge,good,short,Stalk lies fully left of curtain
+U11,35,70,,21,14,-118,79,plant,reject,short,Beaded branch between writing and main stalk
+U12,,53,,22,-12,-11,70,plant,uncertain,clear,Lower near edge indistinct and flower only seen below
+U13,28,80,118,,,,,plant,good,none,Paired striped stalks with nearest small bodies outside tolerance
+U14,23,68,,,,,,plant,reject,none,Leaf bases converge near upper guide
+U15,27,64,,,,,,plant,reject,none,Angled foliage between stem and low row
+U16,23,54,,21,-2,-167,79,plant,reject,short,Large green leaf separates writing and stalk
+U17,18,56,,21,13,-357,68,plant,reject,short,Intervening leaf and angled branch enter mask
+U18,30,53,457,22,19,0,64,plant,good,cut,Fine projections from outlined stalks and clipped final stroke
+U19,15,47,1354,21,-1,-2,96,edge,uncertain,uncertain,Faint final descender at mask and several edge candidates
+U20,10,36,218,21,7,-35,80,plant,good,clear,Diagonal red stalk marks far side of open space
+U21,24,76,226,,,,,plant,uncertain,none,Faint lower stem and curved red lobes
+U22,5,44,399,21,4,-18,79,plant,uncertain,clear,Near contour hugs mask and patterned tip narrows
+U23,18,40,,21,-23,-183,77,plant,reject,short,Large leaf intervenes and side branch connects
+U24,11,36,,20,21,-211,73,plant,reject,short,Red branching stalk with intervening beaded spray
+U25,24,45,226,,,,,plant,good,none,Paired brown lines with next stem at leaf base
+U26,9,47,218,23,1,-37,65,plant,uncertain,clear,Lower left line faint and right leaf sweeps diagonally
+U27,22,136,,,,,,plant,reject,none,Wide overlapping blades
+U28,5,46,,22,-5,-158,83,plant,reject,short,Intervening leaf and poorly defined lower stalk
+U29,18,42,,,,,,unclear,reject,none,Upper section mainly pigment and right flower seen only below
+U30,59,104,818,21,15,-1,82,gutter,uncertain,uncertain,Several faint upper outlines and loop nearly touches mask
+U31,21,48,71,23,-16,-223,79,plant,reject,short,Intervening blade with neighboring blade close to stem
+U32,32,53,,22,6,0,82,plant,reject,cut,Branched red stalk and clipped fragment at curtain
+U33,24,40,220,,,,,plant,reject,none,Thin green stripe lacks distinct paired outlines and ink blob at left
+U34,20,76,154,,,,,plant,uncertain,none,Leaf tip at upper guide and diagonal blade below
+U35,18,59,1481,24,10,-27,81,edge,good,clear,Fine parallel outlines and discrete outer leaf edge
+U36,39,89,128,21,22,0,80,plant,good,cut,Two outlined striped stalks and ink at curtain

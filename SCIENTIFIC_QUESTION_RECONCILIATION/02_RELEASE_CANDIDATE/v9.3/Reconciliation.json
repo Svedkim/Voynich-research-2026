@@ -1,0 +1,1432 @@
+{
+  "studies": {
+    "passage-quire-m": {
+      "entry": {
+        "id": "passage-quire-m",
+        "section": "Research after v9.2 · for review",
+        "title": "Quire M · Dedicated physical bifolio investigation and photographic checks",
+        "status": "21 December 2026. Complete and paused. The 28 disjoint within-line matches yield a rate reached by 11 of 120 and 22 of 945 pairings. All 64 local reading combinations preserve the count. No sheet has adequate controls throughout. The below-budget check leaves 14 matches, with 2 of 120 and 2 of 945 reaching the rate. Only one pairing scores higher, retaining M-1 through M-3. Descriptive, with shared T-6 and Study 08 evidence.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M_Explorer.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M_Evidence.zip",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/SHA256SUMS"
+        ]
+      },
+      "archive": "Voynich_Quire_M_Evidence.zip",
+      "joined_sha256": "c2be69181f477ef416747a61ba39667b35a7faa961c3b18d9fd6df5954f8b9ab",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M_Evidence.zip"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/README.md",
+          "git_blob": "87928bc5abe29894cca1a7e247edbf6954aefa3b"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/SHA256SUMS",
+          "git_blob": "2da0fe9c0cdc92e57340af1e2986c36dfb3212f9"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M.pdf",
+          "git_blob": "adc3757b1ad7538f582c1567170872302cd78050"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M_Evidence.zip",
+          "git_blob": "8e5367923032cd21cc15eff4a646332f87b4734d"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M_Explorer.html",
+          "git_blob": "53bd731e6ac9cea248e842abbb3ca287d4120da2"
+        }
+      ]
+    },
+    "passage-networks-12": {
+      "entry": {
+        "id": "passage-networks-12",
+        "section": "Research after v9.2 · for review",
+        "title": "Passage networks 12 · Beyond the spaces · Character sequences across recorded group boundaries",
+        "status": "21 December 2026. Exploratory search complete. Of 92 line pairs matching at least 30 characters on each side with limited edits, 44 lacked a direct Study 11 link. Of these, 36 need an endpoint inside a group to reach 30. Fourteen cross-page pairs also preserve each selected string across all four readings. Reuses Study 11. Relaxing the per-group edit limit alone can connect the 198, 57 and 43 networks. Study 13 covers the photographic review.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Beyond_the_Spaces_12.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Character_Explorer_12.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Character_Evidence_12.zip",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/SHA256SUMS"
+        ]
+      },
+      "archive": "Voynich_Character_Evidence_12.zip",
+      "joined_sha256": "3d63b0d8954adebd1a3c4459198d7dd2d62d251fce66558b2e4be8e1294e7903",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Character_Evidence_12.zip"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/README.md",
+          "git_blob": "ee7a4c5131107549b4779b56c853ec6a6b7ea6c1"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/SHA256SUMS",
+          "git_blob": "fd7cdf9c373904e7b035af8b72d46d1ea5693465"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Beyond_the_Spaces_12.pdf",
+          "git_blob": "90b56b16fb2c361b6f460ad7e68ef8f2f758ce8e"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Character_Evidence_12.zip",
+          "git_blob": "f404dd0a6335d67e68ab5a23f4d422e0c356b52b"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Character_Explorer_12.html",
+          "git_blob": "8f095db182055ce195d570ced87bdecc74976ffb"
+        }
+      ]
+    },
+    "passage-networks-13": {
+      "entry": {
+        "id": "passage-networks-13",
+        "section": "Research after v9.2 · for review",
+        "title": "Passage networks 13 · Ink and intervals · Photographs of recurring sequences",
+        "status": "21 December 2026. Photographic review complete. All 14 Study 12 pairs and focal passages span 29 lines on 19 pages. Both f75v.44 and f80r.16 show wider and narrower openings after ol in olchedy. Of 40 internal endpoints, 39 had less clearance than a selected nearby division and one tied. Readers knew the transcriptions. This selected sample leaves the disputed division in qolkeey unresolved. Join both parts of the evidence ZIP with join.py.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Ink_and_Intervals_13.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Ink_Explorer_13.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip.001",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip.002",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/PARTS.sha256",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/join.py",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/SHA256SUMS"
+        ]
+      },
+      "archive": "Voynich_Photographic_Evidence_13.zip",
+      "joined_sha256": "47f5f9dc4aff2bc93316bbdcea2fbbbcc187c3897f7125e8574ff8518f85526c",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip.002"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/PARTS.sha256",
+          "git_blob": "4f2a607b246fcc1e504467f334d4157830986b80"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/README.md",
+          "git_blob": "1c15d8ad0a31677c16ebd325c2d505b11f337ce5"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/SHA256SUMS",
+          "git_blob": "92e448aac872b8fceaa5039ad8ad62036782a89d"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Ink_Explorer_13.html",
+          "git_blob": "c468f55ba51ce0d0a355d8faebb9ab668f3088f1"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Ink_and_Intervals_13.pdf",
+          "git_blob": "65a5fd8754c0735fb916de49c029d21b0783f785"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip.001",
+          "git_blob": "735881bd9cd73f8e4e2f8ea25a5748724beb52a4"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip.002",
+          "git_blob": "b3560bb52d00a59ef8c47dc7edf2cc0d13d935d1"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/join.py",
+          "git_blob": "95c86e972984a97a640ff86328f9db07972df272"
+        }
+      ]
+    },
+    "passage-networks-14": {
+      "entry": {
+        "id": "passage-networks-14",
+        "section": "Research after v9.2 · for review",
+        "title": "Passage networks 14 · The architecture of spacing · Structural census of recorded divisions",
+        "status": "21 December 2026. Census complete using the Study 12 prose lines. Of 93,706 exact pairs of seven or more characters with different divisions in the main reading, 88,681 have extra breaks on only one side. After trimming to complete groups, 19 pairs have one unmatched break per side in all four readings. Local context affects the comparison. No general compensation rule follows. The separate photographic follow-up includes eight examples of olsaiin and olraiin. Join all five ZIP parts with join.py.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_The_Architecture_of_Spacing_14.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Explorer_14.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.001",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.002",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.003",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.004",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.005",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/PARTS.sha256",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/join.py",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/SHA256SUMS"
+        ]
+      },
+      "archive": "Voynich_Spacing_Evidence_14.zip",
+      "joined_sha256": "3bba115889688dd0306cfebf168f00d119836e6cd1bd42094c5f0c3fb1affec4",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.003",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.004",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.005"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/PARTS.sha256",
+          "git_blob": "6c4796467d56ed1055eec2af4a855a6597bfc3fd"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/README.md",
+          "git_blob": "557274e040fcbc3d76f34f1e8bd5c66a0c7bda6e"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/SHA256SUMS",
+          "git_blob": "02d044a888c8d630aab31d19a03e98ddb2fb3f54"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.001",
+          "git_blob": "b15bac63215b6a9a50173ee4ba41469d884abd56"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.002",
+          "git_blob": "edddb8d1e008b65bdedb1737e563d0817009586d"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.003",
+          "git_blob": "479b0c3ea1ffea14eedd01993d6abb8f788cdf53"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.004",
+          "git_blob": "099876ab3f7ed07221c83b9520694caa29f28146"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.005",
+          "git_blob": "dc32af30cf8c7021d08c84450342ffa7379056cf"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Explorer_14.html",
+          "git_blob": "90c25fa05aab91b07c50d86a6d538cd51e3963e0"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_The_Architecture_of_Spacing_14.pdf",
+          "git_blob": "87b1a054800256d399985262953836c91a210364"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/join.py",
+          "git_blob": "83799e239b9639851177c03a5fc786d38cac8f72"
+        }
+      ]
+    },
+    "passage-networks-15": {
+      "entry": {
+        "id": "passage-networks-15",
+        "section": "Research after v9.2 · for review",
+        "title": "Passage networks 15 · Where the space falls · Photographic checks of recorded divisions",
+        "status": "21 December 2026. Study 15 checked 158 distinct positions on 77 lines. The standard measurement supported all five same-line contrasts and 17 of 19 exact pairs. Both masked AI readers supported 16 of 19 exact pairs. The cases were selected using transcriptions, and some reuse the same ink. The sample cannot establish a general spacing rule. Join both ZIP parts with join.py.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Where_the_Space_Falls_15.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Explorer_15.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Evidence_15.zip.001",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Evidence_15.zip.002",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/PARTS.sha256",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/join.py",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/SHA256SUMS"
+        ]
+      },
+      "archive": "Voynich_Opening_Evidence_15.zip",
+      "joined_sha256": "420b9bd94fd3947f2d6d477ee2b991a3cca2159ec60e70395732adbb8ab320ce",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Evidence_15.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Evidence_15.zip.002"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/PARTS.sha256",
+          "git_blob": "982d437502383ec549d64f635ea7b07995cefcd4"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/README.md",
+          "git_blob": "2bb0452650c713467d69e61b0c6190c9867d19ff"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/SHA256SUMS",
+          "git_blob": "de883dc362034659af646570cf73d42948e0f62c"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Evidence_15.zip.001",
+          "git_blob": "e8ff4cfd8c26472221424ff90722d2f4218ebd8f"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Evidence_15.zip.002",
+          "git_blob": "b64b0cfa8526842a3cbdfffa9c879e75df45339d"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Explorer_15.html",
+          "git_blob": "a783b404575a869fe82d949ce948505209fb0251"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Where_the_Space_Falls_15.pdf",
+          "git_blob": "885c6890738f3b9e782b3f66853f0e9086f7a6ee"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/join.py",
+          "git_blob": "938e5e587625f2eadfb8ac214dbe916e4f1c192b"
+        }
+      ]
+    },
+    "passage-networks-16": {
+      "entry": {
+        "id": "passage-networks-16",
+        "section": "Research after v9.2 · for review",
+        "title": "Passage networks 16 · The M-1 Passage · f75v.47 and f84r.22",
+        "status": "21 December 2026. Study 16 found that the exact four-group match to f75v.47 and the one-edit five-group match to f84r.15 share 18 characters on f84r.22. Both qualify in four readings. The overlap was selected after inspection. Its frequency in reconstructions depends on the control design. See the Bonus Round on internal changes and their surroundings. Join both ZIP parts with join.py.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_The_M1_Passage_16.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Atlas_16.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Decision_16.md",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip.001",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip.002",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/PARTS.sha256",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/join.py",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/SHA256SUMS"
+        ]
+      },
+      "archive": "Voynich_M1_Evidence_16.zip",
+      "joined_sha256": "42c1f32d1de43cf69e11e6ab8fe129e1366b863ed11920d69ec7f327588d6cd0",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip.002"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/PARTS.sha256",
+          "git_blob": "16853285010ed5a5152d880578023bd5bffde801"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/README.md",
+          "git_blob": "846da49e3cc100cdec0f41779d4b072bda1a7af2"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/SHA256SUMS",
+          "git_blob": "88990a55ef807e3806c7a0a8334daddeace16cb0"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Atlas_16.html",
+          "git_blob": "2e2210e87ee69922b6baf64b4dd38fef737e3954"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Decision_16.md",
+          "git_blob": "1099f3fada9946fedb346fcc674a2823d6ca4ccb"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip.001",
+          "git_blob": "95ad810ad1dc56c7988158c16bdf3bdc849f8f75"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip.002",
+          "git_blob": "10a93e2e2388c2fb73e133cfc09a562b91e9ece5"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_The_M1_Passage_16.pdf",
+          "git_blob": "fb21b001bf05ac6405fcc7c62670416ffc593889"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/join.py",
+          "git_blob": "452d278a6436728a09d0f29166512b43f6a608cb"
+        }
+      ]
+    },
+    "passage-f108": {
+      "entry": {
+        "id": "passage-f108",
+        "section": "Research after v9.2 · for review",
+        "title": "f108 · One leaf, two faces · separate investigation after Study 16",
+        "status": "21 December 2026. Both f108r.48 and f108r.49 match both f84r.15 and f84r.22 at 30 characters in all four readings. At 31 only two links survive. Two comparisons on f108v.52 share group 4 and each has an extra d at its centre. The examples were selected retrospectively and reuse ink. Study 17 remains on hold for discussion. Join the four evidence parts with join.py.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_One_Leaf_Two_Faces.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Atlas.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Decision.md",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.001",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.002",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.003",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.004",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/PARTS.sha256",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/join.py",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/SHA256SUMS"
+        ]
+      },
+      "archive": "Voynich_f108_Evidence.zip",
+      "joined_sha256": "660f1b58d5ac691835dc21722dfe11fead1a95b8ead9577f0c7adc5bf0e0ac95",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.003",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.004"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/PARTS.sha256",
+          "git_blob": "07ac3083f1ef3b3722a3bd63f2376a43fa70b5a4"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/README.md",
+          "git_blob": "b58eecae59a40a1d7e923cfb2598295805a8de45"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/SHA256SUMS",
+          "git_blob": "c2bbe0f9e7f1a1d1ace6fd5aa8294583c455d6bf"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Atlas.html",
+          "git_blob": "afdc2933840247fbace0b8ddee0fb4f5046ca5a0"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Decision.md",
+          "git_blob": "4cf73385373ce45ecb3ab07ee13ee0ed25bfd9a0"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.001",
+          "git_blob": "44936852fd9c447da22fc0c1d36cc5ea820df855"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.002",
+          "git_blob": "0e277f6ea79fefd05fb5b78e42c02f7e0e389b59"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.003",
+          "git_blob": "992e5d619b92170429e4b8e3e71a1d971168e30e"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.004",
+          "git_blob": "000a3bf86306cfe6ff9985bb1356e2f37c776744"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_One_Leaf_Two_Faces.pdf",
+          "git_blob": "a587a2d8f44a61539f985379eb2e40f6009e4950"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/join.py",
+          "git_blob": "15f09a9c897ebd578770e343b5229b5486a57ac2"
+        }
+      ]
+    },
+    "passage-missing-fourth": {
+      "entry": {
+        "id": "passage-missing-fourth",
+        "section": "Research after v9.2 · for review",
+        "title": "The Missing Fourth · Complete and missing combinations after f108",
+        "status": "21 December 2026. The triple qokeedy chedy qokeedy is absent in all four readings. No face contains both required pairs. All four endings occur on f108r. The f103r.53 comparison reuses three f108v passages. Three of seven qokedy/qokeedy arrangements depend on overlapping starts on f75r.38. Main has 307 qualifying adjacent sets, fewer than in any of 999 page shuffles. These shuffles can disrupt neighbours. See Local Placement for the separate follow-up. Study 17 remains on hold for discussion.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_The_Missing_Fourth.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Combination_Atlas.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Decision.md",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Evidence.zip",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/SHA256SUMS"
+        ]
+      },
+      "archive": "Voynich_Missing_Fourth_Evidence.zip",
+      "joined_sha256": "af0ad48e0b1624157d374aeb68818410db7a1f92d2edb2c5ab93ea4791674271",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Evidence.zip"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/README.md",
+          "git_blob": "014a4f3708caf58ef541f7c49c3cb37581e83348"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/SHA256SUMS",
+          "git_blob": "a80b16b8eb307b70d14a04e530c14699c4044d08"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Combination_Atlas.html",
+          "git_blob": "84a3514a2c9ce176ae5a8060981aa4e112a20b0c"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Decision.md",
+          "git_blob": "0e03b265cc32fbff79e898a7e9373619ab68de86"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Evidence.zip",
+          "git_blob": "3cdcf39bcff317f9d170edb66f4a7dc6e91f4c4e"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_The_Missing_Fourth.pdf",
+          "git_blob": "58cf4acdcae65f22603a1afa823bf15d5c08a1e6"
+        }
+      ]
+    },
+    "passage-local-placement": {
+      "entry": {
+        "id": "passage-local-placement",
+        "section": "Research after v9.2 · for review",
+        "title": "Local Placement and Coordinated Variation · Follow-up to The Missing Fourth",
+        "status": "21 December 2026. Leading d favours line starts. Masked predictions did not reliably improve on 16 reserved sheets. Visible endings helped in an exploratory test. Passage-wide compensation lacks general support. All five same-face inventory matches occur on f108 under the main triple rule. This condition was selected after inspection. Two comparisons reuse chedy on f108v.52. Its first triple also occurs on f84r.22. The separate M-1–f108 investigation is complete for review. Study 17 remains on hold for discussion.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_and_Coordinated_Variation.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Placement_Atlas.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_Decision.md",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_Evidence.zip",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/SHA256SUMS"
+        ]
+      },
+      "archive": "Voynich_Local_Placement_Evidence.zip",
+      "joined_sha256": "71572eccb5764bb6eff6099bc5772b4202264161553364af59e45e5b22d270d7",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_Evidence.zip"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/README.md",
+          "git_blob": "20b638070ed0502b1b1c3777bb1dbd03025f12d4"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/SHA256SUMS",
+          "git_blob": "77f55df49762d4c95947747190a758ee939d1acc"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_Decision.md",
+          "git_blob": "03e45a5fc726b191e7e4fb6dc897506014503d51"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_Evidence.zip",
+          "git_blob": "56b5a7e5b46467479d9140cdd103f632a6e65de1"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_and_Coordinated_Variation.pdf",
+          "git_blob": "b308b6e08130ad352cb430235d62e820529e2b63"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Placement_Atlas.html",
+          "git_blob": "76a156a50c26f30c5c6b503b9be1ea024a9f98c4"
+        }
+      ]
+    },
+    "passage-m1-f108": {
+      "entry": {
+        "id": "passage-m1-f108",
+        "section": "Research after v9.2 · for review",
+        "title": "The M-1–f108 connection · Four overlapping triples and blind reconstruction",
+        "status": "21 December 2026. Complete for review. The four successive triples of f84r.22 groups 4–9 each match a different f108 line within one edit, even after removing both exact target lines. Local pairs explain much of the regional concentration. The d–e–d comparisons extend to f107v.48. Blind tests recovered no complete passages. Supplied locations and an edit rule with attested pairs gave one answer for f108v.52, versus 47 with locations hidden in main. Join four ZIP parts with join.py. The subsequent IPR-1 test is complete and inconclusive. Study 17 remains on hold for discussion.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Connection.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Atlas.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Decision.md",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/SHA256SUMS",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.001",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.002",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.003",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.004",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/PARTS.sha256",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/join.py"
+        ]
+      },
+      "archive": "Voynich_M1_f108_Evidence.zip",
+      "joined_sha256": "422c82c65de6d93cee5d984eb05d968de8ed27566a73e9633ba987542c459f47",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.003",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.004"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/PARTS.sha256",
+          "git_blob": "3a4d16bb49895a0db992292da0a682f883518e36"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/README.md",
+          "git_blob": "343388571fa17df1ebf33a7aa5769f8705534863"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/SHA256SUMS",
+          "git_blob": "451d1722fd7e8bb18a4e37baea75ab560e3936de"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Atlas.html",
+          "git_blob": "2202b823bdfd615fed81f7751cedc938305d7114"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Connection.pdf",
+          "git_blob": "882f644ea5715c89889a3a6f69de1f98f8e5ba12"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Decision.md",
+          "git_blob": "ee99e0baf18acfdf14efc8dc5c71e46f3e77a9c7"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.001",
+          "git_blob": "4b5e492d624486c290f0ee7c0ebf64a4a743ca58"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.002",
+          "git_blob": "0cfb123a5073b29c0d59499019cdc5e36c8d08dd"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.003",
+          "git_blob": "c7bcdfed098240ad11054946f0d85506f62fbfc7"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.004",
+          "git_blob": "2d1b9b3ad19a51c26d9b1eb377ff6e425b307332"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/join.py",
+          "git_blob": "b60e6bc8f680d678d94ab69c220251874a109414"
+        }
+      ]
+    },
+    "passage-ipr-1": {
+      "entry": {
+        "id": "passage-ipr-1",
+        "section": "Research after v9.2 · for review",
+        "title": "IPR-1 · Independent passage retrieval",
+        "status": "21 December 2026. IPR-1 is complete and inconclusive. The combined method reached 1 of 76 documented targets in the first 100 choices versus 4 for the comparator. The 38 pairs form one connected set through shared sheets. Join all 30 numbered parts with join.py. Study 17, reconstruction and the successive-line proposal remain on hold.",
+        "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/README.md",
+        "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/",
+        "related": [
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/PARTS.sha256",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/SHA256SUMS",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Assessment.html",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.001",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.002",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.003",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.004",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.005",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.006",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.007",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.008",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.009",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.010",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.011",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.012",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.013",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.014",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.015",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.016",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.017",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.018",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.019",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.020",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.021",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.022",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.023",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.024",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.025",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.026",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.027",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.028",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.029",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.030",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Investigation.pdf",
+          "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/join.py"
+        ]
+      },
+      "archive": "Voynich_IPR1_Evidence.zip",
+      "joined_sha256": "0d5a9aa7fa029265dfc4740fa24cf380df4ca69ffa77bf726a8f582c23cb5106",
+      "parts": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.003",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.004",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.005",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.006",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.007",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.008",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.009",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.010",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.011",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.012",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.013",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.014",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.015",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.016",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.017",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.018",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.019",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.020",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.021",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.022",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.023",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.024",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.025",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.026",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.027",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.028",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.029",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.030"
+      ],
+      "objects": [
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/PARTS.sha256",
+          "git_blob": "15aec5c3b8d701d59d46c1fb68610320c074165c"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/README.md",
+          "git_blob": "e784f2e0a0099474ee6120c6549d78fd3a0cd6da"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/SHA256SUMS",
+          "git_blob": "b7a32276466fe69bb6c6d418e6424b214a41271e"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Assessment.html",
+          "git_blob": "af5733758d2f51df35414457f1d251271ac02616"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.001",
+          "git_blob": "ea26c3fb5ac0cc1aa7452ec2cf981e7ab7707a31"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.002",
+          "git_blob": "3d711d41735478ceb70a085c16f6d66b09916f0d"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.003",
+          "git_blob": "27fc043013156411b7f6d8e6d7040b31f9248d2e"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.004",
+          "git_blob": "972edc75be4bdc9ae977b250dbb0b583d0883e4b"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.005",
+          "git_blob": "a67120b03e0ca1d6e2e598936547b3fc5b5f7da2"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.006",
+          "git_blob": "68445d571d78b527c9e1f4794ed5a30d9037f4dc"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.007",
+          "git_blob": "a30023194b92ee84d9c15d5b07abc8fd1cb8631d"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.008",
+          "git_blob": "d7293fa95f7b29e72765d4886209e244f12a2d6c"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.009",
+          "git_blob": "b62bae6d0bf08771f67e7f63ddadc8ccc968c569"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.010",
+          "git_blob": "90218bc378abf7bddf985b0942173f6006302d1e"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.011",
+          "git_blob": "cc78d2cc1e35b2a3e14271edd2fe4bc7932aa666"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.012",
+          "git_blob": "1a7006080f7feafa0e88dfe3780c4e857f55f926"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.013",
+          "git_blob": "bee5d2615aee1c607ea0e28e99dcf561faff5109"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.014",
+          "git_blob": "ce683947c0dbf45b51eb394ad389506ed457be81"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.015",
+          "git_blob": "b3a27474ffc983dfa0da362c58fa84e1a18675d1"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.016",
+          "git_blob": "0f162d392471c4fac085d3bb91e23cdcdc55c50a"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.017",
+          "git_blob": "d48e31624428877694550ba9d1cd3ab57b434aed"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.018",
+          "git_blob": "063d844458934ad1fbc578b0631b18e4cdb33b2a"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.019",
+          "git_blob": "f516c351be0a9c24b0a757de68c60a8fbb66ef0c"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.020",
+          "git_blob": "7524356832117639e7d8b0114549ee269f9361d8"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.021",
+          "git_blob": "da4bf43b0af83cce06ee1131b073a6171f4db39e"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.022",
+          "git_blob": "1d5d46bdc042b8f474fd37cbf2d5407a032a6003"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.023",
+          "git_blob": "213b39269297836ff4d6ee88dccccfdff1f0413e"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.024",
+          "git_blob": "5939a992c64752588ba7ad2569a72749a83db707"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.025",
+          "git_blob": "98d99a1f9aa0d93589ce9ef96583c3e6e550ad15"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.026",
+          "git_blob": "c80a6fc426e47a605b54a9512ac144edc15dbc7f"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.027",
+          "git_blob": "672c6e459fcd33d125048b7ef77711a21686bb88"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.028",
+          "git_blob": "c20cc58f4964224539fb6a4d77b7c57d481f4f04"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.029",
+          "git_blob": "883eb5b59ac31e6ed6aa5889627c62bb22389b55"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.030",
+          "git_blob": "0392f0689c2bc7b1d233e6c7ae1ceee9d7d50642"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Investigation.pdf",
+          "git_blob": "b194d75e77a49ea106f9efd4d9379b5fee246542"
+        },
+        {
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/join.py",
+          "git_blob": "435c3e8bd74808f3a01cd8fcf774964ead4d2b8a"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "questions": 398,
+    "claims": 56,
+    "studies": 11,
+    "finding_cards": 17,
+    "historical_audit": {
+      "Untested here": 54,
+      "Answered at scope": 249,
+      "Partly answered": 51,
+      "Inconclusive": 44
+    },
+    "question_treatments": {
+      "methodological_context": 117,
+      "outside_scope": 257,
+      "scope_update": 24
+    },
+    "claim_treatments": {
+      "methodological_context": 25,
+      "outside_scope": 26,
+      "scope_update": 5
+    },
+    "dispositions_changed": 0
+  },
+  "crosswalk": "reconcile/Crosswalk.json",
+  "findings": {
+    "F01": {
+      "id": "F01",
+      "study_id": "passage-quire-m",
+      "title": "Quire M changes under stricter comparison",
+      "finding": "The primary within-line comparison with four readings has 28 disjoint matches, falling to 14 under the stricter rule.",
+      "limit": "No sheet met every matching requirement. Text availability, vocabulary and distance remain confounded.",
+      "sources": [
+        "Quire_M/main/summary.csv"
+      ],
+      "question_ids": [
+        "r18",
+        "r58",
+        "r65",
+        "r66",
+        "r70",
+        "r72",
+        "r73",
+        "r74",
+        "r75",
+        "r76",
+        "r336"
+      ],
+      "claim_ids": [
+        "S01",
+        "S02",
+        "S08"
+      ]
+    },
+    "F02": {
+      "id": "F02",
+      "study_id": "passage-networks-12",
+      "title": "Continuous characters reach beyond whole groups",
+      "finding": "Of 92 main line pairs reaching 30 characters at cost at most six, 44 had no previous direct link and 81 had at least one endpoint inside a group.",
+      "limit": "These are approximate character intervals. Do not add them to whole-group counts or call them literal passages.",
+      "sources": [
+        "Study12/outputs/longest_per_pair.csv",
+        "Study12/outputs/thresholds.csv"
+      ],
+      "question_ids": [
+        "r27",
+        "r37",
+        "r89",
+        "r141",
+        "r147",
+        "r195",
+        "r196",
+        "r199",
+        "r340",
+        "r375",
+        "r376",
+        "r377"
+      ],
+      "claim_ids": [
+        "H04",
+        "Z09",
+        "Z10"
+      ]
+    },
+    "F03": {
+      "id": "F03",
+      "study_id": "passage-networks-13",
+      "title": "Visible joins and divisions in the same sequence",
+      "finding": "In twelve selected olchedy occurrences, the five divisions measured 18–27 px and the seven joins 4–9 px. Both occur on f75v.44.",
+      "limit": "The selected photographs can support local differences. The transcriptions already used these visual cues.",
+      "sources": [
+        "Study13/analysis/local_olchedy.csv"
+      ],
+      "question_ids": [
+        "r19",
+        "r29",
+        "r116",
+        "r142",
+        "r143",
+        "r144",
+        "r145",
+        "r147",
+        "r170",
+        "r175",
+        "r190",
+        "r191",
+        "r195",
+        "r196",
+        "r199",
+        "r264",
+        "r265",
+        "r309",
+        "r311",
+        "r316",
+        "r317",
+        "r319",
+        "r330",
+        "r331",
+        "r334",
+        "r375",
+        "r388"
+      ],
+      "claim_ids": [
+        "H01",
+        "H03",
+        "P07",
+        "S04",
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05"
+      ]
+    },
+    "F04": {
+      "id": "F04",
+      "study_id": "passage-networks-13",
+      "title": "Character endpoints can fall inside visible writing",
+      "finding": "Among 40 endpoints inside groups, 39 were narrower than the selected nearby division and one tied at the standard setting.",
+      "limit": "A character match can cut through a written form. A cut is an analytical endpoint.",
+      "sources": [
+        "Study13/analysis/comparison.csv"
+      ],
+      "question_ids": [
+        "r89",
+        "r116",
+        "r147",
+        "r190",
+        "r191",
+        "r195",
+        "r196",
+        "r199",
+        "r311",
+        "r388"
+      ],
+      "claim_ids": [
+        "P05",
+        "T03"
+      ]
+    },
+    "F05": {
+      "id": "F05",
+      "study_id": "passage-networks-14",
+      "title": "Different cuts of exact character sequences",
+      "finding": "At the seven-character floor, 93,706 of 1,194,223 main pairs had different cuts. The same directed differences survived in all four treatments for 33,905 pairs.",
+      "limit": "Overlapping comparisons reuse positions. These counts depend on length, transcription and the definition of a placement.",
+      "sources": [
+        "Study14/exact/summary.csv"
+      ],
+      "question_ids": [
+        "r147",
+        "r184",
+        "r188",
+        "r195",
+        "r196",
+        "r197",
+        "r199",
+        "r200",
+        "r242",
+        "r316",
+        "r317",
+        "r319",
+        "r334",
+        "r342",
+        "r365",
+        "r375"
+      ],
+      "claim_ids": [
+        "P02",
+        "R01",
+        "S04",
+        "T04",
+        "T08",
+        "Z09",
+        "Z10",
+        "Z15"
+      ]
+    },
+    "F06": {
+      "id": "F06",
+      "study_id": "passage-networks-14",
+      "title": "Local preferences reproduce adjacent displacements",
+      "finding": "Of 283 uniquely aligned substitution-only comparisons with one exclusive break per side, 216 had exclusive breaks one character apart. The eight-character context model expected 215.5.",
+      "limit": "The flat comparison expected 34.0. An apparent excess over a weak control gives little support to a special operation.",
+      "sources": [
+        "Study14/control_edited/references.csv"
+      ],
+      "question_ids": [
+        "r35",
+        "r82",
+        "r197",
+        "r200",
+        "r249",
+        "r266",
+        "r346"
+      ],
+      "claim_ids": [
+        "H02",
+        "T01"
+      ]
+    },
+    "F07": {
+      "id": "F07",
+      "study_id": "passage-networks-15",
+      "title": "Physical layout at selected exact comparisons",
+      "finding": "17 of 19 exact comparisons gave the recorded ordering under the standard setting. Eleven retained it at all 27 settings.",
+      "limit": "Placement was guided by transcription. Other readings and the choice of imaging parameters matter.",
+      "sources": [
+        "Study15/analysis/pairs.csv"
+      ],
+      "question_ids": [
+        "r19",
+        "r29",
+        "r116",
+        "r142",
+        "r143",
+        "r144",
+        "r145",
+        "r147",
+        "r170",
+        "r175",
+        "r190",
+        "r191",
+        "r192",
+        "r193",
+        "r194",
+        "r195",
+        "r196",
+        "r199",
+        "r264",
+        "r265",
+        "r309",
+        "r311",
+        "r312",
+        "r316",
+        "r317",
+        "r319",
+        "r330",
+        "r331",
+        "r334",
+        "r375",
+        "r388"
+      ],
+      "claim_ids": [
+        "H01",
+        "P07",
+        "T02",
+        "T04",
+        "T08",
+        "T11"
+      ]
+    },
+    "F08": {
+      "id": "F08",
+      "study_id": "passage-networks-16",
+      "title": "The M-1 quartet depends on representation",
+      "finding": "The aligned f75v.47 and f84r.22 starts agree on four groups and at least 22 unspaced characters in all four Study 16 treatments. Only IT reaches 23.",
+      "limit": "The older expanded RF and GC evidence in T06 distinguishes two and three groups respectively. Preserve both results at their own resolution.",
+      "sources": [
+        "Study16/network/local_exact.csv",
+        "Study16/network/shift.csv"
+      ],
+      "question_ids": [
+        "r37",
+        "r89",
+        "r184",
+        "r188",
+        "r217",
+        "r218",
+        "r242",
+        "r269",
+        "r342",
+        "r365",
+        "r372",
+        "r378",
+        "r379"
+      ],
+      "claim_ids": [
+        "T03",
+        "T06",
+        "Z15"
+      ]
+    },
+    "F09": {
+      "id": "F09",
+      "study_id": "passage-networks-16",
+      "title": "Two matches share focal material",
+      "finding": "The four-group match with f75v.47 and the one-edit five with f84r.15 reuse 18 characters at f84r.22.",
+      "limit": "Report two relationships while preserving dependence. A one-group shift also changes the allowable neighbour set.",
+      "sources": [
+        "Study16/network/shift.csv",
+        "Study16/network/highlights.csv"
+      ],
+      "question_ids": [
+        "r35",
+        "r37",
+        "r82",
+        "r249",
+        "r266",
+        "r326",
+        "r346",
+        "r347",
+        "r372"
+      ],
+      "claim_ids": [
+        "P06",
+        "T06"
+      ]
+    },
+    "F10": {
+      "id": "F10",
+      "study_id": "passage-f108",
+      "title": "Concentration on a familiar leaf",
+      "finding": "Of 92 long main line pairs, 39 involve f108. A maximum of 13 of these 39 coexist without reusing characters.",
+      "limit": "Illustrative only. Changing the endpoint requirement changes which multi-line configurations exist.",
+      "sources": [
+        "F108/census/summary.csv",
+        "F108/census/rectangles.csv"
+      ],
+      "question_ids": [
+        "r162",
+        "r165",
+        "r166",
+        "r167"
+      ],
+      "claim_ids": [
+        "T07"
+      ]
+    },
+    "F11": {
+      "id": "F11",
+      "study_id": "passage-missing-fourth",
+      "title": "The missing fourth is constrained by pair availability",
+      "finding": "In 22,408 main within-line triples, each of A, B and C occurs once, D never. The two directed pairs required by D appear on disjoint sets of faces.",
+      "limit": "Face-specific preservation of adjacent pairs forces this absence. No independent prohibition follows.",
+      "sources": [
+        "Combo/direct/totals.csv",
+        "Combo/direct/pairs.csv",
+        "Combo/support/missing.csv"
+      ],
+      "question_ids": [
+        "r35",
+        "r82",
+        "r249",
+        "r266",
+        "r346"
+      ],
+      "claim_ids": []
+    },
+    "F12": {
+      "id": "F12",
+      "study_id": "passage-local-placement",
+      "title": "Testing d immediately before final y",
+      "finding": "On 2,948 reserved main examples, adding position and neighbours to the baseline reduced mean loss by 0.000273, with a positive gain on eight of 16 sheets.",
+      "limit": "The interval spans zero. This tests a particular variation and conditions on the available shorter partner.",
+      "sources": [
+        "Place/predict/contrasts.csv"
+      ],
+      "question_ids": [
+        "r16",
+        "r17",
+        "r26",
+        "r33",
+        "r40",
+        "r86",
+        "r87",
+        "r88",
+        "r125",
+        "r126",
+        "r127",
+        "r128",
+        "r140",
+        "r171",
+        "r233",
+        "r244",
+        "r245",
+        "r247",
+        "r250",
+        "r261",
+        "r262",
+        "r339",
+        "r352",
+        "r353",
+        "r354",
+        "r355",
+        "r356",
+        "r357",
+        "r358",
+        "r360",
+        "r361",
+        "r362",
+        "r363",
+        "r364",
+        "r373"
+      ],
+      "claim_ids": [
+        "T12"
+      ]
+    },
+    "F13": {
+      "id": "F13",
+      "study_id": "passage-m1-f108",
+      "title": "Conditional completion depends on the supplied clues",
+      "finding": "Supplying f108v.33 then .38 gives 12 outputs, three with attested forms, one with attested adjacent pairs. Reversing order gives zero even before these filters. Removing donor addresses on the known face leaves 47, or ten with the extra shared-change condition.",
+      "limit": "The source locations and edit rule need independent justification. The order was supplied, but the reverse gives nothing, so its necessity was never established.",
+      "sources": [
+        "Bridge/recovery/conditional.csv",
+        "IPR-1/custody/prior_counts.csv"
+      ],
+      "question_ids": [
+        "r1",
+        "r11",
+        "r19",
+        "r41",
+        "r63",
+        "r92",
+        "r217",
+        "r218",
+        "r243",
+        "r260",
+        "r263",
+        "r269",
+        "r271",
+        "r276",
+        "r350",
+        "r367",
+        "r368",
+        "r369",
+        "r370",
+        "r371",
+        "r378",
+        "r379"
+      ],
+      "claim_ids": [
+        "T09"
+      ]
+    },
+    "F14": {
+      "id": "F14",
+      "study_id": "passage-m1-f108",
+      "title": "Recovery fails beyond the motivating case",
+      "finding": "The only inclusion among 11,008 eligible blanks was f108v.52. All 731 singleton lists missed. The separate sheet test gave no complete predictions across 13,962 triples and 11,011 fours.",
+      "limit": "Keep the two denominators and T09’s 64 retrospective masks separate. Windows can reuse training support.",
+      "sources": [
+        "Bridge/recovery/facewide.csv",
+        "Bridge/recovery/summary.csv"
+      ],
+      "question_ids": [
+        "r11",
+        "r63",
+        "r263",
+        "r271",
+        "r276",
+        "r366",
+        "r367",
+        "r368",
+        "r371"
+      ],
+      "claim_ids": [
+        "T09"
+      ]
+    },
+    "F15": {
+      "id": "F15",
+      "study_id": "passage-ipr-1",
+      "title": "Finding a concealed partner",
+      "finding": "Of 76 directed targets the combined method retrieved one in the top 100, against four for the comparator. On 64 different-sheet targets the counts were zero and one.",
+      "limit": "Retrospective known-positive queries only. The 38 pairs give 32 line blocks, one component via shared sheets, and at most 12 disjoint selections. Verdict INCONCLUSIVE.",
+      "sources": [
+        "IPR-1/results/summary.csv",
+        "IPR-1/verify/split_check.json"
+      ],
+      "question_ids": [
+        "r1",
+        "r11",
+        "r18",
+        "r40",
+        "r41",
+        "r42",
+        "r58",
+        "r62",
+        "r64",
+        "r65",
+        "r66",
+        "r70",
+        "r71",
+        "r72",
+        "r73",
+        "r74",
+        "r75",
+        "r76",
+        "r77",
+        "r78",
+        "r92",
+        "r146",
+        "r217",
+        "r218",
+        "r243",
+        "r244",
+        "r247",
+        "r248",
+        "r250",
+        "r260",
+        "r263",
+        "r269",
+        "r271",
+        "r276",
+        "r350",
+        "r352",
+        "r353",
+        "r354",
+        "r355",
+        "r356",
+        "r357",
+        "r358",
+        "r359",
+        "r360",
+        "r361",
+        "r362",
+        "r363",
+        "r364",
+        "r366",
+        "r369",
+        "r370",
+        "r376",
+        "r377",
+        "r378",
+        "r379"
+      ],
+      "claim_ids": [
+        "H06",
+        "T09"
+      ]
+    },
+    "F16": {
+      "id": "F16",
+      "study_id": "passage-ipr-1",
+      "title": "Face retrieval and passage retrieval differ",
+      "finding": "The graph covered 16 of 38 pairs. Fractional top-five face recovery per panel was 11.81% against 11.31% under the constrained control. Its upper-tail fraction was .551.",
+      "limit": "Three panels cost up to 15 inspections. An eligible face score cannot resolve competing starts there. The only positive path used support from 43 and 198.",
+      "sources": [
+        "IPR-1/network/counts.csv",
+        "IPR-1/network/tests.csv",
+        "IPR-1/network/README.md"
+      ],
+      "question_ids": [
+        "r42",
+        "r62",
+        "r64",
+        "r71",
+        "r79",
+        "r80",
+        "r81",
+        "r83",
+        "r84",
+        "r124",
+        "r146",
+        "r163",
+        "r359"
+      ],
+      "claim_ids": [
+        "H05"
+      ]
+    },
+    "F17": {
+      "id": "F17",
+      "study_id": "passage-ipr-1",
+      "title": "Dependencies among repeatedly reported relationships",
+      "finding": "Of 1,196 four-group links, 1,110 reuse groups. A single shared-group component contains 1,047 links.",
+      "limit": "A connected component is a dependence warning. It is neither an independent event count nor proof of a historical relationship. Preserve 37, 57 and 43 separately.",
+      "sources": [
+        "IPR-1/custody/dependencies.csv",
+        "IPR-1/custody/edges.csv"
+      ],
+      "question_ids": [
+        "r162",
+        "r165",
+        "r166",
+        "r167",
+        "r326",
+        "r372"
+      ],
+      "claim_ids": [
+        "P06",
+        "R06"
+      ]
+    }
+  },
+  "source_commit": "d0c63c6713ed9441f9643a6dbae8650b55a1f6ed"
+}

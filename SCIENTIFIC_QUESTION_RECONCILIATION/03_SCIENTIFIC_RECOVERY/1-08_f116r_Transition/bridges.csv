@@ -1,0 +1,9 @@
+bigram,corpus_count,register_entries,register_count,register_positions,L1_count,L1_positions,other_corpus_positions,register_windows_of_115,register_pages
+qokeey lchey,2,S3,1,f116r.9:1,1,f116r.35:4,,1,f116r
+ol lchedy,3,S2,1,f116r.6:2,1,f116r.32:6,f81r.31:2,1,f116r
+qo qokain,3,S3,1,f116r.7:3,1,f116r.42:1,f111v.21:12,10,"f111v,f116r"
+qokeey qokain,4,S3,1,f116r.8:4,1,f116r.35:2,f82v.31:4;f103v.3:11,2,"f103v,f116r"
+r ain,6,S7,1,f116r.18:3,1,f116r.41:4,f75r.5:4;f76v.27:7;f79v.6:2;f108v.24:5,8,"f108v,f116r"
+dain chey,7,S6,1,f116r.17:1,1,f116r.36:7,f17v.19:1;f76r.24:4;f76r.33:1;f82v.17:1;f108r.20:1,7,"f108r,f116r"
+shedy qokeey,12,S9,2,f116r.24:5;f116r.25:3,1,f116r.35:1,f76r.47:3;f79v.38:4;f82r.29:5;f83r.5:6;f84r.30:4;f84v.29:2;f84v.36:8;f103v.20:9;f108v.45:2,10,"f103v,f108v,f116r"
+shey qokain,14,"S1,S10",2,f116r.1:2;f116r.30:2,2,f116r.39:5;f116r.40:4,f75r.10:4;f75r.20:6;f79r.19:5;f80v.12:2;f80v.27:4;f82v.18:5;f82v.24:6;f111v.10:7;f111v.19:5;f111v.39:8,11,"f111v,f116r"

@@ -1,0 +1,26 @@
+goblin	layout	Separate visual gap, group ordinal and transcription. The gap ranking failed.	-
+combined	exploratory	Most adjacent opportunities are constrained. Preserve the small residual at its original scope.	goblin
+grey	observation	Exact four-group reuse is absent in the star-page sample. Retain local order choices separately.	combined
+interior	reanalysis	Reuses 4,901 swaps. Predictions weaken at turns. Keep the star-boundary question open.	grey
+atlas	corrected	Keep the gain in first initials with both groups outside patterns, using the corrected 8,473 joins.	interior
+physical	closed	Stopped before behavioural scoring. No behavioural result.	interior
+identity	unresolved	The identical-form comparison is inconclusive. Preserve both readings and the Library location.	atlas
+synthesis	synthesis	Read the forecast and identity summaries with the later denominator correction.	atlas,identity
+reassessment-2026-12-20	reassessment	Apply corrected scopes. Seven overlapping T09 support links represent six Round 8 pairs. No second vote for checkpoint duplicates.	synthesis,grey,physical
+option-b-full-v0.2	control	Only 40 of 200 outer and zero of 200 inner edited books detected. Several factors changed together.	reassessment-2026-12-20
+option-b-design-v0.3	design	Method record for the fixed producer and vocabulary comparison.	option-b-full-v0.2
+option-b-full-v0.3	control	Edit size changed ranking. Position unresolved. Four fixed alert tests failed.	option-b-design-v0.3
+small-changes-v0.1	sensitivity	Artificial variation broke 32 of 77 exact triple pairs. No estimate of historical spelling.	grey,option-b-full-v0.3
+one-edit-design-v0.1	proposal	The proposed 25,140-pair classification was never run.	small-changes-v0.1
+sequence-recovery-v0.2	catalogue	Separate all-line and cross-sheet counts. Within the two-edit rule the latter yields 59 fours.	small-changes-v0.1
+sequence-recovery-88-pairs-v0.1	reanalysis	Of 83 fours remove ten embedded and one exact for the 72 differing pairs. Report positions separately.	sequence-recovery-v0.2
+methods-history-2026-12-20	methods	Eleven design and control stages. No manuscript increment. Held Experiment 01 used synthetic and known texts.	option-b-full-v0.2,sequence-recovery-v0.2,sequence-recovery-88-pairs-v0.1
+passage-networks-01	catalogue	1,196 direct four-group pairs at the wider rule. Connected starts need not match directly.	sequence-recovery-v0.2
+passage-networks-02	topology	198 starts and 325 links. Distinguish the high-degree site from the separating site.	passage-networks-01
+passage-networks-03	paths	341 paths reuse groups. Only four distinct extended five-group chains.	passage-networks-02
+ALXBOUCHARD_VOYNICH_2026-12-20	external comparison	8B exact-triple eligibility excludes all six pairings of four passages on route 323.	passage-networks-03
+BTTP1605_VOYNICH_2026-12-20	external comparison	Shared sites at f47r and f56v. Two counts still require original site lists.	sequence-recovery-88-pairs-v0.1
+VALERY35_ASTRA_2026-12-20	external source	Upstream archive and file inventory. External generator tables were read without rerunning the generators.	-
+astra-comparison-01	remeasurement	Align actual lines. Adjacent pairs account for the d skip. The Hand 3 e advantage concentrates on T6.	VALERY35_ASTRA_2026-12-20,passage-networks-03
+passage-networks-04	control	Ordinary route counts among comparable networks. Retain the rare split as a threshold-sensitive lead.	astra-comparison-01,passage-networks-02,passage-networks-03
+passage-networks-05	inventory	Four set and context hits span three sets. The ASTRA match shares two groups at f108v.52.	passage-networks-03,astra-comparison-01

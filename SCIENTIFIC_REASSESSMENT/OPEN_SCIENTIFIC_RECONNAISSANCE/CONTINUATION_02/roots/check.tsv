@@ -1,0 +1,31 @@
+source	P0_rows	pattern	hits	loci
+ZL3b-n.txt	3885	koldarod	0	
+ZL3b-n.txt	3885	odalydary	0	
+ZL3b-n.txt	3885	koldar	4	f18v.7 f43v.15 f88v.10 f89v1.17
+ZL3b-n.txt	3885	odal	100	f1r.11 f3r.17 f3v.6 f4r.1 f4r.10 f6v.9 f13v.2 f14r.12 f17v.1 f17v.2 f20r.3 f23r.10 f24v.13 f34r.9 f35r.13 f36r.9 f39r.9 f39v.4 f39v.12 f42v.8 f45v.8 f47v.8 f48r.3 f48v.7 f49v.28 f50r.7 f51r.9 f51r.12 f51r.14 f51v.4 f52r.6 f53v.9 f53v.10 f53v.11 f54r.1 f54r.2 f54r.12 f54v.9 f56r.5 f57r.6 f58r.2 f58r.19 f58r.28 f58r.29 f58v.3 f58v.35 f66r.60 f66v.2 f66v.4 f68r2.2 f77v.6 f85r1.8 f85r1.15 f87r.1 f87r.2 f87r.7 f87r.10 f87v.11 f88v.6 f89r2.6 f89r2.7 f89r2.22 f89v1.14 f90v1.7 f93r.1 f93r.2 f93r.3 f93r.4 f93r.15 f94r.3 f95r2.6 f96r.3 f96v.7 f99r.48 f99v.24 f102r1.9 f104r.24 f104r.32 f104r.35 f104r.37 f104v.7 f104v.24 f105r.16 f105v.8 f105v.23 f106r.20 f106r.36 f106v.16 f106v.17 f106v.18 f106v.34 f107r.13 f111r.33 f113v.8 f114r.4 f114r.27 f114r.33 f114v.1 f114v.26 f116r.50
+ZL3b-n.txt	3885	ydary	13	f9v.9 f18r.8 f23r.10 f34r.1 f40r.2 f43v.3 f55v.7 f66r.69 f79v.6 f81v.13 f86v6.23 f111r.6 f114v.20
+ZL3b-n.txt	3885	odal.*ydary	1	f23r.10
+RF1b-e.txt	3885	koldarod	0	
+RF1b-e.txt	3885	odalydyry	0	
+RF1b-e.txt	3885	koldar	3	f18v.7 f88v.10 f89v1.17
+RF1b-e.txt	3885	odal	93	f1r.11 f3r.17 f3v.6 f4r.1 f4r.10 f6v.9 f13v.2 f14r.12 f17v.1 f17v.2 f20r.3 f23r.10 f23r.11 f24v.13 f34r.9 f35r.13 f36r.9 f39r.9 f39v.12 f42v.8 f45v.8 f47v.8 f48r.3 f48v.7 f49v.28 f51r.9 f51r.12 f51r.14 f51v.4 f52r.6 f53v.9 f53v.11 f54r.1 f54r.2 f54r.12 f54v.9 f56r.5 f57r.6 f58r.19 f58r.28 f58r.29 f58v.3 f58v.35 f66r.60 f66v.2 f66v.4 f67r1.2 f68r2.2 f77v.6 f85r1.8 f87r.1 f87r.2 f87r.7 f87r.10 f87v.11 f88v.6 f89r2.6 f89r2.7 f89r2.22 f89v1.14 f90v1.7 f93r.1 f93r.2 f93r.3 f93r.11 f93r.15 f94r.3 f96v.7 f99r.48 f99v.24 f102r1.9 f104r.24 f104r.32 f104r.35 f104r.37 f104v.7 f104v.24 f105r.16 f105v.23 f106r.20 f106r.36 f106v.16 f106v.17 f106v.18 f106v.34 f107r.13 f111r.33 f113v.8 f114r.4 f114r.27 f114r.33 f114v.1 f114v.26
+RF1b-e.txt	3885	ydyry	0	
+RF1b-e.txt	3885	odal.*ydyry	0	
+RF1b-er.txt	3885	koldarod	0	
+RF1b-er.txt	3885	odalydyry	0	
+RF1b-er.txt	3885	koldar	4	f18v.7 f43v.15 f88v.10 f89v1.17
+RF1b-er.txt	3885	odal	101	f1r.11 f3r.17 f3v.6 f4r.1 f4r.10 f6v.9 f13v.2 f14r.12 f17v.1 f17v.2 f20r.3 f23r.10 f23r.11 f24v.13 f34r.9 f35r.13 f36r.9 f39r.9 f39v.4 f39v.12 f42v.8 f45v.8 f47v.8 f48r.3 f48v.7 f49v.28 f50r.7 f51r.9 f51r.12 f51r.14 f51v.4 f52r.6 f53v.9 f53v.10 f53v.11 f54r.1 f54r.2 f54r.12 f54v.9 f56r.5 f57r.6 f58r.2 f58r.19 f58r.28 f58r.29 f58v.3 f58v.35 f66r.60 f66v.2 f66v.4 f67r1.2 f68r2.2 f77v.6 f85r1.8 f85r1.15 f87r.1 f87r.2 f87r.7 f87r.10 f87v.11 f88v.6 f89r2.6 f89r2.7 f89r2.22 f89v1.14 f90v1.7 f93r.1 f93r.2 f93r.3 f93r.4 f93r.11 f93r.15 f94r.3 f95r2.6 f96r.3 f96v.7 f99r.48 f99v.24 f102r1.9 f104r.24 f104r.32 f104r.35 f104r.37 f104v.7 f104v.24 f105r.16 f105v.23 f106r.20 f106r.36 f106v.16 f106v.17 f106v.18 f106v.34 f107r.13 f111r.33 f113v.8 f114r.4 f114r.27 f114r.33 f114v.1 f114v.26
+RF1b-er.txt	3885	ydyry	0	
+RF1b-er.txt	3885	odal.*ydyry	0	
+GC2a-n.txt	3885	hoe8ayo8	0	
+GC2a-n.txt	3885	o8ae989y9	0	
+GC2a-n.txt	3885	hoe8ay	3	f18v.7 f88v.10 f89v1.17
+GC2a-n.txt	3885	o8ae	93	f1r.11 f3r.17 f3v.6 f4r.1 f4r.10 f6v.9 f13v.2 f14r.12 f17v.1 f17v.2 f20r.3 f23r.10 f23r.11 f24v.13 f34r.9 f35r.13 f36r.9 f39r.9 f39v.12 f42v.8 f45v.8 f47v.8 f48r.3 f48v.7 f49v.28 f51r.9 f51r.12 f51r.14 f51v.4 f52r.6 f53v.9 f53v.11 f54r.1 f54r.2 f54r.12 f54v.9 f56r.5 f57r.6 f58r.19 f58r.28 f58v.3 f58v.35 f66r.60 f66v.2 f66v.4 f67r1.2 f68r2.2 f77v.6 f85r1.8 f87r.1 f87r.2 f87r.7 f87r.10 f87v.11 f88v.6 f89r2.6 f89r2.7 f89r2.22 f89v1.14 f90v1.7 f93r.1 f93r.2 f93r.3 f93r.11 f93r.15 f94r.3 f96v.7 f99r.48 f99v.24 f102r1.9 f104r.24 f104r.32 f104r.35 f104r.37 f104v.7 f104v.24 f105r.16 f105v.23 f106r.20 f106r.36 f106v.16 f106v.17 f106v.18 f106v.34 f107r.13 f108v.9 f111r.33 f113v.8 f114r.4 f114r.27 f114r.33 f114v.1 f114v.26
+GC2a-n.txt	3885	989y9	0	
+GC2a-n.txt	3885	o8ae.*989y9	0	
+IT2a-n.txt	3884	koldarod	0	
+IT2a-n.txt	3884	odalydary	0	
+IT2a-n.txt	3884	koldar	5	f18v.7 f43v.15 f75v.12 f88v.10 f89v1.17
+IT2a-n.txt	3884	odal	103	f1r.11 f3r.17 f3v.6 f4r.1 f4r.10 f6v.9 f13v.2 f14r.12 f17v.1 f17v.2 f20r.3 f23r.10 f24v.13 f34r.9 f35r.13 f36r.9 f39r.9 f39v.4 f39v.12 f42v.8 f45v.8 f47v.8 f48r.3 f48v.7 f49v.28 f50r.7 f51r.9 f51r.12 f51r.14 f51v.4 f52r.6 f53v.9 f53v.10 f53v.11 f54r.1 f54r.2 f54r.12 f54v.9 f56r.5 f57r.6 f58r.2 f58r.19 f58r.28 f58r.29 f58v.3 f58v.35 f66r.60 f66v.2 f66v.4 f67r1.2 f68r2.2 f77v.6 f85r1.8 f85r1.15 f87r.1 f87r.2 f87r.7 f87r.10 f87v.11 f88v.6 f89r2.6 f89r2.7 f89r2.22 f89v1.14 f90v1.7 f93r.1 f93r.2 f93r.3 f93r.4 f93r.11 f93r.15 f94r.3 f95r2.6 f96r.3 f96v.7 f99r.48 f99v.24 f102r1.9 f104r.24 f104r.32 f104r.35 f104r.37 f104v.7 f104v.24 f105r.16 f105v.8 f105v.23 f106r.20 f106r.36 f106v.16 f106v.17 f106v.18 f106v.34 f107r.13 f108v.9 f111r.33 f113v.8 f114r.4 f114r.27 f114r.33 f114v.1 f114v.26 f116r.50
+IT2a-n.txt	3884	ydary	12	f9v.9 f18r.8 f23r.10 f34r.1 f40r.2 f43v.3 f55v.7 f66r.69 f79v.6 f81v.13 f111r.6 f114v.20
+IT2a-n.txt	3884	odal.*ydary	1	f23r.10

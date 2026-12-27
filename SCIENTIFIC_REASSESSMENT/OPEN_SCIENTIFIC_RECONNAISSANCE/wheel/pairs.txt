@@ -1,0 +1,15 @@
+IT2a-n.txt dairal 5 f58v.4 f66r.68 f67v1.27 f86v6.36 f115v.39
+IT2a-n.txt dairol 2 f57v.1 f77v.26
+IT2a-n.txt olkchdal 1 f57v.8
+IT2a-n.txt olkeedal 1 f77v.3
+RF1b-e.txt dairal 4 f66r.68 f67v1.27 f86v6.36 f115v.39
+RF1b-e.txt dairol 2 f57v.1 f77v.26
+RF1b-e.txt olkchdal 1 f57v.8
+RF1b-e.txt olkee@152;al 1 f77v.3
+RF1b-er.txt dairal 4 f66r.68 f67v1.27 f86v6.36 f115v.39
+RF1b-er.txt dairol 2 f57v.1 f77v.26
+RF1b-er.txt olkchdal 1 f57v.8
+RF1b-er.txt olkeedal 1 f77v.3
+ZL3b-n.txt dairal 5 f57v.1 f66r.68 f67v1.27 f86v6.36 f115v.39
+ZL3b-n.txt dairol 1 f77v.26
+ZL3b-n.txt olkeedal 2 f57v.8 f77v.3

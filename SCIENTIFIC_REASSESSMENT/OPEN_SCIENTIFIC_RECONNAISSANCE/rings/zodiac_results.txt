@@ -1,0 +1,50 @@
+
+ ZL3b-n.txt
+alar in Cc [('f72v1.1', 'oteos'), ('f73r.5', 'oteos'), ('f73v.33', 'otedchor')]
+comma split True wrap False pairs 440 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6'], 'ar.aiin': ['f72r1.1/28', 'f72r3.1/27'], 'r.aiin': ['f72r2.6/31', 'f72v2.1/34'], 's.ar': ['f72r3.1/26', 'f72v1.1/27'], 'oteos.alar': ['f72v1.1/1', 'f73r.5/32']}
+comma split True wrap True pairs 452 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6'], 'ar.aiin': ['f72r1.1/28', 'f72r3.1/27'], 'r.aiin': ['f72r2.6/31', 'f72v2.1/34'], 's.ar': ['f72r3.1/26', 'f72v1.1/27'], 'oteos.alar': ['f72v1.1/1', 'f73r.5/32']}
+comma split False wrap False pairs 396 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6'], 'oteos.alar': ['f72v1.1/1', 'f73r.5/26']}
+comma split False wrap True pairs 408 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6'], 'oteos.alar': ['f72v1.1/1', 'f73r.5/26']}
+panel pairs sharing any 9-letter run 21 / 66
+Pisces outer otalal otalalg
+Pisces middle ['otar', 'am'] ['otar.am', 'otar,al', 'otalar', 'otalam']
+f107r lines 11–16, (line, form, group index) [(11, 'otaram', 12), (13, 'otaral', 27), (16, 'otalar', 51)]
+one-based inclusive span 40
+f107r P0 fourth term []
+
+ RF1b-er.txt
+alar in Cc [('f72v1.1', 'oteeos'), ('f73r.5', 'oteos'), ('f73v.33', 'otedchor')]
+comma split True wrap False pairs 434 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6']}
+comma split True wrap True pairs 446 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6']}
+comma split False wrap False pairs 430 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6']}
+comma split False wrap True pairs 442 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6']}
+panel pairs sharing any 9-letter run 18 / 66
+Pisces outer otalal otalalg
+Pisces middle ['otar', 'am'] ['atar.am', 'otaral', 'otalar', 'otalam']
+f107r lines 11–16, (line, form, group index) [(11, 'otaram', 13), (13, 'otaral', 28), (16, 'otalar', 55)]
+one-based inclusive span 43
+f107r P0 fourth term []
+GC2a-n.txt okcos.aeay.okay.aiy.1g ,7ap.okcos.aeay.ae1ch(
+
+ IT2a-n.txt
+alar in Cc [('f72v1.1', 'oteos'), ('f73r.5', 'oteos'), ('f73v.33', 'otedchor')]
+comma split True wrap False pairs 420 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6'], 'otar.otam': ['f71v.1/22', 'f72r1.1/30'], 'oteos.alar': ['f72v1.1/1', 'f73r.5/32']}
+comma split True wrap True pairs 431 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6'], 'otar.otam': ['f71v.1/22', 'f72r1.1/30'], 'oteos.alar': ['f72v1.1/1', 'f73r.5/32']}
+comma split False wrap False pairs 420 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6'], 'otar.otam': ['f71v.1/22', 'f72r1.1/30'], 'oteos.alar': ['f72v1.1/1', 'f73r.5/32']}
+comma split False wrap True pairs 431 shared {'al.oteey': ['f71v.1/9', 'f72r1.1/6'], 'otar.otam': ['f71v.1/22', 'f72r1.1/30'], 'oteos.alar': ['f72v1.1/1', 'f73r.5/32']}
+panel pairs sharing any 9-letter run 16 / 66
+Pisces outer otalal otalalg
+Pisces middle ['otar', 'am'] ['sar.am', 'otaral', 'otalar', 'otalam']
+f107r lines 11–16, (line, form, group index) [(11, 'otaram', 12), (13, 'otaral', 27), (16, 'otalar', 53)]
+one-based inclusive span 42
+f107r P0 fourth term []
+
+Bearings clockwise from the photo top in degrees
+f72v1 551 1277 center estimate 290.9 center shifted by 40 pixels per axis 288.4 293.5
+f72v1 622 1118 center estimate 299.4 center shifted by 40 pixels per axis 296.8 302.1
+f73r 362 1358 center estimate 291.6 center shifted by 40 pixels per axis 288.7 294.8
+f73r 442 1208 center estimate 301.7 center shifted by 40 pixels per axis 298.5 305.0
+f73v inner 1438 1660 center estimate 283.1 center shifted by 40 pixels per axis 273.3 295.5
+f73v inner 1530 1507 center estimate 324.5 center shifted by 40 pixels per axis 311.8 336.4
+f71v 1795 590 center estimate 24.0 center shifted by 40 pixels per axis 20.8 27.4
+f72r1 3450 515 center estimate 14.3 center shifted by 40 pixels per axis 11.2 17.5

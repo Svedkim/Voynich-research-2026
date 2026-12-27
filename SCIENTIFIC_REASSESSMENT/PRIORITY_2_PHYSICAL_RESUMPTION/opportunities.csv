@@ -1,0 +1,196 @@
+page,sheet,stripe_y,id,panel,stage,reason,geometry_A,geometry_B,approach_A,approach_B,any_cut,joint_clear,joint_good,outcome
+f9r,B-1,568,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9r,B-1,815,P01,U11,excluded,rejected outline | absent or remote approach,reject,reject,short,short,0,0,0,not read
+f9r,B-1,1041,P02,U32,excluded,rejected outline,reject,reject,cut,uncertain,1,0,0,not read
+f9r,B-1,1262,P03,U24,excluded,rejected outline | absent or remote approach,reject,reject,short,short,0,0,0,not read
+f9r,B-1,1935,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9r,B-1,2155,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9r,B-1,2378,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9r,B-1,2580,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9r,B-1,2852,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9r,B-1,3101,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9r,B-1,3450,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f10r,B-2,445,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f10r,B-2,681,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f10r,B-2,930,P06,,guide excluded,arch,,,,,,,,not read
+f10r,B-2,1164,P07,U12,uncertain,outline uncertain | missing N | missing R,uncertain,uncertain,clear,clear,0,1,0,not read
+f10r,B-2,1417,P08,U28,excluded,rejected outline | absent or remote approach,reject,reject,short,short,0,0,0,not read
+f10r,B-2,1959,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f10r,B-2,2212,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f10r,B-2,2440,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f10r,B-2,2780,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f10r,B-2,3038,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f10r,B-2,3269,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f10v,B-2,3495,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f11r,B-3,395,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f11r,B-3,596,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f11r,B-3,826,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f11r,B-3,3344,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f11v,B-3,1582,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f11v,B-3,1984,P09,,guide excluded,fan,,,,,,,,not read
+f11v,B-3,2218,P10,U36,cut,contact or clipped approach,good,good,cut,cut,1,0,1,not read
+f11v,B-3,2453,P11,U13,excluded,absent or remote approach,good,good,none,none,0,0,1,not read
+f13r,B-4,523,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f13r,B-4,745,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f13r,B-4,989,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f13r,B-4,1221,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f13r,B-4,1511,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f13r,B-4,1758,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f13r,B-4,2026,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f13r,B-4,2459,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f13v,B-4,2267,P12,,guide excluded,flower shoulder,,,,,,,,not read
+f13v,B-4,2482,P13,,guide excluded,axis bends beyond slope,,,,,,,,not read
+f14r,B-3,531,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14r,B-3,759,P14,U31,excluded,rejected outline | absent or remote approach,reject,reject,short,short,0,0,0,not read
+f14r,B-3,1001,P15,U27,excluded,rejected outline | absent or remote approach,reject,reject,none,none,0,0,0,not read
+f14r,B-3,1303,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14r,B-3,1509,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14r,B-3,1721,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14r,B-3,1978,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14r,B-3,2234,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14r,B-3,2454,P16,,guide excluded,bundle of diverging shoots,,,,,,,,not read
+f14r,B-3,2721,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14v,B-3,392,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14v,B-3,602,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14v,B-3,851,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14v,B-3,1106,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14v,B-3,1360,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f14v,B-3,2053,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15r,B-2,368,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15r,B-2,597,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15r,B-2,808,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15r,B-2,1049,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15r,B-2,1291,P17,,guide excluded,flower cup,,,,,,,,not read
+f15r,B-2,1561,P18,,guide excluded,sloping stem,,,,,,,,not read
+f15r,B-2,2015,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15r,B-2,2349,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15r,B-2,2559,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15r,B-2,2784,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15r,B-2,3446,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15v,B-2,607,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f15v,B-2,864,P19,,guide excluded,flower cup,,,,,,,,not read
+f15v,B-2,1092,P20,U30,uncertain,outline uncertain | approach uncertain | limit unresolved | disagree N | disagree F | disagree R,uncertain,uncertain,uncertain,clear,0,0,0,not read
+f16r,B-1,513,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f16r,B-1,849,P21,,guide excluded,branches and fruit,,,,,,,,not read
+f16r,B-1,1064,P22,,guide excluded,branches and fruit,,,,,,,,not read
+f16r,B-1,1302,P23,,guide excluded,branch fan,,,,,,,,not read
+f16v,B-1,529,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f16v,B-1,757,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f16v,B-1,996,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f16v,B-1,1275,P24,,guide excluded,flower base,,,,,,,,not read
+f16v,B-1,1514,P25,U21,excluded,absent or remote approach,uncertain,uncertain,none,none,0,0,0,not read
+f16v,B-1,1778,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f16v,B-1,2453,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f16v,B-1,2674,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f17r,C-1,547,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f17r,C-1,836,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f17r,C-1,1150,P26,U29,excluded,rejected outline | absent or remote approach,reject,reject,none,none,0,0,0,not read
+f17r,C-1,1403,P27,U33,excluded,rejected outline | absent or remote approach,reject,uncertain,none,none,0,0,0,not read
+f17r,C-1,2106,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f17r,C-1,2460,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f17v,C-1,375,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f17v,C-1,652,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f17v,C-1,899,P28,,guide excluded,inclined axis,,,,,,,,not read
+f17v,C-1,1128,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f17v,C-1,1353,P29,,guide excluded,leaf junction,,,,,,,,not read
+f17v,C-1,1650,P30,,guide excluded,leaf junction,,,,,,,,not read
+f17v,C-1,1898,P31,,guide excluded,leaf junction,,,,,,,,not read
+f17v,C-1,2141,P32,U03,excluded,absent or remote approach,uncertain,uncertain,short,short,0,0,0,not read
+f17v,C-1,2379,P33,,guide excluded,two possible outlines,,,,,,,,not read
+f17v,C-1,2763,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f17v,C-1,3431,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f18r,C-2,364,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f18r,C-2,619,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f18r,C-2,844,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f18r,C-2,1055,P34,U34,excluded,absent or remote approach,uncertain,uncertain,none,none,0,0,0,not read
+f18r,C-2,1273,P35,U06,excluded,rejected outline | absent or remote approach,reject,reject,short,short,0,0,0,not read
+f18v,C-2,1220,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f18v,C-2,1429,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f18v,C-2,1651,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f18v,C-2,1975,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f18v,C-2,2217,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f18v,C-2,3319,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f19r,C-3,511,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f19r,C-3,723,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f19r,C-3,951,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f19r,C-3,1170,P36,,guide excluded,flower,,,,,,,,not read
+f19r,C-3,1395,P37,U05,excluded,rejected outline | absent or remote approach,reject,reject,none,none,0,0,0,not read
+f19r,C-3,1760,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f19r,C-3,2026,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f19r,C-3,2251,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f19r,C-3,3068,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f19v,C-3,1835,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f19v,C-3,3205,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20r,C-4,671,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20r,C-4,878,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20r,C-4,1116,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20r,C-4,1361,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20r,C-4,1582,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20r,C-4,2577,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20r,C-4,3162,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9v,B-1,493,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9v,B-1,729,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9v,B-1,985,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9v,B-1,1190,P04,,guide excluded,flower in upper guide,,,,,,,,not read
+f9v,B-1,1411,P05,U25,excluded,absent or remote approach,good,good,none,none,0,0,1,not read
+f9v,B-1,2742,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f9v,B-1,2953,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20v,C-4,696,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20v,C-4,898,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20v,C-4,1365,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f20v,C-4,2881,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21r,C-4,728,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21r,C-4,957,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21r,C-4,1165,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21r,C-4,1425,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21r,C-4,1647,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21r,C-4,2492,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21r,C-4,2707,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21r,C-4,2980,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21r,C-4,3212,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21v,C-4,506,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f21v,C-4,730,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f22r,C-3,341,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f22r,C-3,604,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f22r,C-3,865,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f22r,C-3,1593,P38,,guide excluded,flower cluster,,,,,,,,not read
+f22r,C-3,1810,P39,U04,cut,contact or clipped approach,uncertain,uncertain,cut,cut,1,0,0,not read
+f22r,C-3,2027,P40,U17,excluded,rejected outline | absent or remote approach,reject,reject,short,short,0,0,0,not read
+f22v,C-3,454,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f22v,C-3,686,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f22v,C-3,968,P41,,guide excluded,flower base,,,,,,,,not read
+f22v,C-3,1202,P42,U15,excluded,rejected outline | absent or remote approach,reject,reject,none,none,0,0,0,not read
+f22v,C-3,1432,P43,U14,excluded,rejected outline | absent or remote approach,reject,reject,none,none,0,0,0,not read
+f22v,C-3,1695,P44,U08,excluded,rejected outline | absent or remote approach,reject,reject,short,short,0,0,0,not read
+f22v,C-3,3341,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,379,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,597,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,802,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,1004,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,1263,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,1573,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,1794,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,2073,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,2330,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,2586,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,3005,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23r,C-2,3299,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23v,C-2,434,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23v,C-2,667,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23v,C-2,895,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23v,C-2,1126,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23v,C-2,1371,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f23v,C-2,3517,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f24r,C-1,512,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f24r,C-1,736,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f24r,C-1,955,P45,,guide excluded,flower transition,,,,,,,,not read
+f24r,C-1,1179,P46,U18,cut,contact or clipped approach,good,uncertain,cut,cut,1,0,0,not read
+f24r,C-1,1399,P47,U23,excluded,rejected outline | absent or remote approach,reject,reject,short,short,0,0,0,not read
+f24r,C-1,1608,P48,U01,excluded,rejected outline | absent or remote approach,reject,reject,short,short,0,0,0,not read
+f24r,C-1,1821,P49,U16,excluded,rejected outline | absent or remote approach,reject,reject,short,short,0,0,0,not read
+f24v,C-1,505,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f24v,C-1,730,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f24v,C-1,1018,,,not nominated,no stalk approach nominated,,,,,,,,not read
+f24v,C-1,1276,P50,U09,excluded,rejected outline | absent or remote approach,reject,reject,none,none,0,0,0,not read
+f24v,C-1,1545,P51,,guide excluded,leaf mass,,,,,,,,not read
+f24v,C-1,1778,,,not nominated,no stalk approach nominated,,,,,,,,not read

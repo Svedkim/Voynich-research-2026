@@ -1,0 +1,19 @@
+ZL3b-n 4119 P loci
+rows above the two overhangs [('f50v.7', 'dairam'), ('f111r.28', 'alam')]
+join [('f22v.1', "qo'd", 'end', 'H', 'C3', '1'), ('f24r.14', 'qod', 'inside', 'H', 'C1', '1'), ('f25r.2', 'qod', 'inside', 'H', 'D1', '1'), ('f34r.9', 'qod', 'inside', 'H', 'E2', '2'), ('f50v.8', "qo'd", 'end', 'H', 'G2', '2'), ('f51v.3', 'qod', 'inside', 'H', 'G3', '1'), ('f104r.5', 'qod', 'end', 'S', 'T2', '3'), ('f111r.29', 'qod', 'end', 'S', 'T6', '3')]
+split [('f22v.1', "qo'd", 'end', 'H', 'C3', '1'), ('f24r.14', 'qod', 'inside', 'H', 'C1', '1'), ('f25r.2', 'qod', 'inside', 'H', 'D1', '1'), ('f34r.9', 'qod', 'inside', 'H', 'E2', '2'), ('f50v.8', "qo'd", 'end', 'H', 'G2', '2'), ('f51v.3', 'qod', 'inside', 'H', 'G3', '1'), ('f104r.5', 'qod', 'end', 'S', 'T2', '3'), ('f111r.29', 'qod', 'end', 'S', 'T6', '3')]
+RF1b-e 4119 P loci
+rows above the two overhangs [('f50v.7', '@152;airam'), ('f111r.28', 'al,am')]
+join [('f22v.1', "q'od", 'end', 'H', 'C3', '1'), ('f24r.14', 'qod', 'inside', 'H', 'C1', '1'), ('f25r.2', 'qod', 'inside', 'H', 'D1', '1'), ('f34r.9', 'qod', 'inside', 'H', 'E2', '2'), ('f50v.8', "qo'd", 'end', 'H', 'G2', '2'), ('f51v.3', 'qod', 'inside', 'H', 'G3', '1'), ('f104r.5', 'qod', 'end', 'S', 'T2', '3'), ('f111r.29', 'qod', 'end', 'S', 'T6', '3')]
+split [('f17r.3', 'qod', 'inside', 'H', 'C1', '1'), ('f22v.1', "q'od", 'end', 'H', 'C3', '1'), ('f24r.14', 'qod', 'inside', 'H', 'C1', '1'), ('f25r.2', 'qod', 'inside', 'H', 'D1', '1'), ('f34r.9', 'qod', 'inside', 'H', 'E2', '2'), ('f50v.8', "qo'd", 'end', 'H', 'G2', '2'), ('f51v.3', 'qod', 'inside', 'H', 'G3', '1'), ('f86v3.25', 'qod', 'inside', 'C', 'N1', '2'), ('f104r.5', 'qod', 'end', 'S', 'T2', '3'), ('f111r.29', 'qod', 'end', 'S', 'T6', '3')]
+RF1b-er 4119 P loci
+rows above the two overhangs [('f50v.7', 'dairam'), ('f111r.28', 'al,am')]
+join [('f22v.1', 'qod', 'end', 'H', 'C3', '1'), ('f24r.14', 'qod', 'inside', 'H', 'C1', '1'), ('f25r.2', 'qod', 'inside', 'H', 'D1', '1'), ('f34r.9', 'qod', 'inside', 'H', 'E2', '2'), ('f50v.8', 'qod', 'end', 'H', 'G2', '2'), ('f51v.3', 'qod', 'inside', 'H', 'G3', '1'), ('f104r.5', 'qod', 'end', 'S', 'T2', '3'), ('f111r.29', 'qod', 'end', 'S', 'T6', '3')]
+split [('f17r.3', 'qod', 'inside', 'H', 'C1', '1'), ('f22v.1', 'qod', 'end', 'H', 'C3', '1'), ('f24r.14', 'qod', 'inside', 'H', 'C1', '1'), ('f25r.2', 'qod', 'inside', 'H', 'D1', '1'), ('f34r.9', 'qod', 'inside', 'H', 'E2', '2'), ('f50v.8', 'qod', 'end', 'H', 'G2', '2'), ('f51v.3', 'qod', 'inside', 'H', 'G3', '1'), ('f86v3.25', 'qod', 'inside', 'C', 'N1', '2'), ('f104r.5', 'qod', 'end', 'S', 'T2', '3'), ('f111r.29', 'qod', 'end', 'S', 'T6', '3')]
+GC2a-n 4119 P loci
+rows above the two overhangs [('f50v.7', '7aiyap'), ('f111r.28', 'ap')]
+endings in GC [('f22v.1', '@186;8'), ('f50v.8', '4@196;8'), ('f104r.5', '4o8'), ('f111r.29', '4o8')]
+IT2a-n 4118 P loci
+rows above the two overhangs [('f50v.7', 'daisam'), ('f111r.28', 'alam')]
+join [('f22v.1', 'qod', 'end', 'H', 'C3', '1'), ('f24r.14', 'qod', 'inside', 'H', 'C1', '1'), ('f25r.2', 'qod', 'inside', 'H', 'D1', '1'), ('f34r.9', 'qod', 'inside', 'H', 'E2', '2'), ('f50v.8', 'qod', 'end', 'H', 'G2', '2'), ('f51v.3', 'qod', 'inside', 'H', 'G3', '1'), ('f104r.5', 'qod', 'end', 'S', 'T2', '3'), ('f111r.29', 'qod', 'end', 'S', 'T6', '3')]
+split [('f22v.1', 'qod', 'end', 'H', 'C3', '1'), ('f24r.14', 'qod', 'inside', 'H', 'C1', '1'), ('f25r.2', 'qod', 'inside', 'H', 'D1', '1'), ('f34r.9', 'qod', 'inside', 'H', 'E2', '2'), ('f50v.8', 'qod', 'end', 'H', 'G2', '2'), ('f51v.3', 'qod', 'inside', 'H', 'G3', '1'), ('f104r.5', 'qod', 'end', 'S', 'T2', '3'), ('f111r.29', 'qod', 'end', 'S', 'T6', '3')]

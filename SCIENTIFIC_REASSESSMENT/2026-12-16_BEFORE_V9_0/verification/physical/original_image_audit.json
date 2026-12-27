@@ -1,0 +1,411 @@
+{
+  "original_to_plate": [
+    {
+      "plate": "T07/set1",
+      "same_bytes": true,
+      "recreated_sha256": "2295b4cdac15b94aeec3a65ed6c8291d0a9b98355c70903244b09fa363725fe2",
+      "source_sha256": "2295b4cdac15b94aeec3a65ed6c8291d0a9b98355c70903244b09fa363725fe2"
+    },
+    {
+      "plate": "T07/set2",
+      "same_bytes": true,
+      "recreated_sha256": "358f74223252209506463d106e331fa8cb4a36561f00fefa813a8cf1da94cae1",
+      "source_sha256": "358f74223252209506463d106e331fa8cb4a36561f00fefa813a8cf1da94cae1"
+    },
+    {
+      "plate": "S02/lanes",
+      "same_bytes": true,
+      "recreated_sha256": "a5da1ef7119a7d81d877b6b7a2ef705ed5a2a4e8cba7761e36a76e4c121e4f37",
+      "source_sha256": "a5da1ef7119a7d81d877b6b7a2ef705ed5a2a4e8cba7761e36a76e4c121e4f37"
+    }
+  ],
+  "T07_independently_recomputed_pixel_thresholds": [
+    {
+      "tile": "1",
+      "page": "f108v",
+      "context": "8",
+      "code": "cc",
+      "first_below_7": 178,
+      "first_below_9": 178,
+      "first_below_11": 178
+    },
+    {
+      "tile": "2",
+      "page": "f108v",
+      "context": "8",
+      "code": "C",
+      "first_below_7": 116,
+      "first_below_9": 116,
+      "first_below_11": 116
+    },
+    {
+      "tile": "3",
+      "page": "f111r",
+      "context": "8",
+      "code": "cc",
+      "first_below_7": 139,
+      "first_below_9": 139,
+      "first_below_11": 139
+    },
+    {
+      "tile": "4",
+      "page": "f111r",
+      "context": "8",
+      "code": "C",
+      "first_below_7": 128,
+      "first_below_9": 128,
+      "first_below_11": 128
+    },
+    {
+      "tile": "5",
+      "page": "f108v",
+      "context": "8",
+      "code": "cc",
+      "first_below_7": 174,
+      "first_below_9": 174,
+      "first_below_11": 174
+    },
+    {
+      "tile": "6",
+      "page": "f108v",
+      "context": "8",
+      "code": "C",
+      "first_below_7": 121,
+      "first_below_9": 121,
+      "first_below_11": 129
+    },
+    {
+      "tile": "7",
+      "page": "f108v",
+      "context": "7",
+      "code": "C",
+      "first_below_7": 145,
+      "first_below_9": 145,
+      "first_below_11": 145
+    },
+    {
+      "tile": "8",
+      "page": "f111r",
+      "context": "8",
+      "code": "C",
+      "first_below_7": 131,
+      "first_below_9": 131,
+      "first_below_11": 135
+    },
+    {
+      "tile": "9",
+      "page": "f111r",
+      "context": "8",
+      "code": "cc",
+      "first_below_7": 191,
+      "first_below_9": 200,
+      "first_below_11": 200
+    },
+    {
+      "tile": "10",
+      "page": "f111r",
+      "context": "7",
+      "code": "cc",
+      "first_below_7": 191,
+      "first_below_9": 191,
+      "first_below_11": 191
+    },
+    {
+      "tile": "11",
+      "page": "f108v",
+      "context": "7",
+      "code": "C",
+      "first_below_7": 127,
+      "first_below_9": 131,
+      "first_below_11": 131
+    },
+    {
+      "tile": "12",
+      "page": "f111r",
+      "context": "7",
+      "code": "cc",
+      "first_below_7": 195,
+      "first_below_9": 195,
+      "first_below_11": 195
+    },
+    {
+      "tile": "13",
+      "page": "f108v",
+      "context": "7",
+      "code": "cc",
+      "first_below_7": 159,
+      "first_below_9": 159,
+      "first_below_11": 159
+    },
+    {
+      "tile": "14",
+      "page": "f108v",
+      "context": "7",
+      "code": "cc",
+      "first_below_7": 133,
+      "first_below_9": 133,
+      "first_below_11": 133
+    },
+    {
+      "tile": "15",
+      "page": "f108v",
+      "context": "8",
+      "code": "C",
+      "first_below_7": 147,
+      "first_below_9": 147,
+      "first_below_11": 147
+    },
+    {
+      "tile": "16",
+      "page": "f111r",
+      "context": "7",
+      "code": "C",
+      "first_below_7": 153,
+      "first_below_9": 153,
+      "first_below_11": 153
+    },
+    {
+      "tile": "17",
+      "page": "f111r",
+      "context": "7",
+      "code": "cc",
+      "first_below_7": 192,
+      "first_below_9": 192,
+      "first_below_11": 192
+    },
+    {
+      "tile": "18",
+      "page": "f108v",
+      "context": "7",
+      "code": "cc",
+      "first_below_7": 188,
+      "first_below_9": 188,
+      "first_below_11": 188
+    },
+    {
+      "tile": "19",
+      "page": "f111r",
+      "context": "8",
+      "code": "C",
+      "first_below_7": 127,
+      "first_below_9": 132,
+      "first_below_11": 135
+    },
+    {
+      "tile": "20",
+      "page": "f111r",
+      "context": "8",
+      "code": "C",
+      "first_below_7": 156,
+      "first_below_9": 156,
+      "first_below_11": 156
+    },
+    {
+      "tile": "21",
+      "page": "f111r",
+      "context": "8",
+      "code": "cc",
+      "first_below_7": 202,
+      "first_below_9": 202,
+      "first_below_11": 202
+    },
+    {
+      "tile": "22",
+      "page": "f108v",
+      "context": "7",
+      "code": "cc",
+      "first_below_7": 149,
+      "first_below_9": 149,
+      "first_below_11": 149
+    },
+    {
+      "tile": "23",
+      "page": "f111r",
+      "context": "8",
+      "code": "cc",
+      "first_below_7": 202,
+      "first_below_9": 202,
+      "first_below_11": 202
+    },
+    {
+      "tile": "24",
+      "page": "f111r",
+      "context": "7",
+      "code": "C",
+      "first_below_7": 143,
+      "first_below_9": 143,
+      "first_below_11": 143
+    },
+    {
+      "tile": "25",
+      "page": "f111r",
+      "context": "7",
+      "code": "cc",
+      "first_below_7": 183,
+      "first_below_9": 191,
+      "first_below_11": 191
+    },
+    {
+      "tile": "26",
+      "page": "f111r",
+      "context": "7",
+      "code": "C",
+      "first_below_7": 146,
+      "first_below_9": 146,
+      "first_below_11": 146
+    },
+    {
+      "tile": "27",
+      "page": "f108v",
+      "context": "7",
+      "code": "C",
+      "first_below_7": 115,
+      "first_below_9": 115,
+      "first_below_11": 115
+    },
+    {
+      "tile": "28",
+      "page": "f111r",
+      "context": "7",
+      "code": "C",
+      "first_below_7": 139,
+      "first_below_9": 139,
+      "first_below_11": 139
+    },
+    {
+      "tile": "29",
+      "page": "f108v",
+      "context": "8",
+      "code": "C",
+      "first_below_7": 127,
+      "first_below_9": 127,
+      "first_below_11": 127
+    },
+    {
+      "tile": "30",
+      "page": "f108v",
+      "context": "8",
+      "code": "cc",
+      "first_below_7": 151,
+      "first_below_9": 151,
+      "first_below_11": 151
+    },
+    {
+      "tile": "31",
+      "page": "f108v",
+      "context": "7",
+      "code": "C",
+      "first_below_7": 161,
+      "first_below_9": 161,
+      "first_below_11": 161
+    },
+    {
+      "tile": "32",
+      "page": "f108v",
+      "context": "8",
+      "code": "cc",
+      "first_below_7": 193,
+      "first_below_9": 193,
+      "first_below_11": 193
+    }
+  ],
+  "T07_pair_counts": [
+    {
+      "page": "f108v",
+      "context": "7",
+      "half_width": 7,
+      "C_darker": 12,
+      "tied": 0,
+      "cc_darker": 4
+    },
+    {
+      "page": "f108v",
+      "context": "7",
+      "half_width": 9,
+      "C_darker": 12,
+      "tied": 0,
+      "cc_darker": 4
+    },
+    {
+      "page": "f108v",
+      "context": "7",
+      "half_width": 11,
+      "C_darker": 12,
+      "tied": 0,
+      "cc_darker": 4
+    },
+    {
+      "page": "f108v",
+      "context": "8",
+      "half_width": 7,
+      "C_darker": 16,
+      "tied": 0,
+      "cc_darker": 0
+    },
+    {
+      "page": "f108v",
+      "context": "8",
+      "half_width": 9,
+      "C_darker": 16,
+      "tied": 0,
+      "cc_darker": 0
+    },
+    {
+      "page": "f108v",
+      "context": "8",
+      "half_width": 11,
+      "C_darker": 16,
+      "tied": 0,
+      "cc_darker": 0
+    },
+    {
+      "page": "f111r",
+      "context": "7",
+      "half_width": 7,
+      "C_darker": 16,
+      "tied": 0,
+      "cc_darker": 0
+    },
+    {
+      "page": "f111r",
+      "context": "7",
+      "half_width": 9,
+      "C_darker": 16,
+      "tied": 0,
+      "cc_darker": 0
+    },
+    {
+      "page": "f111r",
+      "context": "7",
+      "half_width": 11,
+      "C_darker": 16,
+      "tied": 0,
+      "cc_darker": 0
+    },
+    {
+      "page": "f111r",
+      "context": "8",
+      "half_width": 7,
+      "C_darker": 15,
+      "tied": 0,
+      "cc_darker": 1
+    },
+    {
+      "page": "f111r",
+      "context": "8",
+      "half_width": 9,
+      "C_darker": 15,
+      "tied": 0,
+      "cc_darker": 1
+    },
+    {
+      "page": "f111r",
+      "context": "8",
+      "half_width": 11,
+      "C_darker": 15,
+      "tied": 0,
+      "cc_darker": 1
+    }
+  ],
+  "note": "Pixel thresholds are algorithmic checks on original scans, not evidence of pen chronology or historical sign identity. The 32 cases are reused by the reader and pixel analyses."
+}

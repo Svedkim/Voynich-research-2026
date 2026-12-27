@@ -1,0 +1,57 @@
+sheet,rank_by,k,joins,n,wins,ties,losses,pct
+T-1,phi,1,yq,757,163,567,27,58.9828
+T-1,phi,5,yq ya nc ra nq,757,284,390,83,63.2761
+T-1,phi,10,yq ya nc ra nq yc ys rq nl lk,757,388,251,118,67.8336
+T-1,phi,20,yq ya nc ra nq yc ys rq nl lk sa ol no yo la lq nk yl nr ny,757,427,201,129,69.683
+T-1,exposure,1,yo,757,117,521,119,49.8679
+T-1,exposure,5,yo yq yc no nc,757,345,273,139,63.6063
+T-1,exposure,10,yo yq yc no nc nq ro lo yl rc,757,373,210,174,63.144
+T-1,exposure,20,yo yq yc no nc nq ro lo yl rc lc lq ys rq ra ns ya rs nl ll,757,428,187,142,68.8904
+T-2,phi,1,yq,744,196,495,53,59.6102
+T-2,phi,5,yq ya nc nq ys,744,311,308,125,62.5
+T-2,phi,10,yq ya nc nq ys ra yc nl rq yl,744,390,197,157,65.6586
+T-2,phi,20,yq ya nc nq ys ra yc nl rq yl ns no sa lk lq nk yo rl la ny,744,418,154,172,66.5323
+T-2,exposure,1,yo,744,75,602,67,50.5376
+T-2,exposure,5,yo yq yc no nc,744,337,259,148,62.7016
+T-2,exposure,10,yo yq yc no nc ro nq lo ys yl,744,366,191,187,62.0296
+T-2,exposure,20,yo yq yc no nc ro nq lo ys yl lc rc lq ns rq ra ya rs ls nl,744,418,138,188,65.457
+T-3,phi,1,yq,671,117,522,32,56.3338
+T-3,phi,5,yq nc ya yc ra,671,242,335,94,61.0283
+T-3,phi,10,yq nc ya yc ra nq ys rq nl lk,671,292,271,108,63.7109
+T-3,phi,20,yq nc ya yc ra nq ys rq nl lk sa lq ns yl nr rl ol no nk yo,671,370,178,123,68.4054
+T-3,exposure,1,yq,671,117,522,32,56.3338
+T-3,exposure,5,yq yo yc nc no,671,267,260,144,59.1654
+T-3,exposure,10,yq yo yc nc no nq ro lo yl ys,671,301,194,176,59.3145
+T-3,exposure,20,yq yo yc nc no nq ro lo yl ys lc rc lq ns rq ra rs nl ll ya,671,346,161,164,63.5618
+T-4,phi,1,yq,869,188,654,27,59.2635
+T-4,phi,5,yq ya ra yc ys,869,367,408,94,65.7077
+T-4,phi,10,yq ya ra yc ys nq nc nl rq no,869,472,260,137,69.275
+T-4,phi,20,yq ya ra yc ys nq nc nl rq no lk ns sa ol lq yl rl nr ny nk,869,528,203,138,72.4396
+T-4,exposure,1,yo,869,151,618,100,52.9344
+T-4,exposure,5,yo yq yc no nc,869,394,313,162,63.3487
+T-4,exposure,10,yo yq yc no nc nq ro lo ys yl,869,448,234,187,65.0173
+T-4,exposure,20,yo yq yc no nc nq ro lo ys yl lc rc lq ns rq ra ya rs nl ls,869,524,175,170,70.3682
+T-5,phi,1,yq,717,168,514,35,59.2748
+T-5,phi,5,yq ya nc ra yc,717,299,307,111,63.1102
+T-5,phi,10,yq ya nc ra yc ys rq nl nq sa,717,347,242,128,65.272
+T-5,phi,20,yq ya nc ra yc ys rq nl nq sa lk ol lq ns rl yl no nr sq ls,717,410,173,134,69.2469
+T-5,exposure,1,yo,717,152,481,84,54.742
+T-5,exposure,5,yo yq yc nc no,717,326,235,156,61.855
+T-5,exposure,10,yo yq yc nc no nq ro ys lo yl,717,364,184,169,63.5983
+T-5,exposure,20,yo yq yc nc no nq ro ys lo yl rc lc lq ns rq ra rs ls ya nl,717,408,155,154,67.7127
+T-6,phi,1,yq,1143,279,815,49,60.0612
+T-6,phi,5,yq ya nc rq ra,1143,460,572,111,65.2668
+T-6,phi,10,yq ya nc rq ra nq ys yc nl sa,1143,597,391,155,69.3351
+T-6,phi,20,yq ya nc rq ra nq ys yc nl sa lk ol nk yo ns nr no lq oo rl,1143,677,276,190,71.3036
+T-6,exposure,1,yo,1143,179,824,140,51.706
+T-6,exposure,5,yo yq no yc nc,1143,538,382,223,63.7795
+T-6,exposure,10,yo yq no yc nc ro nq lo ys rc,1143,585,314,244,64.9169
+T-6,exposure,20,yo yq no yc nc ro nq lo ys rc lc yl rq lq ns ra rs ya ls nl,1143,665,275,203,70.21
+all,phi,1,,4901,1111,3567,223,59.0594
+all,phi,5,,4901,1963,2320,618,63.7217
+all,phi,10,,4901,2486,1612,803,67.17
+all,phi,20,,4901,2830,1185,886,69.8327
+all,exposure,1,,4901,791,3568,542,52.5403
+all,exposure,5,,4901,2207,1722,972,62.5995
+all,exposure,10,,4901,2437,1327,1137,63.2626
+all,exposure,20,,4901,2789,1091,1021,68.0371

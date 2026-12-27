@@ -1,0 +1,36 @@
+{
+ "S1b": {
+  "result": {
+   "N": 18983,
+   "B": 50,
+   "delta": 0.014475086367733125,
+   "LB": 0.008430004866682158,
+   "p_boot": 9.999000099990002e-05,
+   "events": 19197
+  },
+  "known": {
+   "N": 18983,
+   "B": 50,
+   "delta": 0.014475086367733125,
+   "LB": 0.008430004866682158
+  },
+  "exact": true,
+  "mismatches": {}
+ },
+ "S2": {
+  "step4a_lines": 3986,
+  "retokenised_lines": 3986,
+  "missing_loci": 0,
+  "identical_token_lines": 3986,
+  "tokens_identical": true,
+  "rebuilt_result": {
+   "N": 18983,
+   "B": 50,
+   "delta": 0.014475086367733125,
+   "LB": 0.008430004866682158
+  },
+  "result_identical": true,
+  "bridge": true
+ },
+ "ok": true
+}

@@ -1,0 +1,6 @@
+panel,locus,token_one_based,context,yale_id,center_x,center_y,angle_start,angle_end,angle_mid,reference_radius_px,first_o_deg,first_o_x,first_o_y,in_sector
+Pisces,f70v2.32,18,oteeos.oteos.aiin,1006200,2015,1740,220.5,234.5,227.5,564,221.7,1646,2154,0
+Light Aries,f71r.12,2,oteody.oteos.o{ckhh}y,1006202,1280,1760,311.2,321.0,316.1,770,312.0,714,1250,0
+Dark Taurus,f72r1.18,8,o.oteos.aiin,1006203,3230,1380,166.5,191.5,179.0,280,168.2,3286,1649,0
+Cancer,f72r3.14,8,yair.oteos.cheolaiin,1006203,7015,1450,349.2,357.4,353.3,835,349.9,6870,637,0
+Cancer,f72r3.34,6,okeeody.oteos.aiinkoly,1006203,7015,1450,168.0,200.0,184.0,205,170.9,7047,1646,0

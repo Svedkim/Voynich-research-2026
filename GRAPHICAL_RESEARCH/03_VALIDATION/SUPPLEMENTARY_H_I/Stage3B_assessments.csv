@@ -1,0 +1,10 @@
+﻿panel,selection,scope,purpose,prediction,eligible,met,missed,ineligible,decision,met_pages,missed_pages,ineligible_pages
+first,clear only,C-G,frozen Stage 3,P1,4,4,0,1,supported,C D E G,,F
+first,clear only,C-G,frozen Stage 3,P2,1,1,0,4,inconclusive,G,,C D E F
+first,clear only,C-G,frozen Stage 3,P3,1,1,0,4,inconclusive,G,,C D E F
+first,clear only,H-I,supplement only,P1,1,1,0,1,inconclusive,I,,H
+first,clear only,H-I,supplement only,P2,2,2,0,0,inconclusive,H I,,
+first,clear only,H-I,supplement only,P3,2,2,0,0,inconclusive,H I,,
+first,clear only,C-I,secondary combined,P1,5,5,0,2,supported,C D E G I,,F H
+first,clear only,C-I,secondary combined,P2,3,3,0,4,supported,G H I,,C D E F
+first,clear only,C-I,secondary combined,P3,3,3,0,4,supported,G H I,,C D E F

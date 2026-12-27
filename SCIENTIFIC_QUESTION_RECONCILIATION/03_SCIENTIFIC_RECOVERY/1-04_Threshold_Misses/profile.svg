@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 884" width="1220" height="884" role="img" aria-labelledby="title desc">
+<title id="title">LC1 contrasts in terminal-form score</title>
+<desc id="desc">Across all three readings, a small positive interior contrast, a near-zero penultimate contrast and a large final contrast. These are separate estimates.</desc>
+<rect width="1220" height="884" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38" y="40" font-size="16" fill="#106361" font-weight="700" text-anchor="start">VOYNICH     /     SCIENTIFIC RECOVERY  1-04                                      LC1     •     SAVED ESTIMATES</text>
+<text x="38" y="91" font-size="37" fill="#152D40" font-weight="700" text-anchor="start">The largest shift occurs at the final token</text>
+<text x="38" y="127" font-size="21" fill="#4A6073" font-weight="400" text-anchor="start">Dots show mean score differences. Bars show the original page-clustered 95% intervals.</text>
+<line x1="38" y1="152" x2="1180" y2="152" stroke="#152D40" stroke-width="2"/>
+<text x="38" y="186" font-size="18" fill="#4A6073" font-weight="700" text-anchor="start">Reading and scorer</text>
+<text x="895" y="186" font-size="17" fill="#4A6073" font-weight="700" text-anchor="middle">Estimate</text>
+<text x="1080" y="186" font-size="17" fill="#4A6073" font-weight="700" text-anchor="middle">95% interval</text>
+<text x="336" y="186" font-size="17" fill="#4A6073" font-weight="700" text-anchor="middle">0</text>
+<text x="473.0" y="186" font-size="17" fill="#4A6073" font-weight="700" text-anchor="middle">+0.1</text>
+<text x="610.0" y="186" font-size="17" fill="#4A6073" font-weight="700" text-anchor="middle">+0.2</text>
+<text x="747.0" y="186" font-size="17" fill="#4A6073" font-weight="700" text-anchor="middle">+0.3</text>
+<rect x="38" y="205" width="1142" height="36" rx="4" fill="#EAF2F4"/>
+<text x="48" y="230" font-size="19" fill="#152D40" font-weight="700" text-anchor="start">Interior progression</text>
+<text x="321" y="230" font-size="17" fill="#4A6073" font-weight="400" text-anchor="start">Position L−3 minus position 2 within the same line</text>
+<line x1="336" y1="244" x2="336" y2="341" stroke="#80909E" stroke-width="1.6"/>
+<line x1="473.0" y1="244" x2="473.0" y2="341" stroke="#D6E0E4" stroke-width="1"/>
+<line x1="610.0" y1="244" x2="610.0" y2="341" stroke="#D6E0E4" stroke-width="1"/>
+<line x1="747.0" y1="244" x2="747.0" y2="341" stroke="#D6E0E4" stroke-width="1"/>
+<text x="48" y="267" font-size="18" fill="#106361" font-weight="700" text-anchor="start">ZL structural</text>
+<line x1="387.519" y1="261" x2="422.046" y2="261" stroke="#106361" stroke-width="3"/>
+<line x1="387.519" y1="256" x2="387.519" y2="266" stroke="#106361" stroke-width="2"/>
+<line x1="422.046" y1="256" x2="422.046" y2="266" stroke="#106361" stroke-width="2"/>
+<circle cx="404.849" cy="261" r="6" fill="#106361" stroke="white" stroke-width="1"/>
+<text x="895" y="267" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">+0.0503</text>
+<text x="1080" y="267" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">+0.0376 to +0.0628</text>
+<text x="48" y="299" font-size="18" fill="#345899" font-weight="700" text-anchor="start">ZL literal</text>
+<line x1="389.01" y1="293" x2="420.945" y2="293" stroke="#345899" stroke-width="3"/>
+<line x1="389.01" y1="288" x2="389.01" y2="298" stroke="#345899" stroke-width="2"/>
+<line x1="420.945" y1="288" x2="420.945" y2="298" stroke="#345899" stroke-width="2"/>
+<circle cx="405.022" cy="293" r="6" fill="#345899" stroke="white" stroke-width="1"/>
+<text x="895" y="299" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">+0.0504</text>
+<text x="1080" y="299" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">+0.0387 to +0.0620</text>
+<text x="48" y="331" font-size="18" fill="#A75219" font-weight="700" text-anchor="start">RF literal</text>
+<line x1="388.138" y1="325" x2="420.901" y2="325" stroke="#A75219" stroke-width="3"/>
+<line x1="388.138" y1="320" x2="388.138" y2="330" stroke="#A75219" stroke-width="2"/>
+<line x1="420.901" y1="320" x2="420.901" y2="330" stroke="#A75219" stroke-width="2"/>
+<circle cx="404.439" cy="325" r="6" fill="#A75219" stroke="white" stroke-width="1"/>
+<text x="895" y="331" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">+0.0500</text>
+<text x="1080" y="331" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">+0.0381 to +0.0620</text>
+<rect x="38" y="350" width="1142" height="36" rx="4" fill="#EAF2F4"/>
+<text x="48" y="375" font-size="19" fill="#152D40" font-weight="700" text-anchor="start">Third from last</text>
+<text x="321" y="375" font-size="17" fill="#4A6073" font-weight="400" text-anchor="start">Matched contrast at position L−2</text>
+<line x1="336" y1="389" x2="336" y2="486" stroke="#80909E" stroke-width="1.6"/>
+<line x1="473.0" y1="389" x2="473.0" y2="486" stroke="#D6E0E4" stroke-width="1"/>
+<line x1="610.0" y1="389" x2="610.0" y2="486" stroke="#D6E0E4" stroke-width="1"/>
+<line x1="747.0" y1="389" x2="747.0" y2="486" stroke="#D6E0E4" stroke-width="1"/>
+<text x="48" y="412" font-size="18" fill="#106361" font-weight="700" text-anchor="start">ZL structural</text>
+<line x1="295.184" y1="406" x2="332.794" y2="406" stroke="#106361" stroke-width="3"/>
+<line x1="295.184" y1="401" x2="295.184" y2="411" stroke="#106361" stroke-width="2"/>
+<line x1="332.794" y1="401" x2="332.794" y2="411" stroke="#106361" stroke-width="2"/>
+<circle cx="313.665" cy="406" r="6" fill="#106361" stroke="white" stroke-width="1"/>
+<text x="895" y="412" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">−0.0163</text>
+<text x="1080" y="412" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">−0.0298 to −0.0023</text>
+<text x="48" y="444" font-size="18" fill="#345899" font-weight="700" text-anchor="start">ZL literal</text>
+<line x1="298.709" y1="438" x2="335.34" y2="438" stroke="#345899" stroke-width="3"/>
+<line x1="298.709" y1="433" x2="298.709" y2="443" stroke="#345899" stroke-width="2"/>
+<line x1="335.34" y1="433" x2="335.34" y2="443" stroke="#345899" stroke-width="2"/>
+<circle cx="316.952" cy="438" r="6" fill="#345899" stroke="white" stroke-width="1"/>
+<text x="895" y="444" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">−0.0139</text>
+<text x="1080" y="444" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">−0.0272 to −0.0005</text>
+<text x="48" y="476" font-size="18" fill="#A75219" font-weight="700" text-anchor="start">RF literal</text>
+<line x1="308.691" y1="470" x2="341.141" y2="470" stroke="#A75219" stroke-width="3"/>
+<line x1="308.691" y1="465" x2="308.691" y2="475" stroke="#A75219" stroke-width="2"/>
+<line x1="341.141" y1="465" x2="341.141" y2="475" stroke="#A75219" stroke-width="2"/>
+<circle cx="325.157" cy="470" r="6" fill="#A75219" stroke="white" stroke-width="1"/>
+<text x="895" y="476" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">−0.0079</text>
+<text x="1080" y="476" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">−0.0199 to +0.0038</text>
+<rect x="38" y="495" width="1142" height="36" rx="4" fill="#EAF2F4"/>
+<text x="48" y="520" font-size="19" fill="#152D40" font-weight="700" text-anchor="start">Penultimate</text>
+<text x="321" y="520" font-size="17" fill="#4A6073" font-weight="400" text-anchor="start">Matched contrast at position L−1</text>
+<line x1="336" y1="534" x2="336" y2="631" stroke="#80909E" stroke-width="1.6"/>
+<line x1="473.0" y1="534" x2="473.0" y2="631" stroke="#D6E0E4" stroke-width="1"/>
+<line x1="610.0" y1="534" x2="610.0" y2="631" stroke="#D6E0E4" stroke-width="1"/>
+<line x1="747.0" y1="534" x2="747.0" y2="631" stroke="#D6E0E4" stroke-width="1"/>
+<text x="48" y="557" font-size="18" fill="#106361" font-weight="700" text-anchor="start">ZL structural</text>
+<line x1="308.196" y1="551" x2="371.724" y2="551" stroke="#106361" stroke-width="3"/>
+<line x1="308.196" y1="546" x2="308.196" y2="556" stroke="#106361" stroke-width="2"/>
+<line x1="371.724" y1="546" x2="371.724" y2="556" stroke="#106361" stroke-width="2"/>
+<circle cx="339.46" cy="551" r="6" fill="#106361" stroke="white" stroke-width="1"/>
+<text x="895" y="557" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">+0.0025</text>
+<text x="1080" y="557" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">−0.0203 to +0.0261</text>
+<text x="48" y="589" font-size="18" fill="#345899" font-weight="700" text-anchor="start">ZL literal</text>
+<line x1="321.432" y1="583" x2="383.2" y2="583" stroke="#345899" stroke-width="3"/>
+<line x1="321.432" y1="578" x2="321.432" y2="588" stroke="#345899" stroke-width="2"/>
+<line x1="383.2" y1="578" x2="383.2" y2="588" stroke="#345899" stroke-width="2"/>
+<circle cx="351.548" cy="583" r="6" fill="#345899" stroke="white" stroke-width="1"/>
+<text x="895" y="589" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">+0.0113</text>
+<text x="1080" y="589" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">−0.0106 to +0.0345</text>
+<text x="48" y="621" font-size="18" fill="#A75219" font-weight="700" text-anchor="start">RF literal</text>
+<line x1="321.446" y1="615" x2="374.058" y2="615" stroke="#A75219" stroke-width="3"/>
+<line x1="321.446" y1="610" x2="321.446" y2="620" stroke="#A75219" stroke-width="2"/>
+<line x1="374.058" y1="610" x2="374.058" y2="620" stroke="#A75219" stroke-width="2"/>
+<circle cx="347.1" cy="615" r="6" fill="#A75219" stroke="white" stroke-width="1"/>
+<text x="895" y="621" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">+0.0081</text>
+<text x="1080" y="621" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">−0.0106 to +0.0278</text>
+<rect x="38" y="640" width="1142" height="36" rx="4" fill="#EAF2F4"/>
+<text x="48" y="665" font-size="19" fill="#152D40" font-weight="700" text-anchor="start">Final</text>
+<text x="321" y="665" font-size="17" fill="#4A6073" font-weight="400" text-anchor="start">Matched contrast at position L</text>
+<line x1="336" y1="679" x2="336" y2="776" stroke="#80909E" stroke-width="1.6"/>
+<line x1="473.0" y1="679" x2="473.0" y2="776" stroke="#D6E0E4" stroke-width="1"/>
+<line x1="610.0" y1="679" x2="610.0" y2="776" stroke="#D6E0E4" stroke-width="1"/>
+<line x1="747.0" y1="679" x2="747.0" y2="776" stroke="#D6E0E4" stroke-width="1"/>
+<text x="48" y="702" font-size="18" fill="#106361" font-weight="700" text-anchor="start">ZL structural</text>
+<line x1="704.155" y1="696" x2="802.602" y2="696" stroke="#106361" stroke-width="3"/>
+<line x1="704.155" y1="691" x2="704.155" y2="701" stroke="#106361" stroke-width="2"/>
+<line x1="802.602" y1="691" x2="802.602" y2="701" stroke="#106361" stroke-width="2"/>
+<circle cx="754.563" cy="696" r="6" fill="#106361" stroke="white" stroke-width="1"/>
+<text x="895" y="702" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">+0.3055</text>
+<text x="1080" y="702" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">+0.2687 to +0.3406</text>
+<text x="48" y="734" font-size="18" fill="#345899" font-weight="700" text-anchor="start">ZL literal</text>
+<line x1="685.915" y1="728" x2="778.291" y2="728" stroke="#345899" stroke-width="3"/>
+<line x1="685.915" y1="723" x2="685.915" y2="733" stroke="#345899" stroke-width="2"/>
+<line x1="778.291" y1="723" x2="778.291" y2="733" stroke="#345899" stroke-width="2"/>
+<circle cx="733.406" cy="728" r="6" fill="#345899" stroke="white" stroke-width="1"/>
+<text x="895" y="734" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">+0.2901</text>
+<text x="1080" y="734" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">+0.2554 to +0.3228</text>
+<text x="48" y="766" font-size="18" fill="#A75219" font-weight="700" text-anchor="start">RF literal</text>
+<line x1="687.364" y1="760" x2="778.874" y2="760" stroke="#A75219" stroke-width="3"/>
+<line x1="687.364" y1="755" x2="687.364" y2="765" stroke="#A75219" stroke-width="2"/>
+<line x1="778.874" y1="755" x2="778.874" y2="765" stroke="#A75219" stroke-width="2"/>
+<circle cx="733.581" cy="760" r="6" fill="#A75219" stroke="white" stroke-width="1"/>
+<text x="895" y="766" font-size="18" fill="#152D40" font-weight="700" text-anchor="middle">+0.2902</text>
+<text x="1080" y="766" font-size="17" fill="#152D40" font-weight="400" text-anchor="middle">+0.2565 to +0.3233</text>
+<line x1="38" y1="791" x2="1180" y2="791" stroke="#152D40" stroke-width="1"/>
+<text x="38" y="822" font-size="18" fill="#152D40" font-weight="400" text-anchor="start">L is line length. Matched contrasts compare a target with interior tokens at the same ordinal on other lines.</text>
+<text x="38" y="853" font-size="18" fill="#4A6073" font-weight="400" text-anchor="start">These are separate comparisons. The score measures resemblance to a final form. It does not predict when to stop.</text>
+</g></svg>

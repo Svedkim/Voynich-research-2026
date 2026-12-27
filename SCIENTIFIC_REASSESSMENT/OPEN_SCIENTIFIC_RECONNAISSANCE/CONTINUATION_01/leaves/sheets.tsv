@@ -1,0 +1,17 @@
+source	bifolio	rows	final_g	final_m	final_either	any_mg_rows	g_loci	m_loci	any_mg_loci
+ZL3b-n.txt	C1	70	1	12	13	28	f17r.6	f17r.3 f17r.4 f17r.9 f17r.12 f17v.16 f17v.19 f17v.23 f24r.5 f24v.1 f24v.7 f24v.9 f24v.16	f17r.1 f17r.3 f17r.4 f17r.6 f17r.9 f17r.10 f17r.12 f17v.3 f17v.10 f17v.16 f17v.19 f17v.23 f24r.5 f24r.8 f24r.9 f24r.10 f24r.11 f24r.16 f24r.17 f24r.19 f24v.1 f24v.2 f24v.3 f24v.7 f24v.9 f24v.11 f24v.14 f24v.16
+ZL3b-n.txt	C2	46	11	6	17	23	f18r.3 f18r.11 f18v.1 f18v.2 f23r.2 f23r.3 f23r.7 f23v.2 f23v.3 f23v.7 f23v.9	f18r.5 f18v.3 f18v.5 f18v.8 f18v.10 f23v.8	f18r.1 f18r.3 f18r.5 f18r.11 f18v.1 f18v.2 f18v.3 f18v.5 f18v.8 f18v.10 f23r.1 f23r.2 f23r.3 f23r.4 f23r.5 f23r.6 f23r.7 f23v.2 f23v.3 f23v.4 f23v.7 f23v.8 f23v.9
+ZL3b-n.txt	C3	54	0	7	7	7		f19v.2 f19v.8 f19v.11 f22r.2 f22r.10 f22v.3 f22v.8	f19v.2 f19v.8 f19v.11 f22r.2 f22r.10 f22v.3 f22v.8
+ZL3b-n.txt	C4	44	0	0	0	0			
+RF1b-e.txt	C1	70	2	11	13	27	f17r.6 f17v.16	f17r.3 f17r.4 f17r.9 f17r.12 f17v.19 f17v.23 f24r.5 f24v.1 f24v.7 f24v.9 f24v.16	f17r.1 f17r.3 f17r.4 f17r.6 f17r.9 f17r.10 f17r.12 f17v.3 f17v.16 f17v.19 f17v.23 f24r.5 f24r.8 f24r.9 f24r.10 f24r.11 f24r.16 f24r.17 f24r.19 f24v.1 f24v.2 f24v.3 f24v.7 f24v.9 f24v.11 f24v.14 f24v.16
+RF1b-e.txt	C2	46	11	6	17	22	f18r.3 f18r.11 f18v.1 f18v.2 f23r.2 f23r.3 f23r.7 f23v.2 f23v.3 f23v.7 f23v.9	f18r.5 f18v.3 f18v.5 f18v.8 f18v.10 f23v.8	f18r.1 f18r.3 f18r.5 f18r.11 f18v.1 f18v.2 f18v.3 f18v.5 f18v.8 f18v.10 f23r.1 f23r.2 f23r.3 f23r.4 f23r.5 f23r.6 f23r.7 f23v.2 f23v.3 f23v.7 f23v.8 f23v.9
+RF1b-e.txt	C3	54	0	7	7	7		f19v.2 f19v.8 f19v.11 f22r.2 f22r.10 f22v.3 f22v.8	f19v.2 f19v.8 f19v.11 f22r.2 f22r.10 f22v.3 f22v.8
+RF1b-e.txt	C4	44	0	0	0	0			
+RF1b-er.txt	C1	70	2	11	13	27	f17r.6 f17v.16	f17r.3 f17r.4 f17r.9 f17r.12 f17v.19 f17v.23 f24r.5 f24v.1 f24v.7 f24v.9 f24v.16	f17r.1 f17r.3 f17r.4 f17r.6 f17r.9 f17r.10 f17r.12 f17v.3 f17v.16 f17v.19 f17v.23 f24r.5 f24r.8 f24r.9 f24r.10 f24r.11 f24r.16 f24r.17 f24r.19 f24v.1 f24v.2 f24v.3 f24v.7 f24v.9 f24v.11 f24v.14 f24v.16
+RF1b-er.txt	C2	46	11	6	17	22	f18r.3 f18r.11 f18v.1 f18v.2 f23r.2 f23r.3 f23r.7 f23v.2 f23v.3 f23v.7 f23v.9	f18r.5 f18v.3 f18v.5 f18v.8 f18v.10 f23v.8	f18r.1 f18r.3 f18r.5 f18r.11 f18v.1 f18v.2 f18v.3 f18v.5 f18v.8 f18v.10 f23r.1 f23r.2 f23r.3 f23r.4 f23r.5 f23r.6 f23r.7 f23v.2 f23v.3 f23v.7 f23v.8 f23v.9
+RF1b-er.txt	C3	54	0	7	7	7		f19v.2 f19v.8 f19v.11 f22r.2 f22r.10 f22v.3 f22v.8	f19v.2 f19v.8 f19v.11 f22r.2 f22r.10 f22v.3 f22v.8
+RF1b-er.txt	C4	44	0	0	0	0			
+IT2a-n.txt	C1	70	1	13	14	27	f17r.6	f17r.3 f17r.4 f17r.9 f17r.12 f17v.10 f17v.16 f17v.19 f17v.23 f24r.5 f24v.1 f24v.7 f24v.9 f24v.16	f17r.1 f17r.3 f17r.4 f17r.6 f17r.9 f17r.10 f17r.12 f17v.3 f17v.10 f17v.16 f17v.19 f17v.23 f24r.5 f24r.8 f24r.9 f24r.10 f24r.16 f24r.17 f24r.19 f24v.1 f24v.2 f24v.3 f24v.7 f24v.9 f24v.11 f24v.14 f24v.16
+IT2a-n.txt	C2	46	9	8	17	23	f18r.3 f18r.11 f18v.1 f18v.2 f23r.2 f23r.3 f23r.7 f23v.7 f23v.9	f18r.5 f18v.3 f18v.5 f18v.8 f18v.10 f23v.2 f23v.3 f23v.8	f18r.1 f18r.3 f18r.5 f18r.11 f18v.1 f18v.2 f18v.3 f18v.5 f18v.8 f18v.10 f23r.1 f23r.2 f23r.3 f23r.4 f23r.5 f23r.6 f23r.7 f23v.2 f23v.3 f23v.4 f23v.7 f23v.8 f23v.9
+IT2a-n.txt	C3	54	0	7	7	7		f19v.2 f19v.8 f19v.11 f22r.2 f22r.10 f22v.3 f22v.8	f19v.2 f19v.8 f19v.11 f22r.2 f22r.10 f22v.3 f22v.8
+IT2a-n.txt	C4	44	0	0	0	0			

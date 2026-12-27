@@ -1,0 +1,20 @@
+{
+ "code": "/workspace/voynich-study2-prep/addendum/scripts_v4",
+ "workers": 1,
+ "n_per_kind": 3,
+ "S": {
+  "variable": [
+   14,
+   1,
+   0
+  ],
+  "fixed": [
+   0,
+   0,
+   0
+  ]
+ },
+ "seconds": 575.5,
+ "parent_peak_rss_gb": 1.724,
+ "child_peak_rss_gb": 0.0
+}

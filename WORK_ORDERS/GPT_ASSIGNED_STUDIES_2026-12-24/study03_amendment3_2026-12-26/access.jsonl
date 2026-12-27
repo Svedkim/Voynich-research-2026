@@ -1,0 +1,8 @@
+{"program":"generate","reads":{},"stage":"one_generate"}
+{"program":"map","reads":{"pixels":"4d95b3301fac9e0914a2ae8ebcc5c3b8bb9c2a0ab636cd6219c13ec2419a8846"},"stage":"one_map"}
+{"program":"match","reads":{"bands":"c4c5229e362387cd268ffe2acd4bd728ab06c116fe2d369de2b1c859b3a626cd","keys":"c1330ed75505a73fbf458978e6c811eb0e45a55862e58e5e3008bf4f6fb3a075","mock":"325aef5567dc1becc08241fd2a0809f4f68593726678c52df25d42f62fb059c3"},"stage":"one_match"}
+{"program":"generate","reads":{},"stage":"two_generate"}
+{"program":"map","reads":{"pixels":"4d95b3301fac9e0914a2ae8ebcc5c3b8bb9c2a0ab636cd6219c13ec2419a8846"},"stage":"two_map"}
+{"program":"match","reads":{"bands":"c4c5229e362387cd268ffe2acd4bd728ab06c116fe2d369de2b1c859b3a626cd","keys":"c1330ed75505a73fbf458978e6c811eb0e45a55862e58e5e3008bf4f6fb3a075","mock":"325aef5567dc1becc08241fd2a0809f4f68593726678c52df25d42f62fb059c3"},"stage":"two_match"}
+{"program":"score","reads":{"predictions":"ee7dc8a5623a02cc3b78c750f93ae29e8fc86ba44c0faacd8df30944726de0d4","truth":"02acc63bbe4d2cff3e1ec01d08d44916f06a013636a1072d605d7663d933b5dc"},"stage":"one_score"}
+{"program":"score","reads":{"predictions":"ee7dc8a5623a02cc3b78c750f93ae29e8fc86ba44c0faacd8df30944726de0d4","truth":"02acc63bbe4d2cff3e1ec01d08d44916f06a013636a1072d605d7663d933b5dc"},"stage":"two_score"}

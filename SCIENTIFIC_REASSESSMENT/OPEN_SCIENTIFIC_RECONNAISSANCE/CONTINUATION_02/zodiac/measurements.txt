@@ -1,0 +1,58 @@
+ZL3b-n.txt
+f70v1.1 oteody [(18, 'ykeody.oteody.sheo')]
+f71r.1 oteody [(7, 'okeoky.oteody.oto'), (26, 'oteeeodar.oteody.otolaiin')]
+f72v2.1 oteos [(3, 'oty.oteos.oty')]
+f73r.5 oteos [(26, 'ykeydam.oteos.alar')]
+All exact ZL Aries outer overlaps ['oteody', 's']
+Aries outer rings
+dalalody.oteoshey.okoksheo.shokey.raiin.otor.ochy.s.air.cheody.cheey.oteochy.daiir.chcthy.dlal.oteodaiin.ykeody.oteody.sheo.daiin.oteedy.chetalchs.zar.shoteeody.okeeodal.cheody.okchoteees.oteeody.cheokeo.otaiin.shes.toar.oly.daly.sheal
+olkeeody.okody.okeeedy.okychy.okeodar.okeoky.oteody.oto.otol.oteeyar.ykooar.aiin.oekeeey.okeokeokeody.okeodarchy.s.aiin.otokeoar.or.ar.al.otol.al.shckhy.oteeeodar.oteody.otolaiin.shoekey.solalald.cheeokeeo.choeky.choly
+RF1b-e.txt
+f70v1.1 oteo@152;y [(18, 'ykeo@152;y.oteo@152;y.sheo')]
+f71r.1 oteo@152;y [(8, 'okeoky.oteo@152;y.oto'), (29, 'oteeeo@152;ar.oteo@152;y.otolaiin')]
+f72v2.1 oteos [(3, 'oty.oteos.oty')]
+f73r.5 oteos [(29, 'ykey@152;am.oteos.alar')]
+RF1b-er.txt
+f70v1.1 oteody [(18, 'ykeody.oteody.sheo')]
+f71r.1 oteody [(8, 'okeoky.oteody.oto'), (29, 'oteeeodar.oteody.otolaiin')]
+f72v2.1 oteos [(3, 'oty.oteos.oty')]
+f73r.5 oteos [(29, 'ykeydam.oteos.alar')]
+GC2a-n.txt
+f70v1.1 okco79 [(17, '9hco79.okco79.3co')]
+f71r.1 okco79 [(8, 'ohcoh9.okco79.oko'), (29, 'okdo7ay.okco79.okoeam')]
+f72v2.1 okcos [(3, 'ok9.okcos.ok9')]
+f73r.5 okcos [(22, '1ckC9.okcos.ay'), (29, '9hc97ap.okcos.aeay')]
+IT2a-n.txt
+f70v1.1 oteody [(17, 'ykeody.oteody.sheo')]
+f71r.1 oteody [(8, 'okeoky.oteody.oto'), (29, 'oteeeodar.oteody.otol')]
+f72v2.1 oteos [(3, 'oty.oteos.oty')]
+f73r.5 oteos [(5, 'daraly.oteos.air'), (32, 'ykeydom.oteos.alar')]
+central star  316.91    1.96   45.05
+first o  302.44  293.17   -9.26
+end s  308.50  301.50   -6.99
+next group  310.50  302.65   -7.85
+face A  285.22  284.33   -0.89
+star A  290.27  291.33    1.06
+face B  302.44  303.94    1.50
+star B  309.21  311.07    1.85
+midpoint  305.47  297.34   -8.13
+percent A-B   64.24    9.33  -54.90
+Center stress check, Scorpio minus Virgo, initial o relative to feature
+star A -11.188756041983936 -9.499587300655662
+face B -11.553364551585219 -10.004659957913134
+star B -12.547709903427403 -9.815774419948866
+f70v1.1 outer stars
+   8.81   50.52   90.45  104.98  142.46  177.99  212.49  245.73  277.62  324.93
+o, angle, closest star number, offset from it
+(2285, 2619) 146.99953149895018 5 4.541680340771762
+f71r.1 outer stars
+   7.14   38.05   74.89  103.97  146.34  182.62  223.02  266.32  300.08  337.48
+o, angle, closest star number, offset from it
+(1516, 611) 11.606898409477859 1 4.468895710047519
+(843, 2861) 201.64871690980075 6 19.024274027089234
+Fifth star shift 3.880960234521808 predicts 150.88049173347198
+ground D, L, shift, prediction   23.67   34.78   11.11  158.10
+planted_hooves D, L, shift, prediction    7.54   24.54   17.00  164.00
+back D, L, shift, prediction   -2.51    8.18   10.69  157.68
+Aries o changes
+-135.39   54.65

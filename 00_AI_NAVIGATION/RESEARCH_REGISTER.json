@@ -1,0 +1,1860 @@
+{
+  "schema": 1,
+  "authority": "00_AI_NAVIGATION/START_HERE.json",
+  "entries": [
+    {
+      "id": "final-synthesis-2026",
+      "section": "Current synthesis",
+      "title": "How the Voynich page works · Final synthesis of the 2026 investigation",
+      "status": "A reader’s guide to the findings, revisions and open questions through PR 39, consolidated in PR 40. No new experiments. Senior v9.3 remains the approved corpus.",
+      "path": "SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/Voynich_Final_Synthesis.pdf"
+      ]
+    },
+    {
+      "id": "current-scientific-synthesis",
+      "section": "Current synthesis",
+      "title": "What we know about the writing · 27 December 2026",
+      "status": "Current assessment through PR 39. Ordering extends beyond the y-ending and q-initial pairings. Hand 1 sheet similarity survives a simple nesting-depth account on average. Meaning, writing sessions and reading order remain unresolved. The investigation is paused. Senior v9.3 remains the approved corpus.",
+      "path": "SCIENTIFIC_REASSESSMENT/CURRENT_SYNTHESIS/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/CURRENT_SYNTHESIS/"
+    },
+    {
+      "id": "senior-programme-decisions",
+      "section": "Senior research instructions",
+      "title": "Senior pause · Final decisions, open questions and continuing restrictions · 27 December 2026",
+      "status": "Investigation paused. Zero active experiments or parked assignments. Kim commissioned the exploratory reviews and follow-ups in PRs 33-39. Five open questions create no obligations. Existing holds and the targeted freeze remain. No new experiment authorized.",
+      "path": "00_AI_NAVIGATION/SENIOR_DECISIONS/README.md",
+      "scope": "00_AI_NAVIGATION/SENIOR_DECISIONS/",
+      "related": [
+        "AGENTS.md",
+        "00_AI_NAVIGATION/PUBLICATION.md",
+        "00_AI_NAVIGATION/START_HERE.json"
+      ]
+    },
+    {
+      "id": "signs-previous-2026-12-27",
+      "section": "Exploratory findings",
+      "title": "Which signs link the two halves of a sheet? · Sign pairs and previous-word dependence",
+      "status": "Completed exploration. Final m depends on f3 and f6. Initial d is more stable. Across spaces, the pooled Hand 1 excess concentrates on y endings. Length and limited support prevent a general ey versus dy rule. A common mechanism remains unresolved.",
+      "path": "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/README.md",
+      "scope": "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/",
+      "related": [
+        "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/METHODS.md",
+        "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/attribution.csv",
+        "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/link.csv",
+        "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/tails.csv",
+        "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/priorword/README.md",
+        "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/replay.py"
+      ]
+    },
+    {
+      "id": "sheet-depth-2026-12-27",
+      "section": "Exploratory findings",
+      "title": "Physical sheets and nesting depth · Bouchard 180 and RemoteFox I681",
+      "status": "Hand 1 reproduced on both readings. Matching depth across seven gatherings gave no average four-page count advantage. Local symmetric patterns and writing order remain unresolved.",
+      "path": "EXPLORATORY/2026-12-27_SHEET_AND_DEPTH/Overview.md",
+      "scope": "EXPLORATORY/2026-12-27_SHEET_AND_DEPTH/",
+      "related": [
+        "EXPLORATORY/2026-12-27_SHEET_AND_DEPTH/Voynich_Sheet_and_Depth.pdf",
+        "EXPLORATORY/2026-12-27_SHEET_AND_DEPTH/README.md",
+        "EXPLORATORY/2026-12-27_SHEET_AND_DEPTH/Voynich_Sheet_and_Depth_Evidence.zip",
+        "EXPLORATORY/2026-12-27_SHEET_AND_DEPTH/decomposition.csv"
+      ]
+    },
+    {
+      "id": "sheet-composition-2026-12-26",
+      "section": "Exploratory findings",
+      "title": "Was a folded sheet a unit of composition? · Shared spellings and page endings",
+      "status": "Completed exploration. On 25 sheets, 6.20 spellings per sheet occur on all four pages versus 4.85 with matched alternative leaves. Pairwise counts fix the four-page total. Distinctive closure and a single four-page composition remain unanswered. Excludes Quire 20 and M-1.",
+      "path": "EXPLORATORY/2026-12-26_SHEET_COMPOSITION/README.md",
+      "scope": "EXPLORATORY/2026-12-26_SHEET_COMPOSITION/",
+      "related": [
+        "EXPLORATORY/2026-12-26_SHEET_COMPOSITION/METHODS.md",
+        "EXPLORATORY/2026-12-26_SHEET_COMPOSITION/endings/ENDINGS.md",
+        "EXPLORATORY/2026-12-26_SHEET_COMPOSITION/effects.csv",
+        "06_EXTERNAL_LITERATURE/LAYFIELD_DAVIS_REVIEW_2026-12-26/README.md",
+        "EXPLORATORY/2026-12-27_SHEET_AND_DEPTH/Overview.md"
+      ]
+    },
+    {
+      "id": "overlapping-constraints-2026-12-26",
+      "section": "Exploratory findings",
+      "title": "Do other joins predict order beyond y → q? · Overlapping constraints",
+      "status": "Completed exploration outside protected sheets. 63.92% on 909 exchanges with no local y-ending or q-initial joins. Other pairings also correct 52 choices and overturn 18 correct ones. Mechanism unresolved.",
+      "path": "EXPLORATORY/2026-12-26_OVERLAPPING_CONSTRAINTS/README.md",
+      "scope": "EXPLORATORY/2026-12-26_OVERLAPPING_CONSTRAINTS/",
+      "related": [
+        "EXPLORATORY/2026-12-26_OVERLAPPING_CONSTRAINTS/METHODS.md",
+        "EXPLORATORY/2026-12-26_OVERLAPPING_CONSTRAINTS/scores.csv",
+        "06_EXTERNAL_LITERATURE/JEFFTOPIA_REVIEW_2026-12-26/README.md"
+      ]
+    },
+    {
+      "id": "kummervold-room-2026-12-26",
+      "section": "Exploratory findings",
+      "title": "Do curled endings increase as room runs out? · 26 December 2026",
+      "status": "Completed exploration. Across 1,177 continuing lines, shorter groups cluster in tight space. Curls peak in the middle. Deliberate abbreviation remains unanswered.",
+      "path": "EXPLORATORY/2026-12-26_KUMMERVOLD_LINE_ENDINGS/README.md",
+      "scope": "EXPLORATORY/2026-12-26_KUMMERVOLD_LINE_ENDINGS/",
+      "related": [
+        "EXPLORATORY/2026-12-26_KUMMERVOLD_LINE_ENDINGS/METHODS.md",
+        "EXPLORATORY/2026-12-26_KUMMERVOLD_LINE_ENDINGS/contrasts.csv",
+        "06_EXTERNAL_LITERATURE/KUMMERVOLD_REVIEW_2026-12-26/README.md"
+      ]
+    },
+    {
+      "id": "herbal-98-2026-12-26",
+      "section": "Exploratory findings",
+      "title": "Spigonarda and the dragon · 98 herbal entries, large plants and pharmaceutical fragments · corrected study · 26 December 2026",
+      "status": "Completed exploration. Six named Spigonarda examples share a design resembling f101r fragment 148. No plant identification or intact order established. The 47–48 sequence is weak. Forus and f4v remain unanswered. Oxford and Vermont are optional sources.",
+      "path": "EXPLORATORY/2026-12-26_HERBAL_98/Follow_up/README.md",
+      "scope": "EXPLORATORY/2026-12-26_HERBAL_98/",
+      "related": [
+        "EXPLORATORY/2026-12-26_HERBAL_98/Follow_up/Spigonarda_and_the_Dragon.pdf",
+        "EXPLORATORY/2026-12-26_HERBAL_98/Atlas_corrected.pdf",
+        "EXPLORATORY/2026-12-26_HERBAL_98/Voynich_98_Evidence.zip",
+        "EXPLORATORY/2026-12-26_HERBAL_98/Spigonarda_Comparison.png"
+      ]
+    },
+    {
+      "id": "exploratory-2026-12-26",
+      "section": "Exploratory findings",
+      "title": "Line resets, recipe prose and transcription consistency · 26 December 2026",
+      "status": "Completed exploration. Exploratory, without preregistration. Pairing can weaken at line turns in generated text and meaningful prose. Neither explanation of meaning gains a reliable advantage. Includes the corrected report, original reviews and knowledge summary.",
+      "path": "EXPLORATORY/2026-12-26/README.md",
+      "scope": "EXPLORATORY/2026-12-26/",
+      "related": [
+        "EXPLORATORY/2026-12-26/exploratory_checks/REPORT_EXPLORATORY_2026-12-26.md",
+        "EXPLORATORY/2026-12-26/exploratory_checks/CHECKER_VERIFY_EXPLORATORY_2026-12-26.md",
+        "EXPLORATORY/2026-12-26/knowledge_summary/VOYNICH_WHAT_WE_KNOW_v1.1_2026-12-26.md",
+        "EXPLORATORY/2026-12-26/knowledge_summary/CHECKER_VERIFY_2026-12-26.md"
+      ]
+    },
+    {
+      "id": "active",
+      "section": "Senior v9.3 · active release",
+      "title": "Senior v9.3 · Active corpus and reader",
+      "status": "Approved and activated on 21 December 2026. 704 roots. Senior v9.3 is active. For a broad reassessment read the v9.0 baseline through Continuation 10, then the v9.1, v9.2 and v9.3 supplements in order. The latest supplement covers Quire M, Studies 12–16, f108, The Missing Fourth, Local Placement, M-1–f108 and IPR-1. Junior remains independent. See the current decisions for programme scope.",
+      "path": "01_CANONICAL_CORPUS/CURRENT/README.md",
+      "related": [
+        "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.3_2026-12-21.json",
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.3_ACTIVATION_RECEIPT_2026-12-21.json",
+        "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.3.json.zip",
+        "01_CANONICAL_CORPUS/CURRENT/v9.3-parts/INDEX.json",
+        "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.3.html",
+        "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.3.md",
+        "01_CANONICAL_CORPUS/CURRENT/Scientific_View_v9.3.json"
+      ]
+    },
+    {
+      "id": "v9-3-activation-review",
+      "section": "Senior v9.3 · active release",
+      "title": "Independent activation review and author decision",
+      "status": "The installed ZIP matches the reviewed Git object. The original package retains its pre-approval labels.",
+      "path": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.3_Independent_Activation_Review_2026-12-21.md",
+      "related": [
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.3_validation.json",
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.3.json.sha256",
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.3_ACTIVATION_RECEIPT_2026-12-21.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/reviews/Activation.md"
+      ],
+      "revision": "1331c76f38af90d3ec3e683440bc9c9c9b643cde"
+    },
+    {
+      "id": "v9-3-candidate",
+      "section": "Senior v9.3 · active release",
+      "title": "Senior v9.3 · Approved archive and evidence register",
+      "status": "All 53 files preserved. Authority v2.3 supersedes archived status flags. All 398 questions and 56 claim treatments retain their dispositions. IPR-1 remains inconclusive.",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/README.md",
+      "related": [
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/SYNTHESIS.md",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/Voynich_Index_v9.3_CANDIDATE.html",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/Scientific_View_v9.3_CANDIDATE.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/voynich_project_compendium_v9.3_CANDIDATE.json.zip",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/Reconciliation.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/Shared_Evidence.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/Validation.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/SHA256SUMS",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/reviews/Activation.md",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/science/Reassessment.md",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/reviews/Scientific.md",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/reviews/Technical.md",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/reconcile/Crosswalk.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/photoneg/Photographic_Observations.csv",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/photoneg/Negative_Results.csv"
+      ],
+      "revision": "1331c76f38af90d3ec3e683440bc9c9c9b643cde"
+    },
+    {
+      "id": "grok-bot-and-voynich-checker-review-v9.3-2026-12-24",
+      "section": "Senior v9.3 · later reviews",
+      "title": "Grok Bot Boss and Voynich Checker · Read-only review of Senior v9.3",
+      "status": "24 December 2026. Read-only review of Senior v9.3. Both reviewers find the records faithful and the science soft. Provenance and negative-result candor hold. Predictive tests failed or ended inconclusive. Document audit only: no experiments rerun, and PDFs, ZIP bundles and the 53 MB corpus JSON were not unpacked.",
+      "path": "SCIENTIFIC_REASSESSMENT/EXTERNAL_REVIEWS/GROK_BOT_AND_VOYNICH_CHECKER_REVIEW_v9.3_2026-12-24.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/EXTERNAL_REVIEWS/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/EXTERNAL_REVIEWS/VOYNICH_FREEZE_AND_CONSOLIDATE_MEMO_2026-12-24.md"
+      ],
+      "revision": "5af8fb37c1744954600159088d35ea2cf756ec09"
+    },
+    {
+      "id": "voynich-freeze-and-consolidate-memo-2026-12-24",
+      "section": "Senior v9.3 · later reviews",
+      "title": "Freeze and Consolidate · Interim baseline memo",
+      "status": "24 December 2026. Kim originally adopted sections 2, 3, 4 and 5 as operational rules. Section 2 records local, predominantly line-bound baseline facts. Immediate facing-character pairing is predominantly line-bound. Q20 within-line swap test (Grey Mass): facing characters 71.88% versus whole adjacent groups 54.94% on 4,901 within-line exchanges (two scoring methods on the same within-line choices); four-state shared boundary 71.66%. Grey Mass §3: The Forme of Cury scores 75.88% and The Accomplisht Cook 71.09%, and alternative-label controls reverse the ranking in two recipe texts, so 54.94% is the unusual Q20 figure. Separate two-join boundary test (Boundaries.md): 62.29% ordinary spaces, 51.78% drawing markers, 51.07% same-paragraph line turns manuscript-wide (Q20: 64.72% ordinary versus 50.08% line turns); immediate pairing loses most of its advantage at line turns (small residual possible; a line turn is a physical break, not a compositional boundary). Exploratory Context.md short-range result: identical spellings among groups sharing length and both outer characters 1–3 rows apart 1,141/2,909 versus 1,034.01 expected (~3.7 pp), including across marked star starts 620/1,605 versus 556.28; planned star-entry comparison inconclusive (p = .1484). Line-initial d 1,051/1,088; line-final m over r 340/347; URT-0 U3 8.17x uncertain-space crossing; localized Study 16 pixel gaps; Study 04 ch/sh group-three split 0/9,999 and 3/9,999. Section 3 retires Gregorian chant, psalmody ancestry and gallows-as-clefs as unsupported (CAL4 TFR1 stopped at STOP/UNINTERPRETABLE without scoring Voynich); cross-sheet literal overlap and passage-network predictive transfer in Local Placement, IPR-1, M-1–f108 and Quire M as failed or inconclusive for distant literal prediction, without testing an independently defined abstract role system; LABEL-EXACT20 as null or unsupported (0/20 vs. 2/60, p = 1.0); and does not carry the Missing Fourth d-variant concentration (307 vs. median 363) forward as a surviving positive signal. The 26 December decisions preserve the targeted overlap freeze, revise the holds and limit full preregistration to confirmation. Section 6 remains advisory. The archived draft cites PR #4 for the numbered files delivered in PR #5.",
+      "path": "SCIENTIFIC_REASSESSMENT/EXTERNAL_REVIEWS/VOYNICH_FREEZE_AND_CONSOLIDATE_MEMO_2026-12-24.md",
+      "revision": "5af8fb37c1744954600159088d35ea2cf756ec09",
+      "related": [
+        "AGENTS.md",
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/README.md",
+        "SCIENTIFIC_REASSESSMENT/EXTERNAL_REVIEWS/VOYNICH_FREEZE_AND_CONSOLIDATE_MEMO_STATUS_AND_ERRATUM_2026-12-25.md"
+      ]
+    },
+    {
+      "id": "voynich-freeze-and-consolidate-memo-status-and-erratum-2026-12-25",
+      "section": "Senior v9.3 · later reviews",
+      "title": "Freeze and Consolidate memo · Status and erratum",
+      "status": "25 December 2026. The archived memo remains unchanged. Kim adopted sections 2, 3, 4 and 5; section 6 remains advisory (PR #6). Erratum: the Q20 within-line swap test (71.88% versus 54.94%) is separate from the two-join boundary test (62.29% ordinary spaces versus 51.07% line turns manuscript-wide; Q20 64.72% versus 50.08%), as already separated in PR #8.",
+      "path": "SCIENTIFIC_REASSESSMENT/EXTERNAL_REVIEWS/VOYNICH_FREEZE_AND_CONSOLIDATE_MEMO_STATUS_AND_ERRATUM_2026-12-25.md",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/EXTERNAL_REVIEWS/VOYNICH_FREEZE_AND_CONSOLIDATE_MEMO_2026-12-24.md",
+        "AGENTS.md",
+        "SCIENTIFIC_REASSESSMENT/GREY_MASS_INVESTIGATION_v9.0/README.md",
+        "SCIENTIFIC_REASSESSMENT/BOUNDARY_AND_INTERIOR_INVESTIGATION_v9.0/detail/Boundaries.md"
+      ]
+    },
+    {
+      "id": "dropbox-only-work-2026-12-25",
+      "section": "Senior v9.3 · later reviews",
+      "title": "Dropbox-only work · Navigation note",
+      "status": "25 December 2026. Polygraphia work, CAL2, CAL3 Stage A and earlier Checker reviews live only in Dropbox and are not in this repository. Polygraphia was never tested against the Voynich in a controlled study. Question r91 remains Inconclusive. The generator proposal closed unexecuted on 26 December.",
+      "path": "00_AI_NAVIGATION/DROPBOX_ONLY_WORK_2026-12-25.md",
+      "related": [
+        "00_AI_NAVIGATION/SOURCE_LOCATIONS.md",
+        "00_AI_NAVIGATION/README_FIRST.md"
+      ]
+    },
+    {
+      "id": "gregorian-composition-hypothesis-review-2026-12-24",
+      "section": "Later reviews after v9.3 · completed",
+      "title": "Gregorian chant composition hypothesis · Could a chant-trained writer have used the same craft to describe something else?",
+      "status": "Completed — unsupported. 24 December 2026. Commissioned review in response to PR #4. Headline verdict: probably not. Independent hostile review in 08_HOSTILE_REVIEW.md by Voynich Checker, with 11 corrections applied and 7 unresolved disagreements preserved in README.md. Read-only provenance from Voynich Notation Lab. Zero new experiments, scans or calibrations. Senior v9.3 and all holds unchanged.",
+      "path": "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/01_RESEARCH_HISTORY.md",
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/02_HISTORICAL_FOUNDATIONS.md",
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/03_HYPOTHESES.md",
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/04_NONMUSICAL_ADAPTATION.md",
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/05_TOKEN_ARCHITECTURE.md",
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/06_VOYNICH_EVIDENCE.md",
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/07_PURPOSE_AND_NECESSITY.md",
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/08_HOSTILE_REVIEW.md",
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/09_TESTABLE_PREDICTIONS.md",
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/SOURCES.md"
+      ],
+      "revision": "5af8fb37c1744954600159088d35ea2cf756ec09"
+    },
+    {
+      "id": "gpt-assigned-studies-1-and-3-2026-12-24",
+      "section": "Senior work orders · final dispositions",
+      "title": "GPT · Studies 1 and 3 closed",
+      "status": "Study 1 closed unexecuted at draft. Study 3 closed unanswered after Amendment 4. No column retained and 0/40 turns in each arm. No spacing score or renewed exception.",
+      "path": "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/README.md",
+      "scope": "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/",
+      "related": [
+        "AGENTS.md",
+        "SCIENTIFIC_REASSESSMENT/EXTERNAL_REVIEWS/VOYNICH_FREEZE_AND_CONSOLIDATE_MEMO_2026-12-24.md",
+        "SCIENTIFIC_REASSESSMENT/BOUNDARY_AND_INTERIOR_INVESTIGATION_v9.0/detail/Boundaries.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/STUDY03_DESIGN_LOCK_NOTE_v1.0_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/STUDY03_AUTHORIZATION_RECORD_v1.0_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_edge_crop_2026-12-26/AMENDMENT_04_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_edge_crop_2026-12-26/INPUT.json",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_edge_crop_2026-12-26/INPUT.sha256",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_edge_crop_2026-12-26/RESULTS.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_edge_crop_2026-12-26/OUTPUT.json",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_edge_crop_2026-12-26/SHA256SUMS",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03/Voynich_Study_03_Preregistration_v1.0_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03/Voynich_Study_03_Preregistration_v1.1_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03/Voynich_Study_03_Preregistration_v1.2_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03/Voynich_Study_03_Preregistration_v1.3_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03/Voynich_Study_03_Preregistration_v1.4_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_amendments/STUDY03_AMENDMENT_01_NATIVE_ROW_EXTRACTION_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_map0/STUDY03_MAP0_PREREGISTRATION_v1.0_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_amendment2_2026-12-26/STUDY03_AMENDMENT_02_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_amendment2_2026-12-26/RESULTS.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_amendment3_2026-12-26/STUDY03_AMENDMENT_03_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_amendment3_2026-12-26/RESULTS.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_native_2026-12-26/NATIVE_FRAME_2026-12-26.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_native_2026-12-26/RESULTS.md"
+      ]
+    },
+    {
+      "id": "grokbot-assigned-studies-2-and-4-2026-12-24",
+      "section": "Senior work orders · final dispositions",
+      "title": "Grok Bot · Completed studies #2 and #4",
+      "status": "Study 2 H2-joint NOT SUPPORTED for tested settings. Target 3 closed unanswered. Study 4 CAR-R1D1R NOT REPRODUCED across six arms. Both are complete. The original CAR runbook remains in Dropbox at /Voynich Manuscript/Grokbot archive/runbooks/RUNBOOK_CAR_ROBUSTNESS_2026-10-29.md.",
+      "path": "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/README.md",
+      "scope": "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/",
+      "related": [
+        "AGENTS.md",
+        "SCIENTIFIC_REASSESSMENT/EXTERNAL_REVIEWS/VOYNICH_FREEZE_AND_CONSOLIDATE_MEMO_2026-12-24.md",
+        "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/README.md",
+        "SCIENTIFIC_REASSESSMENT/GREY_MASS_INVESTIGATION_v9.0/README.md",
+        "SCIENTIFIC_REASSESSMENT/BOUNDARY_AND_INTERIOR_INVESTIGATION_v9.0/detail/Boundaries.md",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/README.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study02/RESULTS_README.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study02/STATUS_NOTE_2026-12-25.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study02/run_phaseB_2026-12-25/STUDY_02_RESULTS_SUMMARY_2026-12-25.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study04/STUDY_04_PREREGISTRATION_v3_2026-12-24.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study04/addendum/STUDY_04_ADDENDUM_v2_2026-12-24.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study04/DEVIATIONS_LOG.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study04/RESULTS_README.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study04/results_2026-12-24/STUDY_04_RESULTS_SUMMARY_v2_2026-12-24.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study02/addendum/inputs/README.md"
+      ]
+    },
+    {
+      "id": "grokbot-hands-study-2026-12-25",
+      "section": "Senior work orders · final dispositions",
+      "title": "Hands 1 and 2 · Closed unanswered",
+      "status": "The smaller groups contain three and four bifolios. Neither section effects nor equivalence were established. Original 25 December verdict UNANSWERED retained. No further assignment.",
+      "path": "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/RESULTS_README.md",
+      "scope": "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/",
+      "related": [
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/README.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/README.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/STUDY_HANDS_PREREGISTRATION_v3_2026-12-25.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/SHA256SUMS_v3",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/QUESTION_DRAFT.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/DATA_VOLUME.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/hand_x_section_volume.csv",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/addendum/STUDY_HANDS_ADDENDUM_v2_2026-12-25.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/run_2026-12-25/STUDY_HANDS_RESULTS_SUMMARY_v2_2026-12-25.md",
+        "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/run_2026-12-25/hands_score_results.json",
+        "AGENTS.md"
+      ]
+    },
+    {
+      "id": "work-order-gregorian-composition-2026-12-24",
+      "section": "Senior work orders · final dispositions",
+      "title": "Grokbot · Gregorian chant and nonmusical composition · Work order",
+      "status": "24 December 2026. Historical review and design commissioned in PR #4. Results delivered in PR #5. No new experiment authorized.",
+      "path": "WORK_ORDERS/GREGORIAN_COMPOSITION_2026-12-24/GROKBOT_WORK_ORDER.md",
+      "scope": "WORK_ORDERS/GREGORIAN_COMPOSITION_2026-12-24/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/README.md"
+      ]
+    },
+    {
+      "id": "passage-ipr-1",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "IPR-1 · Independent passage retrieval",
+      "status": "21 December 2026. IPR-1 is complete and inconclusive. The combined method reached 1 of 76 documented targets in the first 100 choices versus 4 for the comparator. The 38 pairs form one connected set through shared sheets. Join all 30 numbered parts with join.py. See the current decisions for the scope of the follow-up holds.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/PARTS.sha256",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/SHA256SUMS",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Assessment.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.003",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.004",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.005",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.006",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.007",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.008",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.009",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.010",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.011",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.012",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.013",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.014",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.015",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.016",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.017",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.018",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.019",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.020",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.021",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.022",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.023",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.024",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.025",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.026",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.027",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.028",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.029",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Evidence.zip.030",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/Voynich_IPR1_Investigation.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/join.py"
+      ]
+    },
+    {
+      "id": "passage-m1-f108",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "The M-1–f108 connection · Four overlapping triples and blind reconstruction",
+      "status": "21 December 2026. Complete for review. The four successive triples of f84r.22 groups 4–9 each match a different f108 line within one edit, even after removing both exact target lines. Local pairs explain much of the regional concentration. The d–e–d comparisons extend to f107v.48. Blind tests recovered no complete passages. Supplied locations and an edit rule with attested pairs gave one answer for f108v.52, versus 47 with locations hidden in main. Join four ZIP parts with join.py. The subsequent IPR-1 test is complete and inconclusive. Study 17 remains on hold for discussion.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Connection.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Atlas.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Decision.md",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/SHA256SUMS",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.003",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/Voynich_M1_f108_Evidence.zip.004",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/PARTS.sha256",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/join.py"
+      ]
+    },
+    {
+      "id": "passage-local-placement",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "Local Placement and Coordinated Variation · Follow-up to The Missing Fourth",
+      "status": "21 December 2026. Leading d favours line starts. Masked predictions did not reliably improve on 16 reserved sheets. Visible endings helped in an exploratory test. Passage-wide compensation lacks general support. All five same-face inventory matches occur on f108 under the main triple rule. This condition was selected after inspection. Two comparisons reuse chedy on f108v.52. Its first triple also occurs on f84r.22. The separate M-1–f108 investigation is complete for review. Study 17 remains on hold for discussion.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_and_Coordinated_Variation.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Placement_Atlas.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_Decision.md",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/Voynich_Local_Placement_Evidence.zip",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "passage-missing-fourth",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "The Missing Fourth · Complete and missing combinations after f108",
+      "status": "21 December 2026. The triple qokeedy chedy qokeedy is absent in all four readings. No face contains both required pairs. All four endings occur on f108r. The f103r.53 comparison reuses three f108v passages. Three of seven qokedy/qokeedy arrangements depend on overlapping starts on f75r.38. Main has 307 qualifying adjacent sets, fewer than in any of 999 page shuffles. These shuffles can disrupt neighbours. See Local Placement for the separate follow-up. Study 17 remains on hold for discussion.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_The_Missing_Fourth.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Combination_Atlas.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Decision.md",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/Voynich_Missing_Fourth_Evidence.zip",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "passage-f108",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "f108 · One leaf, two faces · separate investigation after Study 16",
+      "status": "21 December 2026. Both f108r.48 and f108r.49 match both f84r.15 and f84r.22 at 30 characters in all four readings. At 31 only two links survive. Two comparisons on f108v.52 share group 4 and each has an extra d at its centre. The examples were selected retrospectively and reuse ink. Study 17 remains on hold for discussion. Join the four evidence parts with join.py.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_One_Leaf_Two_Faces.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Atlas.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Decision.md",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.003",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/Voynich_f108_Evidence.zip.004",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/PARTS.sha256",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/join.py",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "passage-networks-16",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "Passage networks 16 · The M-1 Passage · f75v.47 and f84r.22",
+      "status": "21 December 2026. Study 16 found that the exact four-group match to f75v.47 and the one-edit five-group match to f84r.15 share 18 characters on f84r.22. Both qualify in four readings. The overlap was selected after inspection. Its frequency in reconstructions depends on the control design. See the Bonus Round on internal changes and their surroundings. Join both ZIP parts with join.py.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_The_M1_Passage_16.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Atlas_16.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Decision_16.md",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/Voynich_M1_Evidence_16.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/PARTS.sha256",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/join.py",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "passage-networks-15",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "Passage networks 15 · Where the space falls · Photographic checks of recorded divisions",
+      "status": "21 December 2026. Study 15 checked 158 distinct positions on 77 lines. The standard measurement supported all five same-line contrasts and 17 of 19 exact pairs. Both masked AI readers supported 16 of 19 exact pairs. The cases were selected using transcriptions, and some reuse the same ink. The sample cannot establish a general spacing rule. Join both ZIP parts with join.py.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Where_the_Space_Falls_15.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Explorer_15.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Evidence_15.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/Voynich_Opening_Evidence_15.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/PARTS.sha256",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/join.py",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "passage-networks-14",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "Passage networks 14 · The architecture of spacing · Structural census of recorded divisions",
+      "status": "21 December 2026. Census complete using the Study 12 prose lines. Of 93,706 exact pairs of seven or more characters with different divisions in the main reading, 88,681 have extra breaks on only one side. After trimming to complete groups, 19 pairs have one unmatched break per side in all four readings. Local context affects the comparison. No general compensation rule follows. The separate photographic follow-up includes eight examples of olsaiin and olraiin. Join all five ZIP parts with join.py.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_The_Architecture_of_Spacing_14.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Explorer_14.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.003",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.004",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/Voynich_Spacing_Evidence_14.zip.005",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/PARTS.sha256",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/join.py",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "passage-networks-13",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "Passage networks 13 · Ink and intervals · Photographs of recurring sequences",
+      "status": "21 December 2026. Photographic review complete. All 14 Study 12 pairs and focal passages span 29 lines on 19 pages. Both f75v.44 and f80r.16 show wider and narrower openings after ol in olchedy. Of 40 internal endpoints, 39 had less clearance than a selected nearby division and one tied. Readers knew the transcriptions. This selected sample leaves the disputed division in qolkeey unresolved. Join both parts of the evidence ZIP with join.py.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Ink_and_Intervals_13.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Ink_Explorer_13.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/Voynich_Photographic_Evidence_13.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/PARTS.sha256",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/join.py",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "passage-networks-12",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "Passage networks 12 · Beyond the spaces · Character sequences across recorded group boundaries",
+      "status": "21 December 2026. Exploratory search complete. Of 92 line pairs matching at least 30 characters on each side with limited edits, 44 lacked a direct Study 11 link. Of these, 36 need an endpoint inside a group to reach 30. Fourteen cross-page pairs also preserve each selected string across all four readings. Reuses Study 11. Relaxing the per-group edit limit alone can connect the 198, 57 and 43 networks. Study 13 covers the photographic review.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Beyond_the_Spaces_12.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Character_Explorer_12.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/Voynich_Character_Evidence_12.zip",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "passage-quire-m",
+      "section": "Research consolidated in v9.3 · eleven investigations",
+      "title": "Quire M · Dedicated physical bifolio investigation and photographic checks",
+      "status": "21 December 2026. Complete and paused. The 28 disjoint within-line matches yield a rate reached by 11 of 120 and 22 of 945 pairings. All 64 local reading combinations preserve the count. No sheet has adequate controls throughout. The below-budget check leaves 14 matches, with 2 of 120 and 2 of 945 reaching the rate. Only one pairing scores higher, retaining M-1 through M-3. Descriptive, with shared T-6 and Study 08 evidence.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M_Explorer.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/Voynich_Quire_M_Evidence.zip",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "v9-2-preserved",
+      "section": "Senior v9.2 · preserved release",
+      "title": "Senior v9.2 · Corpus and reader",
+      "status": "Superseded on 21 December 2026. All 693 roots remain available. Read this supplement between v9.1 and v9.3.",
+      "path": "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.2.md",
+      "related": [
+        "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.2_2026-12-20.json",
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.2_ACTIVATION_RECEIPT_2026-12-20.json",
+        "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.2.json.zip",
+        "01_CANONICAL_CORPUS/CURRENT/v9.2-parts/INDEX.json",
+        "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.2.html",
+        "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.2.md",
+        "01_CANONICAL_CORPUS/CURRENT/Scientific_View_v9.2.json"
+      ]
+    },
+    {
+      "id": "v9-2-activation-review",
+      "section": "Senior v9.2 · preserved release",
+      "title": "Independent activation review and verification",
+      "status": "Five reviewers found no activation blocker. Review completed before approval. The receipt governs installation. No follow-up started at activation.",
+      "path": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.2_Independent_Activation_Review_2026-12-20.md",
+      "related": [
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.2_validation.json",
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.2.json.sha256",
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.2_ACTIVATION_RECEIPT_2026-12-20.json"
+      ],
+      "revision": "494cfeaff23e53c06f8dd3d94c658dbf6ea7993e"
+    },
+    {
+      "id": "v9-2-candidate",
+      "section": "Senior v9.2 · preserved release",
+      "title": "Senior v9.2 · Approved archive and scientific reassessment",
+      "status": "Original package preserved. Authority v2.2 superseded the pending flags. Includes 06–11, Exact Midpoints and T-6 with the shared evidence, readings and sheet registers. The M-5 five survives all four readings. The six fails in IT.",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/",
+      "related": [
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/SYNTHESIS.md",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/CROSSWALK.md",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Candidate_Navigation.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Shared_Evidence.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Reading_Register.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Physical_Bifolios.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/voynich_project_compendium_v9.2_CANDIDATE.json.zip",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/verify.py"
+      ],
+      "revision": "494cfeaff23e53c06f8dd3d94c658dbf6ea7993e"
+    },
+    {
+      "id": "passage-networks-11",
+      "section": "Research consolidated in v9.2 · eight investigations and one linked observation",
+      "title": "Passage networks 11 · Transcription disagreements and manuscript-wide passage networks",
+      "status": "839 of 1,196 direct matches qualify across four readings. Two individual divisions on f75v connect members of the 198 and 43 networks. Placement is unresolved for 184 matches. The character search held at that time was later completed as Study 12.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/Voynich_Reading_Sensitivity_11.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/Voynich_Network_Explorer_11.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_11/Voynich_Reading_Evidence_11.zip"
+      ]
+    },
+    {
+      "id": "passage-networks-10",
+      "section": "Research consolidated in v9.2 · eight investigations and one linked observation",
+      "title": "Passage networks 10 · Photographic review of f80r.35, f77r.15, f103r.19 and f79r.7",
+      "status": "The shorter reading is favoured at f80r.35 groups 7 and 10, with uncertainty at 7. Both returns survive all four combinations. Selected examples only.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photographic_Review_10.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photo_Explorer_10.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photo_Evidence_10.zip.001",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/Voynich_Photo_Evidence_10.zip.002",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_10/assemble.py"
+      ]
+    },
+    {
+      "id": "passage-t6-bifolios",
+      "section": "Research consolidated in v9.2 · eight investigations and one linked observation",
+      "title": "T-6 and physical bifolios · Quire 20 and Quire M",
+      "status": "Both long stretches depended on T-6 during selection. M has 68 direct matches, reached by 3 of 945 pairings. This exploratory result weakens with stricter reading and length criteria. Reuses Study 08 and the midpoint study. The dedicated Quire M study is listed separately among the investigations consolidated in v9.3.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/Voynich_T6_Bifolios.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/Voynich_T6_Explorer.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/Voynich_T6_Evidence.zip",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_T6_BIFOLIOS/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "passage-midpoints",
+      "section": "Research consolidated in v9.2 · eight investigations and one linked observation",
+      "title": "Exact midpoints, coordinated changes and exact triples",
+      "status": "Two midpoints link the f103 endpoints. Of 95 exact cross-page triple pairs, 25 extend under the approximate rule. Two extend verbatim within one shared four-group alignment. Exploratory cases reuse 08 and ASTRA.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/Voynich_Exact_Midpoints.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/Voynich_Midpoint_Explorer.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/Voynich_Midpoint_Evidence.zip",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_MIDPOINTS/SHA256SUMS"
+      ]
+    },
+    {
+      "id": "passage-networks-09",
+      "section": "Research consolidated in v9.2 · eight investigations and one linked observation",
+      "title": "Passage networks 09 · Opposite returns on f80r.35 and f103r.19",
+      "status": "Five returns among 143 fully linked stretches. The focal pair persists in all four readings. Its uniqueness and direct links depend on the reading. Photographic review is separate.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/Voynich_Opposite_Returns_09.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/Voynich_Return_Explorer_09.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_09/Voynich_Return_Evidence_09.zip"
+      ]
+    },
+    {
+      "id": "passage-networks-08",
+      "section": "Research consolidated in v9.2 · eight investigations and one linked observation",
+      "title": "Passage networks 08 · Overlapping passages and changing partners in Quire 20",
+      "status": "320 routes cover 98 spans. Of 57 spans six groups or longer, one matches in full elsewhere, f111v.5 with f82v.8. Overlap and reading choices limit the counts.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/Voynich_Overlapping_Passages_08.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/Voynich_Overlap_Explorer_08.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_08/Voynich_Overlap_Evidence_08.zip"
+      ]
+    },
+    {
+      "id": "passage-networks-07",
+      "section": "Research consolidated in v9.2 · eight investigations and one linked observation",
+      "title": "Passage networks 07 · Does f103r preview Quire 20? A comparison with f108v and f111v",
+      "status": "Lines 19, 36 and 50 reach all 13 partner pages. Forward and reverse sequences both fit. Overlaps reduce the three-line reach to five disjoint matches. Original order and function remain unresolved.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/Voynich_Quire20_Study_07.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/Voynich_Quire20_Explorer_07.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_07/Voynich_Quire20_Evidence_07.zip"
+      ]
+    },
+    {
+      "id": "passage-networks-06",
+      "section": "Research consolidated in v9.2 · eight investigations and one linked observation",
+      "title": "Passage networks 06 · The 37, 57 and 43 passages and the structure of f103r",
+      "status": "The 37 are a subset of the 198. One comparison on f103r and f103v supplies bridges in both the 57 and 43. At most 20 of 177 gradual routes can coexist without shared groups.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/Voynich_Passage_Networks_06.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/Voynich_Passage_Explorer_06.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/Voynich_Passage_Evidence_06.zip"
+      ]
+    },
+    {
+      "id": "passage-networks-06-return-windows",
+      "section": "Research consolidated in v9.2 · eight investigations and one linked observation",
+      "title": "Earlier observation · f80r.35 and f103r.19 · Opposite network returns",
+      "status": "Original observation from 06. The dedicated investigation is complete in Passage networks 09. The queue status in this note is historical.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/RETURN_WINDOWS/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/RETURN_WINDOWS/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/RETURN_WINDOWS/windows.csv"
+      ]
+    },
+    {
+      "id": "v9-1-preserved",
+      "title": "Senior v9.1 · Historical release",
+      "section": "Senior v9.1 · preserved release",
+      "status": "Superseded on 20 December 2026. All 683 roots remain available. Read the v9.1 supplement between the v9.0 baseline and v9.2 supplement.",
+      "path": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.1_2026-12-20.json",
+      "related": [
+        "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.1.json.zip",
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.1_ACTIVATION_RECEIPT_2026-12-20.json",
+        "01_CANONICAL_CORPUS/CURRENT/v9.1-parts/INDEX.json",
+        "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.1.md",
+        "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.1.html",
+        "01_CANONICAL_CORPUS/CURRENT/Scientific_View_v9.1.json"
+      ]
+    },
+    {
+      "id": "v9-1-activation-review",
+      "section": "Senior v9.1 · preserved release",
+      "title": "Senior v9.1 · Historical activation review",
+      "status": "Dated pre-activation assessment and installation record for v9.1.",
+      "path": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.1_Independent_Activation_Review_2026-12-20.md",
+      "related": [
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.1_validation.json",
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.1.json.sha256",
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.1_ACTIVATION_RECEIPT_2026-12-20.json"
+      ],
+      "revision": "16b0b548b50142533e4c9b3b80a494d5f992e734"
+    },
+    {
+      "id": "v9-1-candidate",
+      "section": "Senior v9.1 · preserved release",
+      "title": "Senior v9.1 · Approved archive and scientific reassessment",
+      "status": "Preserved as the v9.1 supplement. Its 26 source records, shared evidence and four reviews retain their earlier scope.",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/",
+      "related": [
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/SYNTHESIS.md",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/CROSSWALK.md",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/Candidate_Navigation.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/voynich_project_compendium_v9.1_CANDIDATE.json.zip",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/verify.py",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/Shared_Evidence.json"
+      ],
+      "revision": "16b0b548b50142533e4c9b3b80a494d5f992e734"
+    },
+    {
+      "id": "passage-networks-05",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Passage networks 05 · Character Combinations",
+      "status": "Structural inventory for review. All four forms occur in 23,348 sets. Four set and context combinations share two exact neighbours. The f108v.52 witness overlaps ASTRA. Results depend on the edit rule.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/Voynich_Character_Combinations.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/Voynich_Combination_Explorer.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_05/Voynich_Combination_Evidence.zip"
+      ]
+    },
+    {
+      "id": "methods-history-2026-12-20",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Methods history · Option B, sequence recovery and Experiment 01",
+      "status": "Selected evidence from eleven design, pilot and validation stages. Blind recovery within the rule succeeded. Inference about production remains unresolved. Experiment 01 closed unanswered. The hold on manuscript application remains. Raw replay packages omitted.",
+      "path": "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/recovery/README.md",
+        "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/experiment01/README.md",
+        "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/recovery/Recovery_methods.zip",
+        "SCIENTIFIC_REASSESSMENT/METHODS_HISTORY_2026-12-20/experiment01/Experiment_01_Methods.zip"
+      ]
+    },
+    {
+      "id": "passage-networks-04",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Passage networks 04 · Adjacent pairs and the architecture of the 198 passages",
+      "status": "Structural comparison for review. Similar-sized reconstructions recover typical gradual route counts. A clean third-group split of at least 59 appears in 2 of 9,999 variable-length and 11 of 9,999 fixed-length page-pair draws. Exploratory and sensitive to edit limits. Reuses Passage Networks 02–03 and follows ASTRA comparison 01.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/Voynich_198_Pair_Test.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/Voynich_198_Comparison.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_04/Voynich_198_Pair_Evidence.zip"
+      ]
+    },
+    {
+      "id": "astra-comparison-01",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "ASTRA comparison 01 · Coordinated changes, reversals and passage networks",
+      "status": "Structural comparison for review. One f84r span overlaps both faces of f108. Local pairs account for the skip over one group in the d comparison. Hand 3 e prediction gains concentrate on T6. Reuses ZL, IT and Passage Networks 03.",
+      "path": "SCIENTIFIC_REASSESSMENT/ASTRA_COMPARISON_01/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/ASTRA_COMPARISON_01/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/ASTRA_COMPARISON_01/ASTRA_comparison_replay.zip",
+        "SCIENTIFIC_REASSESSMENT/ASTRA_COMPARISON_01/coord/README.md"
+      ]
+    },
+    {
+      "id": "passage-networks-03",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Passage networks 03 · Gradual variations, recurring character modifications and longer passages",
+      "status": "Structural follow-up for review. The 317 pairs yield 341 routes, of which at most 31 can avoid group reuse together. Four distinct five-group chains survive, none reaches six within prose lines. Reuses Passage Networks 02. Results depend on edit limits and shared text.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_03/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_03/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_03/Voynich_Gradual_Variations.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_03/Voynich_Gradual_Explorer.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_03/Voynich_Gradual_Evidence.zip"
+      ]
+    },
+    {
+      "id": "passage-networks-02",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Passage networks 02 · Inside the 198 passages · Central passages, branches, bridges and gradual variation",
+      "status": "Exploratory structural analysis for review. Removing f84v.14 groups 5–8 splits 138 from 59 by ch/sh in group three. One more allowed edit creates a bypass. Reuses Passage Networks 01. Overlapping windows and edit limits affect connectivity.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_02/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_02/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_02/Voynich_Network_198.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_02/Voynich_Network_198.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_02/Voynich_Network_198_Evidence.zip"
+      ]
+    },
+    {
+      "id": "passage-networks-01",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Passage networks · Structural discovery 01 · Recurring sequences, variable spellings and spacing",
+      "status": "Descriptive manuscript search for review. At one edit per group, f103r.53 groups 5–8 lead with five direct partners. The wider rule finds 1,196 four-group pairs within prose lines. Connected locations need not match directly. Reuses the v0.2 transcription. Rarity untested.",
+      "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_01/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_01/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_01/Voynich_Passage_Findings.pdf",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_01/Voynich_Passage_Networks.html",
+        "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_01/Voynich_Passage_Evidence.zip"
+      ]
+    },
+    {
+      "id": "sequence-recovery-88-pairs-v0.1",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "The 88 recovered four- and five-group pairs v0.1 · Structural patterns and character variation",
+      "status": "Descriptive follow-up to sequence recovery v0.2, for review. Among maximal fours, 23 of 28 differing positions fall at an end when one group differs, versus 46 of 88 when two differ. Overlap checked. Statistical rarity untested.",
+      "path": "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_88_PAIRS_v0.1/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_88_PAIRS_v0.1/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_88_PAIRS_v0.1/Voynich_88_Patterns_v0.1.pdf",
+        "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_88_PAIRS_v0.1/Voynich_88_Explorer_v0.1.html",
+        "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_88_PAIRS_v0.1/Voynich_88_Evidence_v0.1.zip"
+      ]
+    },
+    {
+      "id": "sequence-recovery-v0.2",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Recurring sequences v0.2 · Manuscript atlas and spelling variation",
+      "status": "Descriptive catalogue for review. Across sheets, 59 within-line four-group pairs at up to two edits and no exact fours. No six-group matches. Counts depend on the reading. Frequency calibration deferred.",
+      "path": "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_v0.2/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_v0.2/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_v0.2/Voynich_Recurrence_Report_v0.2.pdf",
+        "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_v0.2/Voynich_Recurrence_Atlas_v0.2.html",
+        "SCIENTIFIC_REASSESSMENT/SEQUENCE_RECOVERY_v0.2/Voynich_Recurrence_Evidence_v0.2.zip"
+      ]
+    },
+    {
+      "id": "small-changes-v0.1",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Small Changes v0.1 · One extra character in the manuscript",
+      "status": "Completed exploratory study for review. Supplied o/qo choices scored 70.1%, e/ee 50.7%. An artificial spelling rule broke 32 of 77 exact triple pairs. Shared meaning unresolved.",
+      "path": "SCIENTIFIC_REASSESSMENT/SMALL_CHANGES_v0.1/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/SMALL_CHANGES_v0.1/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/SMALL_CHANGES_v0.1/Voynich_Small_Changes_v0.1.html",
+        "SCIENTIFIC_REASSESSMENT/SMALL_CHANGES_v0.1/Voynich_Small_Changes_Evidence_v0.1.zip"
+      ]
+    },
+    {
+      "id": "one-edit-design-v0.1",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "One-character differences · 25,140 pairs and known writing systems · Design v0.1",
+      "status": "Proposal only. Distinguish spelling, inflection and unrelated lookalikes on readable controls first. No pilot or manuscript run. Option A separate.",
+      "path": "SCIENTIFIC_REASSESSMENT/ONE_EDIT_STUDY_v0.1/Voynich_One_Edit_Design_v0.1.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/ONE_EDIT_STUDY_v0.1/"
+    },
+    {
+      "id": "option-b-full-v0.3",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Option B v0.3 · Edit size and position with a fixed producer · T09, Grey Mass and Round 8",
+      "status": "Completed synthetic test, for review. One-sign edits improved ranking by 25.42 points over two. Position unresolved. All four failed the fixed cutoff. Separate spelling tests. Evidence in 12 parts. No manuscript test.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/RESULTS/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/RESULTS/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/RESULTS/Voynich_Option_B_Full_Experiment_v0.3.pdf",
+        "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/RESULTS/Voynich_Option_B_Explorer_v0.3.html"
+      ]
+    },
+    {
+      "id": "option-b-full-v0.2",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Option B v0.2 · Full synthetic experiment · T09, Grey Mass and Round 8",
+      "status": "Completed. The detector caught 40/200 outer and 0/200 inner edited-reuse books despite adequate plain support. Spelling tested separately. Evidence ZIP in 12 parts. No manuscript test.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.2/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.2/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.2/Voynich_Option_B_Full_Experiment_v0.2.pdf",
+        "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.2/Voynich_Option_B_Explorer_v0.2.html"
+      ]
+    },
+    {
+      "id": "option-b-design-v0.3",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Option B v0.3 · Edit position and size with a fixed producer and vocabulary",
+      "status": "Original design preserved as proposed. Execution was subsequently authorised and is reported separately in the completed v0.3 study.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/Voynich_Option_B_Design_v0.3.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPTION_B_v0.3/"
+    },
+    {
+      "id": "reassessment-2026-12-20",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Comprehensive scientific reassessment · 20 December 2026",
+      "status": "For author review. From v8.8.50 through Underlying Identity, including Study 146 and Bouchard Rounds 7–8. Order cues weaken across line turns. Continuation and historical identity remain unresolved.",
+      "path": "SCIENTIFIC_REASSESSMENT/2026-12-20_COMPREHENSIVE_REASSESSMENT/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/2026-12-20_COMPREHENSIVE_REASSESSMENT/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/2026-12-20_COMPREHENSIVE_REASSESSMENT/Voynich_Reassessment_2026-12-20.pdf",
+        "SCIENTIFIC_REASSESSMENT/2026-12-20_COMPREHENSIVE_REASSESSMENT/Voynich_Reassessment_Verification_2026-12-20.zip",
+        "SCIENTIFIC_REASSESSMENT/2026-12-20_COMPREHENSIVE_REASSESSMENT/Voynich_First_Readings_Checkpoint_2026-12-20.zip"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Pattern Synthesis · four studies together",
+      "status": "For review. Compares the same spelling choices under different conditions. See the separate identity archive below.",
+      "path": "SCIENTIFIC_REASSESSMENT/PATTERN_SYNTHESIS_v9.0/Voynich_Pattern_Synthesis_v1.0.pdf",
+      "scope": "SCIENTIFIC_REASSESSMENT/PATTERN_SYNTHESIS_v9.0/",
+      "revision": "ea55df95d10e5dca644fca2402717e8d53cb8a24"
+    },
+    {
+      "id": "identity",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Underlying Identity Investigation",
+      "status": "Completed, unresolved. The identical-form control was inconclusive. Preserve both forms. The primary record is in the author’s Library only.",
+      "storage": "ChatGPT Library / Voynich",
+      "files": [
+        "Voynich_Underlying_Identity_Evidence_v1.0.zip",
+        "Voynich_Underlying_Identity_Report.pdf",
+        "Voynich_Underlying_Identity_Inventory.html"
+      ],
+      "evidence_sha256": "fe74271b00aec84e47ce722a5d5fdedf6cd6d887e50e0177af7f00a7ba41b15d"
+    },
+    {
+      "id": "physical",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Physical Boundary",
+      "status": "Closed by author. Feasibility and calibration stopped before behavioural scoring. Preserve the stop.",
+      "path": "SCIENTIFIC_REASSESSMENT/PHYSICAL_BOUNDARY_INVESTIGATION_v9.0/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PHYSICAL_BOUNDARY_INVESTIGATION_v9.0/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PHYSICAL_BOUNDARY_INVESTIGATION_v9.0/custody/README.md"
+      ],
+      "revision": "57d4892c2eb766917aeafbacf947a675d0caa9c6"
+    },
+    {
+      "id": "atlas",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Pattern Atlas",
+      "status": "For review. Forecasts and motifs. The previous ending helped predict the next initial. Exact spellings remained difficult. The public replay preserves scores and requires separate comparison texts.",
+      "path": "SCIENTIFIC_REASSESSMENT/PATTERN_ATLAS_v9.0/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PATTERN_ATLAS_v9.0/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/PATTERN_ATLAS_v9.0/Voynich_Pattern_Atlas_Report.pdf",
+        "SCIENTIFIC_REASSESSMENT/PATTERN_ATLAS_v9.0/Voynich_Pattern_Atlas_Table.csv"
+      ],
+      "revision": "a00482a711279ca1252e03a95a597605822ac037"
+    },
+    {
+      "id": "interior",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Boundary and Interior",
+      "status": "Exploratory. Facing characters and nearby spelling recurrence operate over different distances. Separate from Physical Boundary.",
+      "path": "SCIENTIFIC_REASSESSMENT/BOUNDARY_AND_INTERIOR_INVESTIGATION_v9.0/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/BOUNDARY_AND_INTERIOR_INVESTIGATION_v9.0/",
+      "revision": "13eef9bd1f7fd9dfff2cf1d1a1c641173206c4e9"
+    },
+    {
+      "id": "grey",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Grey Mass",
+      "status": "Completed study. Sparse exact phrase reuse coexists with strong short-range order on the star pages.",
+      "path": "SCIENTIFIC_REASSESSMENT/GREY_MASS_INVESTIGATION_v9.0/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/GREY_MASS_INVESTIGATION_v9.0/",
+      "revision": "534123882380afba9116794107c6d063dccaf914"
+    },
+    {
+      "id": "combined",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Combined Scientific Synthesis",
+      "status": "Exploratory. Includes an order analysis beyond the earlier claim reviews. Check the constrained rearrangements.",
+      "path": "SCIENTIFIC_REASSESSMENT/COMBINED_SCIENTIFIC_SYNTHESIS_v9.0/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/COMBINED_SCIENTIFIC_SYNTHESIS_v9.0/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/COMBINED_SCIENTIFIC_SYNTHESIS_v9.0/Order.md",
+        "SCIENTIFIC_REASSESSMENT/COMBINED_SCIENTIFIC_SYNTHESIS_v9.0/Claims56.csv",
+        "SCIENTIFIC_REASSESSMENT/COMBINED_SCIENTIFIC_SYNTHESIS_v9.0/Relationships.md"
+      ],
+      "revision": "119049b8c7d6d1b6dac76c87f9cb9d7b17b35702"
+    },
+    {
+      "id": "goblin",
+      "section": "Research consolidated in v9.1 · original study dispositions",
+      "title": "Senior Goblin Review · illustrated findings",
+      "status": "Exploratory. Line position and placement between stems can disagree. Start with the results, then consult the plan.",
+      "path": "SCIENTIFIC_REASSESSMENT/SENIOR_GOBLIN_REVIEW_v9.0/Results_2026-12-16/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/SENIOR_GOBLIN_REVIEW_v9.0/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/SENIOR_GOBLIN_REVIEW_v9.0/README.md",
+        "SCIENTIFIC_REASSESSMENT/SENIOR_GOBLIN_REVIEW_v9.0/Results_2026-12-16/Audit.md",
+        "SCIENTIFIC_REASSESSMENT/SENIOR_GOBLIN_REVIEW_v9.0/Results_2026-12-16/photography/Exchange.md"
+      ],
+      "revision": "3cf81bfb16c96a48c334079f4cd289bc125b4b21"
+    },
+    {
+      "id": "v9-0-preserved",
+      "title": "Senior v9.0 · Historical release",
+      "section": "Senior v9.0 baseline and earlier work",
+      "status": "Superseded on 20 December 2026. Original 675 roots retained for provenance.",
+      "path": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.0_2026-12-16.json",
+      "related": [
+        "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.0.json.zip",
+        "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.0_ACTIVATION_RECEIPT_2026-12-16.json",
+        "01_CANONICAL_CORPUS/CURRENT/v9.0-parts/INDEX.json",
+        "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.0.md",
+        "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.0.html"
+      ]
+    },
+    {
+      "id": "view",
+      "section": "Senior v9.0 baseline and earlier work",
+      "title": "Senior v9.0 · Inherited scientific baseline",
+      "status": "Preserved in v9.3. Read with the v9.1, v9.2 and v9.3 supplements. Historical release flags are superseded.",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Candidate_Scientific_View.json",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/",
+      "related": [
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Reconnaissance.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Independent_Review.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Question_Register.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Recovery_Register.json",
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Research_Opportunities.json"
+      ]
+    },
+    {
+      "id": "before9",
+      "section": "Senior v9.0 baseline and earlier work",
+      "title": "Independent assessment before v9.0",
+      "status": "Historical review. Consult the qualifications, shared cases and five proposals.",
+      "path": "SCIENTIFIC_REASSESSMENT/2026-12-16_BEFORE_V9_0/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/2026-12-16_BEFORE_V9_0/",
+      "revision": "c01a214ae051384dca4dd9fa20660fd95df9e051",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/2026-12-16_BEFORE_V9_0/reviews/Adversarial_Synthesis.md",
+        "SCIENTIFIC_REASSESSMENT/2026-12-16_BEFORE_V9_0/reviews/Physical_and_Graphical.md",
+        "SCIENTIFIC_REASSESSMENT/2026-12-16_BEFORE_V9_0/reviews/Sequences_and_Herbal.md",
+        "SCIENTIFIC_REASSESSMENT/2026-12-16_BEFORE_V9_0/reviews/Zodiac_and_Reading.md"
+      ]
+    },
+    {
+      "id": "b146",
+      "section": "Senior v9.0 baseline and earlier work",
+      "title": "Study 146 · independent photographic remeasurement",
+      "status": "15 December. Senior comparison for review. Distinguish the results from the external report.",
+      "path": "SCIENTIFIC_REASSESSMENT/BOUCHARD_146_PHOTOGRAPHIC_REPLICATION/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/BOUCHARD_146_PHOTOGRAPHIC_REPLICATION/",
+      "revision": "e103313084c929df1f657d9caf7d6b1e1504a78d"
+    },
+    {
+      "id": "baseline",
+      "section": "Senior v9.0 baseline and earlier work",
+      "title": "v8.8.50 integrated reassessment",
+      "status": "Accepted assessment. Priority 3 deferred. Earlier programme status is historical.",
+      "path": "SCIENTIFIC_REASSESSMENT/2026-12-14_v8.8.50/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/2026-12-14_v8.8.50/",
+      "related": [
+        "SCIENTIFIC_REASSESSMENT/2026-12-14_v8.8.50/ACCEPTED_PRIORITIES.md"
+      ]
+    },
+    {
+      "id": "priority1",
+      "section": "Senior v9.0 baseline and earlier work",
+      "title": "Priority 1 · Paragraph interiors",
+      "status": "Calibration stop before measuring manuscript similarity.",
+      "path": "SCIENTIFIC_REASSESSMENT/PRIORITY_1_PARAGRAPH_INTERIORS/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PRIORITY_1_PARAGRAPH_INTERIORS/"
+    },
+    {
+      "id": "priority2",
+      "section": "Senior v9.0 baseline and earlier work",
+      "title": "Priority 2 · Physical resumption",
+      "status": "Feasibility stop. No pilot outcomes observed.",
+      "path": "SCIENTIFIC_REASSESSMENT/PRIORITY_2_PHYSICAL_RESUMPTION/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/PRIORITY_2_PHYSICAL_RESUMPTION/"
+    },
+    {
+      "id": "origin",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "Original investigation",
+      "status": "Part of v9.0. Consult current treatments for subsequent changes.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/"
+    },
+    {
+      "id": "c01",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "01 · Drawing, line and sheet",
+      "status": "Senior v9.0",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_01/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_01/"
+    },
+    {
+      "id": "c02",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "02 · Plant components and recurrence",
+      "status": "Senior v9.0",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_02/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_02/"
+    },
+    {
+      "id": "c03",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "03 · Stopping and continuing",
+      "status": "Senior v9.0",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_03/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_03/"
+    },
+    {
+      "id": "c04",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "04 · Zodiac sectors",
+      "status": "Senior v9.0",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_04/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_04/"
+    },
+    {
+      "id": "c05",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "05 · Labels and rings",
+      "status": "Senior v9.0",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_05/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_05/"
+    },
+    {
+      "id": "c06",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "06 · What the reader needs",
+      "status": "Senior v9.0",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_06/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_06/"
+    },
+    {
+      "id": "c07",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "07 · Rearrangement",
+      "status": "Senior v9.0",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_07/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_07/"
+    },
+    {
+      "id": "c08",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "08 · Features that change together",
+      "status": "Senior v9.0",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_08/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_08/"
+    },
+    {
+      "id": "c09",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "09 · What stays in place",
+      "status": "Senior v9.0",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_09/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_09/"
+    },
+    {
+      "id": "c10",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "10 · Six follow-ups",
+      "status": "Three bounded answers, one partial, one undecided and one exhausted search. Included in the 56.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_10/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_10/"
+    },
+    {
+      "id": "review-ORIGINAL_01",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "Independent assessment · ORIGINAL–01",
+      "status": "Historical review of shared evidence.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/INDEPENDENT_ASSESSMENT_ORIGINAL_01/Voynich_Reconnaissance_Independent_Assessment_2026-12-15.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/INDEPENDENT_ASSESSMENT_ORIGINAL_01/"
+    },
+    {
+      "id": "review-02_03",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "Independent assessment · 02–03",
+      "status": "Historical review of shared evidence.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/INDEPENDENT_ASSESSMENT_02_03/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/INDEPENDENT_ASSESSMENT_02_03/"
+    },
+    {
+      "id": "review-04_06",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "Independent assessment · 04–06",
+      "status": "Historical review of shared evidence.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/INDEPENDENT_ASSESSMENT_04_06/Voynich_Independent_Assessment_04_06.pdf",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/INDEPENDENT_ASSESSMENT_04_06/"
+    },
+    {
+      "id": "review-07",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "Independent assessment · 07",
+      "status": "Historical review of shared evidence.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/INDEPENDENT_ASSESSMENT_07/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/INDEPENDENT_ASSESSMENT_07/"
+    },
+    {
+      "id": "through05",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "Consolidation through 05",
+      "status": "Intermediate record. Read through 10 for later decisions.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONSOLIDATION_THROUGH_05/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONSOLIDATION_THROUGH_05/"
+    },
+    {
+      "id": "through07",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "Consolidation through 07",
+      "status": "Intermediate record. Read through 10 for later decisions.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONSOLIDATION_THROUGH_07/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONSOLIDATION_THROUGH_07/"
+    },
+    {
+      "id": "through09",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "Consolidation through 09",
+      "status": "Intermediate record. Read through 10 for later decisions.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONSOLIDATION_THROUGH_09/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONSOLIDATION_THROUGH_09/"
+    },
+    {
+      "id": "living",
+      "section": "Open Scientific Reconnaissance · Senior",
+      "title": "Living Discovery Register",
+      "status": "Dated through 07 and Work Order 8. Later decisions are in v9.0.",
+      "path": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/LIVING_DISCOVERY_REGISTER/README.md",
+      "scope": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/LIVING_DISCOVERY_REGISTER/"
+    },
+    {
+      "id": "q00",
+      "section": "Question history and recovery",
+      "title": "Original 398 assessments",
+      "status": "Preserved decisions. Apply the latest dated treatments.",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/00_ORIGINAL_AUDIT/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/00_ORIGINAL_AUDIT/"
+    },
+    {
+      "id": "q01",
+      "section": "Question history and recovery",
+      "title": "Question reconciliation",
+      "status": "Preserved decisions. Apply the latest dated treatments.",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/01_CORPUS_RECONCILIATION/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/01_CORPUS_RECONCILIATION/"
+    },
+    {
+      "id": "q03",
+      "section": "Question history and recovery",
+      "title": "Scientific recovery · 14 procedures",
+      "status": "Preserved decisions. Apply the latest dated treatments.",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/"
+    },
+    {
+      "id": "release47",
+      "section": "Question history and recovery",
+      "title": "v8.8.47 · historical corpus",
+      "status": "Superseded. Keep original decisions and release provenance.",
+      "path": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.47.json"
+    },
+    {
+      "id": "release48",
+      "section": "Question history and recovery",
+      "title": "v8.8.48 · historical corpus",
+      "status": "Superseded. Keep original decisions and release provenance.",
+      "path": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.48.json",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/",
+      "related": [
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/README.md"
+      ]
+    },
+    {
+      "id": "release49",
+      "section": "Question history and recovery",
+      "title": "v8.8.49 · historical corpus",
+      "status": "Superseded. Keep original decisions and release provenance.",
+      "path": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.49.json",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.49/",
+      "related": [
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.49/README.md"
+      ]
+    },
+    {
+      "id": "release50",
+      "section": "Question history and recovery",
+      "title": "v8.8.50 · historical corpus",
+      "status": "Superseded. Keep original decisions and release provenance.",
+      "path": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.50.json",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.50/",
+      "related": [
+        "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.50/README.md"
+      ]
+    },
+    {
+      "id": "recovery1-01",
+      "section": "Question history and recovery",
+      "title": "1-01 · BND6 joint regimes",
+      "status": "Batch I",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-01_BND6_Joint_Regime_Recovery/BND6_1-01_report.pdf",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-01_BND6_Joint_Regime_Recovery/"
+    },
+    {
+      "id": "recovery1-02",
+      "section": "Question history and recovery",
+      "title": "1-02 · L06 exact echoes",
+      "status": "Batch I",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-02_L06-XTR1/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-02_L06-XTR1/"
+    },
+    {
+      "id": "recovery1-03",
+      "section": "Question history and recovery",
+      "title": "1-03 · Uncertain separators",
+      "status": "Batch II",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-03_Uncertain_Separators/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-03_Uncertain_Separators/"
+    },
+    {
+      "id": "recovery1-04",
+      "section": "Question history and recovery",
+      "title": "1-04 · Threshold misses",
+      "status": "Batch II",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-04_Threshold_Misses/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-04_Threshold_Misses/"
+    },
+    {
+      "id": "recovery1-05",
+      "section": "Question history and recovery",
+      "title": "1-05 · Boundary robustness",
+      "status": "Batch II",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-05_Boundary_Robustness/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-05_Boundary_Robustness/"
+    },
+    {
+      "id": "recovery1-06",
+      "section": "Question history and recovery",
+      "title": "1-06 · Local repertoire",
+      "status": "Batch II",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-06_Local_Repertoire_and_Copying/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-06_Local_Repertoire_and_Copying/"
+    },
+    {
+      "id": "recovery1-07",
+      "section": "Question history and recovery",
+      "title": "1-07 · Marginal marks and stars",
+      "status": "Batch II",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-07_Marginal_Marks_and_Stars/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-07_Marginal_Marks_and_Stars/"
+    },
+    {
+      "id": "recovery1-08",
+      "section": "Question history and recovery",
+      "title": "1-08 · f116r transition",
+      "status": "Batch II",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-08_f116r_Transition/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-08_f116r_Transition/"
+    },
+    {
+      "id": "recovery1-09",
+      "section": "Question history and recovery",
+      "title": "1-09 · Image independence",
+      "status": "Batch II",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-09_Image_Independence/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-09_Image_Independence/"
+    },
+    {
+      "id": "recovery1-10",
+      "section": "Question history and recovery",
+      "title": "1-10 · Predictive generalization",
+      "status": "Batch II",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-10_Predictive_Generalization/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-10_Predictive_Generalization/"
+    },
+    {
+      "id": "recovery1-11",
+      "section": "Question history and recovery",
+      "title": "1-11 · Generator failures",
+      "status": "Batch II",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-11_Generator_Failures/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-11_Generator_Failures/"
+    },
+    {
+      "id": "recovery2-01",
+      "section": "Question history and recovery",
+      "title": "2-01 · MRT-1 on f76r",
+      "status": "Batch I",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/2-01_MRT-1_f76r/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/2-01_MRT-1_f76r/",
+      "related": [
+        "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/2-01_MRT-1_f76r/MRT1_f76r_evidence.zip"
+      ]
+    },
+    {
+      "id": "recovery3-01",
+      "section": "Question history and recovery",
+      "title": "3-01 · Graphical grouping",
+      "status": "Pilot, unresolved. Same evidence in two locations.",
+      "path": "GRAPHICAL_RESEARCH_EVIDENCE/RECOVERY_3-01_GRAPHICAL_GROUPING/README.md",
+      "scope": "GRAPHICAL_RESEARCH_EVIDENCE/RECOVERY_3-01_GRAPHICAL_GROUPING/",
+      "related": [
+        "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-01_GRAPHICAL_GROUPING/README.md"
+      ]
+    },
+    {
+      "id": "recovery3-02",
+      "section": "Question history and recovery",
+      "title": "3-02 · Physical writing space",
+      "status": "Pilot, unresolved. Same evidence in two locations.",
+      "path": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/README.md",
+      "scope": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/3-02_Physical_Writing_Space/",
+      "related": [
+        "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/RECOVERY_3-02_PHYSICAL_WRITING_SPACE/README.md"
+      ]
+    },
+    {
+      "id": "graph",
+      "section": "Graphical research, external sources and custody",
+      "title": "Graphical archive",
+      "status": "Separate lineage. Preserve its original dispositions.",
+      "path": "GRAPHICAL_RESEARCH/README.md",
+      "scope": "GRAPHICAL_RESEARCH/",
+      "related": [
+        "GRAPHICAL_RESEARCH/00_NAVIGATION/RESEARCH_STATUS.md",
+        "GRAPHICAL_RESEARCH_EVIDENCE/README.md",
+        "GRAPHICAL_MIGRATION/README.md"
+      ]
+    },
+    {
+      "id": "graph00",
+      "section": "Graphical research, external sources and custody",
+      "title": "Navigation",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/00_NAVIGATION/README.md",
+      "scope": "GRAPHICAL_RESEARCH/00_NAVIGATION/"
+    },
+    {
+      "id": "graph01",
+      "section": "Graphical research, external sources and custody",
+      "title": "Initial Discovery",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/01_INITIAL_DISCOVERY/README.md",
+      "scope": "GRAPHICAL_RESEARCH/01_INITIAL_DISCOVERY/"
+    },
+    {
+      "id": "graph02",
+      "section": "Graphical research, external sources and custody",
+      "title": "Systematic Inventory",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/02_SYSTEMATIC_INVENTORY/README.md",
+      "scope": "GRAPHICAL_RESEARCH/02_SYSTEMATIC_INVENTORY/"
+    },
+    {
+      "id": "graph03",
+      "section": "Graphical research, external sources and custody",
+      "title": "Validation",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/03_VALIDATION/README.md",
+      "scope": "GRAPHICAL_RESEARCH/03_VALIDATION/"
+    },
+    {
+      "id": "graph04",
+      "section": "Graphical research, external sources and custody",
+      "title": "Graphical Representation",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/04_GRAPHICAL_REPRESENTATION/README.md",
+      "scope": "GRAPHICAL_RESEARCH/04_GRAPHICAL_REPRESENTATION/"
+    },
+    {
+      "id": "graph05",
+      "section": "Graphical research, external sources and custody",
+      "title": "Eva Comparison",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/README.md",
+      "scope": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/"
+    },
+    {
+      "id": "graph06",
+      "section": "Graphical research, external sources and custody",
+      "title": "Tools",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/06_TOOLS/README.md",
+      "scope": "GRAPHICAL_RESEARCH/06_TOOLS/"
+    },
+    {
+      "id": "graph07",
+      "section": "Graphical research, external sources and custody",
+      "title": "Photographic Sources",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/README.md",
+      "scope": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/"
+    },
+    {
+      "id": "eva00_SOURCE_ARCHIVE",
+      "section": "Graphical research, external sources and custody",
+      "title": "00 SOURCE ARCHIVE",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/README.md",
+      "scope": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/",
+      "related": [
+        "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/Bitrans_manual.pdf",
+        "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/STA1_def.pdf"
+      ]
+    },
+    {
+      "id": "evaBGT1",
+      "section": "Graphical research, external sources and custody",
+      "title": "BGT1",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/BGT1/README.md",
+      "scope": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/BGT1/"
+    },
+    {
+      "id": "evaGROUPING_V1",
+      "section": "Graphical research, external sources and custody",
+      "title": "GROUPING V1",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/GROUPING_V1/README.md",
+      "scope": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/GROUPING_V1/"
+    },
+    {
+      "id": "evaSTAGE5A_TRANSCRIPTION_AUDIT",
+      "section": "Graphical research, external sources and custody",
+      "title": "STAGE5A TRANSCRIPTION AUDIT",
+      "status": "Graphical archive",
+      "path": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/README.md",
+      "scope": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/"
+    },
+    {
+      "id": "evaURT0",
+      "section": "Graphical research, external sources and custody",
+      "title": "URT0",
+      "status": "Historical Senior unit study. Closed in September and mirrored here for reference.",
+      "path": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/README.md",
+      "scope": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/",
+      "related": [
+        "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/00_PREREGISTRATION_AND_INITIAL_FREEZE/URT0_implementation_freeze_v0.1_COORDINATOR_REVIEW.md",
+        "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/02_REVISION_V0_1_2/URT0_v0.1.2_coordinator_review_memo.md",
+        "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/URT0/03_REVISION_V0_1_3/URT0_v0.1.3_COORDINATOR_REVIEW.md"
+      ]
+    },
+    {
+      "id": "external",
+      "section": "Graphical research, external sources and custody",
+      "title": "External research register",
+      "status": "16 programmes or collections as of 26 December 2026. BTTP1605 is Priority A. Its pinned GitHub data and the earlier X review share one entry. No scheduled BTTP1605 watch. The Bystroushaak download is closed. Dropbox metadata confirms the ZIP is present.",
+      "path": "06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md",
+      "scope": "06_EXTERNAL_LITERATURE/",
+      "related": [
+        "06_EXTERNAL_LITERATURE/ACQUISITION_QUEUE.md"
+      ]
+    },
+    {
+      "id": "monitoring-2026-12-26",
+      "section": "Graphical research, external sources and custody",
+      "title": "Voynich GitHub monitoring refresh · 26 December 2026",
+      "status": "Dated comparison of 19 external repositories and both project repositories. Includes open proposals and archived revision links. No change to schedules.",
+      "path": "06_EXTERNAL_LITERATURE/MONITORING_2026-12-26/README.md",
+      "scope": "06_EXTERNAL_LITERATURE/MONITORING_2026-12-26/",
+      "related": [
+        "06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md"
+      ]
+    },
+    {
+      "id": "epilectrik-825-826-2026-12-27",
+      "section": "Graphical research, external sources and custody",
+      "title": "Epilectrik 825 and 826 · Independent previous-word review and manuscript reconstruction",
+      "status": "Six Phase 825 manuscript values reproduced on ZL. The pooled result is 0.01037 bits above local re-pairings. The 11 common sheets are inconclusive. Phase 826 and generated text assessed from published records only.",
+      "path": "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/epi_review/README.md",
+      "scope": "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/epi_review/",
+      "related": [
+        "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/epi_review/residual.csv",
+        "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/README.md",
+        "EXPLORATORY/2026-12-27_SIGN_PAIRS_AND_PREVIOUS_WORD/priorword/README.md"
+      ]
+    },
+    {
+      "id": "external-papers-2026-12-26",
+      "section": "Graphical research, external sources and custody",
+      "title": "Kummervold, Jefftopia, Layfield and Davis, and Greshko · reading list",
+      "status": "Three papers reviewed from the original sources. Full PDFs omitted from the public release to respect third-party copyright. Greshko’s separate Malta talk has a programme citation only.",
+      "path": "06_EXTERNAL_LITERATURE/PAPERS_2026-12-26/README.md",
+      "scope": "06_EXTERNAL_LITERATURE/PAPERS_2026-12-26/"
+    },
+    {
+      "id": "kummervold-review-2026-12-26",
+      "section": "Graphical research, external sources and custody",
+      "title": "Kummervold v2 · Independent review including supplement",
+      "status": "Completed. Strong positional effects. Intended word loss remains unestablished. Author bundle unavailable for reproduction.",
+      "path": "06_EXTERNAL_LITERATURE/KUMMERVOLD_REVIEW_2026-12-26/README.md",
+      "scope": "06_EXTERNAL_LITERATURE/KUMMERVOLD_REVIEW_2026-12-26/",
+      "related": [
+        "06_EXTERNAL_LITERATURE/KUMMERVOLD_REVIEW_2026-12-26/Kummervold_Independent_Review_2026-12-26.pdf",
+        "EXPLORATORY/2026-12-26_KUMMERVOLD_LINE_ENDINGS/README.md"
+      ]
+    },
+    {
+      "id": "jefftopia-review-2026-12-26",
+      "section": "Graphical research, external sources and custody",
+      "title": "Jefftopia Draft 2 · Independent review of How was the Voynich text made?",
+      "status": "Completed. Major revisions. The revised generator reproduces about 46% of the positional contrast. Meaning unresolved. Private analysis archive limits verification.",
+      "path": "06_EXTERNAL_LITERATURE/JEFFTOPIA_REVIEW_2026-12-26/README.md",
+      "scope": "06_EXTERNAL_LITERATURE/JEFFTOPIA_REVIEW_2026-12-26/",
+      "related": [
+        "06_EXTERNAL_LITERATURE/JEFFTOPIA_REVIEW_2026-12-26/Jefftopia_Independent_Review_2026-12-26.pdf",
+        "EXPLORATORY/2026-12-26_OVERLAPPING_CONSTRAINTS/README.md"
+      ]
+    },
+    {
+      "id": "layfield-davis-review-2026-12-26",
+      "section": "Graphical research, external sources and custody",
+      "title": "Layfield and Davis · Independent review of Singulion Structure and the Voynich Manuscript",
+      "status": "Completed. Major revisions to historical inference. The inner spread scores higher in 8 of 9 gatherings. The exact orders remain open. Includes a reproducible arithmetic audit. The authors’ full scores and code were unavailable.",
+      "path": "06_EXTERNAL_LITERATURE/LAYFIELD_DAVIS_REVIEW_2026-12-26/README.md",
+      "scope": "06_EXTERNAL_LITERATURE/LAYFIELD_DAVIS_REVIEW_2026-12-26/",
+      "related": [
+        "06_EXTERNAL_LITERATURE/LAYFIELD_DAVIS_REVIEW_2026-12-26/Layfield_Davis_Independent_Review_2026-12-26.pdf",
+        "06_EXTERNAL_LITERATURE/LAYFIELD_DAVIS_REVIEW_2026-12-26/Layfield_Davis_Arithmetic_Audit_2026-12-26.zip",
+        "06_EXTERNAL_LITERATURE/LAYFIELD_DAVIS_REVIEW_2026-12-26/audit/README.md",
+        "EXPLORATORY/2026-12-26_SHEET_COMPOSITION/METHODS.md"
+      ]
+    },
+    {
+      "id": "BTTP1605_VOYNICH_2026-12-20",
+      "section": "Graphical research, external sources and custody",
+      "title": "@BTTP1605 on X · Repetitions, folded sheets and drawing gaps",
+      "status": "External review of supplied posts. The f8v/f47r reversal, two four-face pairs and the initial-letter zeros reproduce. Secondary gap counts and the starred-paragraph denominator differ. No semantic conclusion.",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/BTTP1605_VOYNICH_2026-12-20/@BTTP1605_Voynich_Observations.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/BTTP1605_VOYNICH_2026-12-20/"
+    },
+    {
+      "id": "third-party-source-guide",
+      "section": "Graphical research, external sources and custody",
+      "title": "Third-party sources and replay instructions",
+      "status": "Links and original digests for material obtained separately. Includes credit and licence information for copies retained here.",
+      "path": "THIRD_PARTY_SOURCES.md",
+      "related": [
+        "00_AI_NAVIGATION/SOURCE_VERSIONS.tsv",
+        "00_AI_NAVIGATION/PUBLIC_EDITION.sha256"
+      ]
+    },
+    {
+      "id": "VALERY35_ASTRA_2026-12-20",
+      "section": "Graphical research, external sources and custody",
+      "title": "Valery35 · ASTRA · Source inventory at 859b7628",
+      "status": "All 1,271 file hashes, original notices and links to the exact upstream revision. The 14 source ZIPs are omitted. The project comparison and its replay remain available.",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/VALERY35_ASTRA_2026-12-20/README.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/VALERY35_ASTRA_2026-12-20/",
+      "related": [
+        "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/VALERY35_ASTRA_2026-12-20/FILES.tsv",
+        "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/VALERY35_ASTRA_2026-12-20/SHA256SUMS",
+        "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/VALERY35_ASTRA_2026-12-20/ACQUISITION_SHA256SUMS.txt"
+      ]
+    },
+    {
+      "id": "VOYNICHDUCTUS_2026-12-05",
+      "section": "Graphical research, external sources and custody",
+      "title": "VOYNICHDUCTUS 2026-12-05",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/READ_FIRST.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/"
+    },
+    {
+      "id": "ALXBOUCHARD_VOYNICH_2026-12-13",
+      "section": "Graphical research, external sources and custody",
+      "title": "ALXBOUCHARD VOYNICH 2026-12-13",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/ALXBOUCHARD_VOYNICH_2026-12-13/READ_FIRST.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/ALXBOUCHARD_VOYNICH_2026-12-13/"
+    },
+    {
+      "id": "ALXBOUCHARD_VOYNICH_2026-12-15",
+      "section": "Graphical research, external sources and custody",
+      "title": "ALXBOUCHARD VOYNICH 2026-12-15",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/ALXBOUCHARD_VOYNICH_2026-12-15/READ_FIRST.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/ALXBOUCHARD_VOYNICH_2026-12-15/"
+    },
+    {
+      "id": "ALXBOUCHARD_VOYNICH_2026-12-20",
+      "section": "Graphical research, external sources and custody",
+      "title": "Alex Bouchard · Round 8B and Passage Networks 03, route 323",
+      "status": "Comparison note. None of the six pairs shares an exact triple. Round 8B pairs f76r.52 with a different line, f84r.15. Reuses route 323, with no claim about copying.",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/ALXBOUCHARD_VOYNICH_2026-12-20/README.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/ALXBOUCHARD_VOYNICH_2026-12-20/",
+      "related": [
+        "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/ALXBOUCHARD_VOYNICH_2026-12-20/Voynich_Four_Passages_Round_8B.png"
+      ]
+    },
+    {
+      "id": "BYSTROUSHAAK_VOYNICH_2026-12-13",
+      "section": "Graphical research, external sources and custody",
+      "title": "Bystroushaak / RemoteFox · GitHub sources and Dropbox archive",
+      "status": "13 source files identified. Eleven retained with the upstream MIT notice. Two earlier documents linked at source. The separate Dropbox archive was checked by metadata only.",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/BYSTROUSHAAK_VOYNICH_2026-12-13/READ_FIRST.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/BYSTROUSHAAK_VOYNICH_2026-12-13/",
+      "related": [
+        "06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md",
+        "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/BYSTROUSHAAK_VOYNICH_2026-12-13/SOURCE_MANIFEST.json",
+        "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/BYSTROUSHAAK_VOYNICH_2026-12-13/SOURCE_SNAPSHOT/LICENSE"
+      ],
+      "archive_metadata": {
+        "storage": "Dropbox",
+        "path": "/Voynich Manuscript/lets_crack_voynich-ff89720e94f0ff67c9a0e892654843b65585467e.zip",
+        "bytes": 1482481530,
+        "modified_utc": "2026-12-14T10:23:48Z",
+        "checked": "2026-12-26",
+        "verification": "presence_and_metadata_only",
+        "content_verified": false
+      }
+    },
+    {
+      "id": "DANIEL_BOURDEAU_VOYNICH_2026-12-11",
+      "section": "Graphical research, external sources and custody",
+      "title": "DANIEL BOURDEAU VOYNICH 2026-12-11",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/DANIEL_BOURDEAU_VOYNICH_2026-12-11/READ_FIRST_DANIEL_BOURDEAU_VOYNICH_2026-12-11.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/DANIEL_BOURDEAU_VOYNICH_2026-12-11/"
+    },
+    {
+      "id": "EPILECTRIK_VOYNICH_2026-12-11",
+      "section": "Graphical research, external sources and custody",
+      "title": "EPILECTRIK VOYNICH 2026-12-11",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/EPILECTRIK_VOYNICH_2026-12-11/READ_FIRST_EPILECTRIK_VOYNICH_2026-12-11.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/EPILECTRIK_VOYNICH_2026-12-11/"
+    },
+    {
+      "id": "FRANK_MASCIOPINTO_VOYNICH_2026-12-11",
+      "section": "Graphical research, external sources and custody",
+      "title": "FRANK MASCIOPINTO VOYNICH 2026-12-11",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/FRANK_MASCIOPINTO_VOYNICH_2026-12-11/READ_FIRST_FRANK_MASCIOPINTO_VOYNICH_2026-12-11.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/FRANK_MASCIOPINTO_VOYNICH_2026-12-11/"
+    },
+    {
+      "id": "JIMMY_CARVALHO_VOYNICH_2026-12-11",
+      "section": "Graphical research, external sources and custody",
+      "title": "JIMMY CARVALHO VOYNICH 2026-12-11",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/JIMMY_CARVALHO_VOYNICH_2026-12-11/READ_FIRST_JIMMY_CARVALHO_VOYNICH_2026-12-11.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/JIMMY_CARVALHO_VOYNICH_2026-12-11/"
+    },
+    {
+      "id": "JOHN_PIPPETT_VOYNICH_2026-12-11",
+      "section": "Graphical research, external sources and custody",
+      "title": "JOHN PIPPETT VOYNICH 2026-12-11",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/JOHN_PIPPETT_VOYNICH_2026-12-11/READ_FIRST_JOHN_PIPPETT_VOYNICH_2026-12-11.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/JOHN_PIPPETT_VOYNICH_2026-12-11/"
+    },
+    {
+      "id": "SEETON_VOYNICH_2026-12-11",
+      "section": "Graphical research, external sources and custody",
+      "title": "SEETON VOYNICH 2026-12-11",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/SEETON_VOYNICH_2026-12-11/READ_FIRST_SEETON_VOYNICH_2026-12-11.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/SEETON_VOYNICH_2026-12-11/"
+    },
+    {
+      "id": "SUNKENCITY999_SWARM_AND_ATLAS_2026-12-11",
+      "section": "Graphical research, external sources and custody",
+      "title": "SUNKENCITY999 SWARM AND ATLAS 2026-12-11",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/SUNKENCITY999_SWARM_AND_ATLAS_2026-12-11/READ_FIRST_SUNKENCITY999_VOYNICH_2026-12-11.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/SUNKENCITY999_SWARM_AND_ATLAS_2026-12-11/"
+    },
+    {
+      "id": "TATZIO_VOYNICH_2026-12-11",
+      "section": "Graphical research, external sources and custody",
+      "title": "TATZIO VOYNICH 2026-12-11",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/TATZIO_VOYNICH_2026-12-11/READ_FIRST_TATZIO_VOYNICH_2026-12-11.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/TATZIO_VOYNICH_2026-12-11/"
+    },
+    {
+      "id": "THEVOYNICH_ORG_2026-12-11",
+      "section": "Graphical research, external sources and custody",
+      "title": "THEVOYNICH ORG 2026-12-11",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/THEVOYNICH_ORG_2026-12-11/READ_FIRST_THEVOYNICH_ORG_2026-12-11.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/THEVOYNICH_ORG_2026-12-11/"
+    },
+    {
+      "id": "THE_VOYNICH_PROJECT_2026-12-11",
+      "section": "Graphical research, external sources and custody",
+      "title": "THE VOYNICH PROJECT 2026-12-11",
+      "status": "External reference",
+      "path": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/THE_VOYNICH_PROJECT_2026-12-11/READ_FIRST_THE_VOYNICH_PROJECT_2026-12-11.md",
+      "scope": "06_EXTERNAL_LITERATURE/VOYNICH_SWARM/THE_VOYNICH_PROJECT_2026-12-11/"
+    },
+    {
+      "id": "source",
+      "section": "Graphical research, external sources and custody",
+      "title": "Other source locations",
+      "status": "Check Dropbox routes for native files absent from GitHub. Pilot inventory is historical.",
+      "path": "00_AI_NAVIGATION/SOURCE_LOCATIONS.md",
+      "related": [
+        "PILOT_MANIFEST.json",
+        "03_MANUSCRIPT_SOURCE_DATA/TRANSLITERATIONS/parse_ivtff.py"
+      ]
+    }
+  ]
+}

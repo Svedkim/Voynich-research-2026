@@ -1,0 +1,13 @@
+comparison,observed,criterion,disposition
+Joint geometry,2/8 and 2/4 cells,at least 6 and all 4 cells,fail
+Detection against fixed key,8/8 A and 8/8 B and 4/4 cells,at least 7 each and all 4 cells jointly,key only
+Masked control overrun,1,none,fail
+Pilot admissions,0,eligible approaches with measured corridors,no denominator
+Disjoint matched pairs,0 across 0 sheets,at least 8 across at least 4 sheets,fail before matching
+Occupied entrances,NA,pilot observations required,not evaluated
+Unoccupied entrances,NA,pilot observations required,not evaluated
+Uncertain entrance calls,NA,pilot observations required,not evaluated
+Discordant pairs,NA,pilot observations required,not evaluated
+Physical-sheet interval,NA,pilot observations required,not evaluated
+Brier gain vs omission,NA,0.01 plus direction and precision criteria,not estimated
+Brier gain vs substituted widths,NA,0.01 plus direction and precision criteria,not estimated

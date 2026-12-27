@@ -1,0 +1,17 @@
+{
+  "title": "v8.8.48 — Scientific Question Reconciliation",
+  "status": "RELEASE_CANDIDATE_PENDING_AUTHOR_APPROVAL",
+  "live_version": "8.8.47",
+  "senior_status": "PAUSED_PENDING_NEW_EVIDENCE",
+  "author_approval": false,
+  "installation": false,
+  "filename": "voynich_project_compendium_v8.8.48.json",
+  "sha256": "e624db4d9a9624c4db8d133790f0bdf165b2784ff2762cf2a75cf035faf97c5a",
+  "scientific_view": "senior_postfreeze_current_scientific_view_v0_2",
+  "register": "scientific_question_reconciliation_v1_0",
+  "navigation": "active_research_state_v1_77",
+  "registry": "root_object_registry_v1_50",
+  "recovery": "scientific_question_reconciliation_v1_0.recovery",
+  "downstream": "scientific_question_reconciliation_v1_0.dependency_review",
+  "on_review": "Only candidate routing. Do not replace live navigation with this file."
+}

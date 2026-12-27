@@ -1,0 +1,999 @@
+{
+  "OBJECT_TYPE": "VOYNICH_SENIOR_AI_BOOTSTRAP_POINTER",
+  "SCHEMA_VERSION": "1.20",
+  "PROJECT": "Voynich Manuscript Research Project (Senior Project)",
+  "DROPBOX_SCOPE": "/Voynich Manuscript",
+  "STATUS": "ACTIVE",
+  "STATUS_EFFECTIVE_DATE": "2026-12-27",
+  "SCIENTIFIC_EVIDENTIAL_VOTE": "NONE",
+  "CURRENT_CHECKPOINT_SCOPE": "Senior v9.3 is active. Junior remains independent. For research scope use AGENTS.md and 00_AI_NAVIGATION/SENIOR_DECISIONS/README.md. The investigation is paused. No new experiments authorized.",
+  "ADMIN_ACTIVITY_STATUS": "ACTIVE",
+  "CURRENT_NAVIGATION_AUTHORITY_RECORD": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.3_2026-12-21.json",
+  "RESEARCH_NAVIGATION": {
+    "updated": "2026-12-27",
+    "register": "00_AI_NAVIGATION/RESEARCH_REGISTER.json",
+    "reader": "00_AI_NAVIGATION/RESEARCH_INDEX.md",
+    "publication": "00_AI_NAVIGATION/PUBLICATION.md",
+    "audit": "00_AI_NAVIGATION/NAVIGATION_AUDIT_2026-12-17.md",
+    "role": "Discovery only. An entry does not change scientific authority or authorize a study.",
+    "active_version": "v9.3",
+    "active_record": "active",
+    "approved_archive": "v9-3-candidate",
+    "activation_review": "v9-3-activation-review",
+    "consolidated_in_v9_2": {
+      "investigations": [
+        "passage-networks-06",
+        "passage-networks-07",
+        "passage-networks-08",
+        "passage-networks-09",
+        "passage-midpoints",
+        "passage-t6-bifolios",
+        "passage-networks-10",
+        "passage-networks-11"
+      ],
+      "linked_observation": "passage-networks-06-return-windows",
+      "return_observation": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_06/RETURN_WINDOWS/README.md",
+      "status": "Study 06 completed the 37/57/43 investigation. Study 09 completed the return-window investigation queued in 06. The later studies are consolidated through 11, Exact Midpoints and T-6. The queue and earlier hold in dated sources are historical."
+    },
+    "closed": [
+      "Physical Boundary",
+      "Study 1",
+      "Study 2 joint benchmark",
+      "Study 2 Target 3",
+      "Study 3",
+      "Study 4 robustness",
+      "Hands 1 and 2",
+      "Gregorian composition review",
+      "Polygraphia generator",
+      "Study 17",
+      "Option A",
+      "Repeat reconstruction proposal",
+      "IPR-1 successive-line proposal",
+      "Experiment 01 detection",
+      "Experiment 01 manuscript application",
+      "Separate olchedy census",
+      "Independent wider spacing design",
+      "25,140-pair proposal",
+      "Spigonarda recurring visual pattern only",
+      "Intact herbal order and 47–48 sequence",
+      "Forus identification and f4v copying hypothesis"
+    ],
+    "completed_after_release": [
+      "herbal-98-2026-12-26",
+      "exploratory-2026-12-26",
+      "gregorian-composition-hypothesis-review-2026-12-24",
+      "gpt-assigned-studies-1-and-3-2026-12-24",
+      "grokbot-assigned-studies-2-and-4-2026-12-24",
+      "grokbot-hands-study-2026-12-25",
+      "work-order-gregorian-composition-2026-12-24"
+    ],
+    "latest_research_status": "27 December 2026. Investigation paused. Kim commissioned the exploratory reviews and follow-ups in PRs 33-39. No active experiments, parked assignments or new run authority. Five questions remain open. Existing restrictions and targeted freeze preserved. See 00_AI_NAVIGATION/SENIOR_DECISIONS/README.md.",
+    "consolidated_in_v9_3": {
+      "investigations": [
+        "passage-quire-m",
+        "passage-networks-12",
+        "passage-networks-13",
+        "passage-networks-14",
+        "passage-networks-15",
+        "passage-networks-16",
+        "passage-f108",
+        "passage-missing-fourth",
+        "passage-local-placement",
+        "passage-m1-f108",
+        "passage-ipr-1"
+      ],
+      "status": "Study 06, the return-window follow-up, the character search and Quire M are complete. Their earlier holds and queues are historical. All eleven post-v9.2 investigations are consolidated.",
+      "records": [
+        {
+          "id": "passage-quire-m",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_QUIRE_M/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_PAUSED_FOR_REVIEW"
+        },
+        {
+          "id": "passage-networks-12",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_12/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_FOR_REVIEW"
+        },
+        {
+          "id": "passage-networks-13",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_13/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_FOR_REVIEW"
+        },
+        {
+          "id": "passage-networks-14",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_14/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_FOR_REVIEW"
+        },
+        {
+          "id": "passage-networks-15",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_15/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_FOR_REVIEW"
+        },
+        {
+          "id": "passage-networks-16",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_NETWORKS_16/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_FOR_REVIEW"
+        },
+        {
+          "id": "passage-f108",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_F108/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_FOR_REVIEW"
+        },
+        {
+          "id": "passage-missing-fourth",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_MISSING_FOURTH/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_FOR_REVIEW"
+        },
+        {
+          "id": "passage-local-placement",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_LOCAL_PLACEMENT/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_FOR_REVIEW"
+        },
+        {
+          "id": "passage-m1-f108",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_M1_F108/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_FOR_REVIEW"
+        },
+        {
+          "id": "passage-ipr-1",
+          "path": "SCIENTIFIC_REASSESSMENT/PASSAGE_IPR_1/README.md",
+          "date": "2026-12-21",
+          "status_at_completion": "COMPLETE_INCONCLUSIVE"
+        }
+      ]
+    },
+    "after_v9_3": [
+      "herbal-98-2026-12-26",
+      "exploratory-2026-12-26",
+      "gregorian-composition-hypothesis-review-2026-12-24",
+      "gpt-assigned-studies-1-and-3-2026-12-24",
+      "grokbot-assigned-studies-2-and-4-2026-12-24",
+      "grokbot-hands-study-2026-12-25",
+      "work-order-gregorian-composition-2026-12-24"
+    ],
+    "completed_in_release": [
+      "passage-quire-m",
+      "passage-networks-12",
+      "passage-networks-13",
+      "passage-networks-14",
+      "passage-networks-15",
+      "passage-networks-16",
+      "passage-f108",
+      "passage-missing-fourth",
+      "passage-local-placement",
+      "passage-m1-f108",
+      "passage-ipr-1"
+    ],
+    "research_activity": "NO_EXPERIMENTS_AUTHORIZED",
+    "research_gate": {
+      "effective": "2026-12-26",
+      "instructions": "AGENTS.md",
+      "memo": "SCIENTIFIC_REASSESSMENT/EXTERNAL_REVIEWS/VOYNICH_FREEZE_AND_CONSOLIDATE_MEMO_2026-12-24.md",
+      "advisory_sections": [
+        6
+      ],
+      "interim_baseline_facts": {
+        "scope": "Solidly replicated effects are local and predominantly line-bound. Immediate facing-character pairing is predominantly line-bound.",
+        "quire_20_within_line_swap_test": "GREY_MASS_INVESTIGATION_v9.0: facing characters identify recorded order 71.88% of the time versus 54.94% for whole adjacent groups (4,901 within-line exchanges; two scoring methods on the same within-line choices, not a within-line versus across-line contrast).",
+        "quire_20_facing_character_order": "71.88%",
+        "quire_20_four_state_boundary": "71.66%",
+        "quire_20_whole_pair": "54.94%",
+        "grey_mass_section_3_caveat": "The Forme of Cury scores 75.88% and The Accomplisht Cook 71.09% on the same facing-character test, and alternative-label controls reverse the ranking in two recipe texts, so 54.94% is the unusual Q20 figure.",
+        "manuscript_two_join_ordinary_spaces": "62.29%",
+        "manuscript_two_join_drawing_markers": "51.78%",
+        "manuscript_two_join_line_turns": "51.07%",
+        "quire_20_two_join_ordinary_spaces": "64.72%",
+        "quire_20_two_join_line_turns": "50.08%",
+        "two_join_boundary_note": "Separate two-join boundary test (Boundaries.md). On a like-for-like basis, immediate pairing loses most of its advantage at line turns (small residual possible; a line turn is a physical break, not a compositional boundary).",
+        "context_md_exploratory_note": "Separately, an exploratory short-range result on the star sheets (Context.md) finds a modest excess of identical spellings among groups sharing length and both outer characters 1–3 rows apart (1,141/2,909 versus 1,034.01 expected, ~3.7 pp), including across marked star starts (620/1,605 versus 556.28), while the planned star-entry comparison was inconclusive (p = .1484).",
+        "line_initial_d": "1051/1088",
+        "line_final_m_over_r": "340/347",
+        "urt0_u3_uncertain_space_crossing": "8.17x",
+        "study_16_pixel_gaps": "Localized Study 16 pixel gaps on f75v.47 and f84r.22. Sites chosen from transcriptions; cutoffs are local.",
+        "study_04_ch_sh_group_three_split": "0/9999 variable-length and 3/9999 fixed-length reconstructions"
+      },
+      "retired_or_closed_for_now": [
+        {
+          "branch": "Gregorian chant, psalmody ancestry and gallows-as-clefs",
+          "disposition": "unsupported",
+          "h1": "unsupported",
+          "note": "CAL4 TFR1 stopped at STOP/UNINTERPRETABLE without scoring Voynich."
+        },
+        {
+          "branch": "Cross-sheet literal overlap and passage-network predictive transfer",
+          "studies": [
+            "Local Placement",
+            "IPR-1",
+            "M-1–f108",
+            "Quire M"
+          ],
+          "disposition": "failed or inconclusive for distant literal prediction",
+          "caveat": "Literal-reuse failures do not by themselves test an independently defined abstract role system."
+        },
+        {
+          "branch": "Exact visual-target label-to-text grounding",
+          "study": "LABEL-EXACT20",
+          "result": "0/20 vs. 2/60, p = 1.0",
+          "disposition": "null / unsupported"
+        },
+        {
+          "branch": "Missing Fourth d-variant concentration",
+          "result": "307 vs. median 363",
+          "disposition": "not carried forward as a surviving positive signal",
+          "qualification": "weak/qualified: movement-matched control also yields 307, fragment-distance medians 333/332, retrospective selection, and similar s deficit"
+        }
+      ],
+      "reopen_retired_requires": "Material new reason and explicit commission from Kim. Apply the appropriate level. Existing evidence can be reviewed now.",
+      "frozen_exploratory_overlap_and_network_mining": [
+        "f75v",
+        "f84r",
+        "f108",
+        "Quire 20"
+      ],
+      "new_test_authorized": false,
+      "work_order": "WORK_ORDERS/GREGORIAN_COMPOSITION_2026-12-24/GROKBOT_WORK_ORDER.md",
+      "results": "SCIENTIFIC_REASSESSMENT/GREGORIAN_COMPOSITION_HYPOTHESIS/README.md",
+      "gpt_assigned_studies": {
+        "id": "gpt-assigned-studies-1-and-3-2026-12-24",
+        "path": "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/README.md",
+        "assignee": "GPT",
+        "status": "Study 1 closed unexecuted at draft. Study 3 closed unanswered after Amendment 4. No column retained and 0/40 turns in each arm. No spacing score or renewed exception.",
+        "studies": [
+          "Study #1 · Head-to-Head Discriminator: Physical Proximity vs. Structural/Visual Continuity",
+          "Study #3 · Transcription-Blind Physical Spacing Audit on Unselected Whole Lines"
+        ],
+        "new_test_authorized": false,
+        "study_3_results": "WORK_ORDERS/GPT_ASSIGNED_STUDIES_2026-12-24/study03_edge_crop_2026-12-26/RESULTS.md"
+      },
+      "grokbot_assigned_studies": {
+        "id": "grokbot-assigned-studies-2-and-4-2026-12-24",
+        "path": "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/README.md",
+        "assignee": "Grok Bot",
+        "independent_verification": "Voynich Checker",
+        "status": "Study 2 H2-joint NOT SUPPORTED. Target 3 closed unanswered. Study 4 NOT REPRODUCED. No further assignment.",
+        "studies": [
+          "Study #2 · 4-Target Joint Benchmark on Non-Q20 Quires",
+          "Study #4 · CAR-R1D1R 6-Arm Robustness + Specificity Control"
+        ],
+        "study_2_results": "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study02/RESULTS_README.md",
+        "study_2_status_note": "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study02/STATUS_NOTE_2026-12-25.md",
+        "study_4_results": "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study04/RESULTS_README.md",
+        "car_runbook": "RUNBOOK_CAR_ROBUSTNESS_2026-10-29.md is not present in this GitHub repository. Native Dropbox path: /Voynich Manuscript/Grokbot archive/runbooks/RUNBOOK_CAR_ROBUSTNESS_2026-10-29.md.",
+        "new_test_authorized": false
+      },
+      "adopted_2026_12_24": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "decision_register": "00_AI_NAVIGATION/SENIOR_DECISIONS/README.md",
+      "memo_treatment": {
+        "2": "Revisable baseline with 25 December erratum",
+        "3": "Retain scoped retirements",
+        "4": "Targeted freeze retained, holds revised",
+        "5": "Confirmation only",
+        "6": "Advisory"
+      },
+      "freeze_scope": "Includes proposed star-page convergence. No implicit exceptions. Disclose prior exposure. See decision register.",
+      "authorization": "All levels require scope from Kim. Do not request repeat approval for covered steps.",
+      "levels": {
+        "exploration": {
+          "new_test_authorized": false,
+          "full_preregistration_required": false,
+          "rule": "Flexible development work. Disclose search, selection, failures and prior exposure. No confirmation."
+        },
+        "pilot": {
+          "new_test_authorized": false,
+          "full_preregistration_required": false,
+          "rule": "Short plan, proportionate controls and documented adjustments. No confirmation."
+        },
+        "confirmation": {
+          "new_test_authorized": false,
+          "full_preregistration_required": true,
+          "rule": "Explicit author approval of preregistration, fixed definitions and controls, sufficient independent evaluation, exposure record, frozen and hashed definitions, split and code, predetermined outcomes and stopping rules. See AGENTS.md."
+        }
+      },
+      "hands": {
+        "id": "grokbot-hands-study-2026-12-25",
+        "path": "WORK_ORDERS/GROKBOT_ASSIGNED_STUDIES_2026-12-24/study_hands/RESULTS_README.md",
+        "status": "Both hands closed unanswered",
+        "new_test_authorized": false
+      },
+      "gregorian_review_status": "Completed — unsupported. Preserve dissent."
+    },
+    "decision_register": "00_AI_NAVIGATION/SENIOR_DECISIONS/README.md",
+    "new_test_authorized": false,
+    "holds_reference": "PROJECT_STATUS.held",
+    "active_experiments": [],
+    "parked_assignments": [],
+    "closure": {
+      "date": "2026-12-26",
+      "scope": "Senior assignments only. Record IDs describe shared evidence, not independent experiments.",
+      "dispositions": [
+        {
+          "subject": "Study 1",
+          "disposition": "Closed — unexecuted",
+          "record": "gpt-assigned-studies-1-and-3-2026-12-24"
+        },
+        {
+          "subject": "Study 2 joint benchmark",
+          "disposition": "Completed — unsupported",
+          "record": "grokbot-assigned-studies-2-and-4-2026-12-24"
+        },
+        {
+          "subject": "Study 2 Target 3",
+          "disposition": "Closed — unanswered",
+          "record": "grokbot-assigned-studies-2-and-4-2026-12-24"
+        },
+        {
+          "subject": "Study 3",
+          "disposition": "Closed — unanswered",
+          "record": "gpt-assigned-studies-1-and-3-2026-12-24"
+        },
+        {
+          "subject": "Study 4 robustness",
+          "disposition": "Completed — unsupported",
+          "record": "grokbot-assigned-studies-2-and-4-2026-12-24"
+        },
+        {
+          "subject": "Hands 1 and 2",
+          "disposition": "Closed — unanswered",
+          "record": "grokbot-hands-study-2026-12-25"
+        },
+        {
+          "subject": "Gregorian composition review",
+          "disposition": "Completed — unsupported",
+          "record": "gregorian-composition-hypothesis-review-2026-12-24"
+        },
+        {
+          "subject": "Polygraphia generator",
+          "disposition": "Closed — unexecuted",
+          "record": "dropbox-only-work-2026-12-25"
+        },
+        {
+          "subject": "Study 17",
+          "disposition": "Closed — unexecuted",
+          "record": "senior-programme-decisions"
+        },
+        {
+          "subject": "Option A",
+          "disposition": "Closed — unexecuted",
+          "record": "senior-programme-decisions"
+        },
+        {
+          "subject": "Repeat reconstruction proposal",
+          "disposition": "Closed — unexecuted",
+          "record": "senior-programme-decisions"
+        },
+        {
+          "subject": "IPR-1 successive-line proposal",
+          "disposition": "Closed — unexecuted",
+          "record": "senior-programme-decisions"
+        },
+        {
+          "subject": "Experiment 01 detection",
+          "disposition": "Closed — unanswered",
+          "record": "methods-history-2026-12-20"
+        },
+        {
+          "subject": "Experiment 01 manuscript application",
+          "disposition": "Closed — unexecuted",
+          "record": "methods-history-2026-12-20"
+        },
+        {
+          "subject": "Separate olchedy census",
+          "disposition": "Closed — unexecuted",
+          "record": "senior-programme-decisions"
+        },
+        {
+          "subject": "Independent wider spacing design",
+          "disposition": "Closed — unexecuted",
+          "record": "senior-programme-decisions"
+        },
+        {
+          "subject": "25,140-pair proposal",
+          "disposition": "Closed — unexecuted",
+          "record": "senior-programme-decisions"
+        },
+        {
+          "subject": "Spigonarda recurring visual pattern only",
+          "disposition": "Completed — supported",
+          "record": "herbal-98-2026-12-26"
+        },
+        {
+          "subject": "Intact herbal order and 47–48 sequence",
+          "disposition": "Completed — unsupported",
+          "record": "herbal-98-2026-12-26"
+        },
+        {
+          "subject": "Forus identification and f4v copying hypothesis",
+          "disposition": "Closed — unanswered",
+          "record": "herbal-98-2026-12-26"
+        }
+      ],
+      "inactive": [
+        "VDI-2"
+      ],
+      "optional_sources": [
+        "Oxford Canon. Misc. 408",
+        "Vermont MS 2"
+      ],
+      "reopening": "Material scientific reason and explicit commission from Kim. All applicable restrictions remain."
+    }
+  },
+  "CURRENT_RELEASE": {
+    "version": "v9.3",
+    "title": "Recurring passages and shared evidence",
+    "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.3.json.zip",
+    "member": "voynich_project_compendium_v9.3_CANDIDATE.json",
+    "repository": "Svedkim/Voynich-Research",
+    "branch": "main",
+    "root_count": 704,
+    "bytes": 53068794,
+    "sha256": "680bac8a6d00cb8eaf0921c19c1862eb4d74d1043f9ef9c5dd5bf62cb8e40e79",
+    "git_blob_sha1": "3dbf0990f6866959afb31596243a9c8b0a5dc187",
+    "identity_basis": "Member fields describe the uncompressed JSON. The approved ZIP keeps its original Git object and member name.",
+    "container": {
+      "format": "ZIP",
+      "bytes": 7924496,
+      "sha256": "9b83c2852ac0e8452f36925eb85473d494b3049660095732b9983665c428654d",
+      "git_blob_sha1": "19ccec050ff615967193693237ef640ca0c512ce"
+    },
+    "root_line_index": "01_CANONICAL_CORPUS/CURRENT/v9.3-parts/INDEX.json",
+    "validation": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.3_validation.json",
+    "checksum": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.3.json.sha256",
+    "activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.3_ACTIVATION_RECEIPT_2026-12-21.json",
+    "source_provenance": {
+      "pinned_candidate_commit": "1331c76f38af90d3ec3e683440bc9c9c9b643cde",
+      "candidate_directory_tree": "9956475ddf2a51cc9372629f1f67961131a63a98",
+      "archived_corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/voynich_project_compendium_v9.3_CANDIDATE.json.zip",
+      "archive_git_blob_sha1": "19ccec050ff615967193693237ef640ca0c512ce",
+      "uncompressed_member": "voynich_project_compendium_v9.3_CANDIDATE.json",
+      "scientific_source_commit": "d0c63c6713ed9441f9643a6dbae8650b55a1f6ed"
+    },
+    "activation_rule": "Authority v2.3 and the v9.3 receipt govern approval, installation and retrieval. Preserve exact ZIP bytes and the _CANDIDATE.json member. Programme notes there are dated. CURRENT_PROGRAMME_DECISIONS governs current holds, exceptions and closures."
+  },
+  "HISTORICAL_PARENT": {
+    "version": "v9.2",
+    "title": "Recurring passages across readings and physical sheets",
+    "authoritative_corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.2.json.zip",
+    "member": "voynich_project_compendium_v9.2_CANDIDATE.json",
+    "repository": "Svedkim/Voynich-Research",
+    "branch": "main",
+    "root_count": 693,
+    "bytes": 48568762,
+    "sha256": "ac9a194331fba24a95d0d48c6a21b279e01954d68cf8ff47155f7185e395d52e",
+    "git_blob_sha1": "13accffa3654e4e9b0f144eb122bd520b1d9cbf5",
+    "identity_basis": "Member fields describe the uncompressed JSON. The approved ZIP keeps its original Git object and member name.",
+    "container": {
+      "format": "ZIP",
+      "bytes": 7504315,
+      "sha256": "020a8b642b90a1975e4f04da21942fe2575549664a0fc39538fa90e407d1e891",
+      "git_blob_sha1": "99f984488c0a7db7a107a1749f5c65f6b4b4ca6d"
+    },
+    "root_line_index": "01_CANONICAL_CORPUS/CURRENT/v9.2-parts/INDEX.json",
+    "validation": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.2_validation.json",
+    "checksum": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v9.2.json.sha256",
+    "activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.2_ACTIVATION_RECEIPT_2026-12-20.json",
+    "source_provenance": {
+      "pinned_candidate_commit": "494cfeaff23e53c06f8dd3d94c658dbf6ea7993e",
+      "candidate_directory_tree": "7ea929c2f0e3eb74b0185a4e417285082db5d6c4",
+      "archived_corpus": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/voynich_project_compendium_v9.2_CANDIDATE.json.zip",
+      "archive_git_blob_sha1": "99f984488c0a7db7a107a1749f5c65f6b4b4ca6d",
+      "uncompressed_member": "voynich_project_compendium_v9.2_CANDIDATE.json",
+      "scientific_source_commit": "0e14905264aab000aaf72d5f087cb6120fdf00ac"
+    },
+    "activation_rule": "Authority v2.2 and the v9.2 receipt govern installation, approval, programme status and retrieval. Use the ZIP path and actual _CANDIDATE.json member in the release record. The loose filename in the original metadata is historical. The v8.8.50 navigation and pause, v8.8.48 validation profile, previous live versions, build labels, pending flags and next-operation fields inside the unchanged archive have no current authority. The registered v9.2 installation checks govern this release.",
+    "status": "SUPERSEDED_PRESERVED",
+    "authority_record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.2_2026-12-20.json",
+    "archive": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/voynich_project_compendium_v9.2_CANDIDATE.json.zip"
+  },
+  "READ_ORDER": [
+    "00_AI_NAVIGATION/README_FIRST.md",
+    "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.3_2026-12-21.json",
+    "01_CANONICAL_CORPUS/CURRENT/README.md"
+  ],
+  "READ_ORDER_SCOPE": "Check current navigation, the register and newer changes on main. Trace the question to relevant sources and corrections. For broad reassessment read the v9.0 baseline through Continuation 10 followed by v9.1, v9.2 and v9.3 supplements.",
+  "CURRENT_SCIENTIFIC_ROOTS": {
+    "current_view": "senior_v9_3_scientific_supplement_v0_1",
+    "november_corrections": "senior_november_reconciliation_evidence_v0_1",
+    "october_evidence": "senior_postfreeze_october_evidence_v0_1",
+    "later_research": "senior_late_november_december_research_v0_1",
+    "external_evidence_reconciliation": "senior_external_evidence_reconciliation_eer1_v0_1",
+    "active_state": "active_research_state_v1_80",
+    "root_registry": "root_object_registry_v1_56",
+    "dependency_graph": "evidence_dependency_graph_v0_21",
+    "december_08_research_evidence": "senior_december_08_research_evidence_v0_1",
+    "question_register": "scientific_question_reconciliation_v1_3",
+    "recovery": "scientific_question_reconciliation_v1_3.recovery",
+    "downstream": "scientific_question_reconciliation_v1_3.dependency_review",
+    "recovery_evidence": "senior_scientific_recovery_batch2_evidence_v0_1",
+    "recovery_batch1": "senior_scientific_recovery_batch1_evidence_v0_1",
+    "recovery_batch2": "senior_scientific_recovery_batch2_evidence_v0_1",
+    "recovery_batches": [
+      "senior_scientific_recovery_batch1_evidence_v0_1",
+      "senior_scientific_recovery_batch2_evidence_v0_1"
+    ],
+    "graphical_navigation": "active_research_state_v1_80.graphical_navigation",
+    "claims": "senior_open_scientific_reconnaissance_v1_0",
+    "independent_review": "senior_v9_3_independent_reassessment_v0_1",
+    "equivalence": "senior_historical_equivalence_by_task_v0_1",
+    "integrity": "integrity_v9_3_v0_1",
+    "release": "v9_3_release_manifest_v0_1",
+    "validation": "v9_3_validation_v0_1",
+    "baseline_view": "senior_postfreeze_current_scientific_view_v0_5",
+    "scientific_supplement": "senior_v9_3_scientific_supplement_v0_1",
+    "baseline_independent_review": "senior_independent_reassessment_before_v9_0_v1_0",
+    "study_reconciliation": "senior_post_v9_2_reconciliation_v0_1",
+    "shared_evidence": "senior_v9_3_shared_evidence_v0_1",
+    "read_together": [
+      "senior_postfreeze_current_scientific_view_v0_5",
+      "senior_v9_1_scientific_supplement_v0_1",
+      "senior_v9_2_scientific_supplement_v0_1",
+      "senior_v9_3_scientific_supplement_v0_1"
+    ],
+    "v9_1_scientific_supplement": "senior_v9_1_scientific_supplement_v0_1",
+    "v9_1_study_reconciliation": "senior_post_v9_0_reconciliation_v0_1",
+    "v9_1_independent_review": "senior_v9_1_independent_review_v0_1",
+    "v9_1_shared_evidence": "senior_v9_1_shared_evidence_v0_1",
+    "reading_register": "senior_v9_2_reading_register_v0_1",
+    "physical_bifolios": "senior_v9_2_physical_bifolios_v0_1",
+    "v9_2_scientific_supplement": "senior_v9_2_scientific_supplement_v0_1",
+    "v9_2_study_reconciliation": "senior_post_v9_1_reconciliation_v0_1",
+    "v9_2_independent_review": "senior_v9_2_independent_review_v0_1",
+    "v9_2_shared_evidence": "senior_v9_2_shared_evidence_v0_1",
+    "question_claim_crosswalk": "senior_v9_3_question_claim_crosswalk_v0_1",
+    "photographic_observations": "senior_v9_3_photographic_observations_v0_1",
+    "negative_results": "senior_v9_3_negative_results_v0_1"
+  },
+  "CURRENT_SOURCE_ROUTES": {
+    "october_ledger": "00_AI_NAVIGATION/STATUS_AND_FRONTIER/VSRN1_SUPPLEMENT_2026-10-26/SENIOR_OCTOBER_STUDY_LEDGER_2026-10-26.jsonl",
+    "october_navigation_addendum": "00_AI_NAVIGATION/STATUS_AND_FRONTIER/SENIOR_NAVIGATION_CLOSEOUT_ADDENDUM_2026-10-28.md",
+    "october_historical_route_delta": "00_AI_NAVIGATION/STATUS_AND_FRONTIER/SENIOR_GROKBOT_HISTORICAL_ROUTE_DELTA_2026-10-28.jsonl",
+    "november_reconciliation_read_first": "07_EXECUTION_AND_AUDIT/ASTRA62_NOVEMBER_EVIDENCE_RECONCILIATION_2026-11-19/00_READ_FIRST.md",
+    "november_register": "07_EXECUTION_AND_AUDIT/ASTRA62_NOVEMBER_EVIDENCE_RECONCILIATION_2026-11-19/01_NOVEMBER_EVIDENCE_REGISTER.csv",
+    "november_crosswalk": "07_EXECUTION_AND_AUDIT/ASTRA62_NOVEMBER_EVIDENCE_RECONCILIATION_2026-11-19/02_CORRECTION_AND_DEPENDENCY_CROSSWALK.md",
+    "november_synthesis": "07_EXECUTION_AND_AUDIT/ASTRA62_NOVEMBER_EVIDENCE_RECONCILIATION_2026-11-19/03_RECONCILED_SCIENTIFIC_SYNTHESIS.md",
+    "neural_stage3": "07_EXECUTION_AND_AUDIT/VOYNICH_NEURAL_STAGE3_FIRST_CONTROLLED_TRAINING_2026-11-20/Voynich_Stage3_Decision_Report_2026-11-20.md",
+    "late_november_december_research": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-11-21_TO_2026-12-01/",
+    "december_4_5_research": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/",
+    "gallows_findings": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Exact_Frame_Gallows_Findings.md",
+    "gallows_clearance": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Gallows_Clearance_Findings_2026-12-05.md",
+    "historical_musical_numeric_comparanda": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Sloane_Heidelberg_and_the_Voynich_Comparison_2026-12-04.md",
+    "eer1_report": "07_EXECUTION_AND_AUDIT/EXTERNAL_EVIDENCE_RECONCILIATION_EER1_2026-12-07/01_EXTERNAL_EVIDENCE_RECONCILIATION.md",
+    "eer1_register": "07_EXECUTION_AND_AUDIT/EXTERNAL_EVIDENCE_RECONCILIATION_EER1_2026-12-07/02_COMPLEMENTARY_EVIDENCE_REGISTER.jsonl",
+    "eer1_residuals": "07_EXECUTION_AND_AUDIT/EXTERNAL_EVIDENCE_RECONCILIATION_EER1_2026-12-07/03_UNRESOLVED_RESIDUALS_REGISTER.md",
+    "eer1_instruments": "07_EXECUTION_AND_AUDIT/EXTERNAL_EVIDENCE_RECONCILIATION_EER1_2026-12-07/04_SOURCE_AND_INSTRUMENT_MANIFEST.md",
+    "VDI-REPORT": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Integrity_and_Schema_Report_2026-12-08.md",
+    "VDI-COORD": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Coordinate_Provenance_2026-12-08.md",
+    "VDI-CENSUS": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Page_Census_2026-12-08.csv",
+    "VDI-CROSSWALK": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Yale_ZL_Crosswalk_2026-12-08.csv",
+    "VDI-MANIFEST": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/02_PROVENANCE/VDI-1_Archive_and_Extraction_Manifest_2026-12-08.json",
+    "VDI-REPLAY": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Audit_Evidence_and_Replay_2026-12-08.zip",
+    "VDI-PREFLIGHT": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Execution_Preflight_2026-12-08.md",
+    "VDI-PREFLIGHT-MANIFEST": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/02_PROVENANCE/VDI-1_Preflight_Manifest_2026-12-08.json",
+    "VP-REPORT": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Variable_Positions_2026-12-08.pdf",
+    "VP-REPLAY": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Variable_Positions_Evidence_2026-12-08.zip",
+    "VP-PLATE": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_f49v_Three_Passes_2026-12-08.png",
+    "MRT-REPORT": "07_EXECUTION_AND_AUDIT/MRT1_MARGINAL_REPETITION_2026-12-08/MRT-1_Marginal_Repetition_and_Text_Association_2026-12-08.md",
+    "MRT-REPLAY": "07_EXECUTION_AND_AUDIT/MRT1_MARGINAL_REPETITION_2026-12-08/MRT-1_Evidence_2026-12-08.zip",
+    "scientific_question_reconciliation": "SCIENTIFIC_QUESTION_RECONCILIATION/README.md",
+    "original_question_audit": "SCIENTIFIC_QUESTION_RECONCILIATION/00_ORIGINAL_AUDIT/Voynich_Question_Audit_v8.8.47.pdf",
+    "reconciled_question_register": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Question_Register.json",
+    "recovery_list": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Recovery_Register.json",
+    "downstream_review": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Question_Register.json",
+    "current_scientific_view_extract": "01_CANONICAL_CORPUS/CURRENT/Scientific_View_v9.3.json",
+    "source_location_index": "00_AI_NAVIGATION/SOURCE_LOCATIONS.md",
+    "historical_v8848_question_register": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/Voynich_v8.8.48_Question_Register.html",
+    "historical_v8848_recovery_list": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/Scientific_Recovery_List.json",
+    "historical_v8848_downstream_review": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/Downstream_Conclusions.json",
+    "historical_v8848_scientific_view": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.48/Candidate_Scientific_View.json",
+    "recovery_batch1": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.49/Recovery_Batch_I.json",
+    "recovery_batch1_overview": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.49/README.md",
+    "graphical_research_index": "GRAPHICAL_RESEARCH/README.md",
+    "graphical_research_status": "GRAPHICAL_RESEARCH/00_NAVIGATION/RESEARCH_STATUS.md",
+    "graphical_photo_sources": "GRAPHICAL_RESEARCH/07_PHOTOGRAPHIC_SOURCES/README.md",
+    "graphical_eva_comparison": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/README.md",
+    "graphical_grouping_v1": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/GROUPING_V1/README.md",
+    "graphical_stage5a": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/STAGE5A_TRANSCRIPTION_AUDIT/README.md",
+    "graphical_bgt1": "GRAPHICAL_RESEARCH/05_EVA_COMPARISON/BGT1/README.md",
+    "graphical_evidence_annex": "GRAPHICAL_RESEARCH_EVIDENCE/README.md",
+    "graphical_consolidation_receipt": "GRAPHICAL_MIGRATION/CONSOLIDATION_RECEIPT.json",
+    "recovery_batch1_updates": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.49/Question_Recovery_Updates.json",
+    "recovery_batch2": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.50/Recovery_Batch_II.json",
+    "recovery_batch2_updates": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.50/Question_Recovery_Updates.json",
+    "recovery_batch2_overview": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v8.8.50/Reconciliation.md",
+    "recovery_studies": "SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/README.md",
+    "activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.3_ACTIVATION_RECEIPT_2026-12-21.json",
+    "scientific_synthesis": "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.3.md",
+    "offline_index": "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.3.html",
+    "root_line_index": "01_CANONICAL_CORPUS/CURRENT/v9.3-parts/INDEX.json",
+    "reconnaissance": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Reconnaissance.json",
+    "independent_review": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.3_Independent_Activation_Review_2026-12-21.md",
+    "research_opportunities": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Research_Opportunities.json",
+    "evidence_sources": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/Sources.json",
+    "reconnaissance_reports": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/README.md",
+    "continuation_10": "SCIENTIFIC_REASSESSMENT/OPEN_SCIENTIFIC_RECONNAISSANCE/CONTINUATION_10/README.md",
+    "baseline_scientific_view": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Candidate_Scientific_View.json",
+    "baseline_scientific_synthesis": "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.0.md",
+    "baseline_independent_review": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Independent_Review.json",
+    "baseline_evidence_sources": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Sources.json",
+    "baseline_offline_index": "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.0.html",
+    "activation_review": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.3_Independent_Activation_Review_2026-12-21.md",
+    "scientific_supplement": "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.3.md",
+    "reconciliation": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/Reconciliation.json",
+    "source_crosswalk": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/reconcile/Crosswalk.json",
+    "shared_evidence": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/Shared_Evidence.json",
+    "approved_archive": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/README.md",
+    "v9_1_current_scientific_view_extract": "01_CANONICAL_CORPUS/CURRENT/Scientific_View_v9.1.json",
+    "v9_1_activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.1_ACTIVATION_RECEIPT_2026-12-20.json",
+    "v9_1_scientific_synthesis": "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.1.md",
+    "v9_1_offline_index": "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.1.html",
+    "v9_1_root_line_index": "01_CANONICAL_CORPUS/CURRENT/v9.1-parts/INDEX.json",
+    "v9_1_independent_review": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.1_Independent_Activation_Review_2026-12-20.md",
+    "v9_1_evidence_sources": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/Sources.json",
+    "v9_1_activation_review": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.1_Independent_Activation_Review_2026-12-20.md",
+    "v9_1_scientific_supplement": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/SYNTHESIS.md",
+    "v9_1_reconciliation": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/Reconciliation.json",
+    "v9_1_source_crosswalk": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/CROSSWALK.md",
+    "v9_1_shared_evidence": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/Shared_Evidence.json",
+    "v9_1_approved_archive": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/README.md",
+    "v9_1_review_foundations": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/reviews/FOUNDATIONS.md",
+    "v9_1_review_recovery": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/reviews/RECOVERY.md",
+    "v9_1_review_external": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/reviews/EXTERNAL.md",
+    "v9_1_review_networks": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.1/reviews/NETWORKS.md",
+    "archived_scientific_supplement": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/SYNTHESIS.md",
+    "reading_register": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Reading_Register.json",
+    "physical_bifolios": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Physical_Bifolios.json",
+    "source_locations": "00_AI_NAVIGATION/SOURCE_LOCATIONS.md",
+    "v9_2_current_scientific_view_extract": "01_CANONICAL_CORPUS/CURRENT/Scientific_View_v9.2.json",
+    "v9_2_activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.2_ACTIVATION_RECEIPT_2026-12-20.json",
+    "v9_2_scientific_synthesis": "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.2.md",
+    "v9_2_offline_index": "01_CANONICAL_CORPUS/CURRENT/Voynich_Index_v9.2.html",
+    "v9_2_root_line_index": "01_CANONICAL_CORPUS/CURRENT/v9.2-parts/INDEX.json",
+    "v9_2_independent_review": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.2_Independent_Activation_Review_2026-12-20.md",
+    "v9_2_evidence_sources": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Sources.json",
+    "v9_2_activation_review": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v9.2_Independent_Activation_Review_2026-12-20.md",
+    "v9_2_scientific_supplement": "01_CANONICAL_CORPUS/CURRENT/Scientific_Synthesis_v9.2.md",
+    "v9_2_reconciliation": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Reconciliation.json",
+    "v9_2_source_crosswalk": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/CROSSWALK.md",
+    "v9_2_shared_evidence": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Shared_Evidence.json",
+    "v9_2_approved_archive": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/README.md",
+    "v9_2_archived_scientific_supplement": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/SYNTHESIS.md",
+    "v9_2_review_readings": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/reviews/Readings.md",
+    "v9_2_review_sheets": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/reviews/Sheets.md",
+    "v9_2_review_independence": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/reviews/Independence.md",
+    "v9_2_review_networks": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/reviews/Networks.md",
+    "v9_2_reading_register": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Reading_Register.json",
+    "v9_2_physical_bifolios": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/Physical_Bifolios.json",
+    "review_scientific": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/reviews/Scientific.md",
+    "review_technical": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/reviews/Technical.md",
+    "independent_reassessment": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/science/Reassessment.md",
+    "challenges": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/critique/Challenges.md",
+    "photographic_observations": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/photoneg/Photographic_Observations.csv",
+    "negative_results": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/photoneg/Negative_Results.csv",
+    "archived_activation_review": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/reviews/Activation.md"
+  },
+  "CURRENT_SCIENTIFIC_KNOWLEDGE_ATLAS": {
+    "read_first": "07_EXECUTION_AND_AUDIT/VSRN1_SCIENTIFIC_KNOWLEDGE_ATLAS_2026-10-18/README_FIRST.md",
+    "overview": "07_EXECUTION_AND_AUDIT/VSRN1_SCIENTIFIC_KNOWLEDGE_ATLAS_2026-10-18/SCIENTIFIC_ATLAS_OVERVIEW.md",
+    "question_index": "07_EXECUTION_AND_AUDIT/VSRN1_SCIENTIFIC_KNOWLEDGE_ATLAS_2026-10-18/QUESTION_TO_EVIDENCE_INDEX.jsonl",
+    "claim_register": "07_EXECUTION_AND_AUDIT/VSRN1_SCIENTIFIC_KNOWLEDGE_ATLAS_2026-10-18/CLAIM_TO_EVIDENCE_REGISTER.jsonl",
+    "source_authority": "HISTORICAL_DERIVATIVE_NAVIGATION_ONLY_NO_NEW_SCIENTIFIC_VOTE",
+    "scope": "Dated October navigation; supplement with current overlays."
+  },
+  "TASK_WORKFLOWS": {
+    "project_question": {
+      "read_on_demand": "00_AI_NAVIGATION/STATUS_AND_FRONTIER/VSRN1_SUPPLEMENT_2026-10-26/SENIOR_QUESTION_TO_EVIDENCE_ROUTER_2026-10-26.jsonl",
+      "follow": "Check current navigation, the register and newer changes on main. Trace the question to relevant sources and corrections. For broad reassessment read the v9.0 baseline through Continuation 10 followed by v9.1, v9.2 and v9.3 supplements. Give the best direct answer and confidence, strongest alternative and what would change the judgment. Then state the formal result."
+    },
+    "new_paper_or_claim": {
+      "read_on_demand": "00_AI_NAVIGATION/STATUS_AND_FRONTIER/VSRN1_SUPPLEMENT_2026-10-26/SENIOR_NEW_CLAIM_CHECK_PROTOCOL_2026-10-26.md",
+      "question_router": "00_AI_NAVIGATION/STATUS_AND_FRONTIER/VSRN1_SUPPLEMENT_2026-10-26/SENIOR_QUESTION_TO_EVIDENCE_ROUTER_2026-10-26.jsonl",
+      "follow": "Read the research register and relevant later studies first. Check main for unregistered additions. Check current question scope, relevant recoveries and downstream treatments against native results. No automatic investigation."
+    }
+  },
+  "HISTORICAL_NAVIGATION": {
+    "schema_version": "1.9",
+    "start_here": "00_AI_NAVIGATION/START_HERE_v1.9_PRE_V8.8.47_ACTIVATION_2026-12-08.json",
+    "start_here_file_id": "id:qfnq8vAZa_IAAAAAAABZHA",
+    "start_here_content_hash": "df99b30bbb157f1cf12b1803ff2c24a800c95e583553cc63f7f7a54cc5b93ebf",
+    "readme": "00_AI_NAVIGATION/README_FIRST_PRE_V8.8.47_ACTIVATION_2026-12-08.md",
+    "readme_file_id": "id:qfnq8vAZa_IAAAAAAABZHQ",
+    "readme_content_hash": "1d68e6084ededc490842e3492f8542d6634bd066dc543b682e6decee1247ec62",
+    "authority_record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.4_2026-12-07.json",
+    "authority_record_file_id": "id:qfnq8vAZa_IAAAAAAABZGw",
+    "authority_record_content_hash": "2bc0e5f8e6f179cb6d24db631e695cd43552a64e1be7989da4e0a9643228ca50",
+    "scope": "The archived v1.9 bootstrap and README preserve the earlier routes, including the link to the v1.8 map. These are dated historical records."
+  },
+  "CURRENT_ADMIN_CUSTODY_CROSSWALK": "07_EXECUTION_AND_AUDIT/RECOVERY_AND_MIGRATION_AUDITS/SENIOR_ROOT_CUSTODY_2026-10-18/ROOT_CLEANUP_READBACK_2026-10-18.json",
+  "PERMANENT_ROOT_EXCEPTIONS": [
+    "/Voynich Manuscript/Grok Bot Input",
+    "/Voynich Manuscript/Grokbot output"
+  ],
+  "JUNIOR_PROJECT": {
+    "root": "/Voynich 2",
+    "authority": "INDEPENDENT",
+    "modification_authority": "NONE"
+  },
+  "ROUTING_RULES": [
+    "GitHub main governs Senior. Use AGENTS.md for method, CURRENT_PROGRAMME_DECISIONS for scope and authority v2.3 for the active v9.3 release.",
+    "Read the research register and relevant later studies first. Check main for unregistered additions. Register uploads and verify human and machine paths using 00_AI_NAVIGATION/PUBLICATION.md.",
+    "Check current navigation, the register and newer changes on main. Trace the question to relevant sources and corrections. For broad reassessment read the v9.0 baseline through Continuation 10 followed by v9.1, v9.2 and v9.3 supplements.",
+    "Retain the original claims, question register and both recovery batches. Keep all earlier evidence, limitations and corrections.",
+    "External reported evidence is not independently reproduced evidence. No independent scientific vote or historical mechanism promotion. Preserve 19 scoped retained reports, four quarantined records, two cross-references.",
+    "Senior v9.3 is active. Junior remains independent. For research scope use AGENTS.md and 00_AI_NAVIGATION/SENIOR_DECISIONS/README.md. No new experiments authorized.",
+    "Preserve dated releases. Use explicit pointers for the current version. Consult the parent commit for the full earlier navigation.",
+    "The discarded workshop-key prototype and image remain excluded. Preserve exact Grok exchange directories. Absence from an index is not proof of novelty.",
+    "Use the 8 December native reports for the scope and evidential limits of VDI-1, the variable-position study and MRT-1. VDI-2 remains inactive.",
+    "Authority v2.3 and the v9.3 receipt govern approval, installation and retrieval. Preserve exact ZIP bytes and the _CANDIDATE.json member. Programme notes there are dated. CURRENT_PROGRAMME_DECISIONS governs current holds, exceptions and closures.",
+    "The five v9.0 comparisons are proposals. No new test starts with this release.",
+    "For the verified GitHub/Dropbox route split and deferred data paths, use 00_AI_NAVIGATION/SOURCE_LOCATIONS.md. Graphical research now lives under GRAPHICAL_RESEARCH/ in this repository, with exact original source tree and history retained; no automatic scientific incorporation or experiment authorization.",
+    "Use scientific_question_reconciliation_v1_3 or Question_Register.json for all 398 questions, recovery status and dependency notes. The two Question_Recovery_Updates.json files are dated extracts.",
+    "Fourteen procedures are complete, with 49 dated updates. Pilots 3-01 and 3-02 remain unresolved. Routes 3-03 through 3-11 remain unstarted.",
+    "Recovery 3-01 and 3-02 have duplicate paths in the graphical lineage and earlier Senior evidence. Treat identical evidence as one record, not additional replication.",
+    "Read GRAPHICAL_MIGRATION/CONSOLIDATION_RECEIPT.json for current graphical custody and source identity. The imported graphical README and status are historical scientific records; obsolete separate-repository routing does not override the live pointer.",
+    "The original graphical lineage and author-only/masked-study evidence retain all restrictions. Repository consolidation is not a scientific release; do not infer technical isolation from folder separation.",
+    "Study 06, the return-window follow-up, the character search and Quire M are complete. Their earlier holds and queues are historical. All eleven post-v9.2 investigations are consolidated.",
+    "27 December 2026. Investigation paused. Kim commissioned the exploratory reviews and follow-ups in PRs 33-39. No active experiments, parked assignments or new run authority. Five questions remain open. Existing restrictions and targeted freeze preserved. See 00_AI_NAVIGATION/SENIOR_DECISIONS/README.md.",
+    "Use the level appropriate to the claim within Kim’s approved scope. Require full advance preregistration for confirmation only. Preserve access restrictions and the targeted freeze. Only Kim can change holds, authorize exceptions or commission a reopening."
+  ],
+  "ADMIN_NAVIGATION_RELEASE": {
+    "date": "2026-12-26",
+    "update_type": "AUTHOR_APPROVED_SENIOR_WORKING_RULES_ONLY",
+    "schema_version": "1.20",
+    "previous_schema_version": "1.19",
+    "previous_snapshot_commit": "758c7c67517fd842a1ff661dbda8c14eea4a5df3",
+    "previous_activation": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.2_ACTIVATION_RECEIPT_2026-12-20.json",
+    "authority_record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.3_2026-12-21.json",
+    "activation_receipt": "01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v9.3_ACTIVATION_RECEIPT_2026-12-21.json",
+    "scientific_status": "ACTIVE",
+    "scientific_authority_effect": "Authority v2.3 and the v9.3 receipt govern approval, installation and retrieval. Preserve exact ZIP bytes and the _CANDIDATE.json member. Programme notes there are dated. CURRENT_PROGRAMME_DECISIONS governs current holds, exceptions and closures.",
+    "integration_scope": "Senior v9.3 is active. Junior remains independent. For research scope use AGENTS.md and 00_AI_NAVIGATION/SENIOR_DECISIONS/README.md. No new experiments authorized."
+  },
+  "AUTHORITY_LOCATION": {
+    "provider": "GitHub",
+    "repository": "Svedkim/Voynich-Research",
+    "branch": "main",
+    "scope": "Senior canonical corpus, unified research navigation and graphical research custody",
+    "dropbox_role": "Preserved native evidence, historical releases and not-yet-migrated resources; not the live Senior corpus authority."
+  },
+  "APPROVED_RELEASE_ARCHIVE": {
+    "version": "v9.3",
+    "status": "AUTHOR_APPROVED_ACTIVE",
+    "path": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3",
+    "entry": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/Candidate_Navigation.json",
+    "corpus": "01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v9.3.json.zip",
+    "archive": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.3/voynich_project_compendium_v9.3_CANDIDATE.json.zip",
+    "member": "voynich_project_compendium_v9.3_CANDIDATE.json",
+    "declared_sha256": "680bac8a6d00cb8eaf0921c19c1862eb4d74d1043f9ef9c5dd5bf62cb8e40e79",
+    "git_blob_sha1": "3dbf0990f6866959afb31596243a9c8b0a5dc187",
+    "bytes": 53068794,
+    "container": {
+      "format": "ZIP",
+      "bytes": 7924496,
+      "sha256": "9b83c2852ac0e8452f36925eb85473d494b3049660095732b9983665c428654d",
+      "git_blob_sha1": "19ccec050ff615967193693237ef640ca0c512ce"
+    },
+    "recovery_list": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Recovery_Register.json",
+    "release_approved": true,
+    "installed": true,
+    "authority_record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.3_2026-12-21.json",
+    "previous_archive": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.2/voynich_project_compendium_v9.2_CANDIDATE.json.zip",
+    "live_entry": "00_AI_NAVIGATION/START_HERE.json",
+    "archive_status_rule": "Authority v2.3 and the v9.3 receipt govern approval, installation and retrieval. Preserve exact ZIP bytes and the _CANDIDATE.json member. Programme notes there are dated. CURRENT_PROGRAMME_DECISIONS governs current holds, exceptions and closures."
+  },
+  "GRAPHICAL_RESEARCH_CUSTODY": {
+    "status": "CONSOLIDATED_IN_SENIOR_REPOSITORY",
+    "path": "GRAPHICAL_RESEARCH/",
+    "source_commit": "0908346f8efba10f081be8f439a3a7ce39e89b9b",
+    "source_tree": "5e6ab9c9879a4eeda0cc654dff35b8edec8f2c64",
+    "verified_staging_merge": "25d14cdea9f3a047e6c0c5d35388c46955251072",
+    "receipt": "GRAPHICAL_MIGRATION/CONSOLIDATION_RECEIPT.json",
+    "source_manifest": "GRAPHICAL_MIGRATION/source_manifest.json",
+    "lineage_status": "Original scientific dispositions preserved. v9.3 is the active Senior corpus.",
+    "source_archive": "Svedkim/Voynich-Graphical-Research (historical repository retained; archive setting unchanged)"
+  },
+  "CURRENT_RESEARCH_PRIORITIES": {
+    "date": "2026-12-26",
+    "status": "OPEN_QUESTIONS_ONLY",
+    "programme": "Open Scientific Reconnaissance",
+    "owner": "SENIOR",
+    "through": "Continuation 10",
+    "scope": "Senior v9.3 is active. Junior remains independent. For research scope use AGENTS.md and 00_AI_NAVIGATION/SENIOR_DECISIONS/README.md. No new experiments authorized.",
+    "question": "Which differences could a maker or reader tolerate, and for which task?",
+    "proposals": "SCIENTIFIC_QUESTION_RECONCILIATION/02_RELEASE_CANDIDATE/v9.0/Research_Opportunities.json",
+    "proposal_status": "Five earlier proposals retained as historical ideas. No queue or authorization.",
+    "earlier_priorities": {
+      "date": "2026-12-14",
+      "status": "AUTHOR_ACCEPTED_REASSESSMENT",
+      "report": "SCIENTIFIC_REASSESSMENT/2026-12-14_v8.8.50/README.md",
+      "record": "SCIENTIFIC_REASSESSMENT/2026-12-14_v8.8.50/ACCEPTED_PRIORITIES.md",
+      "order": [
+        {
+          "priority": 1,
+          "topic": "Paragraph interiors at matched distance",
+          "status": "STOP_BEFORE_TARGET_SCORING",
+          "closeout": "SCIENTIFIC_REASSESSMENT/PRIORITY_1_PARAGRAPH_INTERIORS/README.md",
+          "publication_commit": "8260939bbcb3e336d1b47b2983ed61b37143b227",
+          "scientific_question": "UNRESOLVED",
+          "manuscript_scoring": false
+        },
+        {
+          "priority": 2,
+          "topic": "Physical opportunities for resumption",
+          "status": "STOPPED_AT_FEASIBILITY",
+          "closeout": "SCIENTIFIC_REASSESSMENT/PRIORITY_2_PHYSICAL_RESUMPTION/README.md",
+          "publication_commit": "3a31031ed054f0ed9c3f72023f3947605de08f71",
+          "scientific_question": "UNRESOLVED",
+          "eligible_pilot_onsets": 0,
+          "pilot_outcome_scoring": false
+        },
+        {
+          "priority": 3,
+          "topic": "Marker usability",
+          "status": "DEFERRED_NOT_STARTED"
+        }
+      ],
+      "scope": "Dated priorities retained alongside Senior reconnaissance. Both stopped questions remain unresolved. Marker usability remains deferred."
+    },
+    "structural_supplement_through": "Quire M, Studies 12–16, f108, The Missing Fourth, Local Placement, M-1–f108 and IPR-1",
+    "new_experiment_started": false,
+    "closed": [
+      "Physical Boundary",
+      "Study 1",
+      "Study 2 joint benchmark",
+      "Study 2 Target 3",
+      "Study 3",
+      "Study 4 robustness",
+      "Hands 1 and 2",
+      "Gregorian composition review",
+      "Polygraphia generator",
+      "Study 17",
+      "Option A",
+      "Repeat reconstruction proposal",
+      "IPR-1 successive-line proposal",
+      "Experiment 01 detection",
+      "Experiment 01 manuscript application",
+      "Separate olchedy census",
+      "Independent wider spacing design",
+      "25,140-pair proposal",
+      "Spigonarda recurring visual pattern only",
+      "Intact herbal order and 47–48 sequence",
+      "Forus identification and f4v copying hypothesis"
+    ],
+    "experiment_flag_scope": "Administrative closure only. Prior runs retain their recorded verdicts.",
+    "completed_in_release": [
+      "passage-quire-m",
+      "passage-networks-12",
+      "passage-networks-13",
+      "passage-networks-14",
+      "passage-networks-15",
+      "passage-networks-16",
+      "passage-f108",
+      "passage-missing-fourth",
+      "passage-local-placement",
+      "passage-m1-f108",
+      "passage-ipr-1"
+    ],
+    "completed_after_release": [
+      "herbal-98-2026-12-26",
+      "exploratory-2026-12-26",
+      "gregorian-composition-hypothesis-review-2026-12-24",
+      "gpt-assigned-studies-1-and-3-2026-12-24",
+      "grokbot-assigned-studies-2-and-4-2026-12-24",
+      "grokbot-hands-study-2026-12-25",
+      "work-order-gregorian-composition-2026-12-24"
+    ],
+    "latest_research_status": "27 December 2026. Investigation paused. Kim commissioned the exploratory reviews and follow-ups in PRs 33-39. No active experiments, parked assignments or new run authority. Five questions remain open. Existing restrictions and targeted freeze preserved. See 00_AI_NAVIGATION/SENIOR_DECISIONS/README.md.",
+    "research_activity": "NO_EXPERIMENTS_AUTHORIZED",
+    "decision_register": "00_AI_NAVIGATION/SENIOR_DECISIONS/README.md",
+    "new_test_authorized": false,
+    "holds_reference": "PROJECT_STATUS.held",
+    "active_experiments": [],
+    "parked_assignments": [],
+    "open_questions": [
+      "Why do the facing signs across a space predict group order so well?",
+      "Why does immediate pairing weaken at line breaks?",
+      "Why does final `m` concentrate at line ends?",
+      "What information persists across lines, and over what distance?",
+      "Can historical sources independently connect the writing or drawings to a documented practice?"
+    ]
+  },
+  "HISTORICAL_ACTIVITY_RECORDS": {
+    "checkpoint": "08_PROJECT_GOVERNANCE/PROJECT_CHECKPOINTS/VOYNICH_SENIOR_CHECKPOINT_2026-09-22_v1.1.json",
+    "notice": "08_PROJECT_GOVERNANCE/PROJECT_CHECKPOINTS/VOYNICH_SENIOR_LIMITED_TEST_ACTIVITY_ADMIN_NOTICE_v1.1_2026-10-17.json",
+    "scope": "Earlier activity, queues and pauses describe their dates. See CURRENT_PROGRAMME_DECISIONS for live scope."
+  },
+  "PROJECT_STATUS": {
+    "senior": "ACTIVE",
+    "programme": "Open Scientific Reconnaissance",
+    "programme_owner": "SENIOR",
+    "author_confirmation_date": "2026-12-21",
+    "scope": "Senior v9.3 is active. Junior remains independent. For research scope use AGENTS.md and 00_AI_NAVIGATION/SENIOR_DECISIONS/README.md. No new experiments authorized.",
+    "junior": "INDEPENDENT_UNCHANGED",
+    "graphical_research": "UNIFIED_CUSTODY_LINEAGE_PRESERVED",
+    "new_experiment_started": false,
+    "closed": [
+      "Physical Boundary",
+      "Study 1",
+      "Study 2 joint benchmark",
+      "Study 2 Target 3",
+      "Study 3",
+      "Study 4 robustness",
+      "Hands 1 and 2",
+      "Gregorian composition review",
+      "Polygraphia generator",
+      "Study 17",
+      "Option A",
+      "Repeat reconstruction proposal",
+      "IPR-1 successive-line proposal",
+      "Experiment 01 detection",
+      "Experiment 01 manuscript application",
+      "Separate olchedy census",
+      "Independent wider spacing design",
+      "25,140-pair proposal",
+      "Spigonarda recurring visual pattern only",
+      "Intact herbal order and 47–48 sequence",
+      "Forus identification and f4v copying hypothesis"
+    ],
+    "experiment_flag_scope": "Administrative closure only. Prior runs retain their recorded verdicts.",
+    "completed_in_release": [
+      "passage-quire-m",
+      "passage-networks-12",
+      "passage-networks-13",
+      "passage-networks-14",
+      "passage-networks-15",
+      "passage-networks-16",
+      "passage-f108",
+      "passage-missing-fourth",
+      "passage-local-placement",
+      "passage-m1-f108",
+      "passage-ipr-1"
+    ],
+    "superseded_queue": "Study 06, the return-window follow-up, the character search and Quire M are complete. Their earlier holds and queues are historical. All eleven post-v9.2 investigations are consolidated.",
+    "completed_after_release": [
+      "herbal-98-2026-12-26",
+      "exploratory-2026-12-26",
+      "gregorian-composition-hypothesis-review-2026-12-24",
+      "gpt-assigned-studies-1-and-3-2026-12-24",
+      "grokbot-assigned-studies-2-and-4-2026-12-24",
+      "grokbot-hands-study-2026-12-25",
+      "work-order-gregorian-composition-2026-12-24"
+    ],
+    "latest_research_status": "27 December 2026. Investigation paused. Kim commissioned the exploratory reviews and follow-ups in PRs 33-39. No active experiments, parked assignments or new run authority. Five questions remain open. Existing restrictions and targeted freeze preserved. See 00_AI_NAVIGATION/SENIOR_DECISIONS/README.md.",
+    "research_activity": "NO_EXPERIMENTS_AUTHORIZED",
+    "programme_decision_date": "2026-12-27",
+    "decision_register": "00_AI_NAVIGATION/SENIOR_DECISIONS/README.md",
+    "new_test_authorized": false,
+    "held": [
+      "Study 17",
+      "Option A (provisional, original proposal only)",
+      "Repeat reconstruction on the same mined passages",
+      "Specific IPR-1 successive-line follow-up",
+      "Experiment 01 manuscript application"
+    ],
+    "special_holds_removed": [
+      "Separate olchedy census",
+      "Wider spacing design",
+      "25,140-pair design"
+    ],
+    "active_experiments": [],
+    "parked_assignments": [],
+    "held_scope": "Restrictions only. These entries are not parked work."
+  },
+  "CURRENT_CHECKPOINT": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v2.3_2026-12-21.json",
+  "SOURCE_RESOLUTION": "Use the GitHub repository for the live release. Resolve historical native paths absent from Git through SOURCE_LOCATIONS.md and preserved Dropbox custody. The Underlying Identity originals remain in the author’s Library.",
+  "CURRENT_PROGRAMME_DECISIONS": "00_AI_NAVIGATION/SENIOR_DECISIONS/README.md"
+}

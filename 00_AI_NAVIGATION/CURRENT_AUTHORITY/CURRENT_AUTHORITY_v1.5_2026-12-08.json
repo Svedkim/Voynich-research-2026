@@ -1,0 +1,198 @@
+{
+  "artifact_metadata": {
+    "project": "Voynich Manuscript Research Project",
+    "title": "Current Authority Navigation Record",
+    "version": "1.5",
+    "created": "2026-12-08",
+    "status": "AUTHOR_APPROVED_V8_8_47_RELEASE_AUTHORITY_ROUTE",
+    "supersedes": "/Voynich Manuscript/00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.4_2026-12-07.json",
+    "authority_role": "NAVIGATION_AND_RETRIEVAL_CONTROL_ONLY",
+    "scientific_evidential_vote": "NONE",
+    "activation_rule": "Effective after verification of live START_HERE, authority and README, matching file identities and content hashes, and readback of the persisted activation receipt."
+  },
+  "current_authority": {
+    "authoritative_corpus": {
+      "filename": "voynich_project_compendium_v8.8.47.json",
+      "dropbox_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.47.json",
+      "dropbox_file_id": "id:qfnq8vAZa_IAAAAAAABZgQ",
+      "sha256": "3c909ce43627ad6b12161b5f9ae5e6ec1e9d3eff6956320e36eba474ff60c1bd",
+      "dropbox_content_hash": "8e8ced1f03a53723de93c049bf18587834e67d3a5a5c8584bfad5eb80efc44de",
+      "bytes": 39866235,
+      "version": "v8.8.47",
+      "root_count": 642,
+      "role": "SOLE_CURRENT_AUTHORITATIVE_RESEARCH_CORPUS_ON_VERIFIED_ACTIVATION"
+    },
+    "validation": {
+      "filename": "voynich_project_compendium_v8.8.47_validation.json",
+      "dropbox_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47_validation.json",
+      "dropbox_file_id": "id:qfnq8vAZa_IAAAAAAABZgA",
+      "sha256": "c94f66adb6eb3c63540a5bc0d0ecd3d84f22aeb798728387a23dadcae187e290",
+      "dropbox_content_hash": "6030bfa492869d6eaa7a40f807c49537346dcbdcd294821a9a019ac67ed99f8d",
+      "bytes": 5983,
+      "status": "LOCAL_RELEASE_PASS_LIVE_ACTIVATION_NOT_PERFORMED",
+      "local_mechanical_checks_passed": 12,
+      "inherited_nonmetadata_roots_preserved": 635,
+      "whole_semantic_linter_pass_claimed": false,
+      "scientific_audit": false,
+      "scope": "Detached local validation as packaged. The separate activation receipt records Dropbox verification."
+    },
+    "checksum": {
+      "filename": "voynich_project_compendium_v8.8.47.json.sha256",
+      "dropbox_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.47.json.sha256",
+      "dropbox_file_id": "id:qfnq8vAZa_IAAAAAAABZfw",
+      "sha256": "c3265799a6a00caf537e7219be24205fc01f5f752a34d8f21e7ec9552283ded4",
+      "dropbox_content_hash": "d8c95e8474170fcb11bf120a81ccbe423ee3561c980f6fea4714cb505d515ad3",
+      "bytes": 106
+    },
+    "activation_receipt": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v8.8.47_ACTIVATION_READBACK_2026-12-08.json"
+  },
+  "historical_parent": {
+    "version": "v8.8.46",
+    "filename": "voynich_project_compendium_v8.8.46.json",
+    "dropbox_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/HISTORICAL_RELEASES/voynich_project_compendium_v8.8.46.json",
+    "former_dropbox_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/CURRENT/voynich_project_compendium_v8.8.46.json",
+    "dropbox_file_id": "id:qfnq8vAZa_IAAAAAAABZGA",
+    "sha256": "8fd6eb9eb2ba304f6c30f45d25f7951aa14f0e9b664559e173850333c116f451",
+    "dropbox_content_hash": "d4d9e5b1bbefc96c2c252422481f51524bc4eb10338bb44ada709265ed814d3a",
+    "bytes": 39307484,
+    "role": "Immutable historical parent; dated references to former CURRENT path resolve here."
+  },
+  "project_status": {
+    "senior": "PAUSED_PENDING_NEW_EVIDENCE",
+    "status_effective_date": "2026-09-04",
+    "junior": {
+      "root": "/Voynich 2",
+      "authority": "INDEPENDENT",
+      "modification_authority": "NONE"
+    },
+    "new_experiment": false,
+    "automatic_successor_authorized": false,
+    "scientific_evidential_vote": "NONE",
+    "vdi_2_activated": false,
+    "historical_theory_promotion": false
+  },
+  "retrieval_rules": [
+    "Read only the current orientation, current authority, and the relevant scientific root/native sources on demand; do not ingest the entire corpus at startup.",
+    "Preserve v8.8.45 current scientific view and native November corrections. EER-1 supplements these; its native register governs exact estimands, measurements, sources, and limits.",
+    "External reported evidence is not independently reproduced evidence. No independent scientific vote or historical mechanism promotion. Preserve 19 scoped retained reports, four quarantined records, two cross-references.",
+    "Senior remains PAUSED_PENDING_NEW_EVIDENCE since 2026-09-04. No experiments, automatic successor, or new scientific programme. Junior independent; do not modify or steer it.",
+    "Prior roots and dated releases remain immutable. Archived v1.9 pointer and README retain all detailed historical routes, including the v1.8 map; no lexical-version selection.",
+    "The discarded workshop-key prototype and image remain excluded. Preserve exact Grok exchange directories. Absence from an index is not proof of novelty.",
+    "Use the 8 December native reports for the scope and evidential limits of VDI-1, the variable-position study and MRT-1. VDI-2 remains inactive."
+  ],
+  "current_navigation_context": {
+    "roots": {
+      "current_view": "senior_postfreeze_current_scientific_view_v0_1",
+      "november_corrections": "senior_november_reconciliation_evidence_v0_1",
+      "october_evidence": "senior_postfreeze_october_evidence_v0_1",
+      "later_research": "senior_late_november_december_research_v0_1",
+      "external_evidence_reconciliation": "senior_external_evidence_reconciliation_eer1_v0_1",
+      "active_state": "active_research_state_v1_76",
+      "root_registry": "root_object_registry_v1_49",
+      "dependency_graph": "evidence_dependency_graph_v0_21",
+      "december_08_research_evidence": "senior_december_08_research_evidence_v0_1"
+    },
+    "source_routes": {
+      "october_ledger": "00_AI_NAVIGATION/STATUS_AND_FRONTIER/VSRN1_SUPPLEMENT_2026-10-26/SENIOR_OCTOBER_STUDY_LEDGER_2026-10-26.jsonl",
+      "october_navigation_addendum": "00_AI_NAVIGATION/STATUS_AND_FRONTIER/SENIOR_NAVIGATION_CLOSEOUT_ADDENDUM_2026-10-28.md",
+      "october_historical_route_delta": "00_AI_NAVIGATION/STATUS_AND_FRONTIER/SENIOR_GROKBOT_HISTORICAL_ROUTE_DELTA_2026-10-28.jsonl",
+      "november_reconciliation_read_first": "07_EXECUTION_AND_AUDIT/ASTRA62_NOVEMBER_EVIDENCE_RECONCILIATION_2026-11-19/00_READ_FIRST.md",
+      "november_register": "07_EXECUTION_AND_AUDIT/ASTRA62_NOVEMBER_EVIDENCE_RECONCILIATION_2026-11-19/01_NOVEMBER_EVIDENCE_REGISTER.csv",
+      "november_crosswalk": "07_EXECUTION_AND_AUDIT/ASTRA62_NOVEMBER_EVIDENCE_RECONCILIATION_2026-11-19/02_CORRECTION_AND_DEPENDENCY_CROSSWALK.md",
+      "november_synthesis": "07_EXECUTION_AND_AUDIT/ASTRA62_NOVEMBER_EVIDENCE_RECONCILIATION_2026-11-19/03_RECONCILED_SCIENTIFIC_SYNTHESIS.md",
+      "neural_stage3": "07_EXECUTION_AND_AUDIT/VOYNICH_NEURAL_STAGE3_FIRST_CONTROLLED_TRAINING_2026-11-20/Voynich_Stage3_Decision_Report_2026-11-20.md",
+      "late_november_december_research": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-11-21_TO_2026-12-01/",
+      "december_4_5_research": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/",
+      "gallows_findings": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Exact_Frame_Gallows_Findings.md",
+      "gallows_clearance": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Gallows_Clearance_Findings_2026-12-05.md",
+      "historical_musical_numeric_comparanda": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Sloane_Heidelberg_and_the_Voynich_Comparison_2026-12-04.md",
+      "eer1_report": "07_EXECUTION_AND_AUDIT/EXTERNAL_EVIDENCE_RECONCILIATION_EER1_2026-12-07/01_EXTERNAL_EVIDENCE_RECONCILIATION.md",
+      "eer1_register": "07_EXECUTION_AND_AUDIT/EXTERNAL_EVIDENCE_RECONCILIATION_EER1_2026-12-07/02_COMPLEMENTARY_EVIDENCE_REGISTER.jsonl",
+      "eer1_residuals": "07_EXECUTION_AND_AUDIT/EXTERNAL_EVIDENCE_RECONCILIATION_EER1_2026-12-07/03_UNRESOLVED_RESIDUALS_REGISTER.md",
+      "eer1_instruments": "07_EXECUTION_AND_AUDIT/EXTERNAL_EVIDENCE_RECONCILIATION_EER1_2026-12-07/04_SOURCE_AND_INSTRUMENT_MANIFEST.md",
+      "VDI-REPORT": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Integrity_and_Schema_Report_2026-12-08.md",
+      "VDI-COORD": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Coordinate_Provenance_2026-12-08.md",
+      "VDI-CENSUS": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Page_Census_2026-12-08.csv",
+      "VDI-CROSSWALK": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Yale_ZL_Crosswalk_2026-12-08.csv",
+      "VDI-MANIFEST": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/02_PROVENANCE/VDI-1_Archive_and_Extraction_Manifest_2026-12-08.json",
+      "VDI-REPLAY": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Audit_Evidence_and_Replay_2026-12-08.zip",
+      "VDI-PREFLIGHT": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/04_VALIDATION/VDI-1_Execution_Preflight_2026-12-08.md",
+      "VDI-PREFLIGHT-MANIFEST": "06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/02_PROVENANCE/VDI-1_Preflight_Manifest_2026-12-08.json",
+      "VP-REPORT": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Variable_Positions_2026-12-08.pdf",
+      "VP-REPLAY": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_Variable_Positions_Evidence_2026-12-08.zip",
+      "VP-PLATE": "07_EXECUTION_AND_AUDIT/CHAT_RESEARCH_2026-12-04/Voynich_f49v_Three_Passes_2026-12-08.png",
+      "MRT-REPORT": "07_EXECUTION_AND_AUDIT/MRT1_MARGINAL_REPETITION_2026-12-08/MRT-1_Marginal_Repetition_and_Text_Association_2026-12-08.md",
+      "MRT-REPLAY": "07_EXECUTION_AND_AUDIT/MRT1_MARGINAL_REPETITION_2026-12-08/MRT-1_Evidence_2026-12-08.zip"
+    },
+    "pause_checkpoint": "/Voynich Manuscript/08_PROJECT_GOVERNANCE/PROJECT_CHECKPOINTS/VOYNICH_SENIOR_CHECKPOINT_2026-09-22_v1.1.json",
+    "limited_activity_notice": "/Voynich Manuscript/08_PROJECT_GOVERNANCE/PROJECT_CHECKPOINTS/VOYNICH_SENIOR_LIMITED_TEST_ACTIVITY_ADMIN_NOTICE_v1.1_2026-10-17.json",
+    "historical_custody_crosswalk": "/Voynich Manuscript/07_EXECUTION_AND_AUDIT/RECOVERY_AND_MIGRATION_AUDITS/SENIOR_ROOT_CUSTODY_2026-10-18/ROOT_CLEANUP_READBACK_2026-10-18.json",
+    "question_router": "/Voynich Manuscript/00_AI_NAVIGATION/STATUS_AND_FRONTIER/VSRN1_SUPPLEMENT_2026-10-26/SENIOR_QUESTION_TO_EVIDENCE_ROUTER_2026-10-26.jsonl",
+    "new_claim_protocol": "/Voynich Manuscript/00_AI_NAVIGATION/STATUS_AND_FRONTIER/VSRN1_SUPPLEMENT_2026-10-26/SENIOR_NEW_CLAIM_CHECK_PROTOCOL_2026-10-26.md"
+  },
+  "preserved_navigation_predecessors": {
+    "schema_version": "1.9",
+    "start_here": "00_AI_NAVIGATION/START_HERE_v1.9_PRE_V8.8.47_ACTIVATION_2026-12-08.json",
+    "start_here_file_id": "id:qfnq8vAZa_IAAAAAAABZHA",
+    "start_here_content_hash": "df99b30bbb157f1cf12b1803ff2c24a800c95e583553cc63f7f7a54cc5b93ebf",
+    "readme": "00_AI_NAVIGATION/README_FIRST_PRE_V8.8.47_ACTIVATION_2026-12-08.md",
+    "readme_file_id": "id:qfnq8vAZa_IAAAAAAABZHQ",
+    "readme_content_hash": "1d68e6084ededc490842e3492f8542d6634bd066dc543b682e6decee1247ec62",
+    "authority_record": "00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.4_2026-12-07.json",
+    "authority_record_file_id": "id:qfnq8vAZa_IAAAAAAABZGw",
+    "authority_record_content_hash": "2bc0e5f8e6f179cb6d24db631e695cd43552a64e1be7989da4e0a9643228ca50",
+    "scope": "The archived v1.9 bootstrap and README preserve the earlier routes, including the link to the v1.8 map. These are dated historical records."
+  },
+  "integration_scope": {
+    "source_package_count": 3,
+    "source_file_count": 13,
+    "inherited_nonmetadata_roots": 635,
+    "new_roots": 6,
+    "local_mechanical_checks_passed": 12,
+    "full_semantic_linter_run": false,
+    "scientific_audit": false,
+    "new_experiment": false,
+    "new_independent_vote_from_merge": 0,
+    "source_verification": "Native reports read; source file IDs/sizes verified from listing/search. Remote source content hashes unavailable in connector; underlying archives not replayed.",
+    "review_scope": "Author-approved additive installation of VDI-1, the variable-position study and MRT-1. The detached record describes the completed local checks. Native reports govern scientific interpretation and limits."
+  },
+  "previous_release_eer1": {
+    "release": "v8.8.46",
+    "authority_record": "/Voynich Manuscript/00_AI_NAVIGATION/CURRENT_AUTHORITY/CURRENT_AUTHORITY_v1.4_2026-12-07.json",
+    "candidate_package": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/Voynich_v8.8.46_EER1_Candidate_Integration.zip",
+    "validation": {
+      "filename": "voynich_project_compendium_v8.8.46_validation.json",
+      "dropbox_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.46_validation.json",
+      "dropbox_file_id": "id:qfnq8vAZa_IAAAAAAABZGg",
+      "dropbox_content_hash": "21aac4a1da59b1ecf0904ff36d27aef5fe65c975730e7e91635bd2ad6f53bcdd",
+      "status": "SCOPED_RELEASE_PASS_READY_FOR_INSTALLATION",
+      "candidate_build_checks_passed": 15,
+      "detached_mechanical_checks_passed": 21,
+      "finalization_checks_passed": 9,
+      "inherited_nonmetadata_roots_preserved": 629,
+      "whole_semantic_linter_pass_claimed": false,
+      "limitation": "Author explicitly approved activation and a shortened release procedure on 2026-12-07, after EER-1 source review and 15 build plus 21 detached mechanical checks. No additional independent candidate review or full historical semantic linter required for this additive release. No independent scientific verification is claimed."
+    },
+    "checksum": {
+      "dropbox_path": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/voynich_project_compendium_v8.8.46.json.sha256",
+      "dropbox_file_id": "id:qfnq8vAZa_IAAAAAAABZGQ",
+      "dropbox_content_hash": "6ff7b3cf069d89ad393208fcec764120af6f6dd06581146e8bf24dfc89694efa"
+    },
+    "activation_receipt": "/Voynich Manuscript/01_CANONICAL_CORPUS/VALIDATIONS_AND_MERGES/VOYNICH_v8.8.46_ACTIVATION_READBACK_2026-12-07.json",
+    "integration_scope": {
+      "records": 25,
+      "complementary": 3,
+      "supplementary": 8,
+      "scoped_negatives": 8,
+      "quarantined": 4,
+      "cross_reference_only": 2,
+      "inherited_nonmetadata_roots": 629,
+      "new_roots": 6,
+      "new_experiment": false,
+      "new_independent_vote_from_merge": 0,
+      "review_scope": "Author explicitly approved activation and a shortened release procedure on 2026-12-07, after EER-1 source review and 15 build plus 21 detached mechanical checks. No additional independent candidate review or full historical semantic linter required for this additive release. No independent scientific verification is claimed.",
+      "source_verification": "Six server-reported hashes preserved and checked against live metadata in release preflight; raw source bytes not independently rehashed."
+    }
+  }
+}
+

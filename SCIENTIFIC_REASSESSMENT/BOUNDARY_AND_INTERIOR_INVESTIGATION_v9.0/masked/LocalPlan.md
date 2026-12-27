@@ -1,0 +1,5 @@
+# Follow-up after the primary mask and distance results
+
+A nearby spelling that fits the visible frame could improve an actual prediction, even when detailed features of the immediate neighbours do poorly. This check was motivated by the Q20 distance results on the same pages. It is exploratory.
+
+Use the baseline probability assigned to each known answer. If matching frames exist in the chosen window, reserve 10% of the probability for the observed distribution of their spellings, including forms unseen in training. Otherwise keep the baseline. Keep the target's entire row out. Use retained rows on the same page, both directions at distances 1–3, 4–6, or all other rows. Also check the previous 1–3 and previous 4–6. Include all groups in donor rows. For a direct distance check pair each possible near row at distance d with one in the same direction at d+3. Include both only where both are present. Compare mean bits saved on known answers and count unseen answers available to the rule. Repeat outside Q20. This uses test-page context and explicitly changes the information available. No fitting of the cache weight.
