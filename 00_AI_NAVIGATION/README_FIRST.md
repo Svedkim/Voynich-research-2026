@@ -138,7 +138,7 @@ For questions/new papers, use the current pointer's source routes and the preser
 
 ## External research library — follow the live register
 
-Use the [central external research register](../06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md) for all 16 registered programmes and collections, pinned revisions, actual Dropbox ZIP locations, acquisition priorities and watch status. [Acquisition queue](../06_EXTERNAL_LITERATURE/ACQUISITION_QUEUE.md). [VoynichDuctus](../06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/READ_FIRST.md) now has its own GitHub navigation and two VDI-1 report text snapshots; the existing native evidence and scientific record remain unchanged. The dated Swarm index below is retained for provenance.
+Use the [central external research register](../06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md) for all 18 registered programmes and collections, pinned revisions, actual Dropbox ZIP locations, acquisition priorities and watch status. [Acquisition queue](../06_EXTERNAL_LITERATURE/ACQUISITION_QUEUE.md). [VoynichDuctus](../06_EXTERNAL_LITERATURE/VOYNICHDUCTUS_2026-12-05/READ_FIRST.md) now has its own GitHub navigation and two VDI-1 report text snapshots; the existing native evidence and scientific record remain unchanged. The dated Swarm index below is retained for provenance.
 
 ## External research library — navigation addition, 11 December 2026
 

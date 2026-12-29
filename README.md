@@ -12,6 +12,10 @@ Start with three appearances of the same sequence on a single line, then follow 
 
 **[What survives a line break?](SCIENTIFIC_REASSESSMENT/HANDMER_2026-12-29/README.md)** · 29 December 2026. The end of one line tells us little about the next opening. What about the opening of the line above? We compare our results with Casey Handmer’s findings and set out three questions for other researchers.
 
+**[Can five plants lead to five entries on the same page?](EXPLORATORY/2026-12-27_OXFORD_Q20/README.md)** An Oxford herbal shows how such an index can work. We tested whether the Voynich plant labels point to separate passages on the same side in Quire 20.
+
+**Two tests of meaning** · [Karimi’s modern control](06_EXTERNAL_LITERATURE/KARIMI_REVIEW_2026-12-27/README.md) shows how a message can survive the loss of a pattern across spaces. [BTTP1605’s illustrated labels](06_EXTERNAL_LITERATURE/BTTP1605_REVIEW_2026-12-29/README.md) raise a complementary question. What can a proposed translation predict beyond where a word sits on the line?
+
 ## Explore the research and evidence
 
 - [Research index](00_AI_NAVIGATION/RESEARCH_INDEX.md) links the studies, results, code and supporting records.

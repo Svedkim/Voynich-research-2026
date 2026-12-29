@@ -69,7 +69,7 @@
   },
   "_support": {
     "files": 111,
-    "sha256": "9b8ffc0c44ee510b73a1fe6d93fc8765205b613fe15252c796ac34180e8ce403"
+    "sha256": "1532e8a4c700acdef9faf0364258e89cc4f621e843b60fd70875f4095131ab91"
   },
   "astra-comparison-01": {
     "files": 55,
@@ -90,6 +90,10 @@
   "before9": {
     "files": 36,
     "sha256": "fb3447224b885c0a7532b5c7be8ba3b58cf079385fc5c90ff14f5c39f63d6e07"
+  },
+  "bttp1605-pictures-2026-12-29": {
+    "files": 1,
+    "sha256": "1395d7ae210c22bf6d6893e88ec11cf0af00a64310fef6d568367c4b4cba8dad"
   },
   "c01": {
     "files": 96,
@@ -169,7 +173,7 @@
   },
   "external": {
     "files": 4,
-    "sha256": "5ce92cd2b186eddc0ac3669973b070a3373d6848a5777960ec276d04ea41fe3a"
+    "sha256": "c7fef1ef6eeb8c9b46fde2ab08d54e8ed8cf85fa1ba655b1a870111027402bb4"
   },
   "external-papers-2026-12-26": {
     "files": 2,
@@ -259,6 +263,10 @@
     "files": 3,
     "sha256": "0c9aa6fc129dd1cdb283328f0634a8114216f4a1f55c625ab183eb26dad1bd73"
   },
+  "karimi-controls-2026-12-27": {
+    "files": 1,
+    "sha256": "9a8e6a0644dde7829744cd226342effa34707daa4a0a0a82149fb32162011a74"
+  },
   "kummervold-review-2026-12-26": {
     "files": 3,
     "sha256": "b76d2806194c2828c6f3b743205e782f7d1378906b5decac9bf49d051fdc07d4"
@@ -306,6 +314,10 @@
   "overlapping-constraints-2026-12-26": {
     "files": 13,
     "sha256": "034ef2064ec8882c72863793c4a33ad48827db9fddc8e3e29ec4c6f5f6c137e0"
+  },
+  "oxford-quire-20-2026-12-27": {
+    "files": 1,
+    "sha256": "9655cfae6144076e27e61a69fce6e707b5d7e4544ba9a9dc9adfaa8b5f0fd5fa"
   },
   "passage-f108": {
     "files": 11,

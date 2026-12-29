@@ -44,6 +44,14 @@
       ]
     },
     {
+      "id": "oxford-quire-20-2026-12-27",
+      "section": "Exploratory findings",
+      "title": "Oxford and Quire 20 · Can several plants lead to one page?",
+      "status": "The leaf number overselected. Adding the side qualifier recovered five known entries. Exact Voynich matches did not identify a convincing destination. Small groups were easy to miss. A general index remains unresolved.",
+      "path": "EXPLORATORY/2026-12-27_OXFORD_Q20/README.md",
+      "scope": "EXPLORATORY/2026-12-27_OXFORD_Q20/"
+    },
+    {
       "id": "signs-previous-2026-12-27",
       "section": "Exploratory findings",
       "title": "Which signs link the two halves of a sheet? · Sign pairs and previous-word dependence",
@@ -1608,12 +1616,30 @@
       "id": "external",
       "section": "Graphical research, external sources and custody",
       "title": "External research register",
-      "status": "16 programmes or collections as of 26 December 2026. BTTP1605 is Priority A. Its pinned GitHub data and the earlier X review share one entry. No scheduled BTTP1605 watch. The Bystroushaak download is closed. Dropbox metadata confirms the ZIP is present.",
+      "status": "18 programmes or collections as of 29 December 2026. Karimi, Handmer and BTTP1605 are Priority A with no scheduled watch. The earlier X observations and BTTP1605’s GitHub findings share one programme. The Bystroushaak download is closed. Dropbox metadata confirms the ZIP is present.",
       "path": "06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md",
       "scope": "06_EXTERNAL_LITERATURE/",
       "related": [
         "06_EXTERNAL_LITERATURE/ACQUISITION_QUEUE.md"
       ]
+    },
+    {
+      "id": "bttp1605-pictures-2026-12-29",
+      "section": "Graphical research, external sources and custody",
+      "title": "BTTP1605 · Can a picture establish the meaning of a word?",
+      "status": "Research paused. The tube labels leave several readings open. Line endings and disputed spaces limit interpretation. The 51 cards are shared with Bouchard and ASTRA.",
+      "path": "06_EXTERNAL_LITERATURE/BTTP1605_REVIEW_2026-12-29/README.md",
+      "scope": "06_EXTERNAL_LITERATURE/BTTP1605_REVIEW_2026-12-29/",
+      "revision": "5ba0059c9b6572020e04bd98164a4f180af5b8df"
+    },
+    {
+      "id": "karimi-controls-2026-12-27",
+      "section": "Graphical research, external sources and custody",
+      "title": "Farzam Karimi · Message recovery, ink gaps and paragraph starts",
+      "status": "A modern message survived one shuffle and failed another. Disputed gaps were narrower in the samples. No panel could test the additional effect of dain.",
+      "path": "06_EXTERNAL_LITERATURE/KARIMI_REVIEW_2026-12-27/README.md",
+      "scope": "06_EXTERNAL_LITERATURE/KARIMI_REVIEW_2026-12-27/",
+      "revision": "ec061602db5eba132e525d202e2a3b733cd7e0d0"
     },
     {
       "id": "monitoring-2026-12-26",
