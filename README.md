@@ -10,6 +10,8 @@ These findings tell us something about how the writing was produced. Whether it 
 
 Start with three appearances of the same sequence on a single line, then follow the evidence from the spacing of individual signs to the arrangement of whole sheets. The synthesis includes competing explanations, failed tests and five open questions.
 
+**[What survives a line break?](SCIENTIFIC_REASSESSMENT/HANDMER_2026-12-29/README.md)** · 29 December 2026. The end of one line tells us little about the next opening. What about the opening of the line above? We compare our results with Casey Handmer’s findings and set out three questions for other researchers.
+
 ## Explore the research and evidence
 
 - [Research index](00_AI_NAVIGATION/RESEARCH_INDEX.md) links the studies, results, code and supporting records.

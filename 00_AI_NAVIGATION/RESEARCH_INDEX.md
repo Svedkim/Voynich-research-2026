@@ -9,6 +9,7 @@ Start with the [active corpus](../01_CANONICAL_CORPUS/CURRENT/README.md) for app
 | Record | Scope and status |
 | --- | --- |
 | [How the Voynich page works · Final synthesis of the 2026 investigation](../SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md) | A reader’s guide to the findings, revisions and open questions through PR 39, consolidated in PR 40. No new experiments. Senior v9.3 remains the approved corpus. [Voynich Final Synthesis.pdf](../SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/Voynich_Final_Synthesis.pdf) |
+| [What survives a line break? · Handmer and open questions · 29 December 2026](../SCIENTIFIC_REASSESSMENT/HANDMER_2026-12-29/README.md) | Comparison of published evidence on successive openings, drawing gaps, margins and spelling across folded sheets. Includes the corrected drawing comparison and questions for replication. No new experiment or change to the 27 December findings. |
 | [What we know about the writing · 27 December 2026](../SCIENTIFIC_REASSESSMENT/CURRENT_SYNTHESIS/README.md) | Current assessment through PR 39. Ordering extends beyond the y-ending and q-initial pairings. Hand 1 sheet similarity survives a simple nesting-depth account on average. Meaning, writing sessions and reading order remain unresolved. The investigation is paused. Senior v9.3 remains the approved corpus. |
 
 ## Senior research instructions
