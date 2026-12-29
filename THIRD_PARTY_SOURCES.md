@@ -1,6 +1,6 @@
 # Third-party sources and replay instructions
 
-[Findings](SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md) · [Archive guide](00_AI_NAVIGATION/PUBLIC_ARCHIVE.md) · [Project licences](LICENSE.md) · [Acknowledgements](README.md#acknowledgements)
+[Reproduction guide](00_AI_NAVIGATION/REPRODUCTION.md) · [Findings](SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md) · [Archive guide](00_AI_NAVIGATION/PUBLIC_ARCHIVE.md) · [Project licences](LICENSE.md) · [Acknowledgements](README.md#acknowledgements)
 
 Start with the study report for the question and results. Use the table below if you want to repeat a calculation or inspect an original image. Some experiments used a larger working collection than this public edition distributes. The public edition preserves the scientific conclusions, including negative and inconclusive results.
 

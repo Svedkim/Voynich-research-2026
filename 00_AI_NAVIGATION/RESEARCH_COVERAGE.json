@@ -68,8 +68,8 @@
     "sha256": "66ad233ffddb49758000e4e29493678d1f03bb82d07866e8ed2440f913f4d6a1"
   },
   "_support": {
-    "files": 111,
-    "sha256": "1532e8a4c700acdef9faf0364258e89cc4f621e843b60fd70875f4095131ab91"
+    "files": 115,
+    "sha256": "f3f8b43be3721033405595a949eda78958b646ed02235326554b6f76010ad633"
   },
   "astra-comparison-01": {
     "files": 55,
@@ -173,7 +173,7 @@
   },
   "external": {
     "files": 4,
-    "sha256": "c7fef1ef6eeb8c9b46fde2ab08d54e8ed8cf85fa1ba655b1a870111027402bb4"
+    "sha256": "7cffabbfc8fec27a22786e35c87f12321378a81c0923f7779a32205603db8588"
   },
   "external-papers-2026-12-26": {
     "files": 2,

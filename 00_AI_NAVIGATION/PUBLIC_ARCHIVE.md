@@ -1,6 +1,6 @@
 # Guide to the public archive
 
-[Research index](RESEARCH_INDEX.md) · [Final synthesis](../SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md) · [Source locations](SOURCE_LOCATIONS.md) · [Home](../README.md)
+[Reproduction guide](REPRODUCTION.md) · [Research index](RESEARCH_INDEX.md) · [Final synthesis](../SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md) · [Source locations](SOURCE_LOCATIONS.md) · [Home](../README.md)
 
 This public edition starts with a single release of the research through 27 December 2026. The investigation took place in a separate working repository. Earlier pull request numbers, commit IDs and branch names describe that work. The [revision references](#revision-references) preserve those identifiers. The project’s findings and their original dates are unchanged.
 

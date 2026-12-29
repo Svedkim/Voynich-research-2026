@@ -4,6 +4,8 @@
 
 **[How the Voynich page works](../SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md)** · Final synthesis of the 2026 investigation · [Illustrated PDF, 20 pages](../SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/Voynich_Final_Synthesis.pdf)
 
+[Research by topic](RESEARCH_BY_TOPIC.md) · [Failed hypotheses](FAILED_HYPOTHESES.md) · [Reproduction guide](REPRODUCTION.md) · [Glossary](GLOSSARY.md) · [External register](../06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md)
+
 **Senior v9.3 is active.** The author approved the reviewed archive on 21 December 2026. Junior remains independent.
 
 **Senior rules · 27 December 2026.** Start with the original question, best answer, confidence and strongest alternative. [Research instructions](../AGENTS.md) · [Current decisions, holds and freeze](SENIOR_DECISIONS/README.md). **No active experiments or parked assignments.** No new experiments are authorized. The investigation is paused.

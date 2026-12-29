@@ -3,6 +3,37 @@
   "authority": "00_AI_NAVIGATION/START_HERE.json",
   "entries": [
     {
+      "id": "reader-research-by-topic",
+      "section": "Reader guides",
+      "title": "Research by topic",
+      "status": "Start with a question. Follow the evidence and limits across 13 topics, including related work by other researchers.",
+      "path": "00_AI_NAVIGATION/RESEARCH_BY_TOPIC.md",
+      "related": [
+        "06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md"
+      ]
+    },
+    {
+      "id": "reader-failed-hypotheses",
+      "section": "Reader guides",
+      "title": "Failed hypotheses and unresolved tests",
+      "status": "Search 32 entries by claim or study name. Distinguish unsupported predictions, insufficient evidence, failed measurements and proposals never run.",
+      "path": "00_AI_NAVIGATION/FAILED_HYPOTHESES.md"
+    },
+    {
+      "id": "reader-reproduction",
+      "section": "Reader guides",
+      "title": "Reproducing a published result",
+      "status": "Check the three pairing percentages from one public table. Find the ASTRA replay, numbered inputs, checksums and availability limits.",
+      "path": "00_AI_NAVIGATION/REPRODUCTION.md"
+    },
+    {
+      "id": "reader-glossary",
+      "section": "Reader guides",
+      "title": "Glossary",
+      "status": "Folio and panel references, transcriptions, measurements, study names and archive terminology.",
+      "path": "00_AI_NAVIGATION/GLOSSARY.md"
+    },
+    {
       "id": "final-synthesis-2026",
       "section": "Current synthesis",
       "title": "How the Voynich page works · Final synthesis of the 2026 investigation",

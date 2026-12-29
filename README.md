@@ -8,7 +8,19 @@ These findings tell us something about how the writing was produced. Whether it 
 
 **[How the Voynich page works](SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md)** · [Illustrated PDF, 20 pages](SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/Voynich_Final_Synthesis.pdf)
 
-Start with three appearances of the same sequence on a single line, then follow the evidence from the spacing of individual signs to the arrangement of whole sheets. The synthesis includes competing explanations, failed tests and five open questions.
+Start with three appearances of the same sequence on a single line, then follow the evidence from the spacing of individual signs to the arrangement of whole sheets. The synthesis includes competing explanations, failed tests and [five open questions](SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md#what-would-change-our-minds).
+
+## Find a study
+
+| I want to… | Start here |
+| --- | --- |
+| Follow a question | [Research by topic](00_AI_NAVIGATION/RESEARCH_BY_TOPIC.md) covers 13 subjects, from spaces to folded sheets. |
+| Check whether an idea was tested | [Failed hypotheses and unresolved tests](00_AI_NAVIGATION/FAILED_HYPOTHESES.md) explains 32 outcomes and what could change them. |
+| Check a published number | [Reproduction guide](00_AI_NAVIGATION/REPRODUCTION.md) starts with one CSV and three headline scores. |
+| Look up a term or study code | [Glossary](00_AI_NAVIGATION/GLOSSARY.md) explains manuscript references, transcriptions and measurements. |
+| Find another researcher’s work | [External research register](06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md) links 18 programmes and collections. |
+
+## Recent research notes
 
 **[What survives a line break?](SCIENTIFIC_REASSESSMENT/HANDMER_2026-12-29/README.md)** · 29 December 2026. The end of one line tells us little about the next opening. What about the opening of the line above? We compare our results with Casey Handmer’s findings and set out three questions for other researchers.
 

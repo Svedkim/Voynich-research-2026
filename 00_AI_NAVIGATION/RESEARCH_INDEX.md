@@ -4,6 +4,15 @@ Start with the [active corpus](../01_CANONICAL_CORPUS/CURRENT/README.md) for app
 
 [Machine register](RESEARCH_REGISTER.json) · [Publication procedure](PUBLICATION.md) · [Coverage audit](NAVIGATION_AUDIT_2026-12-17.md) · [Repository home](../README.md)
 
+## Reader guides
+
+| Record | Scope and status |
+| --- | --- |
+| [Research by topic](../00_AI_NAVIGATION/RESEARCH_BY_TOPIC.md) | Start with a question. Follow the evidence and limits across 13 topics, including related work by other researchers. [EXTERNAL RESEARCH REGISTER.md](../06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md) |
+| [Failed hypotheses and unresolved tests](../00_AI_NAVIGATION/FAILED_HYPOTHESES.md) | Search 32 entries by claim or study name. Distinguish unsupported predictions, insufficient evidence, failed measurements and proposals never run. |
+| [Reproducing a published result](../00_AI_NAVIGATION/REPRODUCTION.md) | Check the three pairing percentages from one public table. Find the ASTRA replay, numbered inputs, checksums and availability limits. |
+| [Glossary](../00_AI_NAVIGATION/GLOSSARY.md) | Folio and panel references, transcriptions, measurements, study names and archive terminology. |
+
 ## Current synthesis
 
 | Record | Scope and status |

@@ -3,6 +3,8 @@
 
 18 registered external research programmes or collections, including website and social media sources. Some use the same evidence. Scope: the existing computational-research library and the separately acquired VoynichDuctus dataset. Older papers, historical comparanda and unclassified literature are not a completed inventory of all external literature. The original [Swarm library index and tracking log](VOYNICH_SWARM/README.md) and all per-programme reviews remain intact. [Acquisition queue](ACQUISITION_QUEUE.md).
 
+[Research by topic](../00_AI_NAVIGATION/RESEARCH_BY_TOPIC.md) · [Full research index](../00_AI_NAVIGATION/RESEARCH_INDEX.md) · [Home](../README.md)
+
 ## Dated reviews
 
 - [29 December · BTTP1605 on pictures and word meanings](BTTP1605_REVIEW_2026-12-29/README.md). The tube labels, line endings and uncertain spaces explain why the proposed readings remain open.
