@@ -173,7 +173,7 @@
   },
   "external": {
     "files": 4,
-    "sha256": "7cffabbfc8fec27a22786e35c87f12321378a81c0923f7779a32205603db8588"
+    "sha256": "652ce4ad1d2ec82a8a742c4f5d68141e8dcc65e84d9729a64b09ce6df36c111e"
   },
   "external-papers-2026-12-26": {
     "files": 2,
@@ -514,6 +514,10 @@
   "release50": {
     "files": 14,
     "sha256": "8c21ddae3e4a6eef4c90ca0288e5f2a2b25ba02d56b82bba0814e1a6fe7ac42b"
+  },
+  "remotefox-review-2026-12-29": {
+    "files": 1,
+    "sha256": "d78bb63a82a7c4df0395a525752bfcd3d26265b1ed70cbcdb60d8ca2e0130635"
   },
   "review-02_03": {
     "files": 79,

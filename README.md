@@ -22,6 +22,8 @@ Start with three appearances of the same sequence on a single line, then follow 
 
 ## Recent research notes
 
+**[What changes as a Voynich line fills up?](06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md)** · 29 December 2026. RemoteFox reports that earlier tall signs help predict which tall sign appears later in Currier B. We examine I680 and the evidence for linking f57v with f66r. The investigation remains closed.
+
 **[What survives a line break?](SCIENTIFIC_REASSESSMENT/HANDMER_2026-12-29/README.md)** · 29 December 2026. The end of one line tells us little about the next opening. What about the opening of the line above? We compare our results with Casey Handmer’s findings and set out three questions for other researchers.
 
 **[Can five plants lead to five entries on the same page?](EXPLORATORY/2026-12-27_OXFORD_Q20/README.md)** An Oxford herbal shows how such an index can work. We tested whether the Voynich plant labels point to separate passages on the same side in Quire 20.
