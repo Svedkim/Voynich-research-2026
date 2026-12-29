@@ -2,19 +2,45 @@
 
 **29 December 2026 · Review of RemoteFox (Bystroushaak) · External evidence**
 
-**Update · 30 December 2026.** A closer examination of RemoteFox’s published experimental results led us to qualify our original assessment of I680. The [earlier assessment](https://github.com/Svedkim/Voynich-research-2026/blob/d3e384e17c109f549a04ba8fa1c8cf4fb0754f1b/06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md) remains available for comparison. No new experiments were conducted.
+**Update · 30 December 2026.** A closer examination of RemoteFox’s published experimental results led us to qualify our original assessment of I680. The [earlier assessment](https://github.com/Svedkim/Voynich-research-2026/blob/d3e384e17c109f549a04ba8fa1c8cf4fb0754f1b/06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md) remains available for comparison. Our team ran no new experiments.
 
 [External research register](../EXTERNAL_RESEARCH_REGISTER.md) · [Research index](../../00_AI_NAVIGATION/RESEARCH_INDEX.md) · [Final synthesis](../../SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md) · [Home](../../README.md)
 
-**What does RemoteFox add?** In Currier B, the share of `t` among groups with `k` or `t` tends to rise as the line progresses. Our first assessment gave too much weight to the number of earlier groups containing tall signs. At the same group position, the extra association with those signs weakens and changes direction in stricter comparisons. The sequence `ee` shows a more consistent contrast.
+**[Reviewer verdict · 30 December 2026](#reviewer-verdict-on-i680)** · RemoteFox’s team revised I680. The share of `t` relative to `k` rises along the line in both Currier A and B. In B the extra association with earlier tall signs is clearest for the preceding group. For `ee` it reaches further back.
 
 **Confidence and alternatives.** We have moderate confidence in the reported trend along the line and in the descriptive `ee` contrast. Confidence is low that counting earlier tall signs explains the choice of `t` over `k`. The preceding group, writing conventions and available room could all contribute. The published comparisons leave the physical position of the pen unresolved.
 
 **Disposition.** Review completed using existing reports, numerical output and code. We ran no new manuscript analysis. The function of f57v and the meaning of the text remain unanswered. The investigation stays closed with no active experiments, parked assignments or scheduled watch.
 
+## Reviewer verdict on I680
+
+**30 December 2026 · External recount.** RemoteFox’s team went back to the transcription after [our revised assessment](https://github.com/Svedkim/Voynich-research-2026/blob/9df8609c612f88b4f0d36ff8cd3fba602ef04288/06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md). Their [reply in issue #21](https://github.com/Bystroushaak/lets_crack_voynich/issues/21#issuecomment-8203583419) accepts the objection about position and retains the `ee` finding in Currier B. The [amended register](https://github.com/Bystroushaak/lets_crack_voynich/blob/3f35e5d1cdcb132820bbc33b09da6be0ab832927/docs/fakta/fakta.toml#L7474-L7479) credits Kim Svedberg with the words “Narrowed on 30 Dec 2026 after issue #21 (Svedberg)”. The team’s [report and replay instructions](https://github.com/Bystroushaak/lets_crack_voynich/blob/3f35e5d1cdcb132820bbc33b09da6be0ab832927/data/results/2026-12-30_i680_place_or_gallows/README.md) also credit their earlier internal review of PR #20 with identifying the same limitation. The reply reports related updates to B2, I96, I388 and the reading pages.
+
+**What changed?** Each earlier group either contains a tall sign (a *gallows*) or lacks one. Those two **counts** add up to the number of preceding groups. At a given position, exchanging one kind for the other tests the **difference between their slopes**. The earlier estimates still describe the fitted data. They gave insufficient grounds to dismiss position.
+
+- Among groups whose first gallows is `k` or `t`, the share of `t` rose by an estimated **2.06 percentage points per group in Currier B and 1.74 in A**. The recount corrects the earlier exclusion of A. In B, a gallows in the immediately preceding group adds information beyond position. A simple rule using position and that neighbour fitted the reported comparisons better than a running count alone.
+- Among groups containing a gallows in B, the fitted probability of `ee` at a fixed position fell by **3.73 points** per earlier gallows group replacing one without a gallows (IT reading **3.89 points**). Our estimates from M62 were 3.68 and 3.91 points lower. The agreement is close despite different selection rules. Both teams used evidence from the same manuscript.
+
+### How far back does the association reach?
+
+The reviewer’s [headline comparison](https://github.com/Bystroushaak/lets_crack_voynich/blob/3f35e5d1cdcb132820bbc33b09da6be0ab832927/data/results/2026-12-30_i680_place_or_gallows/place_or_gallows_run.txt#L352-L370) gives **+3.64** points for `t` and **−4.32** for `ee` when the preceding group contains a gallows, adjusting for a linear trend in position. To compare near and distant groups on equal terms, the table below uses the [model that fits both together](https://github.com/Bystroushaak/lets_crack_voynich/blob/3f35e5d1cdcb132820bbc33b09da6be0ab832927/data/results/2026-12-30_i680_place_or_gallows/place_or_gallows.py#L98-L119), allowing each position its own baseline.
+
+| Currier B, RemoteFox’s reading | Share of `t` | Probability of `ee` |
+| --- | ---: | ---: |
+| Immediately preceding group contains a gallows | +3.97 points | −5.74 points |
+| Per additional gallows group two or more positions back | +0.60 points | −2.80 points |
+
+The [`t` output](https://github.com/Bystroushaak/lets_crack_voynich/blob/3f35e5d1cdcb132820bbc33b09da6be0ab832927/data/results/2026-12-30_i680_place_or_gallows/place_or_gallows_run.txt#L22-L32) shows little evidence of a more distant association (z = +0.5). The [`ee` output](https://github.com/Bystroushaak/lets_crack_voynich/blob/3f35e5d1cdcb132820bbc33b09da6be0ab832927/data/results/2026-12-30_i680_place_or_gallows/place_or_gallows_run.txt#L62-L72) retains one (z = −3.1). The IT reading gives the same pattern for the more distant groups ([+0.54](https://github.com/Bystroushaak/lets_crack_voynich/blob/3f35e5d1cdcb132820bbc33b09da6be0ab832927/data/results/2026-12-30_i680_place_or_gallows/place_or_gallows_run.txt#L186-L196) and [−3.04](https://github.com/Bystroushaak/lets_crack_voynich/blob/3f35e5d1cdcb132820bbc33b09da6be0ab832927/data/results/2026-12-30_i680_place_or_gallows/place_or_gallows_run.txt#L226-L236) points). In A, the reviewer found evidence for the immediate `ee` association only.
+
+**Our interpretation.** The two patterns may have different explanations. A link to more distant groups does not establish that a scribe kept a count. Local writing habits could carry information across several groups, and the recount did not separate B by hand or section.
+
+**Space remains an open question.** In B the reviewer could not separate group position from the number of signs already written. In the issue reply, the reviewer reported that all eight comparisons across drawings pointed in the same direction, but none exceeded z = 1.9. The team measured signs, leaving physical distance in millimetres and usable room before a margin or drawing unresolved. No follow-up was commissioned.
+
 <a id="i680--earlier-tall-signs-matter-in-currier-b"></a>
 
 ## I680 · How far along the line, or what came before?
+
+**Our assessment before the recount.** In Currier B, the share of `t` among groups with `k` or `t` tends to rise as the line progresses. Our first assessment gave too much weight to the number of earlier groups containing tall signs. At the same group position, the extra association with those signs weakens and changes direction in stricter comparisons. The sequence `ee` shows a more consistent contrast.
 
 Currier A and B are statistical varieties of the writing. The letters are transcription labels. A *gallows* is a tall sign represented by `k`, `t`, `p` or `f`. Each earlier group counts once, according to whether it contains any gallows. The [M61](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/machine.py#L118-L133) and [M62](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/data/results/2026-12-24_lab_m62_gallows_clock_mechanism/machine.py#L258-L324) comparisons below examine later groups whose only gallows type is `k` or `t`.
 
@@ -55,7 +81,7 @@ Here the outcome is whether the eligible group contains `ee` anywhere. In M61, n
 
 At the same group position, the first row implies a **3.68-point lower fitted probability of `ee` in ZL** when one earlier group with a gallows replaces one without. IT gives 3.91 points lower. The two transcriptions describe the same manuscript.
 
-[RemoteFox’s I680 record](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/docs/fakta/fakta.toml#L7473-L7479) adds an important limit. Models drawing each group from the one just before it reproduce much of the positive `ee` slope and part of the negative slope in a related recount. The recount includes a broader set of gallows groups. The contrast survives the specific M62 checks above, but local relationships could explain part of it. The evidence does not establish a running count, a conscious scribal rule or a device. The present judgment concerns Currier B.
+[RemoteFox’s earlier I680 record](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/docs/fakta/fakta.toml#L7473-L7479) adds an important limit. Models drawing each group from the one just before it reproduce much of the positive `ee` slope and part of the negative slope in a related recount. The recount includes a broader set of gallows groups. The contrast survives the specific M62 checks above, but local relationships could explain part of it. The evidence does not establish a running count, a conscious scribal rule or a device. The present judgment concerns Currier B.
 
 ### Does the space remaining on the parchment matter?
 
@@ -105,5 +131,5 @@ The same standard should apply to competing explanations. One [generator without
 ## Sources and scope
 
 - RemoteFox (Bystroushaak), [Notes on AI-assisted Voynich research 2026-12](https://x.com/bystroushaak/status/2138015951190921461), 29 December 2026. We read an archived copy with the illustrations. Its archival note records two minor textual variants. The article and images remain with their sources.
-- [RemoteFox’s repository at the revision reviewed](https://github.com/Bystroushaak/lets_crack_voynich/tree/5c630b8cee8dccd508fd168df6de18a02e2a2119). The linked measurements are external reports. This review supplements the December 13 archive entry and leaves its original revision intact.
+- [RemoteFox’s repository at the time of our initial review](https://github.com/Bystroushaak/lets_crack_voynich/tree/5c630b8cee8dccd508fd168df6de18a02e2a2119). The linked measurements are external reports. This review supplements the December 13 archive entry and leaves its original revision intact.
 - Assessment by Kim Svedberg’s Voynich project with ChatGPT and Grokbot (xAI Grok). The objections above are our commentary. [Investigation status](../../00_AI_NAVIGATION/SENIOR_DECISIONS/README.md).

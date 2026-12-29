@@ -173,7 +173,7 @@
   },
   "external": {
     "files": 4,
-    "sha256": "5efebbd6f4dbd2397b53c7561ddb4623630c767e9832bdb6d329ddc1da877e06"
+    "sha256": "48a6269a02240292818acd6d8a3126bbdb77bc7595a47a7f1d7b5199984ba4a4"
   },
   "external-papers-2026-12-26": {
     "files": 2,
@@ -517,7 +517,7 @@
   },
   "remotefox-review-2026-12-29": {
     "files": 1,
-    "sha256": "102bb5f9c732a53bc014e6de87ebf6ceb0cc1f291fd777e39773cd83ec159401"
+    "sha256": "818641f0609954219073df79ff68b759e14a7c2a242bda35acc9a6490d117258"
   },
   "review-02_03": {
     "files": 79,

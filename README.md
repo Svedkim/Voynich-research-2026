@@ -22,7 +22,7 @@ Start with three appearances of the same sequence on a single line, then follow 
 
 ## Recent research notes
 
-**[What changes as a Voynich line fills up?](06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md)** · 29 December 2026, revised 30 December 2026. In Currier B, the share of `t` relative to `k` tends to rise along a line. At the same group position, earlier tall signs show a more consistent association with `ee` than with the choice of `t` or `k`. We also consider the space left before a margin or drawing and the proposed link between f57v and f66r. The investigation remains closed.
+**[What changes as a Voynich line fills up?](06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md)** · 30 December 2026. RemoteFox’s team revised I680 after our review. The share of `t` relative to `k` rises along the line in both Currier A and B. In B the link with earlier tall signs extends beyond the preceding group for `ee`. The investigation remains closed.
 
 **[What survives a line break?](SCIENTIFIC_REASSESSMENT/HANDMER_2026-12-29/README.md)** · 29 December 2026. The end of one line tells us little about the next opening. What about the opening of the line above? We compare our results with Casey Handmer’s findings and set out three questions for other researchers.
 
