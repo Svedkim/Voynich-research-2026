@@ -2,28 +2,68 @@
 
 **29 December 2026 · Review of RemoteFox (Bystroushaak) · External evidence**
 
+**Update · 30 December 2026.** A closer examination of RemoteFox’s published experimental results led us to qualify our original assessment of I680. The [earlier assessment](https://github.com/Svedkim/Voynich-research-2026/blob/d3e384e17c109f549a04ba8fa1c8cf4fb0754f1b/06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md) remains available for comparison. No new experiments were conducted.
+
 [External research register](../EXTERNAL_RESEARCH_REGISTER.md) · [Research index](../../00_AI_NAVIGATION/RESEARCH_INDEX.md) · [Final synthesis](../../SCIENTIFIC_REASSESSMENT/FINAL_SYNTHESIS/README.md) · [Home](../../README.md)
 
-**What does RemoteFox add?** His strongest contribution here is a distinction between how far a scribe has progressed along a line and what the scribe has already written. In one variety of Voynich writing, the number of earlier groups with tall signs helps predict which tall sign appears later. The result sharpens our account of line structure. It leaves the purpose of the diagram on f57v open.
+**What does RemoteFox add?** In Currier B, the share of `t` among groups with `k` or `t` tends to rise as the line progresses. Our first assessment gave too much weight to the number of earlier groups containing tall signs. At the same group position, the extra association with those signs weakens and changes direction in stricter comparisons. The sequence `ee` shows a more consistent contrast.
 
-**Confidence and alternatives.** We have moderate confidence in the reported association within Currier B. It recurs across readings and counting conventions, all based on the same manuscript. We have low confidence in any particular explanation. Practised writing conventions or the organisation of the material could also produce changes along a line. A contemporary example showing how a reader used a comparable diagram with accompanying text would carry more weight than another visual resemblance.
+**Confidence and alternatives.** We have moderate confidence in the reported trend along the line and in the descriptive `ee` contrast. Confidence is low that counting earlier tall signs explains the choice of `t` over `k`. The preceding group, writing conventions and available room could all contribute. The published comparisons leave the physical position of the pen unresolved.
 
-**Disposition.** Review completed. The function of f57v and the meaning of the text remain unanswered. We checked published records without rerunning the experiments. The investigation remains closed, with no new experiment, assignment or scheduled watch.
+**Disposition.** Review completed using existing reports, numerical output and code. We ran no new manuscript analysis. The function of f57v and the meaning of the text remain unanswered. The investigation stays closed with no active experiments, parked assignments or scheduled watch.
 
-## I680 · Earlier tall signs matter in Currier B
+<a id="i680--earlier-tall-signs-matter-in-currier-b"></a>
 
-The letters below are transcription labels. A *gallows* is a tall sign represented here by `k`, `t`, `p` or `f`. Currier A and B are two statistical varieties of the writing.
+## I680 · How far along the line, or what came before?
 
-Imagine two groups equally far along their respective lines. In one line, several earlier groups contain gallows. In the other, few do. Among groups whose first gallows is either `k` or `t`, RemoteFox finds a higher share of `t` in the first situation.
+Currier A and B are statistical varieties of the writing. The letters are transcription labels. A *gallows* is a tall sign represented by `k`, `t`, `p` or `f`. Each earlier group counts once, according to whether it contains any gallows. The [M61](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/machine.py#L118-L133) and [M62](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/data/results/2026-12-24_lab_m62_gallows_clock_mechanism/machine.py#L258-L324) comparisons below examine later groups whose only gallows type is `k` or `t`.
 
-| Earlier group on the same line | Estimated change in the share of `t` per additional group |
-| --- | ---: |
-| Contains a gallows | +2.80 percentage points |
-| Contains no gallows | +0.79 percentage points |
+Consider the seventh group on two lines. Six groups precede it in each case. If one more of those six contains a gallows, one fewer lacks one. **At a fixed group position, the comparison is the difference between the two slopes.** A positive slope for the gallows count alone can also reflect ordinary progress along a line.
 
-The [29 December recount](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/data/results/2026-12-29_wheel_agent_recounts/README.md#L1) compares positions within lines of at least four groups. The first and last groups are excluded as outcomes, but the first counts towards the earlier history. The analysis fits both counts together and allows each line its own average. The slopes describe an association across observations. They do not imply a fixed increment at every step.
+The [29 December recount](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/data/results/2026-12-29_wheel_agent_recounts/README.md) estimates +2.80 percentage points per earlier group with a gallows and +0.79 per other group. The implied difference is +2.01 points. The recount classifies groups by their first gallows. The laboratory tables use narrower selection rules, so we compare models within each report.
 
-[Record I680](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/docs/fakta/fakta.toml#L7473-L7479) gives +2.84 and +0.76 points under the earlier inclusion rules. A second transcription gives +2.75 and +1.08. An association remains when the immediately preceding group is omitted from the history. RemoteFox reports no corresponding result in Currier A. His notes also flag a different pattern just before drawings and only weak evidence of continuity in the choice of `k` or `t` across lines. These limits matter for any claim about the whole book.
+### The choice between t and k
+
+In [M61, table 2](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/run.txt#L14-L22), the authors shuffled outcomes within each line 300 times. For the gallows slope alone, no shuffle reached the observed magnitude in either transcription under either edge rule. For the **difference** between slopes, the result was more sensitive to which groups were retained.
+
+| Groups excluded as outcomes at each end | ZL shuffles matching or exceeding the absolute difference | IT shuffles matching or exceeding the absolute difference |
+| --- | ---: | ---: |
+| One | 4 of 300 | 19 of 300 |
+| Two | 34 of 300 | 59 of 300 |
+
+[The shuffle code](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/data/results/2026-12-24_lab_m61_gallows_clock_within_line_audit/machine.py#L172-L221) tests both quantities separately. Shuffling removes ordinary progression too. It cannot by itself distinguish every positional explanation. The stricter comparison also has fewer observations.
+
+[M62, tables 1 and 2](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/data/results/2026-12-24_lab_m62_gallows_clock_mechanism/run.txt#L10-L41) and [table 2B](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/data/results/2026-12-24_lab_m62_gallows_clock_mechanism/run.txt#L54-L71) let us compare the estimates directly. Entries are percentage points per earlier group. A contrast is the first slope minus the second, calculated from the displayed values.
+
+| Currier B sample and model | ZL with gallows | ZL without | ZL contrast | IT contrast |
+| --- | ---: | ---: | ---: | ---: |
+| Exclude one at each end, counts only | +2.76 | +0.67 | +2.09 | +1.75 |
+| Same edges, additional controls | +2.45 | +1.68 | +0.77 | +0.51 |
+| Exclude two at each end, additional controls | +1.66 | +1.94 | −0.28 | −0.54 |
+| Also omit paragraph-opening lines | +1.08 | +1.71 | −0.63 | −1.45 |
+
+The fuller model accounts for features of the immediately preceding group and whether the current group is the first or last with a gallows. Both slopes generally stay positive. Their ordering reverses in the stricter interior samples. That makes a special advantage for earlier gallows fragile. The tables do not establish a statistically reliable effect in the opposite direction. Changing the sample also changes which lines can contribute.
+
+### The ee finding
+
+Here the outcome is whether the eligible group contains `ee` anywhere. In M61, none of the 300 shuffles matched the absolute difference between the two slopes in either transcription under either edge rule. In M62 the slopes still point in opposite directions after adjustment.
+
+| M62, exclude two at each end | ZL with gallows | ZL without | IT with gallows | IT without |
+| --- | ---: | ---: | ---: | ---: |
+| All qualifying lines | −1.99 | +1.69 | −2.02 | +1.89 |
+| Omit paragraph-opening lines | −1.86 | +1.83 | −1.72 | +1.87 |
+
+At the same group position, the first row implies a **3.68-point lower fitted probability of `ee` in ZL** when one earlier group with a gallows replaces one without. IT gives 3.91 points lower. The two transcriptions describe the same manuscript.
+
+[RemoteFox’s I680 record](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/docs/fakta/fakta.toml#L7473-L7479) adds an important limit. Models drawing each group from the one just before it reproduce much of the positive `ee` slope and part of the negative slope in a related recount. The recount includes a broader set of gallows groups. The contrast survives the specific M62 checks above, but local relationships could explain part of it. The evidence does not establish a running count, a conscious scribal rule or a device. The present judgment concerns Currier B.
+
+### Does the space remaining on the parchment matter?
+
+Six short groups and narrow gaps can leave much more room than six long groups and wide gaps. A drawing can bring the next obstacle closer still. Group number, earlier gallows count, distance travelled from the start and usable space remaining before the next obstacle can therefore differ.
+
+Our [earlier study of 1,177 continuing lines](../../EXPLORATORY/2026-12-26_KUMMERVOLD_LINE_ENDINGS/README.md) found shorter final groups where less room remained. Curled endings peaked in the middle third of available room. That comparison concerned **final groups**. It did not measure `t`, `k` or `ee` in the line interior.
+
+The physical explanation remains open. Evidence that the contrast persisted at comparable group positions, distances from the start and remaining widths measured before the current group would make a simple space explanation less persuasive. The published I680 tables do not supply that comparison. This is a limit on interpretation, with no follow-up assigned.
 
 ## What agrees with our work, and what needs qualification?
 
@@ -60,7 +100,7 @@ RemoteFox reports 1,033 experiments across several approaches. That total cannot
 
 The same standard should apply to competing explanations. One [generator without a message](https://github.com/Bystroushaak/lets_crack_voynich/blob/5c630b8cee8dccd508fd168df6de18a02e2a2119/docs/FACTS.md#L97) met 19–21 of 21 criteria after tuning but missed features outside that set, including line endings. That failure limits the particular generator. Likewise, the absence of a reproducible reading limits the proposed devices. Neither result settles an entire family of explanations. Comparisons with ordinary language also leave specialised notation, abbreviation, classification and image-dependent instructions open.
 
-**Three claims deserve separate judgments.** Surviving medieval instruments establish that people used rotating wheels. The arrangement on f57v makes comparison with one reasonable. Establishing that such a device produced the manuscript for concealment would require evidence of its use. A reference chart or a conventional way of forming groups remains plausible. We cannot choose reliably between those functions. The clearest gain from this review is I680, which remains informative whatever the diagram meant.
+**Three claims deserve separate judgments.** Surviving medieval instruments establish that people used rotating wheels. The arrangement on f57v makes comparison with one reasonable. Establishing that such a device produced the manuscript for concealment would require evidence of its use. A reference chart or a conventional way of forming groups remains plausible. We cannot choose reliably between those functions. I680 remains useful whatever the diagram meant. The strongest surviving distinction in these comparisons concerns `ee`.
 
 ## Sources and scope
 
