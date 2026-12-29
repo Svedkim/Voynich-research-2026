@@ -1,0 +1,3 @@
+# These two published inputs are verified by byte-level SHA-256 checks.
+/03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/01-lines.jsonl -text
+/03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/02-types.csv -text

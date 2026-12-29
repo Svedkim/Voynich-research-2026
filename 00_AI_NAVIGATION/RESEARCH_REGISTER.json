@@ -23,8 +23,21 @@
       "id": "reader-reproduction",
       "section": "Reader guides",
       "title": "Reproducing a published result",
-      "status": "Check the three pairing percentages from one public table. Find the ASTRA replay, numbered inputs, checksums and availability limits.",
+      "status": "Prepare four numbered inputs, verify eight output tables and follow the full study instructions. Includes the separate ASTRA replay.",
       "path": "00_AI_NAVIGATION/REPRODUCTION.md"
+    },
+    {
+      "id": "step4a-step4b-reproduction-inputs",
+      "section": "Reader guides",
+      "title": "Step 4A and Step 4B · Line records and token types",
+      "status": "3,986 lines, 32,052 occurrences and 8,046 distinct spellings. Original bytes, field definitions, credits and checksums.",
+      "path": "03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/README.md",
+      "scope": "03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/",
+      "related": [
+        "03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/01-lines.jsonl",
+        "03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/02-types.csv",
+        "03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/SHA256SUMS"
+      ]
     },
     {
       "id": "reader-glossary",

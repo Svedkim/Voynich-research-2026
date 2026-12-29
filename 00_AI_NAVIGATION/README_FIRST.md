@@ -80,6 +80,8 @@ Fourteen procedures are complete. The 49 dated question updates cover 16 rows in
 
 ## Source access
 
+The [Step 4A and Step 4B inputs](../03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/README.md) contain the numbered line records and token types. Follow the [preparation instructions](REPRODUCTION.md#which-files-do-the-two-v90-studies-require) to combine them with the archived transcription and parser.
+
 [Source locations](SOURCE_LOCATIONS.md) records the original source inventory, graphical consolidation and routes to native evidence. Consult it before treating a missing GitHub path as missing evidence.
 
 ## Scientific reading

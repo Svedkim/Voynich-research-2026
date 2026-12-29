@@ -4,6 +4,10 @@
 
 Start with the study report for the question and results. Use the table below if you want to repeat a calculation or inspect an original image. Some experiments used a larger working collection than this public edition distributes. The public edition preserves the scientific conclusions, including negative and inconclusive results.
 
+## Included manuscript tables
+
+The [Step 4A line records and Step 4B token types](03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/README.md) are available with [checksums](03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/SHA256SUMS). The [credits and reuse notes](03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/README.md#sources-and-reuse) distinguish the CC0 transcription from the project’s derived data and the underlying classification methods.
+
 ## What to obtain separately
 
 | Study | Original source and what to compare |

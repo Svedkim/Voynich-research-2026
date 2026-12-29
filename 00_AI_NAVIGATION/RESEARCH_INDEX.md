@@ -10,7 +10,8 @@ Start with the [active corpus](../01_CANONICAL_CORPUS/CURRENT/README.md) for app
 | --- | --- |
 | [Research by topic](../00_AI_NAVIGATION/RESEARCH_BY_TOPIC.md) | Start with a question. Follow the evidence and limits across 13 topics, including related work by other researchers. [EXTERNAL RESEARCH REGISTER.md](../06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md) |
 | [Failed hypotheses and unresolved tests](../00_AI_NAVIGATION/FAILED_HYPOTHESES.md) | Search 32 entries by claim or study name. Distinguish unsupported predictions, insufficient evidence, failed measurements and proposals never run. |
-| [Reproducing a published result](../00_AI_NAVIGATION/REPRODUCTION.md) | Check the three pairing percentages from one public table. Find the ASTRA replay, numbered inputs, checksums and availability limits. |
+| [Reproducing a published result](../00_AI_NAVIGATION/REPRODUCTION.md) | Prepare four numbered inputs, verify eight output tables and follow the full study instructions. Includes the separate ASTRA replay. |
+| [Step 4A and Step 4B · Line records and token types](../03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/README.md) | 3,986 lines, 32,052 occurrences and 8,046 distinct spellings. Original bytes, field definitions, credits and checksums. [01-lines.jsonl](../03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/01-lines.jsonl) · [02-types.csv](../03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/02-types.csv) · [SHA256SUMS](../03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/SHA256SUMS) |
 | [Glossary](../00_AI_NAVIGATION/GLOSSARY.md) | Folio and panel references, transcriptions, measurements, study names and archive terminology. |
 
 ## Current synthesis

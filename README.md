@@ -16,7 +16,7 @@ Start with three appearances of the same sequence on a single line, then follow 
 | --- | --- |
 | Follow a question | [Research by topic](00_AI_NAVIGATION/RESEARCH_BY_TOPIC.md) covers 13 subjects, from spaces to folded sheets. |
 | Check whether an idea was tested | [Failed hypotheses and unresolved tests](00_AI_NAVIGATION/FAILED_HYPOTHESES.md) explains 32 outcomes and what could change them. |
-| Check a published number | [Reproduction guide](00_AI_NAVIGATION/REPRODUCTION.md) starts with one CSV and three headline scores. |
+| Check a published number | [Reproduction guide](00_AI_NAVIGATION/REPRODUCTION.md) · [Step 4A and 4B datasets and checksums](03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/README.md) |
 | Look up a term or study code | [Glossary](00_AI_NAVIGATION/GLOSSARY.md) explains manuscript references, transcriptions and measurements. |
 | Find another researcher’s work | [External research register](06_EXTERNAL_LITERATURE/EXTERNAL_RESEARCH_REGISTER.md) links 18 programmes and collections. |
 
@@ -222,6 +222,8 @@ The following credits describe how we used or consulted each source. We thank al
 | Liudmila Rozanova and Alexander Temerev · [lrozanova/voynich-units](https://github.com/lrozanova/voynich-units) | Measurements of the gaps between signs used in our [review of uncertain spaces](SCIENTIFIC_QUESTION_RECONCILIATION/03_SCIENTIFIC_RECOVERY/1-03_Uncertain_Separators/sources.md). |
 
 ### Images, transcriptions and methods
+
+The [Step 4A and 4B tables](03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/README.md#sources-and-reuse) use the Zandbergen–Landini transcription, René Zandbergen’s extended page classifications, Prescott Currier’s textual varieties and Lisa Fagin Davis’s scribal-hand assignments. The token analyses draw on work by Jorge Stolfi and Massimiliano Zattera.
 
 | Researchers and repositories | Contribution to this project |
 |---|---|

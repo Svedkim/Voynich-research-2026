@@ -2,7 +2,7 @@
 
 [Research by topic](RESEARCH_BY_TOPIC.md) · [Glossary](GLOSSARY.md) · [Failed hypotheses](FAILED_HYPOTHESES.md) · [Research index](RESEARCH_INDEX.md) · [Home](../README.md)
 
-**Start with the sheet totals below.** You can check the reported drop in pairing accuracy at a line break with one public CSV and Python 3. A separate ASTRA comparison has a complete replay route using the public transcription pack. Regenerating the original Grey Mass and Boundary studies from scratch requires additional input files.
+**Start with the sheet totals below.** You can check the reported drop in pairing accuracy at a line break with one public CSV and Python 3. A separate ASTRA comparison has a complete replay route using the public transcription pack. The [Step 4A and Step 4B tables](../03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/README.md) are included for the Grey Mass and Boundary and Interior studies. The full Grey Mass comparison panel also requires external texts.
 
 **Planning a blinded replication?** Read the [blinding notice](../README.md#explore-the-research-and-evidence) before browsing the graphical archives. Leave the BGT-1 evidence packages and answer keys unopened. The examples below do not require them.
 
@@ -56,24 +56,72 @@ Each program looks in a single input directory. Use exactly one file per require
 
 | Working filename | Purpose and availability | SHA-256 |
 | --- | --- | --- |
-| `01-lines.jsonl` | Step 4A v0.6 line records. Both studies. No verified standalone public copy. | `1232410bef6548f78408f19b5068621be9eb970683b810be2299f6deb739de9b` |
-| `02-types.csv` | Step 4B v0.7 token types. Grey Mass only. No verified standalone public copy. | `d36b27bfe4536775a4550c5db71899573ee484148c28cf943c5ba3a1ebddee9a` |
+| `01-lines.jsonl` | [Step 4A v0.6 line records](../03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/01-lines.jsonl). Both studies. | `1232410bef6548f78408f19b5068621be9eb970683b810be2299f6deb739de9b` |
+| `02-types.csv` | [Step 4B v0.7 token types](../03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/02-types.csv). Grey Mass only. | `d36b27bfe4536775a4550c5db71899573ee484148c28cf943c5ba3a1ebddee9a` |
 | `04-pack.txt` | [Transliteration corpus pack v1](../GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/voynich_transliteration_corpus_pack_v1.txt). Both studies. | `8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52` |
 | `05-parser.py` | [Archived IVTFF parser](../GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE/parse_ivtff%25281%2529.py). Both full studies. | `c06aa81fa1a41c8d716e5da0653013b568a00ca9ae17a4be4e7f1bfac612fe85` |
 
-The [historical inventory](SOURCE_LOCATIONS.md#dropbox-primary-manuscript-data-and-deferred-migration) identifies 01 and 02 as `voynich_step4a_line_records_v0.6.jsonl` and `voynich_step4b_token_types_v0.7.csv`. Neither digest occurs as a standalone entry in the [public manifest](PUBLIC_EDITION.sha256). The inventory is a provenance record. It supplies no download for these two tables. An embedded copy would need a verified extraction route and matching digest before it could fill the gap. The scripts use derived information such as drawing boundaries and token classifications. Renaming a raw transcription cannot restore those fields.
+The [historical inventory](SOURCE_LOCATIONS.md#dropbox-primary-manuscript-data-and-deferred-migration) records the original names. The [dataset guide](../03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS/README.md) describes the fields, derivation and credits. These two files now ship with the public edition. Neither study needs the 03 coordinate file.
 
-The parser under `03_MANUSCRIPT_SOURCE_DATA` has a different digest. Use the archived copy below. The percent signs in its local filename are literal.
+Run this in Bash from the root of a clean Git checkout. Keep the shell open for the commands below. Git reads the archived pack and parser directly from the revision so checkout settings cannot alter their line endings. The percent signs in the parser path are literal. The parser under `03_MANUSCRIPT_SOURCE_DATA` has a different digest.
 
 ```bash
 archive=GRAPHICAL_RESEARCH/05_EVA_COMPARISON/00_SOURCE_ARCHIVE
+tables=03_MANUSCRIPT_SOURCE_DATA/REPRODUCTION_INPUTS
 src=$(mktemp -d) &&
-cp "$archive/voynich_transliteration_corpus_pack_v1.txt" "$src/04-pack.txt" &&
-cp "$archive/parse_ivtff%281%29.py" "$src/05-parser.py" &&
-sha256sum "$src"/*
+cp "$tables/01-lines.jsonl" "$tables/02-types.csv" "$src/" &&
+git show "HEAD:$archive/voynich_transliteration_corpus_pack_v1.txt" > "$src/04-pack.txt" &&
+git show "HEAD:$archive/parse_ivtff%281%29.py" > "$src/05-parser.py" &&
+python3 - "$src" <<'PYTHON'
+from pathlib import Path
+import hashlib, sys
+folder = Path(sys.argv[1])
+expected = {
+    "01-lines.jsonl": "1232410bef6548f78408f19b5068621be9eb970683b810be2299f6deb739de9b",
+    "02-types.csv": "d36b27bfe4536775a4550c5db71899573ee484148c28cf943c5ba3a1ebddee9a",
+    "04-pack.txt": "8f29fb61c74bb192e6efffd9b7e80338d4245bc71692ebc6b24891f1dedd6f52",
+    "05-parser.py": "c06aa81fa1a41c8d716e5da0653013b568a00ca9ae17a4be4e7f1bfac612fe85",
+}
+for name, digest in expected.items():
+    if hashlib.sha256((folder / name).read_bytes()).hexdigest() != digest:
+        raise SystemExit(f"Checksum mismatch for {name}")
+    print(name, "OK")
+print("Prepared inputs in", folder)
+PYTHON
 ```
 
-If you already have the matching 01 or 02 file, copy it into the same directory under the working filename and compare `sha256sum "$src"/*` with the table. On systems without GNU `sha256sum`, use `shasum -a 256`. Neither study requires a 03 coordinate file.
+If you downloaded a ZIP instead, copy the two tables and the archived pack and parser to an empty directory under the four working filenames above. Set `src` to its absolute path and run the Python block starting at `python3 - "$src"`. Proceed only if all four checks pass.
+
+### Two checks using the included tables
+
+The following commands keep generated files in a temporary directory. The [Grey Mass levels script](../SCIENTIFIC_REASSESSMENT/GREY_MASS_INVESTIGATION_v9.0/levels/Levels.py) uses inputs 01, 02 and 04. The [boundary script](../SCIENTIFIC_REASSESSMENT/BOUNDARY_AND_INTERIOR_INVESTIGATION_v9.0/detail/boundaries.py) uses 01 and 04 and requires NumPy. The published comparison used NumPy 2.3.5.
+
+```bash
+levels=SCIENTIFIC_REASSESSMENT/GREY_MASS_INVESTIGATION_v9.0/levels
+detail=SCIENTIFIC_REASSESSMENT/BOUNDARY_AND_INTERIOR_INVESTIGATION_v9.0/detail
+out=$(mktemp -d) &&
+cp "$levels/Levels.py" "$out/" &&
+python3 "$out/Levels.py" "$src" &&
+OPENBLAS_NUM_THREADS=1 python3 "$detail/boundaries.py" "$src" "$out" &&
+python3 - "$out" "$levels" "$detail" <<'PYTHON'
+from pathlib import Path
+import hashlib, sys
+out, levels, detail = map(Path, sys.argv[1:])
+manifest = Path("00_AI_NAVIGATION/PUBLIC_EDITION.sha256").read_text(encoding="utf-8")
+checks = {line[66:]: line[:64] for line in manifest.splitlines()}
+files = [levels / name for name in ("FixedStarts.csv", "Levels.csv", "RepeatedSpans.csv",
+                                    "SearchScope.csv", "Singletons.csv", "StarCoverage.csv")]
+files.extend([detail / "BoundaryScores.csv", detail / "BoundarySheets.csv"])
+for path in files:
+    if hashlib.sha256((out / path.name).read_bytes()).hexdigest() != checks[path.as_posix()]:
+        raise SystemExit(f"Output differs from the published file: {path.name}")
+    print(path.name, "OK")
+PYTHON
+```
+
+All eight output files matched the [public checksums](PUBLIC_EDITION.sha256) in the release check. This verifies two parts of the studies. The remaining analyses and comparison texts have their own instructions below.
+
+### Full study instructions
 
 | Goal | Inputs | Instructions |
 | --- | --- | --- |
