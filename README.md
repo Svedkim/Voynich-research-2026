@@ -22,6 +22,8 @@ Start with three appearances of the same sequence on a single line, then follow 
 
 ## Recent research notes
 
+**[Do independent projects agree that Voynich lines reset?](SCIENTIFIC_REASSESSMENT/LINE_RESET_CONVERGENCE_2026-12-30/README.md)** · 30 December 2026. Six projects, using different methods, find that neighbouring groups are linked within a line and that the link weakens at line breaks. We set out what this agreement does and does not rule out, and what new evidence would justify reopening. The investigation remains paused.
+
 **[What changes as a Voynich line fills up?](06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md)** · 30 December 2026. RemoteFox’s team revised I680 after our review. The share of `t` relative to `k` rises along the line in both Currier A and B. In B the link with earlier tall signs extends beyond the preceding group for `ee`. The investigation remains closed.
 
 **[What survives a line break?](SCIENTIFIC_REASSESSMENT/HANDMER_2026-12-29/README.md)** · 29 December 2026. The end of one line tells us little about the next opening. What about the opening of the line above? We compare our results with Casey Handmer’s findings and set out three questions for other researchers.
