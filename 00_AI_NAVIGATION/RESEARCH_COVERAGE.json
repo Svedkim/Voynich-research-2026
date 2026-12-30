@@ -279,6 +279,10 @@
     "files": 14,
     "sha256": "70176e131161dd9548b49b288fb4453cb216d735ec1a6eaf74f6389f84bfef02"
   },
+  "line-reset-convergence-2026-12-30": {
+    "files": 1,
+    "sha256": "328765f5fd2455b0356fbee75a16622dd0dcabb52f738c2f5f32e7579d22d6cd"
+  },
   "living": {
     "files": 7,
     "sha256": "fe18732d3eb4c905ba126a3bbd71682bb3bdd4848b9cf130ae499a20f68869bc"
