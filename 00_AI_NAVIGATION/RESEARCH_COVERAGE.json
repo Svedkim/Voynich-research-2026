@@ -173,7 +173,7 @@
   },
   "external": {
     "files": 4,
-    "sha256": "48a6269a02240292818acd6d8a3126bbdb77bc7595a47a7f1d7b5199984ba4a4"
+    "sha256": "ac090308d392a8487fcbc75f5c2e76a0832a8878a6af970dfe3126a71db275a7"
   },
   "external-papers-2026-12-26": {
     "files": 2,
@@ -598,6 +598,10 @@
   "v9-3-candidate": {
     "files": 53,
     "sha256": "d9340387dca6639a77c445c23ad49fc761044b47c648fcf832bdd4d5fb6deefe"
+  },
+  "valery35-astra-2027-01-01": {
+    "files": 1,
+    "sha256": "b024215b5d557d2e2e29300526a813ab38fdf36ce900c684235515efdd09debf"
   },
   "view": {
     "files": 19,

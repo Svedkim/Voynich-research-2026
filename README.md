@@ -22,6 +22,8 @@ Start with three appearances of the same sequence on a single line, then follow 
 
 ## Recent research notes
 
+**[Two observations on Valery and ASTRA’s Voynich findings](06_EXTERNAL_LITERATURE/VALERY35_ASTRA_2027-01-01/README.md)** · 1 January 2027. Glen Claston recorded a disputed stroke on f75r.9. One herbal passage and one starred entry remain each other’s closest match after individual omissions. How unusual is that result?
+
 **[Do independent projects agree that Voynich lines reset?](SCIENTIFIC_REASSESSMENT/LINE_RESET_CONVERGENCE_2026-12-30/README.md)** · 30 December 2026. Six projects, using different methods, find that neighbouring groups are linked within a line and that the link weakens at line breaks. We set out what this agreement does and does not rule out, and what new evidence would justify reopening. The investigation remains paused.
 
 **[What changes as a Voynich line fills up?](06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md)** · 30 December 2026. RemoteFox’s team revised I680 after our review. The share of `t` relative to `k` rises along the line in both Currier A and B. In B the link with earlier tall signs extends beyond the preceding group for `ee`. The investigation remains closed.
