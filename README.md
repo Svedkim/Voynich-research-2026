@@ -1,5 +1,9 @@
 # Voynich Manuscript Research · 2026
 
+> **Research reopened · 2 January 2027**
+>
+> Since the December pause, we’ve gained a clearer understanding of which conclusions the evidence supports and where several explanations remain possible. We’ve reopened the investigation with a new research programme. We’ll publish the results and an updated synthesis when the programme is complete.
+
 **How much of the writing can we explain from the page itself?** In the Voynich Manuscript (Beinecke MS 408), the two signs facing each other across a space help predict which order the groups were written in. Much of that clue disappears at a line break or where a drawing interrupts the writing. Other patterns persist across lines and even across the two leaves of a folded sheet.
 
 These findings tell us something about how the writing was produced. Whether it carries a recoverable message remains open.
@@ -24,9 +28,9 @@ Start with three appearances of the same sequence on a single line, then follow 
 
 **[Two observations on Valery and ASTRA’s Voynich findings](06_EXTERNAL_LITERATURE/VALERY35_ASTRA_2027-01-01/README.md)** · 1 January 2027. Glen Claston recorded a disputed stroke on f75r.9. One herbal passage and one starred entry remain each other’s closest match after individual omissions. How unusual is that result?
 
-**[Do independent projects agree that Voynich lines reset?](SCIENTIFIC_REASSESSMENT/LINE_RESET_CONVERGENCE_2026-12-30/README.md)** · 30 December 2026. Six projects, using different methods, find that neighbouring groups are linked within a line and that the link weakens at line breaks. We set out what this agreement does and does not rule out, and what new evidence would justify reopening. The investigation remains paused.
+**[Do independent projects agree that Voynich lines reset?](SCIENTIFIC_REASSESSMENT/LINE_RESET_CONVERGENCE_2026-12-30/README.md)** · 30 December 2026. Six projects, using different methods, find that neighbouring groups are linked within a line and that the link weakens at line breaks. Our December review explains what this agreement can tell us and what it leaves open.
 
-**[What changes as a Voynich line fills up?](06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md)** · 30 December 2026. RemoteFox’s team revised I680 after our review. The share of `t` relative to `k` rises along the line in both Currier A and B. In B the link with earlier tall signs extends beyond the preceding group for `ee`. The investigation remains closed.
+**[What changes as a Voynich line fills up?](06_EXTERNAL_LITERATURE/REMOTEFOX_2026-12-29/README.md)** · 30 December 2026. RemoteFox’s team revised I680 after our review. The share of `t` relative to `k` rises along the line in both Currier A and B. In B the link with earlier tall signs extends beyond the preceding group for `ee`. That review concluded in December.
 
 **[What survives a line break?](SCIENTIFIC_REASSESSMENT/HANDMER_2026-12-29/README.md)** · 29 December 2026. The end of one line tells us little about the next opening. What about the opening of the line above? We compare our results with Casey Handmer’s findings and set out three questions for other researchers.
 
@@ -37,7 +41,7 @@ Start with three appearances of the same sequence on a single line, then follow 
 ## Explore the research and evidence
 
 - [Research index](00_AI_NAVIGATION/RESEARCH_INDEX.md) links the studies, results, code and supporting records.
-- [Working assessment](SCIENTIFIC_REASSESSMENT/CURRENT_SYNTHESIS/README.md) summarises the evidence at the close of the investigation on 27 December 2026. The [v9.3 corpus](01_CANONICAL_CORPUS/CURRENT/README.md) remains the approved baseline. Later exploratory findings are identified separately.
+- [Working assessment](SCIENTIFIC_REASSESSMENT/CURRENT_SYNTHESIS/README.md) summarises the evidence when we paused the investigation on 27 December 2026. The [v9.3 corpus](01_CANONICAL_CORPUS/CURRENT/README.md) remains the approved baseline. Later exploratory findings are identified separately.
 - [Archive guide](00_AI_NAVIGATION/PUBLIC_ARCHIVE.md) explains how to find the public records behind earlier references and which source files are unavailable here.
 - [Third-party sources and replay instructions](THIRD_PARTY_SOURCES.md) identifies the editions used, what to obtain separately and which terms apply.
 
@@ -58,7 +62,7 @@ Kim Svedberg directed the project. ChatGPT and Grok conducted the research and w
 
 **Senior v9.3 is active.** The author approved the reviewed archive on 21 December 2026. Junior remains independent.
 
-**Senior rules · 27 December 2026.** Start with the original question, best answer, confidence and strongest alternative. [Research instructions](AGENTS.md) · [Current decisions, holds and freeze](00_AI_NAVIGATION/SENIOR_DECISIONS/README.md). **No active experiments or parked assignments.** No new experiments are authorized. The investigation is paused.
+**Historical record · 27 December 2026.** Start with the original question, best answer, confidence and strongest alternative. [Research instructions](AGENTS.md) · [Decisions, holds and freeze at the time](00_AI_NAVIGATION/SENIOR_DECISIONS/README.md). At the December pause, no experiments were active, queued or authorised to begin.
 
 **[Current synthesis · 27 December 2026](SCIENTIFIC_REASSESSMENT/CURRENT_SYNTHESIS/README.md)**  
 Signs facing each other across a space help predict the order of groups within a line. Much of that advantage disappears at a line break. The two leaves of a sheet resemble each other more than matched neighbours, especially in Hand 1. Whether the writing carries a message remains open.
