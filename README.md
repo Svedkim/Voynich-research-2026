@@ -192,6 +192,10 @@ AI systems can share assumptions, rely on the same transcription or overlook the
 
 I take responsibility for what I choose to publish. ChatGPT drafted this statement from my account of how we worked.
 
+**Grokbot contributions · 2 January 2027**
+
+Since 24 December 2026, two agents within the Grokbot system have assisted with research and verification. In their first recorded contribution here, **Grok Bot Boss** reviewed the project’s research history and **Voynich Checker** checked the findings against the underlying study records.
+
 ## Licence and reuse
 
 You are welcome to reuse, adapt and publish this project’s original work, including commercially, to the extent that Kim Svedberg holds the relevant rights.
